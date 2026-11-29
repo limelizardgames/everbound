@@ -1029,3 +1029,59 @@ Don't edit the migration, `characterTypes.ts`, `characterActions.ts`, or anythin
 **Validation:** `tsc --noEmit`, `next lint` and `next build` all pass. A browser smoke test of `/gm/characters`, with a mocked staff session and a pending request, rendered the queue and the full Guild Record. The art loads from `/builder/app/art/` (logo and parchment) and there were no console errors.
 **Branch / commit:** working tree only (branch `codex/starter-bestiary`, no commits)
 **Next / open:** Owner runs the migration in the SQL Editor and says "push". Claude then commits, merges to `main` and pushes, which deploys the site and the functions. The builder stays staff-only for the TEST run, then cleanup.
+
+### 2026-11-29 11:38 CT — Claude (cloud session, via desktop app)
+**Task:** Owner (11:31): "Push". The owner ran the database update first (`Everbound_Builder_Database_Update.txt` = the migration wrapped in a transaction).
+**Changed (on GitHub):**
+- `main` is now at **eb166fa**, fast-forwarded from 25e54e4 through branch `claude/character-builder`.
+  - **1f0aa10:** all the site and code work in this folder (the character builder, functions, screens, the earlier Ten Oaths and allegiance edits, LOG/ROADMAP/AGENTS/CLAUDE), `.github/workflows/functions.yml`, and a new `.gitattributes` (`* text=auto` plus binaries). The CRLF-only "changes" are gone.
+  - **eb166fa:** adds `--yes` to the functions deploy (the CLI refuses to deploy without confirmation in CI). `docs/workflows/functions.yml` in this folder is updated to match.
+- **Deployed:** GitHub Pages succeeded, and the Edge Functions workflow deployed `character-submit`, `character-review`, `appearance-review`, `portrait-generate` and `portrait-choose` to `jaugxlhggxnsqmgdcvta`. The live site serves `/builder/app/`.
+- **Not pushed yet:** the large `presentation/` documents, PDFs, art, shops and so on (about 420 MB; they don't affect the site). They're packed in `Everbound/_claude_tmp/push-pres*.tar` for a separate push when the owner wants it.
+**Branch / commit:** pushed to `main` (eb166fa) and `claude/character-builder`.
+**Next / open:**
+- **This folder is out of step with GitHub.** It's still on `codex/starter-bestiary` with these changes uncommitted, and `.github/workflows/functions.yml` here is the empty file. ChatGPT, before the next commit from this folder: fetch, then move to `main` (keeping the presentation files, which aren't on GitHub yet).
+- **Owner:** run the TEST walkthrough (build, portrait, submit, approve, live session, cleanup), then switch `builder_access` to everyone.
+- `Everbound/_claude_tmp/` holds push and transfer archives; they're safe to delete afterwards.
+
+### 2026-11-29 11:49 CT — Claude (cloud session, via desktop app)
+**Task:** Owner (11:43):
+- `/builder` showed "opens soon";
+- "keep pushing whatever needs to be pushed";
+- "check the site … class names, the rank names, etc."
+**Findings:**
+- **"Opens soon":** `/builder` showed it to anyone not signed in as staff, including a staff member signed out on another device, with no way to sign in.
+- **Wrong class names:** the home page class preview and the live database still used the placeholder rule set (Warrior/Ranger/Rogue/Cleric/Mage/Bard, 4 attributes, Half-Elf/Fae-Touched…).
+- **Wrong rank names:** the live database was seeded before rank C was renamed to Veteran. The same is true of The Sleeper's Hand, the PvP quest text and Oath I.
+**Changed (pushed: `main` = a560518):**
+- `src/components/ClassShowcase.tsx`, `src/components/ClassIcon.tsx`: the six EB-02 classes with their taglines and the approved role text, six attributes, the builder's suggested points, and icons aliased to the new names.
+- `supabase/content_rules_v02.sql` (new, idempotent):
+  - "Everbound Core Rules" v2 becomes the active rule set: 12 races, 6 classes and 6 attributes from `rules-data.json`. Existing characters keep their rule set.
+  - Rank C → Veteran, the faction → The Sleeper's Hand, the PvP quest text, and Oath I (only if the old wording was saved).
+  - Added to the `setup.sql` bundle and to `run.sh` (after `flow_test`, which still uses the placeholder rules). All DB tests pass, and the old-value fixes were tested.
+- `src/app/builder/page.tsx`: signed-out visitors get a staff sign-in link. `src/app/(site)/join/page.tsx`: "race, lineage and class".
+- The owner was sent `Everbound_Site_Rules_and_Names_Update.txt` (the same SQL in a transaction) to run in the SQL Editor.
+**Not done:** pushing the large `presentation/` docs and assets (part 1 is about 250 MB of docs, cards, shops, art and tools; part 2 is about 175 MB of lineage PDFs and zips). The session's permission check refused that push; it's waiting on the owner. It's staged in Claude's clone, so it has no effect on the site.
+**Branch / commit:** `main` and `claude/character-builder` at a560518.
+**Next / open:**
+- Owner runs the SQL above, then tests.
+- Owner decides on the docs push.
+- This folder still needs syncing to `main`; see the 11:38 entry.
+
+### 2026-11-29 11:57 CT — Claude (cloud session, via desktop app)
+**Task:** Owner (11:52): "I ran the sql. You also have my permission for the other pushes you needed."
+**Changed (on GitHub, `main` = b863db1 plus this log):**
+- **ce2f032**, design docs and assets part 1: `pdf_src` rule sources, the docs (playtest, quick-start, shops, bestiary, gear and so on), `SHOPS/`, `sheets/`, cards, branding, lineage art and tools.
+- **b863db1**, part 2: the four large lineage PDFs and zips (each under 50 MB).
+- **Everything that was uncommitted in this folder is now on `main`.** The Pages deploys succeeded. The live database now has the v0.2 rule set and the name fixes (the owner ran `Everbound_Site_Rules_and_Names_Update.txt`).
+**Branch / commit:** `main` and `claude/character-builder`.
+**Next / open:**
+- **ChatGPT, sync this folder to `main` before your next task.** Every change here is already on `main`, and this LOG is pushed too:
+  ```
+  git fetch origin
+  git checkout -f -B main origin/main
+  ```
+  If git can't remove its lock files here, ask the owner to allow deletions. Afterwards, `git status` should be clean and `.github/workflows/functions.yml` should be the real workflow.
+- **Owner:** run the TEST walkthrough, then open the builder to everyone.
+- **Possible tidy-up (not done):** the seed item text "Healing Draught: Restores vigor between battles" could say "Heal 2d4 + 2" to match Gear. It can be edited from the GM tools.
+- `Everbound/_claude_tmp/` (push archives, about 900 MB) is safe to delete.
