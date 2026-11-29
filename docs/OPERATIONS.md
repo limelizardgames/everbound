@@ -13,6 +13,17 @@ Safeguards built into the database:
 - If two tables change the same location, the second change is parked under **World Editor → Conflicting updates** for an admin to decide.
 - Rewards outside sane per-session limits are rejected.
 
+### The GM Table (run the night from one screen)
+
+Open **GM Table** in the portal menu, or **Open the GM Table** on a session. It has four tabs and a quick-search box that stays at the top.
+
+- **Party.** Check people in as they sit down. Once anyone is checked in, **Start session** gives live sheets only to checked-in adventurers, so no-shows don't clutter the table. For a **walk-in**, search by adventurer name, player name or Guild Card number and select **Check in**: they get a pay-at-table seat (take payment in store) and, if play has started, a live sheet straight away. Walk-ins need a claimed Guild Card and a character; an adventurer without an approved sheet is tracked on paper. Below the check-in list are party cards (HP, Guard, Move, Initiative, Passive, the six attributes, Ability DC, Recovery and the Ability Bar) and the usual live sheets.
+- **Story.** Pick the quest script (it defaults to the quest's own script when there is one). Scenes show their time, what to read out and what to watch for. Tick each scene when it's done; the next one opens and is marked **Up next**. Foes a scene calls for appear as chips: open the stat block or select **Add to fight**. The quest's GM secrets sit at the top.
+- **Foes.** One initiative list for foes and the party, highest first. Adding foes rolls their initiative once per group (d20 + the creature's bonus); **Roll for the party** does the same from each sheet's initiative, or type the players' own rolls. Use − and + with an amount for damage and healing. A foe at 0 HP is marked defeated. Toggle conditions, add a short note, then use **Clear defeated** between fights. Add foes from the bestiary or as a custom foe for anything improvised. Foes are saved to the session, so a second device sees the same fight.
+- **Search.** Type anything: a condition, a creature, an NPC, an item, a class or lineage ability, a rule section or a quest scene. Filter by kind and open a result to read it in full. Creatures open with their stat block and an **Add to the fight** button.
+
+The reference behind Story and Search is built from the rulebooks, the GM screen, the bestiary cards, the shop lists and the quest scripts by `presentation/tools/gm/build_gm_reference.py`. When those documents change, rerun it and push; the `gm-reference` Edge Function redeploys with the new text. Only Guild staff can load it.
+
 ## Character sheets and approvals
 
 1. Open **Command Center → Character Approvals**. The newest requests appear first. Filter by request type and select an adventurer.
@@ -36,7 +47,7 @@ In **Character Approvals → Grant portrait**, find the approved adventurer, wri
 
 1. Keep **Settings & Orders → Character builder → Builder access** on **Staff only**. After the owner applies the additive character builder migration and Claude deploys the site and the Edge Functions, use an existing staff account, a character named exactly `TEST`, and a session with venue exactly `TEST`.
 2. Submit a sheet, review its diff and approve it. Check the updated official sheet and print view. Try notes, a request withdrawal and a rejection with a note. If testing a repaint, grant it on the test character and verify that the player can select the generated portrait.
-3. Check in the test character. Start live play, mark a few fields, check that another view updates, and verify that a player cannot mark until the GM enables the switch. Test a breather, End fight and End session. Leave real bookings and rewards alone.
+3. Open the **GM Table** for the test session and check in the test character (try it as a walk-in too). Add a foe, damage it and clear it, tick a scene, and search for a rule. Start live play, mark a few fields, check that another view updates, and verify that a player cannot mark until the GM enables the switch. Test a breather, End fight and End session. Leave real bookings and rewards alone.
 4. Confirm the test names and venue, then run [the test cleanup SQL](../supabase/undo/cleanup_test_character.sql) in the Supabase SQL Editor. Confirm the test rows are gone. If a portrait was generated, remove only the recorded test image paths from the portraits bucket, since database cleanup does not remove Storage objects.
 5. The owner can change **Builder access** to **Everyone** after the staff test passes. The same settings panel controls daily portrait attempts and the site-wide monthly spending budget.
 

@@ -46,6 +46,6 @@ jobs:
         run: node scripts/copy-builder.mjs
       - name: Deploy the character builder functions
         run: |
-          for f in character-submit character-review appearance-review portrait-generate portrait-choose; do
+          for f in character-submit character-review appearance-review portrait-generate portrait-choose gm-reference; do
             supabase functions deploy "$f" --project-ref "$PROJECT_REF" --use-api --yes
           done

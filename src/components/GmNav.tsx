@@ -3,7 +3,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 
 const ITEMS = [
-  ["/gm", "Command Center"], ["/gm/sessions", "Session Manager"], ["/gm/characters", "Character Approvals"], ["/gm/quests", "Quest Creator"], ["/gm/cards", "Guild Cards"],
+  ["/gm", "Command Center"], ["/gm/sessions", "Session Manager"], ["/gm/table", "GM Table"], ["/gm/characters", "Character Approvals"], ["/gm/quests", "Quest Creator"], ["/gm/cards", "Guild Cards"],
   ["/gm/world", "World Editor"], ["/gm/raids", "Raid Controller"], ["/gm/errands", "Errands & Crafting"], ["/gm/players", "Players & Moderation"], ["/gm/lore", "Names & Lore"], ["/gm/audit", "Audit Log"], ["/gm/settings", "Settings & Orders"],
 ] as const;
 

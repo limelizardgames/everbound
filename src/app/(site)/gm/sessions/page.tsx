@@ -67,7 +67,7 @@ function Sessions() {
           <tbody>
             {data.sessions.map((s) => (
               <tr key={s.id}>
-                <td className="whitespace-nowrap"><Link className="link" href={`/gm/session/?id=${s.id}`}>{dateTime(s.starts_at)}</Link></td>
+                <td className="whitespace-nowrap"><Link className="link" href={`/gm/session/?id=${s.id}`}>{dateTime(s.starts_at)}</Link><Link className="link block text-xs" href={`/gm/table/?id=${s.id}`}>GM Table →</Link></td>
                 <td>{s.template.title}</td><td>{s.table_label ?? "—"} · {s.capacity} seats</td><td>{s.gm_id ? staffName.get(s.gm_id) ?? "—" : "Unassigned"}</td>
                 <td>{money(s.price_cents)}</td><td><StatusPill status={s.status === "scheduled" ? "open" : s.status} /></td>
               </tr>

@@ -1085,3 +1085,58 @@ Don't edit the migration, `characterTypes.ts`, `characterActions.ts`, or anythin
 - **Owner:** run the TEST walkthrough, then open the builder to everyone.
 - **Possible tidy-up (not done):** the seed item text "Healing Draught: Restores vigor between battles" could say "Heal 2d4 + 2" to match Gear. It can be edited from the GM tools.
 - `Everbound/_claude_tmp/` (push archives, about 900 MB) is safe to delete.
+
+### 2026-11-29 12:49 CT — Claude (cloud session, via desktop app)
+**Task:** Owner (12:43, phone screenshot): "Paint my portrait" failed with "Couldn't load your lineage's handbook figure."
+**Cause:** `portrait-generate` fetched `/builder/refs/crops/…`, but the builder lives under `/builder/app/`, so every request was a 404. The path was written before the move to `/builder/app/` and never updated.
+**Changed (pushed, `main` = dfb8468; functions redeployed):**
+- `supabase/functions/portrait-generate/index.ts`: the reference figures are now **embedded in the function**, so there's no web fetch. The corrected site URL is kept as a fallback that reports what it tried.
+- `scripts/copy-builder.mjs`: writes `_shared/builder/crops.mjs` (base64 of `refs/crops/*.webp`).
+- `presentation/builder/refs/crops/*.webp`: recompressed at WebP quality 72 (3.5 MB down to 1.8 MB) to fit Supabase's 5 MB function-deploy limit (the first deploy was refused at 413).
+- `.github/workflows/functions.yml` and `docs/workflows/functions.yml`: also redeploy when the figures change.
+**Note:** failed paint attempts are recorded as `failed` and don't count toward the daily limit.
+**Branch / commit:** `main` and `claude/character-builder` at dfb8468. This entry is only in this folder (it reaches `main` with the next push).
+**Next / open:** Owner retries the portrait. The TEST walkthrough continues.
+
+### 2026-11-29 14:24 CT — Claude (cloud session, via desktop app)
+**Task:** Owner (13:00): the portrait now works, and the owner found the GM portal. Owner (14:19): "update everything on the site with the logos in the branding."
+**Changed (pushed, `main` = 47ed2d7; deployed):**
+- `public/brand/` (new, committed). These are web copies of `presentation/branding/*.svg`:
+  - `everbound-sigil.svg`, `everbound-side.svg` and `everbound-full.svg`;
+  - `-dark` variants, in which the navy wordmark is swapped for gold `#EBD39A`, following the Guild Seal colour collection's "Dark backgrounds" panel;
+  - `everbound-logo-fancy.webp` (the metallic "Fancy Branding", cropped to 1400 px, 158 KB).
+- `src/components/Crest.tsx`: `BRAND` paths. `Crest` now draws the sigil, which covers every use: loading screen, hero and raid magic circles, the card and join pages, not-found, and the Guild's faction sigil. `Wordmark` is the side logo, used in the header.
+- `src/components/SiteFooter.tsx` uses the full logo, `src/app/(site)/page.tsx` puts the metallic logo above "Your Legend Begins Here", and `src/components/GuildCard.tsx` uses the side logo on card faces (screen and print).
+- `src/app/icon.svg`: the favicon is now the sigil on midnight.
+- `presentation/builder/art/everbound-logo-light.svg`: the builder top bar is all gold to match. The sheet itself keeps the navy primary logo on parchment.
+**Validation:** `tsc` and lint are clean and `next build` succeeds. Screenshots of the header, hero, footer and guild card were checked on desktop and phone.
+**Branch / commit:** `main` and `claude/character-builder` at 47ed2d7. This entry is in this folder only.
+**Next / open:** Owner continues the TEST walkthrough. This folder still needs syncing to `main` (see the 11:57 entry).
+
+### 2026-11-29 17:00 CT — Claude (cloud session, via desktop app)
+**Task:** Owner (14:40): a GM screen to "pull all the players for the party similar to that of a guild receptionist", start with each player's stats showing, the quest outline and what the GM needs to lead the story, monsters to throw in, and "a quick search … without going through multiple documents". Owner (14:52): "I'd like to have walkins. Go ahead and build it yourself."
+**Owner decisions (also in EB-12):** a GM Table screen per session; walk-ins are allowed, seated as confirmed and pay-at-table; once anyone is checked in, only checked-in adventurers get live sheets.
+**Changed (pushed to `main`; functions redeploy `gm-reference`):**
+- `supabase/migrations/20261129000003_gm_table.sql` (new, additive):
+  - `reservations.checked_in_at`; `quest_sessions.script_slug` and `scene_progress`; the `live_foes` table (staff read, RPC writes only).
+  - RPCs `gm_find_adventurers`, `gm_checkin` (booking or walk-in, notifies the player, adds a live sheet if play has started), `gm_set_checkin`, `live_set_script`, `live_scene_toggle`, `live_foe_add`, `live_foe_mark`, `live_foe_remove` and `live_foe_clear`.
+  - `live_start` now starts only checked-in seats once anyone is checked in.
+  - Undo: `supabase/undo/20261129000003_gm_table_undo.sql`. Tests: `supabase/tests/gm_table_test.sql`, added to `supabase/tests/run.sh`. All four suites pass, and undo then reapply was verified.
+- `presentation/tools/gm/build_gm_reference.py` (new) writes `supabase/functions/gm-reference/reference.json`: 36 creatures, 7 NPCs, rules and GM-screen sections, 9 conditions, shops and items, 480 class and lineage abilities, and 7 quest scripts with per-scene foes. ✎ playtest markers move from item names to their prices.
+- `supabase/functions/gm-reference/index.ts` (new) serves that reference to staff only, so quest secrets aren't in the public bundle. `.github/workflows/functions.yml` and `docs/workflows/functions.yml` deploy it.
+- `src/app/(site)/gm/table/page.tsx` (new) has four tabs:
+  - **Party:** check-in, walk-in search, party stat cards and the live sheets.
+  - **Story:** script picker, scene ticks with "Up next", foe chips and GM secrets.
+  - **Foes:** combined initiative, HP −/+, conditions, notes, bestiary and custom foes, and clearing.
+  - **Search:** with kind filters.
+  - A sticky quick-search box, and a reference drawer with creature stat blocks and "Add to the fight".
+- `src/lib/gmTable.ts` and `src/lib/gmReference.ts` (new): RPC wrappers, the cached reference loader, ranked search, and a mini-markdown renderer that escapes HTML first.
+- `src/components/GmNav.tsx` ("GM Table"), `src/app/(site)/gm/session/page.tsx` ("Open the GM Table"), `src/app/(site)/gm/sessions/page.tsx` ("GM Table →" per session), `src/app/globals.css` (`.md` styles).
+- `docs/OPERATIONS.md` (GM Table section, plus the TEST walkthrough step), `docs/CHARACTER_SYSTEM_SPEC.md` §8, `supabase/setup.sql` (re-bundled).
+- `LOG.md`: brought in the 12:49 and 14:24 entries from this folder. `presentation/pdf_src/EB-12_Decisions_Log.md`: added Character sheets, Portraits and GM Table rows (the HTML and PDF copies are not regenerated).
+**Validation:** `tsc`, lint and `next build` are clean. Search, the markdown renderer and every script foe reference were checked against the generated JSON. A signed-in browser check waits on the owner running the SQL.
+**Owner action:** run `Everbound_GM_Table_Database_Update.txt` (the migration in one transaction) in the Supabase SQL Editor. Until then, `/gm/table` shows a database error, and the rest of the site is unaffected.
+**Next / open:**
+- Owner runs the SQL and tries the GM Table with the TEST character and session. The cleanup script already removes TEST foes, because they cascade with the session.
+- ChatGPT: sync this folder to `main` (see 11:57).
+- Optional: Healing Draught item text.

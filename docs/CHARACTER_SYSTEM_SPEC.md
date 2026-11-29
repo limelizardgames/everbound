@@ -131,3 +131,14 @@ Deploys happen through `.github/workflows/functions.yml` (Claude) on pushes to `
 
 ## 7. Build wiring
 `scripts/copy-builder.mjs` (Claude) copies `presentation/builder/` (`index.html`, `app.js`, `rules-engine.js`, `rules-data.json`, `sheet.js`, `portrait-prompt.js`, `appearance-data.json`, `art/`, `refs/`) to `public/builder/app/`. It also puts ESM copies of the engine, the prompt module and the data in `supabase/functions/_shared/builder/`. It runs before `dev` and `build` (npm `predev`/`prebuild`) and in the functions deploy workflow. Both copy folders are git-ignored, so edit `presentation/builder/` instead.
+
+## 8. GM Table (`/gm/table/?id=<session>`)
+
+Owner decisions (2026-11-29): one screen for the GM to "pull all the players for the party like a guild receptionist", see each player's numbers, follow the quest outline, throw in monsters and search everything; walk-ins allowed.
+
+- **Migration** `supabase/migrations/20261129000003_gm_table.sql` (undo in `supabase/undo/`, tests in `supabase/tests/gm_table_test.sql`). Adds `reservations.checked_in_at`, `quest_sessions.script_slug` and `scene_progress`, and the `live_foes` table (staff read; writes only through RPCs).
+- **RPCs:** `gm_find_adventurers(q)`, `gm_checkin(session, character)` (updates the booking or creates a confirmed pay-at-table walk-in and notifies the player; adds a live sheet if play has started), `gm_set_checkin(reservation, on)`, `live_set_script`, `live_scene_toggle`, `live_foe_add` (numbers a group "Bandit 1, Bandit 2"; 40 foes max per session), `live_foe_mark` (hp, hp_delta, init, note, defeated, condition toggle), `live_foe_remove`, `live_foe_clear`. All check `is_session_gm` (the session's GM or a Senior GM) or staff.
+- **`live_start` change:** once anyone has been checked in, only checked-in seats get live sheets. Sessions that never use check-in behave exactly as before.
+- **Reference:** `presentation/tools/gm/build_gm_reference.py` writes `supabase/functions/gm-reference/reference.json` (creatures, NPCs, rules, conditions, shops, items, abilities and quest scripts with per-scene foes). The `gm-reference` Edge Function returns it to staff only, so quest secrets never ship in the public site bundle. The browser caches it for the tab session.
+- **Screens:** `src/app/(site)/gm/table/page.tsx`, with client wrappers in `src/lib/gmTable.ts` and `src/lib/gmReference.ts` (search and a mini-markdown renderer that escapes all HTML first).
+

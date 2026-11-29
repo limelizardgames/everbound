@@ -86,6 +86,7 @@ function SessionContent({ id }: { id: string }) {
         action={<span className="flex gap-2"><StatusPill status={session.status === "scheduled" ? "open" : session.status} />{results && <StatusPill status={results.status} label={`results ${results.status}`} />}</span>}>
         {session.venue}{session.table_label ? ` · ${session.table_label}` : ""} · {money(session.price_cents)} · {seated.length}/{session.capacity} seated{waitlist.length ? ` · ${waitlist.length} waitlisted` : ""}
       </PageHeader>
+      <p className="no-print mb-4"><Link className="btn-gold" href={`/gm/table/?id=${id}`}>Open the GM Table</Link><span className="muted ml-3 text-sm">Check-in and walk-ins, the quest script, foes and initiative, and quick search, on one screen.</span></p>
       {!canRun && <p className="panel mb-6 text-sm">You are not the assigned GM for this session. You can view it, but only the assigned GM or a Senior GM can record results.</p>}
 
       <LiveCharacterPanel key={id} session={session} roster={all} canRun={canRun} locked={locked} onSessionChange={reload} />

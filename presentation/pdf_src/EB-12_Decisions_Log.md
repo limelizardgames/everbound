@@ -70,6 +70,9 @@ A record of what the founders have decided, so the other documents can be checke
 | Playtest materials | The 43 two-sided creature and NPC cards and *The Missing Caravan* session script are approved as written (2026-11-26). |
 | Narrow Bend (Serpentkin, Evasive Form I) | Edge on Acrobatics to free yourself from a nonmagical object or terrain that has caught or wedged you, **including escaping Pinned from a trap, snare, net or rubble**; never a creature's grip or a magical hold (2026-11-27). |
 | Player Edition wording | The Moon Elf directory entry reads “night-keepers with reflective eyes who notice movement in moonlight” (2026-11-27). |
+| Character sheets | Only the GM approves or changes official sheets. In a session the GM marks HP, abilities and conditions, with a per-session switch that lets players mark their own; everything resets after the session. Backstory is locked and changes through a GM-approved amendment; player notes stay editable (2026-11-29). |
+| Portraits | Three paint attempts a day per account. Repaints come only from GM-granted special cosmetics earned in play (2026-11-29). |
+| GM Table | Each session has a GM Table screen: check-in, walk-ins, party stats, the quest script, the foe and initiative tracker, and one search across the rules and bestiary. Walk-ins are allowed, seated as pay-at-table. Once anyone is checked in, only checked-in adventurers get live sheets (2026-11-29). |
 
 ## Still open <span class="badge draft">DRAFT</span>
 
