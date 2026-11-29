@@ -1,0 +1,1730 @@
+{
+  "_format": {
+    "about": "Everbound creature and NPC cards. Each card prints two-sided: the PLAYER side shows only what a character would see; the GM side has the numbers. Build the print sheet with: python3 presentation/tools/cards/build_cards.py",
+    "card_size": "2.75 x 4.75 in (tarot size), 6 per US Letter page; print double-sided, flip on the long edge",
+    "kind": "creature | npc",
+    "player": {
+      "subtitle": "what characters would call it, e.g. 'Ashen Road highwayman'",
+      "description": "1-2 short sentences of what you see. NEVER numbers, weaknesses or loot",
+      "tell": "optional: one thing an observant player could notice (a hint, not a rule)",
+      "danger": "creatures only: 1-6 pips = Critter, Minion, Standard, Elite, Boss, Legendary",
+      "where": "optional: region or place it is met",
+      "art": "optional: path to an image relative to presentation/cards/. Leave empty for the placeholder emblem"
+    },
+    "gm_creature": {
+      "tier": "Critter | Minion | Standard | Elite | Boss | Legendary",
+      "level": "number",
+      "hp": "text, e.g. '9' or '23 x players'",
+      "guard": "number",
+      "move": "text",
+      "init": "text",
+      "resists": "[Might, Grace, Vigor, Wits, Insight, Presence] as text",
+      "actions": "list of short lines",
+      "traits": "list of short lines",
+      "morale": "Checks | Elite | Fearless | Skittish ...",
+      "weak": "text or empty",
+      "resistant": "text or empty",
+      "loot": "list; roll rarity with Gear section 11 by tier",
+      "notes": "one GM line: tactics or story hook"
+    },
+    "gm_npc": {
+      "role": "who they are",
+      "wants": "what they want right now",
+      "knows": "list of things they can tell the party",
+      "attitude": "how they treat the party at first",
+      "stats": "optional: 'Use the Bandit block' or a short stat line",
+      "reward": "optional",
+      "notes": "optional GM line"
+    }
+  },
+  "cards": [
+    {
+      "id": "bandit",
+      "kind": "creature",
+      "name": "Bandit",
+      "player": {
+        "art": "art/bandit.jpg",
+        "subtitle": "Ashen Road highwayman",
+        "description": "A soot-streaked thug in a patched cloak, cudgel in hand, eyeing your purse more than your blade.",
+        "tell": "Keeps glancing back toward whoever gives the orders.",
+        "danger": 2,
+        "where": "The Ashen Road"
+      },
+      "gm": {
+        "tier": "Minion",
+        "level": 1,
+        "hp": "9",
+        "guard": 12,
+        "move": "6",
+        "init": "+1",
+        "resists": [
+          "+2",
+          "+1",
+          "+1",
+          "0",
+          "0",
+          "−1"
+        ],
+        "actions": [
+          "Cudgel +4, 1d6+2."
+        ],
+        "traits": [
+          "Wants tolls and live witnesses, not corpses.",
+          "On a failed morale check, surrenders and hands over its weapon."
+        ],
+        "morale": "Checks",
+        "weak": "",
+        "resistant": "",
+        "loot": [
+          "Ashwood Timber",
+          "Light weapon"
+        ],
+        "notes": "Works in pairs. Breaks fast once its captain falls."
+      }
+    },
+    {
+      "id": "bandit-archer",
+      "kind": "creature",
+      "name": "Bandit Archer",
+      "player": {
+        "art": "art/bandit-archer.jpg",
+        "subtitle": "Lookout with a shortbow",
+        "description": "A wiry figure crouched behind a broken cart wheel, arrow already on the string.",
+        "tell": "Never leaves the cover of the wreckage unless someone gets around the side.",
+        "danger": 2,
+        "where": "The Ashen Road"
+      },
+      "gm": {
+        "tier": "Minion",
+        "level": 1,
+        "hp": "7",
+        "guard": 13,
+        "move": "6",
+        "init": "+2",
+        "resists": [
+          "0",
+          "+2",
+          "+1",
+          "0",
+          "+1",
+          "−1"
+        ],
+        "actions": [
+          "Shortbow +4, range 16/32, 1d6+2.",
+          "Knife +3, 1d4+1."
+        ],
+        "traits": [
+          "Uses broken cart wheels for half cover (+2 Guard) until flanked."
+        ],
+        "morale": "Checks",
+        "weak": "",
+        "resistant": "",
+        "loot": [
+          "Ashwood Timber",
+          "Bow"
+        ],
+        "notes": "Shoots whoever is closest to the captain."
+      }
+    },
+    {
+      "id": "rusk",
+      "kind": "creature",
+      "name": "Rusk",
+      "player": {
+        "art": "art/rusk.jpg",
+        "subtitle": "Bandit captain of the toll house",
+        "description": "A broad, scarred man in a stolen toll-keeper's coat, sabre loose at his side, talking terms before he talks blades.",
+        "tell": "He keeps a battered ledger tucked inside his coat and touches it when he lies.",
+        "danger": 4,
+        "where": "The toll house, Ashen Road"
+      },
+      "gm": {
+        "tier": "Elite",
+        "level": 1,
+        "hp": "34",
+        "guard": 14,
+        "move": "6",
+        "init": "+2",
+        "resists": [
+          "+3",
+          "+2",
+          "+2",
+          "+1",
+          "+1",
+          "+3"
+        ],
+        "actions": [
+          "Sabre +5, 1d8+3.",
+          "Rally (quick action, once per fight): one ally within 6 squares who hears him gets Edge on its next attack before Rusk's next turn."
+        ],
+        "traits": [
+          "Surrender offer: Oswin's safe release in exchange for safe passage.",
+          "Checks morale only when his own leader falls (he has none here) or when forced by a Command check."
+        ],
+        "morale": "Elite",
+        "weak": "",
+        "resistant": "",
+        "loot": [
+          "Sabre",
+          "Shield",
+          "Torn Caravan Ledger (story item, bound on pickup)"
+        ],
+        "notes": "His ledger and Oswin matter more than his HP. Spared, he can become an informant."
+      }
+    },
+    {
+      "id": "giant-rabbit",
+      "kind": "creature",
+      "name": "Giant Rabbit",
+      "player": {
+        "art": "art/giant-rabbit.jpg",
+        "subtitle": "Herb-bed raider",
+        "description": "A rabbit the size of a sheepdog, nose twitching, sitting in the middle of the moonpetal patch as if it owns it.",
+        "tell": "It keeps sniffing toward your pack. Whatever you're carrying smells like grain.",
+        "danger": 1,
+        "where": "Edge of Silverfen"
+      },
+      "gm": {
+        "tier": "Critter",
+        "level": 1,
+        "hp": "3",
+        "guard": 12,
+        "move": "7",
+        "init": "+3",
+        "resists": [
+          "0",
+          "+3",
+          "0",
+          "−2",
+          "+1",
+          "−2"
+        ],
+        "actions": [
+          "Kick +3, 1d4."
+        ],
+        "traits": [
+          "Bounds across one square of mud at normal cost.",
+          "A dropped handful of grain draws it clear of the herb bed."
+        ],
+        "morale": "Skittish",
+        "weak": "",
+        "resistant": "",
+        "loot": [
+          "Wild Game"
+        ],
+        "notes": "Critter pack: one quick round, then it scatters. Luring it off is as good as a fight."
+      }
+    },
+    {
+      "id": "silverfen-slime",
+      "kind": "creature",
+      "name": "Silverfen Slime",
+      "player": {
+        "art": "art/silverfen-slime.jpg",
+        "subtitle": "Marsh ooze",
+        "description": "A puddle that isn't quite a puddle, faintly silver, sliding uphill toward the warmth of your boots.",
+        "tell": "Sour-smelling runoff slides through it without leaving a mark.",
+        "danger": 1,
+        "where": "The Glimmering Marsh"
+      },
+      "gm": {
+        "tier": "Critter",
+        "level": 1,
+        "hp": "3",
+        "guard": 9,
+        "move": "2",
+        "init": "−2",
+        "resists": [
+          "0",
+          "−2",
+          "+2",
+          "−3",
+          "−2",
+          "−3"
+        ],
+        "actions": [
+          "Splash +2, 1 acid."
+        ],
+        "traits": [
+          "Seeps through gaps as narrow as a finger.",
+          "Its puddle ripples just before it moves."
+        ],
+        "morale": "Fearless (mindless)",
+        "weak": "",
+        "resistant": "Acid (proposed)",
+        "loot": [
+          "Marsh Water"
+        ],
+        "notes": "A gentle first fight: it's slow and almost harmless."
+      }
+    },
+    {
+      "id": "oswin",
+      "kind": "npc",
+      "name": "Oswin",
+      "player": {
+        "art": "art/oswin.jpg",
+        "subtitle": "The missing caravan's merchant",
+        "description": "A round, rumpled trader with ink-stained fingers and rope burns on his wrists, trying very hard to look brave.",
+        "where": "Held at the toll house, Ashen Road"
+      },
+      "gm": {
+        "role": "Merchant whose caravan vanished on the Ashen Road; Rusk's prisoner and bargaining chip.",
+        "wants": "To get out alive, and to get his ledger and goods back.",
+        "knows": [
+          "How many bandits are at the toll house and where they sleep.",
+          "Rusk keeps a ledger of every caravan he has taxed, and someone pays him for it.",
+          "The strange symbol in the ledger also appeared on the crates he was hired to carry."
+        ],
+        "attitude": "Grateful and talkative once safe; frightened and useless while a blade is near him.",
+        "reward": "Pays the party in gold at the Guild Hall, and speaks well of them (renown) if his goods survive.",
+        "notes": "Getting Oswin out safely matters more to the quest than defeating Rusk."
+      }
+    },
+    {
+      "id": "bram",
+      "kind": "npc",
+      "name": "Quartermaster Bram",
+      "player": {
+        "art": "art/bram.jpg",
+        "subtitle": "Quartermaster of the Highmere Guild Hall",
+        "description": "A grey-bearded quartermaster behind a counter of rope, lanterns and draughts, frowning at a half-empty shield rack.",
+        "where": "The Guild Hall, Highmere"
+      },
+      "gm": {
+        "role": "Runs the Guild Hall's supply shop (the website's Supply Shop).",
+        "wants": "The Ashen Road cleared so his ironwood shields can come up from the south again.",
+        "knows": [
+          "Nothing has come up the Ashen Road in a fortnight.",
+          "Caravans that paid a 'toll' got through; the ones that refused vanished.",
+          "Rope, lanterns and draughts he can still get."
+        ],
+        "attitude": "Gruff but fair. Warms up fast to anyone who brings back news of the road.",
+        "reward": "When the merchant route reopens (world counter), he stocks Rare Ironwood Shields.",
+        "notes": "A good first stop before The Missing Caravan: he points the party at the road."
+      }
+    },
+    {
+      "id": "orchard-sprig",
+      "kind": "creature",
+      "name": "Orchard sprig",
+      "player": {
+        "art": "art/orchard-sprig.jpg",
+        "subtitle": "",
+        "description": "A muddy seedling totters on its roots. When you crouch beside it, its little branches fold into the same shape.",
+        "danger": 1,
+        "where": "Emberfall orchards",
+        "tell": ""
+      },
+      "gm": {
+        "tier": "Critter",
+        "level": 1,
+        "hp": "3",
+        "guard": 10,
+        "move": "4",
+        "init": "+1",
+        "resists": [
+          "-2",
+          "+1",
+          "+1",
+          "0",
+          "+1",
+          "-2"
+        ],
+        "actions": [
+          "Twig scratch +2, 1 damage."
+        ],
+        "traits": [
+          "This walking seedling mimics the last pose it saw. Holding still lets it settle and root beside you."
+        ],
+        "morale": "Skittish",
+        "weak": "",
+        "resistant": "",
+        "loot": [
+          "Moonpetal from its flower patch"
+        ],
+        "notes": ""
+      }
+    },
+    {
+      "id": "thimble-fox",
+      "kind": "creature",
+      "name": "Thimble fox",
+      "player": {
+        "art": "art/thimble-fox.jpg",
+        "subtitle": "",
+        "description": "A silver-tipped fox pauses at a drain, a tailor's thimble held neatly between its teeth.",
+        "danger": 2,
+        "where": "Highmere gardens and mill banks",
+        "tell": ""
+      },
+      "gm": {
+        "tier": "Minion",
+        "level": 1,
+        "hp": "7",
+        "guard": 13,
+        "move": "7",
+        "init": "+3",
+        "resists": [
+          "-1",
+          "+3",
+          "0",
+          "+1",
+          "+2",
+          "0"
+        ],
+        "actions": [
+          "Nip +4, 1d6+1."
+        ],
+        "traits": [
+          "As an action, snatch one unattended palm-sized object within reach. It carries the object to its den and exchanges it for food placed outside."
+        ],
+        "morale": "Checks",
+        "weak": "",
+        "resistant": "",
+        "loot": [
+          "Rough Hide",
+          "light weapon from its hoard"
+        ],
+        "notes": ""
+      }
+    },
+    {
+      "id": "briarback-badger",
+      "kind": "creature",
+      "name": "Briarback badger",
+      "player": {
+        "art": "art/briarback-badger.jpg",
+        "subtitle": "",
+        "description": "A broad badger shoulders through the hedge. The thorns along its back rasp like a rake on stone.",
+        "danger": 3,
+        "where": "Heartlands hedgerows",
+        "tell": ""
+      },
+      "gm": {
+        "tier": "Standard",
+        "level": 1,
+        "hp": "20",
+        "guard": 13,
+        "move": "4",
+        "init": "0",
+        "resists": [
+          "+3",
+          "0",
+          "+3",
+          "-1",
+          "+1",
+          "0"
+        ],
+        "actions": [
+          "Claw +4, 1d8+2."
+        ],
+        "traits": [
+          "Its thorny coat catches close blows. Once per round as a reaction after a melee hit, deal 2 damage to the attacker. It scrapes the thorns against rocks before charging."
+        ],
+        "morale": "Checks",
+        "weak": "",
+        "resistant": "",
+        "loot": [
+          "Rough Hide",
+          "standard weapon beside an abandoned trap"
+        ],
+        "notes": ""
+      }
+    },
+    {
+      "id": "ash-moth",
+      "kind": "creature",
+      "name": "Ash moth",
+      "player": {
+        "art": "art/ash-moth.jpg",
+        "subtitle": "",
+        "description": "Pale wings rise from the ruin in a silent cloud. The moths settle together on a single warm stone.",
+        "danger": 1,
+        "where": "Burned groves along the Ashen Road",
+        "tell": ""
+      },
+      "gm": {
+        "tier": "Critter",
+        "level": 1,
+        "hp": "2",
+        "guard": 11,
+        "move": "6 flying",
+        "init": "+2",
+        "resists": [
+          "-3",
+          "+2",
+          "0",
+          "0",
+          "+1",
+          "-2"
+        ],
+        "actions": [
+          "Dust flutter +2, 1 damage."
+        ],
+        "traits": [
+          "Cold ash clings to its wings. The moths gather around warm stone after sunset and disperse when bright light approaches."
+        ],
+        "morale": "Skittish",
+        "weak": "",
+        "resistant": "",
+        "loot": [
+          "Ashwood Timber beneath a nesting hollow"
+        ],
+        "notes": ""
+      }
+    },
+    {
+      "id": "soot-jackal",
+      "kind": "creature",
+      "name": "Soot jackal",
+      "player": {
+        "art": "art/soot-jackal.jpg",
+        "subtitle": "",
+        "description": "Black paw prints surround the cooking pot. A lean jackal noses the lid aside and listens for footsteps.",
+        "danger": 2,
+        "where": "Ashen Road campsites",
+        "tell": ""
+      },
+      "gm": {
+        "tier": "Minion",
+        "level": 1,
+        "hp": "9",
+        "guard": 12,
+        "move": "7",
+        "init": "+2",
+        "resists": [
+          "+1",
+          "+2",
+          "+1",
+          "-1",
+          "+2",
+          "0"
+        ],
+        "actions": [
+          "Bite +4, 1d6+2."
+        ],
+        "traits": [
+          "Once per fight as a quick action, kick ash into an adjacent creature's face. The target Resists Grace vs 12 or has Strain on its next attack before the end of its next turn."
+        ],
+        "morale": "Checks",
+        "weak": "",
+        "resistant": "",
+        "loot": [
+          "Rough Hide",
+          "light weapon from a scavenged campsite"
+        ],
+        "notes": ""
+      }
+    },
+    {
+      "id": "charcoal-prowler",
+      "kind": "creature",
+      "name": "Charcoal prowler",
+      "player": {
+        "art": "art/charcoal-prowler.jpg",
+        "subtitle": "",
+        "description": "A great dark cat watches from a burned oak. Glowing specks fall where its paws press the bark.",
+        "danger": 4,
+        "where": "Charred ridge above the Ashen Road",
+        "tell": "Its coat glows beside embers and cracks under cold rain."
+      },
+      "gm": {
+        "tier": "Elite",
+        "level": 1,
+        "hp": "33",
+        "guard": 14,
+        "move": "7",
+        "init": "+3",
+        "resists": [
+          "+3",
+          "+3",
+          "+2",
+          "0",
+          "+2",
+          "+1"
+        ],
+        "actions": [
+          "Claw +5, 1d8+3."
+        ],
+        "traits": [
+          "Once per fight after moving at least 3 squares toward a target, a hit also forces Grace Resist vs 13 or Prone. This large cat's cracked charcoal coat sheds glowing flecks that reveal its trail."
+        ],
+        "morale": "Elite",
+        "weak": "Frost",
+        "resistant": "Fire",
+        "loot": [
+          "Ember Root",
+          "hunting bow recovered from its territory"
+        ],
+        "notes": ""
+      }
+    },
+    {
+      "id": "reed-crab",
+      "kind": "creature",
+      "name": "Reed crab",
+      "player": {
+        "art": "art/reed-crab.jpg",
+        "subtitle": "",
+        "description": "A tuft of living reeds lifts out of the mud on a crab's back. Its claw is wrapped around the ferry chain.",
+        "danger": 2,
+        "where": "Silverfen jetties",
+        "tell": ""
+      },
+      "gm": {
+        "tier": "Minion",
+        "level": 1,
+        "hp": "9",
+        "guard": 13,
+        "move": "4, swim 4",
+        "init": "0",
+        "resists": [
+          "+2",
+          "0",
+          "+2",
+          "-2",
+          "+1",
+          "-1"
+        ],
+        "actions": [
+          "Pincer +4, 1d6+2."
+        ],
+        "traits": [
+          "Instead of attacking, clamp an adjacent loose object and hold it. An adjacent creature can use an action and Might vs 12 to free the object. The crab releases it when offered fish."
+        ],
+        "morale": "Checks",
+        "weak": "",
+        "resistant": "",
+        "loot": [
+          "Marsh Water",
+          "light weapon from a snagged tackle bag"
+        ],
+        "notes": ""
+      }
+    },
+    {
+      "id": "mirrorfin-eel",
+      "kind": "creature",
+      "name": "Mirrorfin eel",
+      "player": {
+        "art": "art/mirrorfin-eel.jpg",
+        "subtitle": "",
+        "description": "A long silver shape slips beneath the reflected sky. As it turns, your reflection seems to lag behind.",
+        "danger": 3,
+        "where": "Silverfen crystal pools",
+        "tell": "Sparks travel along its fins without burning them."
+      },
+      "gm": {
+        "tier": "Standard",
+        "level": 1,
+        "hp": "17",
+        "guard": 13,
+        "move": "2, swim 7",
+        "init": "+3",
+        "resists": [
+          "+1",
+          "+3",
+          "+1",
+          "0",
+          "+2",
+          "0"
+        ],
+        "actions": [
+          "Shock bite +4, 1d6+3 lightning."
+        ],
+        "traits": [
+          "Once per fight as an action, pulse through the water. Creatures in the same pool within 2 squares Resist Vigor vs 12 for half of 1d6 lightning, rounded down. Its mirrored fins flash before the pulse."
+        ],
+        "morale": "Checks",
+        "weak": "",
+        "resistant": "Lightning",
+        "loot": [
+          "Marsh Water",
+          "Glimmer Dust"
+        ],
+        "notes": ""
+      }
+    },
+    {
+      "id": "mossback-ferry-beast",
+      "kind": "creature",
+      "name": "Mossback ferry beast",
+      "player": {
+        "art": "art/mossback-ferry-beast.jpg",
+        "subtitle": "",
+        "description": "The island beside the punt blinks. Beneath a broad shelf of moss, a turtle's foreleg pulls against a rusty chain.",
+        "danger": 5,
+        "where": "Wide channels outside Silverfen",
+        "tell": ""
+      },
+      "gm": {
+        "tier": "Boss",
+        "level": 1,
+        "hp": "23 x players",
+        "guard": 13,
+        "move": "4, swim 6",
+        "init": "0",
+        "resists": [
+          "+4",
+          "0",
+          "+4",
+          "-2",
+          "+2",
+          "+1"
+        ],
+        "actions": [
+          "Shell shove +5, 1d10+3, reach 1."
+        ],
+        "traits": [
+          "At half HP, this enormous turtle sinks its shell and marks a 2-by-3 area beside it. At the start of its next regular turn a surge strikes that area for 2d6 damage, Grace Resist vs 13 for half, rounded down. This happens once. It then takes its normal action. Use the Boss crowd rule."
+        ],
+        "morale": "Fearless",
+        "weak": "",
+        "resistant": "",
+        "loot": [
+          "Recovered shield",
+          "spell focus from the wreck beneath its resting place"
+        ],
+        "notes": ""
+      }
+    },
+    {
+      "id": "orelick-gecko",
+      "kind": "creature",
+      "name": "Orelick gecko",
+      "player": {
+        "art": "art/orelick-gecko.jpg",
+        "subtitle": "",
+        "description": "Copper scales shine along the tunnel wall. A tiny gecko tests the rock with the tip of its orange tongue.",
+        "danger": 1,
+        "where": "Whisperstone mine entrances",
+        "tell": ""
+      },
+      "gm": {
+        "tier": "Critter",
+        "level": 1,
+        "hp": "3",
+        "guard": 12,
+        "move": "5, climb 5",
+        "init": "+2",
+        "resists": [
+          "-2",
+          "+2",
+          "+1",
+          "0",
+          "+1",
+          "-2"
+        ],
+        "actions": [
+          "Tail flick +2, 1 damage."
+        ],
+        "traits": [
+          "Coppery scales brighten after licking mineral seams. It pauses to shed worn scales on flat ledges."
+        ],
+        "morale": "Skittish",
+        "weak": "",
+        "resistant": "",
+        "loot": [
+          "Iron Ore scraped loose from its feeding seam"
+        ],
+        "notes": ""
+      }
+    },
+    {
+      "id": "threadglass-spider",
+      "kind": "creature",
+      "name": "Threadglass spider",
+      "player": {
+        "art": "art/threadglass-spider.jpg",
+        "subtitle": "",
+        "description": "A lantern hangs above the tracks. Its light catches a spider easing down a thread almost too fine to see.",
+        "danger": 3,
+        "where": "Whisperstone abandoned winches",
+        "tell": ""
+      },
+      "gm": {
+        "tier": "Standard",
+        "level": 1,
+        "hp": "16",
+        "guard": 13,
+        "move": "5, climb 5",
+        "init": "+2",
+        "resists": [
+          "0",
+          "+2",
+          "+1",
+          "+1",
+          "+2",
+          "-1"
+        ],
+        "actions": [
+          "Bite +4, 1d6+3."
+        ],
+        "traits": [
+          "Once per fight as an action, cast a glittering thread at a target within 4 squares. Grace Resist vs 12 or Pinned until the end of its next turn. Escape uses Athletics or Acrobatics vs 12. Lantern light reveals the thread before the spider pulls it taut."
+        ],
+        "morale": "Checks",
+        "weak": "",
+        "resistant": "",
+        "loot": [
+          "Iron Ore",
+          "Glimmer Dust caught in its web"
+        ],
+        "notes": ""
+      }
+    },
+    {
+      "id": "rubblemaw-mole",
+      "kind": "creature",
+      "name": "Rubblemaw mole",
+      "player": {
+        "art": "art/rubblemaw-mole.jpg",
+        "subtitle": "",
+        "description": "A mound of loose rock heaves upward. A blunt muzzle appears between broad claws powdered white with dust.",
+        "danger": 4,
+        "where": "Greyridge spoil heaps",
+        "tell": ""
+      },
+      "gm": {
+        "tier": "Elite",
+        "level": 1,
+        "hp": "36",
+        "guard": 13,
+        "move": "4, burrow 3",
+        "init": "0",
+        "resists": [
+          "+4",
+          "0",
+          "+3",
+          "-1",
+          "+1",
+          "0"
+        ],
+        "actions": [
+          "Shovel claw +5, 1d8+3."
+        ],
+        "traits": [
+          "Burrows through loose earth only. Once per fight as an action, loosen a 2-by-2 patch of floor within 3 squares. Mark the cracks immediately. At the start of its next turn creatures still there Resist Grace vs 13 or fall Prone. The patch becomes difficult terrain for the fight."
+        ],
+        "morale": "Elite",
+        "weak": "",
+        "resistant": "",
+        "loot": [
+          "Iron Ore",
+          "a miner's shield uncovered in its tunnel"
+        ],
+        "notes": ""
+      }
+    },
+    {
+      "id": "snowveil-hare",
+      "kind": "creature",
+      "name": "Snowveil hare",
+      "player": {
+        "art": "art/snowveil-hare.jpg",
+        "subtitle": "",
+        "description": "A white hare stops beside a bare patch of stone. Its whiskers twitch in the warm air seeping from the crack.",
+        "danger": 2,
+        "where": "Frostmarch snowfields",
+        "tell": ""
+      },
+      "gm": {
+        "tier": "Minion",
+        "level": 1,
+        "hp": "7",
+        "guard": 13,
+        "move": "7",
+        "init": "+3",
+        "resists": [
+          "-1",
+          "+3",
+          "+1",
+          "0",
+          "+2",
+          "-1"
+        ],
+        "actions": [
+          "Hind kick +4, 1d6+1."
+        ],
+        "traits": [
+          "Once per fight as a quick action, scatter loose snow. It gains +2 Guard against ranged attacks until the start of its next turn. Needs snow on the ground."
+        ],
+        "morale": "Checks",
+        "weak": "",
+        "resistant": "",
+        "loot": [
+          "Rough Hide",
+          "Frost Lichen from its grazing patch"
+        ],
+        "notes": ""
+      }
+    },
+    {
+      "id": "hoarfrost-owl",
+      "kind": "creature",
+      "name": "Hoarfrost owl",
+      "player": {
+        "art": "art/hoarfrost-owl.jpg",
+        "subtitle": "",
+        "description": "An owl drops from the pine. Its translucent feathers make a sound like tiny chimes as it banks.",
+        "danger": 3,
+        "where": "Old King's Road pine stands",
+        "tell": "Its feather edges melt near a brazier."
+      },
+      "gm": {
+        "tier": "Standard",
+        "level": 1,
+        "hp": "16",
+        "guard": 13,
+        "move": "2, fly 8",
+        "init": "+3",
+        "resists": [
+          "0",
+          "+3",
+          "+1",
+          "0",
+          "+3",
+          "+1"
+        ],
+        "actions": [
+          "Talons +4, 1d6+3."
+        ],
+        "traits": [
+          "Instead, shed frost at a target within 4 squares. The target Resists Vigor vs 12 or loses 2 move until the end of its next turn. The owl's feathers chime as it gathers frost."
+        ],
+        "morale": "Checks",
+        "weak": "Fire",
+        "resistant": "Frost",
+        "loot": [
+          "Frost Lichen",
+          "bow dropped below its roost"
+        ],
+        "notes": ""
+      }
+    },
+    {
+      "id": "cairn-guardian",
+      "kind": "creature",
+      "name": "Cairn guardian",
+      "player": {
+        "art": "art/cairn-guardian.jpg",
+        "subtitle": "",
+        "description": "A heap of roadside stones unfolds into a squat figure. It points from the wagon bed to a bare patch of earth.",
+        "danger": 3,
+        "where": "Frostmarch roadside cairns",
+        "tell": ""
+      },
+      "gm": {
+        "tier": "Standard",
+        "level": 1,
+        "hp": "21",
+        "guard": 14,
+        "move": "3",
+        "init": "-1",
+        "resists": [
+          "+3",
+          "-1",
+          "+3",
+          "0",
+          "+1",
+          "0"
+        ],
+        "actions": [
+          "Stone fist +4, 1d8+2."
+        ],
+        "traits": [
+          "This small stone construct blocks passage while its cairn is disturbed. Replacing a displaced marker takes an adjacent creature's action. When all displaced stones are restored, it stops attacking and returns to the cairn."
+        ],
+        "morale": "Fearless",
+        "weak": "",
+        "resistant": "",
+        "loot": [
+          "Iron Ore",
+          "shield recovered beside the cairn"
+        ],
+        "notes": ""
+      }
+    },
+    {
+      "id": "abbey-bellshade",
+      "kind": "creature",
+      "name": "Abbey bellshade",
+      "player": {
+        "art": "art/abbey-bellshade.jpg",
+        "subtitle": "",
+        "description": "A translucent attendant raises a handbell. The bell casts a dark shadow across the drowned stair.",
+        "danger": 3,
+        "where": "Sunken Abbey galleries after discovery",
+        "tell": ""
+      },
+      "gm": {
+        "tier": "Standard",
+        "level": 1,
+        "hp": "18",
+        "guard": 12,
+        "move": "5 hovering",
+        "init": "+1",
+        "resists": [
+          "0",
+          "+1",
+          "+1",
+          "+2",
+          "+2",
+          "+2"
+        ],
+        "actions": [
+          "Toll +4, range 6, 1d6+3 sonic."
+        ],
+        "traits": [
+          "Instead, ring a warning at a listener within 6 squares. Insight Resist vs 12 or Frightened, repeating the same Resist at each turn's end. Restoring its fallen handbell to the altar ends its hostility."
+        ],
+        "morale": "Checks",
+        "weak": "",
+        "resistant": "",
+        "loot": [
+          "Glimmer Dust",
+          "a ceremonial focus in the flooded vestry"
+        ],
+        "notes": ""
+      }
+    },
+    {
+      "id": "hollow-lantern",
+      "kind": "creature",
+      "name": "Hollow lantern",
+      "player": {
+        "art": "art/hollow-lantern.jpg",
+        "subtitle": "",
+        "description": "A pale glow bobs across the ravine, keeping pace with your lamp. Beneath it hangs a chipped stone cup.",
+        "danger": 2,
+        "where": "Black Hollow ledges",
+        "tell": "Its cold glow shrinks beside an open flame."
+      },
+      "gm": {
+        "tier": "Minion",
+        "level": 1,
+        "hp": "8",
+        "guard": 12,
+        "move": "5 hovering",
+        "init": "+2",
+        "resists": [
+          "-2",
+          "+2",
+          "+1",
+          "+1",
+          "+2",
+          "+1"
+        ],
+        "actions": [
+          "Cold spark +4, range 4, 1d6+2 frost."
+        ],
+        "traits": [
+          "As an action, imitate the glow of a nearby light until its next turn. Carrying the real light behind full cover exposes the imitation. It hovers up to 1 square above a surface."
+        ],
+        "morale": "Checks",
+        "weak": "Fire",
+        "resistant": "Frost",
+        "loot": [
+          "Coal from its stone cup",
+          "Glimmer Dust"
+        ],
+        "notes": ""
+      }
+    },
+    {
+      "id": "thorncrown-stag",
+      "kind": "creature",
+      "name": "Thorncrown stag",
+      "player": {
+        "art": "art/thorncrown-stag.jpg",
+        "subtitle": "",
+        "description": "A stag stands over a quiet spring. The flowering thorns on its antlers stir as its hooves press into the roots.",
+        "danger": 4,
+        "where": "Northern Ruins overgrown courtyards",
+        "tell": ""
+      },
+      "gm": {
+        "tier": "Elite",
+        "level": 1,
+        "hp": "34",
+        "guard": 14,
+        "move": "7",
+        "init": "+2",
+        "resists": [
+          "+3",
+          "+2",
+          "+3",
+          "+1",
+          "+3",
+          "+2"
+        ],
+        "actions": [
+          "Antlers +5, 1d8+3."
+        ],
+        "traits": [
+          "Once per fight as an action, raise roots in a visible 2-by-2 patch within 6 squares. Creatures there Resist Might vs 13 or become Pinned until the end of their next turn, with escape Athletics or Acrobatics vs 13. Roots break the surface before closing."
+        ],
+        "morale": "Elite",
+        "weak": "",
+        "resistant": "",
+        "loot": [
+          "Moonpetal",
+          "focus left as an offering in its grove"
+        ],
+        "notes": ""
+      }
+    },
+    {
+      "id": "bell-swift",
+      "kind": "creature",
+      "name": "Bell swift",
+      "player": {
+        "art": "art/bell-swift.jpg",
+        "subtitle": "",
+        "description": "A swift flashes beneath the eaves with a strip of blue ribbon trailing from its beak.",
+        "danger": 1,
+        "where": "Highmere rooftops",
+        "tell": ""
+      },
+      "gm": {
+        "tier": "Critter",
+        "level": 1,
+        "hp": "2",
+        "guard": 12,
+        "move": "8 flying",
+        "init": "+3",
+        "resists": [
+          "-2",
+          "+3",
+          "0",
+          "0",
+          "+2",
+          "-1"
+        ],
+        "actions": [
+          "Peck +2, 1 damage."
+        ],
+        "traits": [
+          "When startled, the flock wheels back to the nest by the shortest open route. Watch from cover to see which arch they use."
+        ],
+        "morale": "Skittish",
+        "weak": "",
+        "resistant": "",
+        "loot": [
+          "Ashwood Timber from discarded nesting twigs"
+        ],
+        "notes": ""
+      }
+    },
+    {
+      "id": "lantern-newt",
+      "kind": "creature",
+      "name": "Lantern newt",
+      "player": {
+        "art": "art/lantern-newt.jpg",
+        "subtitle": "",
+        "description": "Amber lights rise and fall among the reeds. Look closely and each light is the throat of a calling newt.",
+        "danger": 1,
+        "where": "Silverfen reed beds",
+        "tell": ""
+      },
+      "gm": {
+        "tier": "Critter",
+        "level": 1,
+        "hp": "3",
+        "guard": 10,
+        "move": "4 swimming",
+        "init": "+1",
+        "resists": [
+          "-2",
+          "+1",
+          "+1",
+          "0",
+          "+1",
+          "-2"
+        ],
+        "actions": [
+          "Tail slap +2, 1 damage."
+        ],
+        "traits": [
+          "Moves 2 on land. Its throat lights up amber when it surfaces to breathe. A string of lights rising in place marks submerged footholds."
+        ],
+        "morale": "Skittish",
+        "weak": "",
+        "resistant": "",
+        "loot": [
+          "Marsh Water"
+        ],
+        "notes": ""
+      }
+    },
+    {
+      "id": "cinder-snout",
+      "kind": "creature",
+      "name": "Cinder snout",
+      "player": {
+        "art": "art/cinder-snout.jpg",
+        "subtitle": "",
+        "description": "A tusked boar turns the black earth red with its snout. It flicks a root aside and starts digging again.",
+        "danger": 3,
+        "where": "The Ashen Road",
+        "tell": "It roots comfortably beside glowing cinders."
+      },
+      "gm": {
+        "tier": "Standard",
+        "level": 1,
+        "hp": "19",
+        "guard": 12,
+        "move": "6",
+        "init": "+1",
+        "resists": [
+          "+3",
+          "+1",
+          "+2",
+          "-1",
+          "+2",
+          "0"
+        ],
+        "actions": [
+          "Tusk +4, 1d8+2."
+        ],
+        "traits": [
+          "After moving at least 3 squares straight toward its target, a hit also pushes the target 1 square. This boar abandons a chase as soon as it can get back to rooting."
+        ],
+        "morale": "Checks",
+        "weak": "",
+        "resistant": "Fire",
+        "loot": [
+          "Rough Hide",
+          "Ember Root"
+        ],
+        "notes": ""
+      }
+    },
+    {
+      "id": "bellwing-bat",
+      "kind": "creature",
+      "name": "Bellwing bat",
+      "player": {
+        "art": "art/bellwing-bat.jpg",
+        "subtitle": "",
+        "description": "A bat hangs over a fork in the tunnel. Its ears swivel toward the sound of boots on stone.",
+        "danger": 2,
+        "where": "Whisperstone upper galleries",
+        "tell": ""
+      },
+      "gm": {
+        "tier": "Minion",
+        "level": 1,
+        "hp": "7",
+        "guard": 13,
+        "move": "7 flying",
+        "init": "+3",
+        "resists": [
+          "-2",
+          "+3",
+          "0",
+          "+1",
+          "+2",
+          "-2"
+        ],
+        "actions": [
+          "Wing buffet +3, 1d6+1."
+        ],
+        "traits": [
+          "It follows the strongest echo. An adventurer can use an action to ring metal against stone within 6 squares. On its next turn the bat spends its movement investigating the sound and its action listening."
+        ],
+        "morale": "Checks",
+        "weak": "",
+        "resistant": "",
+        "loot": [
+          "Iron Ore",
+          "Glimmer Dust"
+        ],
+        "notes": ""
+      }
+    },
+    {
+      "id": "rimeback-elk",
+      "kind": "creature",
+      "name": "Rimeback elk",
+      "player": {
+        "art": "art/rimeback-elk.jpg",
+        "subtitle": "",
+        "description": "An elk with ice furred antlers taps the ford. Behind it the herd stands quite still.",
+        "danger": 4,
+        "where": "Old King's Road",
+        "tell": "Ice gathers on its antlers while it grazes calmly."
+      },
+      "gm": {
+        "tier": "Elite",
+        "level": 1,
+        "hp": "35",
+        "guard": 14,
+        "move": "7",
+        "init": "+2",
+        "resists": [
+          "+4",
+          "+2",
+          "+3",
+          "0",
+          "+2",
+          "+1"
+        ],
+        "actions": [
+          "Antlers +5, 1d8+3."
+        ],
+        "traits": [
+          "Once per fight, stamp the ice as an action. Creatures within 2 squares standing on the same ice Resist Grace vs 12 or fall Prone. A low groan from the ice warns of the stamp."
+        ],
+        "morale": "Elite",
+        "weak": "",
+        "resistant": "Frost",
+        "loot": [
+          "Frost Lichen",
+          "a trail-warden's lost shield"
+        ],
+        "notes": ""
+      }
+    },
+    {
+      "id": "cave-beetle",
+      "kind": "creature",
+      "name": "Cave beetle",
+      "player": {
+        "art": "art/cave-beetle.jpg",
+        "subtitle": "",
+        "description": "A heavy beetle works its way across the roof of the gallery. Grit patters down where its feet scrape.",
+        "danger": 1,
+        "where": "Whisperstone Mines",
+        "tell": ""
+      },
+      "gm": {
+        "tier": "Critter",
+        "level": 1,
+        "hp": "4",
+        "guard": 12,
+        "move": "4",
+        "init": "+1",
+        "resists": [
+          "+1",
+          "+1",
+          "+1",
+          "−2",
+          "0",
+          "−2"
+        ],
+        "actions": [
+          "Nip +2, 1d4."
+        ],
+        "traits": [
+          "Climbs gallery walls at its move. Scraping sounds give its position away in darkness."
+        ],
+        "morale": "Skittish",
+        "weak": "",
+        "resistant": "",
+        "loot": [
+          "Iron Ore from its gravel nest"
+        ],
+        "notes": ""
+      }
+    },
+    {
+      "id": "wolf",
+      "kind": "creature",
+      "name": "Wolf",
+      "player": {
+        "art": "art/wolf.jpg",
+        "subtitle": "",
+        "description": "A grey muzzle appears between the trunks. Further along the trail, another pair of ears turns toward it.",
+        "danger": 2,
+        "where": "Woodland trails",
+        "tell": ""
+      },
+      "gm": {
+        "tier": "Minion",
+        "level": 1,
+        "hp": "8",
+        "guard": 12,
+        "move": "7",
+        "init": "+2",
+        "resists": [
+          "+1",
+          "+2",
+          "+1",
+          "−2",
+          "+2",
+          "−1"
+        ],
+        "actions": [
+          "Bite +4, 1d6+2."
+        ],
+        "traits": [
+          "Once per turn after hitting a target beside another wolf, shift 1 square without provoking."
+        ],
+        "morale": "Checks",
+        "weak": "",
+        "resistant": "",
+        "loot": [
+          "Rough Hide",
+          "hunter's knife from an abandoned camp"
+        ],
+        "notes": ""
+      }
+    },
+    {
+      "id": "sleeper-s-hand-cultist",
+      "kind": "creature",
+      "name": "Sleeper's Hand cultist",
+      "player": {
+        "art": "art/sleeper-s-hand-cultist.jpg",
+        "subtitle": "",
+        "description": "A hooded figure weighs a hooked blade in one hand, watching the path behind you.",
+        "danger": 2,
+        "where": "Ashen Road",
+        "tell": ""
+      },
+      "gm": {
+        "tier": "Minion",
+        "level": 1,
+        "hp": "9",
+        "guard": 12,
+        "move": "6",
+        "init": "+1",
+        "resists": [
+          "0",
+          "+1",
+          "+1",
+          "+1",
+          "+1",
+          "+2"
+        ],
+        "actions": [
+          "Hooked blade +4, 1d6+2."
+        ],
+        "traits": [
+          "Instead of attacking, Help a visible ally within 1 square carry or conceal the objective."
+        ],
+        "morale": "Checks",
+        "weak": "",
+        "resistant": "",
+        "loot": [
+          "Iron Dagger",
+          "Ember Root"
+        ],
+        "notes": ""
+      }
+    },
+    {
+      "id": "roadside-skeleton",
+      "kind": "creature",
+      "name": "Roadside skeleton",
+      "player": {
+        "art": "art/roadside-skeleton.jpg",
+        "subtitle": "",
+        "description": "A travel-worn belt sags around bare bones. Rust flakes from its spear as it turns at your approach.",
+        "danger": 3,
+        "where": "Old King’s Road",
+        "tell": ""
+      },
+      "gm": {
+        "tier": "Standard",
+        "level": 1,
+        "hp": "17",
+        "guard": 13,
+        "move": "5",
+        "init": "+1",
+        "resists": [
+          "+2",
+          "+1",
+          "+2",
+          "−2",
+          "0",
+          "−2"
+        ],
+        "actions": [
+          "Rusted spear +4, 1d8+2."
+        ],
+        "traits": [
+          "Rattling joints reveal it within 6 squares even in fog."
+        ],
+        "morale": "Fearless",
+        "weak": "",
+        "resistant": "",
+        "loot": [
+          "Iron Ore",
+          "shield"
+        ],
+        "notes": ""
+      }
+    },
+    {
+      "id": "whisperstone-echo-wraith",
+      "kind": "creature",
+      "name": "Whisperstone echo-wraith",
+      "player": {
+        "art": "art/whisperstone-echo-wraith.jpg",
+        "subtitle": "",
+        "description": "A wavering outline hangs beside the track. A familiar voice calls from the wrong end of the gallery.",
+        "danger": 3,
+        "where": "Whisperstone Mines",
+        "tell": ""
+      },
+      "gm": {
+        "tier": "Standard",
+        "level": 1,
+        "hp": "18",
+        "guard": 13,
+        "move": "5",
+        "init": "+2",
+        "resists": [
+          "0",
+          "+2",
+          "+1",
+          "+2",
+          "+2",
+          "+1"
+        ],
+        "actions": [
+          "Echo lash +4, range 6, 1d6+3 sonic."
+        ],
+        "traits": [
+          "Instead, mimic a companion's warning: one listener within 6 Resists Insight vs 12 or becomes Exposed. A listener who identifies the voice's impossible echo is immune to that mimic for the fight."
+        ],
+        "morale": "Checks",
+        "weak": "",
+        "resistant": "",
+        "loot": [
+          "Iron Ore",
+          "Glimmer Dust"
+        ],
+        "notes": ""
+      }
+    },
+    {
+      "id": "frost-touched-ghoul",
+      "kind": "creature",
+      "name": "Frost-touched ghoul",
+      "player": {
+        "art": "art/frost-touched-ghoul.jpg",
+        "subtitle": "",
+        "description": "White crystals cling to crooked fingers. As the figure reaches out, frost thickens across its knuckles.",
+        "danger": 3,
+        "where": "Northern Watchtower",
+        "tell": "Torch heat melts the ice binding its joints."
+      },
+      "gm": {
+        "tier": "Standard",
+        "level": 1,
+        "hp": "18",
+        "guard": 13,
+        "move": "5",
+        "init": "+1",
+        "resists": [
+          "+2",
+          "+1",
+          "+3",
+          "−1",
+          "+1",
+          "−1"
+        ],
+        "actions": [
+          "Claws +4, 1d8+2."
+        ],
+        "traits": [
+          "Once per fight on a hit, the target Resists Vigor vs 12 or is Pinned by ice. Use the usual Pinned duration and escape DC 12. Frost visibly gathers around its hands before use."
+        ],
+        "morale": "Fearless",
+        "weak": "Fire",
+        "resistant": "Frost",
+        "loot": [
+          "Iron Ore",
+          "Frost Lichen"
+        ],
+        "notes": ""
+      }
+    },
+    {
+      "id": "gallery-gatekeeper-construct",
+      "kind": "creature",
+      "name": "Gallery gatekeeper (construct)",
+      "player": {
+        "art": "art/gallery-gatekeeper-construct.jpg",
+        "subtitle": "",
+        "description": "An iron figure blocks the gallery gate. A great hammer swings from its arm beneath a stone counterweight.",
+        "danger": 5,
+        "where": "Whisperstone Mines",
+        "tell": "Wet seams spark between its metal plates."
+      },
+      "gm": {
+        "tier": "Boss",
+        "level": 1,
+        "hp": "23 × players",
+        "guard": 14,
+        "move": "4",
+        "init": "0",
+        "resists": [
+          "+4",
+          "0",
+          "+4",
+          "−1",
+          "+1",
+          "−3"
+        ],
+        "actions": [
+          "Hammer +5, 1d10+3."
+        ],
+        "traits": [
+          "At half HP, a cracked counterweight swings free. Mark a 2-by-3 area touching it. At the start of its next turn all creatures still there Resist Grace vs 13 for half of 2d6 damage (round down). This happens once. Its hammer still takes its normal action."
+        ],
+        "morale": "Fearless",
+        "weak": "Lightning",
+        "resistant": "",
+        "loot": [
+          "Hammer",
+          "shield"
+        ],
+        "notes": ""
+      }
+    },
+    {
+      "id": "crimson-wyrm",
+      "kind": "creature",
+      "name": "Crimson Wyrm",
+      "player": {
+        "art": "art/crimson-wyrm.jpg",
+        "subtitle": "",
+        "description": "Red stone shifts behind the gate. A vast scaled throat draws in air, pulling dust into a narrow line.",
+        "danger": 6,
+        "where": "Crimson Peaks",
+        "tell": ""
+      },
+      "gm": {
+        "tier": "Legendary",
+        "level": "Raid",
+        "hp": "24 per attacking raider",
+        "guard": 18,
+        "move": "8",
+        "init": "+3",
+        "resists": [
+          "+8",
+          "+3",
+          "+8",
+          "+4",
+          "+6",
+          "+6"
+        ],
+        "actions": [
+          "Bite +8, reach 2, 2d8+4."
+        ],
+        "traits": [
+          "Its second activation telegraphs or resolves the marked breath lane described below."
+        ],
+        "morale": "Fearless",
+        "weak": "",
+        "resistant": "",
+        "loot": [
+          "Wyrm-themed weapon or focus",
+          "raid catalyst as below"
+        ],
+        "notes": "At round end mark an 8 x 2 lane. Next round end: Grace vs 15, 3d6 fire, half on success. Mark next lane. At half HP defenders choose between two visible lanes before raiders move."
+      }
+    },
+    {
+      "id": "bryn-tallow",
+      "kind": "npc",
+      "name": "Bryn Tallow",
+      "player": {
+        "art": "art/bryn-tallow.jpg",
+        "subtitle": "A merchant’s daughter",
+        "description": "A traveler with road dust on her cuffs sets a worn wheel pin on the guild counter.",
+        "where": "Highmere"
+      },
+      "gm": {
+        "role": "A merchant’s daughter",
+        "wants": "Find her missing father.",
+        "knows": [
+          "Oswin last traveled the Ashen Road near the burned bridge."
+        ],
+        "attitude": "Anxious and direct."
+      }
+    },
+    {
+      "id": "foreman-dagna",
+      "kind": "npc",
+      "name": "Foreman Dagna",
+      "player": {
+        "art": "art/foreman-dagna.jpg",
+        "subtitle": "Mine foreman",
+        "description": "A lamp-blackened foreman holds up a hand for quiet and tilts her head toward the lower tunnel.",
+        "where": "Whisperstone Mines"
+      },
+      "gm": {
+        "role": "Mine foreman",
+        "wants": "Bring the miners back safely.",
+        "knows": [
+          "Voices carry up from the lower galleries. Ask her to distinguish a real call from an echo."
+        ],
+        "attitude": "Practical and alert."
+      }
+    },
+    {
+      "id": "mother-wren",
+      "kind": "npc",
+      "name": "Mother Wren",
+      "player": {
+        "art": "art/mother-wren.jpg",
+        "subtitle": "Village apothecary",
+        "description": "A woman with damp cuffs folds clean cloth into a gathering basket.",
+        "where": "Silverfen"
+      },
+      "gm": {
+        "role": "Village apothecary",
+        "wants": "Bring in moonpetal before the frost.",
+        "knows": [
+          "Moonpetal grows at the marsh edge. The lights take a different route."
+        ],
+        "attitude": "Patient with first-time gatherers."
+      }
+    },
+    {
+      "id": "sergeant-hale",
+      "kind": "npc",
+      "name": "Sergeant Hale",
+      "player": {
+        "art": "art/sergeant-hale.jpg",
+        "subtitle": "Watchtower survivor",
+        "description": "A battered uniform sleeve shows through the shutter. A hand taps against the wood.",
+        "where": "Northern Watchtower"
+      },
+      "gm": {
+        "role": "Watchtower survivor",
+        "wants": "Get safely out of hiding.",
+        "knows": [
+          "The garrison passed through a gate beneath the tower. Direct the party toward the captain’s quarters."
+        ],
+        "attitude": "Quiet until reassured."
+      }
+    },
+    {
+      "id": "wounded-courier",
+      "kind": "npc",
+      "name": "Wounded courier",
+      "player": {
+        "art": "art/wounded-courier.jpg",
+        "subtitle": "Road courier",
+        "description": "A traveler with a torn dispatch strap leans against the overturned cart.",
+        "where": "Ashen Crossroads"
+      },
+      "gm": {
+        "role": "Road courier",
+        "wants": "Receive help and survive the clash.",
+        "knows": [
+          "Saw where the cart overturned. Can direct a helpful party toward the hidden fragment."
+        ],
+        "attitude": "Neutral toward both parties."
+      }
+    }
+  ]
+}

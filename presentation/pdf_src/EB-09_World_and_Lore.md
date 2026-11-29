@@ -2,7 +2,7 @@
 <div class="brand">EVERBOUND · The Living Adventurers Guild</div>
 <div class="docid">EB-09</div>
 <h1 class="title">World and Lore</h1>
-<div class="meta">Version 1.0 · November 23, 2026 · <span class="badge draft">DRAFT</span></div>
+<div class="meta">Version 1.1 · November 24, 2026 · <span class="badge draft">DRAFT</span></div>
 <p class="purpose">Places, world counters, the Crimson Wyrm, starting quests, news and ranks.</p>
 <div class="legend"><span class="badge approved">APPROVED</span> decided by the founders &nbsp; <span class="badge draft">DRAFT</span> proposed, expect changes after playtesting</div>
 <div class="related"><b>Related documents</b><ul><li><b>EB-07</b> Allegiances and PvP</li><li><b>EB-02</b> Classes and Specializations</li></ul></div>
@@ -51,14 +51,16 @@ Counters ("world flags") rise and fall as approved sessions report results. Publ
 
 ## Starting quests <span class="badge draft">DRAFT</span>
 
-| Quest | Type | Ranks | Difficulty | Summary |
-|---|---|---|---|---|
-| **The Missing Caravan** | standard | F–D | moderate | Find the last known location of a merchant caravan near the Ashen Road. |
-| **Whispers Beneath Stone** | party | E–C | hard | Descend into the Whisperstone Mines and discover what speaks in the dark. |
-| **Herbs for the Apothecary** | contract | F–SS | gentle | Gather moonpetal from the edge of Silverfen before the frost. |
-| **Ashes of the Watchtower** | story | F–C | hard | Investigate the fall of the Northern Watchtower. |
-| **The Crimson Wyrm** | world | C–SS | deadly | A legendary threat sealed beneath the Crimson Peaks. |
-| **Clash at the Ashen Crossroads** | party | D–SS | hard | Two rival parties race to claim a lost sigil fragment on the Ashen Road. (PvP: contested) |
+| Quest | Type | Ranks | Difficulty | Quest XP ✎ | Summary |
+|---|---|---|---|---|---|
+| **The Missing Caravan** | standard | F–D | moderate | 150 | Find the last known location of a merchant caravan near the Ashen Road. |
+| **Whispers Beneath Stone** | party | E–C | hard | 300 | Descend into the Whisperstone Mines and discover what speaks in the dark. |
+| **Herbs for the Apothecary** | contract | F–SS | gentle | 30 | Gather moonpetal from the edge of Silverfen before the frost. |
+| **Ashes of the Watchtower** | story | F–C | hard | 250 | Investigate the fall of the Northern Watchtower. |
+| **The Crimson Wyrm** | world | C–SS | deadly | 800 | A legendary threat sealed beneath the Crimson Peaks. |
+| **Clash at the Ashen Crossroads** | party | D–SS | hard | 300 | Two rival parties race to claim a lost sigil fragment on the Ashen Road. (PvP: contested) |
+
+Quest XP is per adventurer for a full success, plus 25 for playing the session. How it's worked out: EB-01 §10, *Earning XP*.
 
 ## The Chronicle (opening news) <span class="badge draft">DRAFT</span>
 
@@ -81,13 +83,11 @@ Rank reflects reputation (renown), separate from character level and skills (EB-
 | **F** | Initiate | 0 | iron |
 | **E** | Explorer | 100 | bronze |
 | **D** | Pathfinder | 300 | bronze |
-| **C** | Vanguard | 750 | silver |
+| **C** | Veteran | 750 | silver |
 | **B** | Champion | 1,500 | silver |
 | **A** | Hero | 3,000 | gold |
 | **S** | Legend | 6,000 | mythril |
 | **SS** | Mythic | 12,000 | celestial |
-
-**To review:** rank **C is titled "Vanguard"**, the same as the Vanguard class. Consider renaming the rank title (for example *Warden* or *Sentinel*).
 
 ## Allegiances
 

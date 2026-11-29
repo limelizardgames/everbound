@@ -41,25 +41,18 @@ h2 .badge, h3 .badge { margin-left: 6pt; }
 <div class="brand">EVERBOUND · The Living Adventurers Guild</div>
 <div class="docid">EB-01</div>
 <h1 class="title">Core Rules</h1>
-<div class="meta">Version 0.1 · November 23, 2026 · <span class="badge draft">DRAFT</span></div>
+<div class="meta">Version 0.2 · November 24, 2026 · <span class="badge approved">APPROVED</span> <span class="badge draft">DRAFT</span></div>
 <p class="purpose">Dice, attributes, skills, health, combat, levels and the session workflow.</p>
 <div class="legend"><span class="badge approved">APPROVED</span> decided by the founders &nbsp; <span class="badge draft">DRAFT</span> proposed, expect changes after playtesting</div>
-<div class="related"><b>Related documents</b><ul><li><b>EB-02</b> Classes and Specializations</li><li><b>EB-03</b> Races and Lineages</li><li><b>EB-04</b> Racial Skill Trees</li><li><b>EB-06</b> Guild Trials</li></ul></div>
+<div class="related"><b>Related documents</b><ul><li><b>EB-02</b> Classes and Specializations</li><li><b>EB-03</b> Races and Lineages</li><li><b>EB-04</b> Racial Skill Trees</li><li><b>EB-06</b> Guild Trials</li><li><b>Combat Guide v0.2</b> worked examples (presentation/docs)</li></ul></div>
 </div>
 
-<p><strong>Version:</strong> 0.1 — first playable draft ·
-<strong>Date:</strong> November 23, 2026 <strong>Status:</strong>
-Proposed for playtesting. Every number here is a starting guess.
-<strong>Builds on:</strong> Complete Character Progression Compendium
-v1.3 (classes, specializations, racial trees, synergies) and Guild
-Trials v1.0.</p>
+<p><strong>Version:</strong> 0.2 — framework approved · <strong>Date:</strong> November 24, 2026 <strong>Status:</strong> The <strong>rules framework is Approved</strong> by the owner: dice, six attributes, the combat rules, enemies, casting, death and recovery. <strong>Every number is a playtest value (Draft)</strong> and is expected to change after playtesting. <strong>Builds on:</strong> Complete Character Progression Compendium v1.3, Guild Trials v1.0, and the Combat Guide v0.2 (approved for playtest on November 24, 2026; its worked examples stay in <code>presentation/docs/</code>). <strong>New in v0.2:</strong> the combat chapter is rewritten (quick action, Ability Bar, three ways abilities resolve, range and cover, enemies and threat tiers, morale, casting); ranged weapons use Grace; the +4 starting cap counts race and class bonuses; Stand Before Me can reach 2 squares.</p>
 <blockquote>
-<p><strong>One rule to remember:</strong> roll <strong>d20 + attribute +
-training</strong>, and meet or beat the number.</p>
+<p><strong>One rule to remember:</strong> roll <strong>d20 + attribute + training</strong>, and meet or beat the number.</p>
 </blockquote>
-<h2 id="1-the-six-attributes">1. The six attributes</h2>
-<p>Each attribute is a modifier from <strong>−1 to +5</strong> that you
-add to rolls. There are no separate 3–18 scores.</p>
+<h2 id="1-the-six-attributes-approved">1. The six attributes <span class="badge approved">APPROVED</span></h2>
+<p>Each attribute is a modifier from <strong>−1 to +5</strong> that you add to rolls. There are no separate 3–18 scores.</p>
 <table>
 <thead>
 <tr class="header">
@@ -101,10 +94,8 @@ add to rolls. There are no separate 3–18 scores.</p>
 </tr>
 </tbody>
 </table>
-<h2 id="2-the-18-skills">2. The 18 skills</h2>
-<p>You are <strong>trained</strong> in a skill or not. Trained skills
-add your <strong>Training bonus</strong> (+2 at level 1, see the level
-table).</p>
+<h2 id="2-the-18-skills-draft">2. The 18 skills <span class="badge draft">DRAFT</span></h2>
+<p>You are <strong>trained</strong> in a skill or not. Trained skills add your <strong>Training bonus</strong> (+2 at level 1, see the level table).</p>
 <table>
 <thead>
 <tr class="header">
@@ -206,24 +197,16 @@ table).</p>
 </tr>
 </tbody>
 </table>
-<h2 id="3-building-a-character">3. Building a character</h2>
-<ol type="1">
-<li><strong>Choose a race.</strong> Gain its HP bonus, <strong>+1 to one
-attribute</strong> and its movement.</li>
-<li><strong>Choose a lineage.</strong> Gain the free lineage trait and
-<strong>one trained skill</strong> (table in section 5).</li>
-<li><strong>Choose a class.</strong> Gain its HP, Guard, <strong>+1 to
-its primary attribute</strong>, two trained Resists, its trained skills
-and its four starting abilities.</li>
-<li><strong>Spend 6 attribute points.</strong> Every attribute starts at
-0. Each point adds +1, up to +3 before race and class bonuses. You may
-lower one attribute to −1 for one extra point. Highest possible at level
-1: +4.</li>
+<h2 id="3-building-a-character-draft">3. Building a character <span class="badge draft">DRAFT</span></h2>
+<ol>
+<li><strong>Choose a race.</strong> Gain its HP bonus, <strong>+1 to one attribute</strong> and its movement.</li>
+<li><strong>Choose a lineage.</strong> Gain the free lineage trait and <strong>one trained skill</strong> (table in section 5).</li>
+<li><strong>Choose a class.</strong> Gain its HP, Guard, <strong>+1 to its primary attribute</strong>, two trained Resists, its trained skills and its four starting abilities.</li>
+<li><strong>Spend 6 attribute points.</strong> Every attribute starts at 0. Each point adds +1, up to +3 before race and class bonuses. You may lower one attribute to −1 for one extra point. Highest possible at level 1: +4, counting race and class bonuses. If a bonus would push an attribute past +4, put that +1 on a different attribute.</li>
 <li><strong>Work out HP and Guard</strong> (section 6).</li>
-<li><strong>Pick starting gear:</strong> your class weapons, armor if
-your class uses it, an adventurer's pack and 50 gold.</li>
+<li><strong>Pick starting gear:</strong> your class weapons, armor if your class uses it, an adventurer's pack and 50 gold.</li>
 </ol>
-<h2 id="4-races">4. Races</h2>
+<h2 id="4-races-draft">4. Races <span class="badge draft">DRAFT</span></h2>
 <table>
 <thead>
 <tr class="header">
@@ -296,8 +279,7 @@ your class uses it, an adventurer's pack and 50 gold.</li>
 <td>+0</td>
 <td>Insight</td>
 <td>6</td>
-<td>Glide: fall slowly, glide 2 squares per square dropped; no
-flight</td>
+<td>Glide: fall slowly, glide 2 squares per square dropped; no flight</td>
 </tr>
 <tr class="even">
 <td><strong>Tidekin</strong></td>
@@ -322,9 +304,8 @@ flight</td>
 </tr>
 </tbody>
 </table>
-<p>One square is about 5 feet. Lower HP bonuses are balanced by mobility
-or senses, never by weaker skills.</p>
-<h2 id="5-lineage-trained-skills">5. Lineage trained skills</h2>
+<p>One square is about 5 feet. Lower HP bonuses are balanced by mobility or senses, never by weaker skills.</p>
+<h2 id="5-lineage-trained-skills-draft">5. Lineage trained skills <span class="badge draft">DRAFT</span></h2>
 <table>
 <thead>
 <tr class="header">
@@ -335,70 +316,56 @@ or senses, never by weaker skills.</p>
 <tbody>
 <tr class="odd">
 <td><strong>Human</strong></td>
-<td>Highlander: Athletics · Coastlander: Acrobatics · Plainsfolk:
-Perception · Dune Dweller: Survival · Frostlander: Endurance</td>
+<td>Highlander: Athletics · Coastlander: Acrobatics · Plainsfolk: Perception · Dune Dweller: Survival · Frostlander: Endurance</td>
 </tr>
 <tr class="even">
 <td><strong>Elf</strong></td>
-<td>High Elf: Arcana · Wood Elf: Survival · Moon Elf: Perception · Deep
-Elf: Stealth · Frost Elf: Endurance</td>
+<td>High Elf: Arcana · Wood Elf: Survival · Moon Elf: Perception · Deep Elf: Stealth · Frost Elf: Endurance</td>
 </tr>
 <tr class="odd">
 <td><strong>Dwarf</strong></td>
-<td>Mountain Dwarf: Force · Hill Dwarf: Endurance · Deep Dwarf:
-Perception · Ember Dwarf: Craft · Crystal Dwarf: Arcana</td>
+<td>Mountain Dwarf: Force · Hill Dwarf: Endurance · Deep Dwarf: Perception · Ember Dwarf: Craft · Crystal Dwarf: Arcana</td>
 </tr>
 <tr class="even">
 <td><strong>Halfling</strong></td>
-<td>Hillfoot: Endurance · Woodfoot: Stealth · Riverfoot: Acrobatics ·
-Marshfoot: Survival · Cavefoot: Perception</td>
+<td>Hillfoot: Endurance · Woodfoot: Stealth · Riverfoot: Acrobatics · Marshfoot: Survival · Cavefoot: Perception</td>
 </tr>
 <tr class="odd">
 <td><strong>Orcborn</strong></td>
-<td>Mountain Orc: Force · Steppe Orc: Athletics · Ash Orc: Perception ·
-Marsh Orc: Survival · Frost Orc: Endurance</td>
+<td>Mountain Orc: Force · Steppe Orc: Athletics · Ash Orc: Perception · Marsh Orc: Survival · Frost Orc: Endurance</td>
 </tr>
 <tr class="even">
 <td><strong>Beastkin</strong></td>
-<td>Wolfkin: Survival · Foxkin: Deception · Catkin: Acrobatics ·
-Rabbitkin: Perception · Bearkin: Force</td>
+<td>Wolfkin: Survival · Foxkin: Deception · Catkin: Acrobatics · Rabbitkin: Perception · Bearkin: Force</td>
 </tr>
 <tr class="odd">
 <td><strong>Drakari</strong></td>
-<td>Wyrmkin: Force · Serpentkin: Acrobatics · Drakekin: Athletics ·
-Crystaldrake: Arcana · Thornscale: Endurance</td>
+<td>Wyrmkin: Force · Serpentkin: Acrobatics · Drakekin: Athletics · Crystaldrake: Arcana · Thornscale: Endurance</td>
 </tr>
 <tr class="even">
 <td><strong>Ashborn</strong></td>
-<td>Cinderborn: Endurance · Duskhorn: Perception · Paleash: Arcana ·
-Thornhorn: Force · Smokeborn: Stealth</td>
+<td>Cinderborn: Endurance · Duskhorn: Perception · Paleash: Arcana · Thornhorn: Force · Smokeborn: Stealth</td>
 </tr>
 <tr class="odd">
 <td><strong>Sylph</strong></td>
-<td>Butterfly Sylph: Performance · Moth Sylph: Stealth · Dragonfly
-Sylph: Acrobatics · Cicada Sylph: Perception · Lacewing Sylph:
-Finesse</td>
+<td>Butterfly Sylph: Performance · Moth Sylph: Stealth · Dragonfly Sylph: Acrobatics · Cicada Sylph: Perception · Lacewing Sylph: Finesse</td>
 </tr>
 <tr class="even">
 <td><strong>Tidekin</strong></td>
-<td>Riverkin: Survival · Sharkkin: Athletics · Reefkin: Stealth ·
-Raykin: Acrobatics · Deepkin: Perception</td>
+<td>Riverkin: Survival · Sharkkin: Athletics · Reefkin: Stealth · Raykin: Acrobatics · Deepkin: Perception</td>
 </tr>
 <tr class="odd">
 <td><strong>Skyborn</strong></td>
-<td>Hawkin: Perception · Eaglekin: Athletics · Falconkin: Acrobatics ·
-Owlkin: Stealth · Ravenkin: Investigation</td>
+<td>Hawkin: Perception · Eaglekin: Athletics · Falconkin: Acrobatics · Owlkin: Stealth · Ravenkin: Investigation</td>
 </tr>
 <tr class="even">
 <td><strong>Forgeborn</strong></td>
-<td>Stoneforged: Endurance · Ironforged: Force · Bronzeforged: Finesse ·
-Woodforged: Survival · Crystalforged: Arcana</td>
+<td>Stoneforged: Endurance · Ironforged: Force · Bronzeforged: Finesse · Woodforged: Survival · Crystalforged: Arcana</td>
 </tr>
 </tbody>
 </table>
-<p>If the lineage skill is one you already have from your class, pick
-any other skill instead.</p>
-<h2 id="6-classes-and-core-numbers">6. Classes and core numbers</h2>
+<p>If the lineage skill is one you already have from your class, pick any other skill instead.</p>
+<h2 id="6-classes-and-core-numbers-draft">6. Classes and core numbers <span class="badge draft">DRAFT</span></h2>
 <table>
 <thead>
 <tr class="header">
@@ -420,8 +387,7 @@ any other skill instead.</p>
 <td>14 + Grace (max +1)</td>
 <td>Might</td>
 <td>Might, Vigor</td>
-<td>Pick 3: Athletics, Force, Endurance, Command, Perception,
-Survival</td>
+<td>Pick 3: Athletics, Force, Endurance, Command, Perception, Survival</td>
 <td>d10</td>
 </tr>
 <tr class="even">
@@ -431,8 +397,7 @@ Survival</td>
 <td>12 + Grace</td>
 <td>Grace</td>
 <td>Grace, Insight</td>
-<td>Pick 3: Survival, Perception, Stealth, Athletics, Acrobatics,
-Medicine</td>
+<td>Pick 3: Survival, Perception, Stealth, Athletics, Acrobatics, Medicine</td>
 <td>d8</td>
 </tr>
 <tr class="odd">
@@ -442,8 +407,7 @@ Medicine</td>
 <td>12 + Grace</td>
 <td>Grace</td>
 <td>Grace, Wits</td>
-<td>Pick 4: Stealth, Finesse, Acrobatics, Deception, Investigation,
-Perception</td>
+<td>Pick 4: Stealth, Finesse, Acrobatics, Deception, Investigation, Perception</td>
 <td>d8</td>
 </tr>
 <tr class="even">
@@ -463,8 +427,7 @@ Perception</td>
 <td>11 + Grace</td>
 <td>Wits</td>
 <td>Wits, Insight</td>
-<td>Pick 3: Arcana, Lore, Investigation, Craft, Perception,
-Medicine</td>
+<td>Pick 3: Arcana, Lore, Investigation, Craft, Perception, Medicine</td>
 <td>d6</td>
 </tr>
 <tr class="even">
@@ -474,36 +437,23 @@ Medicine</td>
 <td>11 + Grace</td>
 <td>Presence</td>
 <td>Presence, Grace</td>
-<td>Pick 3: Performance, Persuasion, Empathy, Deception, Command,
-Lore</td>
+<td>Pick 3: Performance, Persuasion, Empathy, Deception, Command, Lore</td>
 <td>d6</td>
 </tr>
 </tbody>
 </table>
 <ul>
-<li><strong>Health (HP)</strong> at level 1 = <strong>10 + race bonus +
-class HP + Vigor</strong>. Each new level adds <strong>class HP per
-level + Vigor</strong> (minimum +1).
+<li><strong>Health (HP)</strong> at level 1 = <strong>10 + race bonus + class HP + Vigor</strong>. Each new level adds <strong>class HP per level + Vigor</strong> (minimum +1).
 <ul>
-<li>Example: Dwarf Vanguard with Vigor +2 → 10 + 4 + 12 + 2 = <strong>28
-HP</strong>. Sylph Arcanist with Vigor 0 → 10 + 0 + 6 + 0 = <strong>16
-HP</strong>.</li>
+<li>Example: Dwarf Vanguard with Vigor +2 → 10 + 4 + 12 + 2 = <strong>28 HP</strong>. Sylph Arcanist with Vigor 0 → 10 + 0 + 6 + 0 = <strong>16 HP</strong>.</li>
 </ul></li>
-<li><strong>Guard</strong> is how hard you are to hit (like armor
-class). A shield adds +1.</li>
-<li><strong>Ability DC</strong> (what enemies roll against for your
-abilities) = <strong>8 + Training + your power attribute</strong>
-(Arcanist: Wits · Luminary: Insight · Resonant: Presence · everyone
-else: their primary).</li>
-<li><strong>Weapons:</strong> Light <strong>d6</strong> (dagger, sling,
-hand axe) · Standard <strong>d8</strong> (sword, spear, bow, staff) ·
-Heavy <strong>d10</strong> (two-handed: greataxe, warhammer, longbow).
-Add Might for heavy and most melee weapons, Grace for light and ranged
-ones.</li>
+<li><strong>Guard</strong> is how hard you are to hit (like armor class). A shield adds +1.</li>
+<li><strong>Ability DC</strong> (what enemies roll against for your abilities) = <strong>8 + Training + your power attribute</strong> (Arcanist: Wits · Luminary: Insight · Resonant: Presence · everyone else: their primary).</li>
+<li><strong>Weapons:</strong> Light <strong>d6</strong> (dagger, sling, hand axe) · Standard <strong>d8</strong> (sword, spear, bow, staff) · Heavy <strong>d10</strong> (two-handed: greataxe, warhammer, longbow). <strong>Melee weapons add Might</strong>; light melee weapons may add Might or Grace. <strong>Ranged weapons always add Grace</strong>, including the longbow.</li>
+<li><strong>Weapon techniques use your weapon:</strong> an ability that says "weapon attack" (Shieldbreak, Skirmisher's Strike, Feint &amp; Slip) uses your weapon's damage dice and its rarity bonuses.</li>
 </ul>
-<h2 id="7-rolling">7. Rolling</h2>
-<p><strong>Check:</strong> d20 + attribute + Training (if trained) vs a
-<strong>Difficulty</strong>.</p>
+<h2 id="7-rolling-approved">7. Rolling <span class="badge approved">APPROVED</span></h2>
+<p><strong>Check:</strong> d20 + attribute + Training (if trained) vs a <strong>Difficulty</strong>.</p>
 <table>
 <thead>
 <tr class="header">
@@ -535,47 +485,305 @@ ones.</li>
 </tbody>
 </table>
 <ul>
-<li><strong>Edge:</strong> roll two d20s, keep the higher.
-<strong>Strain:</strong> keep the lower. Edge and Strain cancel; they
-never stack.</li>
-<li><strong>Help:</strong> one ally with a good reason gives you
-Edge.</li>
-<li><strong>Group check:</strong> everyone rolls; the group succeeds if
-at least half succeed.</li>
-<li><strong>Resist</strong> (like a saving throw): d20 + attribute (+
-Training if your class is trained in that Resist) vs the effect's
-DC.</li>
-<li><strong>Natural 20</strong> on a check: a great success with an
-extra benefit. <strong>Natural 1</strong>: a complication. You still
-succeed if the total beats the Difficulty, but something goes
-wrong.</li>
-<li><strong>Passive Perception</strong> = 10 + Perception total; the GM
-uses it for things you'd notice without trying.</li>
+<li><strong>Edge:</strong> roll two d20s, keep the higher. <strong>Strain:</strong> keep the lower. Edge and Strain cancel; they never stack.</li>
+<li><strong>Help:</strong> one ally with a good reason gives you Edge.</li>
+<li><strong>Group check:</strong> everyone rolls; the group succeeds if at least half succeed.</li>
+<li><strong>Resist</strong> (like a saving throw): d20 + attribute (+ Training if your class is trained in that Resist) vs the effect's DC.</li>
+<li><strong>Natural 20</strong> on a check: a great success with an extra benefit. <strong>Natural 1</strong>: a complication. You still succeed if the total beats the Difficulty, but something goes wrong.</li>
+<li><strong>Passive Perception</strong> = 10 + Perception total; the GM uses it for things you'd notice without trying.</li>
 </ul>
-<h2 id="8-combat">8. Combat</h2>
-<p><strong>Initiative:</strong> d20 + Grace, highest first; on a tie,
-players go first.</p>
-<p><strong>On your turn:</strong></p>
+<h2 id="8-combat-approved">8. Combat <span class="badge approved">APPROVED</span></h2>
+<p><em>Numbers marked in this chapter are playtest values. Worked examples, including a guided first battle for new players, are in the Combat Guide v0.2.</em></p>
+<h3 id="81-how-a-fight-runs">8.1 How a fight runs</h3>
+<ol>
+<li><strong>Spot or surprise.</strong> If one side is hiding, compare its Stealth roll against the other side's passive Perception. Anyone who doesn't notice is <strong>surprised</strong>: they can't act or react in round 1.</li>
+<li><strong>Initiative:</strong> d20 + Grace, highest first; on a tie, players go first. Identical enemies (all "Bandit") share one initiative and act together.</li>
+<li><strong>Rounds:</strong> everyone takes one turn, in order. A round is about 6 seconds of story time.</li>
+<li><strong>The fight ends</strong> on defeat, retreat, surrender or completing the objective. Once-per-fight abilities come back.</li>
+<li><strong>Breather</strong> afterwards (section 9).</li>
+</ol>
+<h3 id="82-your-turn">8.2 Your turn</h3>
+<table>
+<thead>
+<tr class="header">
+<th>Part</th>
+<th>What it is</th>
+<th>Examples</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Move</strong></td>
+<td>Up to your move in squares. You can split it, before and after your action</td>
+<td>Step behind cover, close to melee</td>
+</tr>
+<tr class="even">
+<td><strong>Action</strong></td>
+<td>One per turn</td>
+<td>Attack, use an ability, Dash, Defend, Help, use an item, make a check</td>
+</tr>
+<tr class="odd">
+<td><strong>Quick action</strong></td>
+<td>One per turn, small and fast. Not an attack or a spell unless the ability says "quick action"</td>
+<td>Drink a draught yourself, swap weapons, switch stance, open a door, grab an item</td>
+</tr>
+<tr class="even">
+<td><strong>Reaction</strong></td>
+<td>Once per round, on anyone's turn, when its trigger happens</td>
+<td>Opportunity Strike, a reaction ability</td>
+</tr>
+<tr class="odd">
+<td><strong>Free</strong></td>
+<td>Small things</td>
+<td>Talk, draw a weapon, drop an item</td>
+</tr>
+</tbody>
+</table>
 <ul>
-<li><strong>Move:</strong> up to your move in squares.</li>
-<li><strong>Action:</strong> one of Attack, use an ability, Dash (move
-again), Help, Defend (+2 Guard and Edge on Resists until your next
-turn), use an item, or make a check.</li>
-<li><strong>Reaction:</strong> once per round, on anyone's turn: an
-Opportunity Strike when an enemy leaves your reach, or a reaction
-ability.</li>
-<li>Talking, drawing a weapon and dropping an item are free.</li>
+<li><strong>Standard actions:</strong> <strong>Attack</strong> (a plain weapon attack) · <strong>Dash</strong> (move again) · <strong>Defend</strong> (+2 Guard and Edge on Resists until your next turn) · <strong>Help</strong> (an ally gets Edge on their next roll) · <strong>Use an item</strong> · <strong>Make a check</strong>.</li>
+<li>Pouring a draught into a Downed ally takes your full action; drinking one yourself is a quick action.</li>
 </ul>
-<p><strong>Attack:</strong> d20 + attribute + Training vs the target's
-Guard. <strong>Damage:</strong> weapon or ability dice + attribute.</p>
+<h3 id="83-the-ability-bar">8.3 The Ability Bar</h3>
+<p>There are <strong>no spell slots and nothing to prepare</strong>. Every character's abilities sit on one <strong>Ability Bar</strong>:</p>
+<table>
+<thead>
+<tr class="header">
+<th>Slot</th>
+<th>How often</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Basic attack</strong></td>
+<td>Every turn</td>
+</tr>
+<tr class="even">
+<td><strong>Core Technique</strong></td>
+<td>Every turn, unlimited</td>
+</tr>
+<tr class="odd">
+<td><strong>Once per fight</strong></td>
+<td>Once; it comes back when the fight ends. Mark it used with a token. Includes "1/encounter" abilities, Signature abilities and racial Tier III skills</td>
+</tr>
+<tr class="even">
+<td><strong>Reaction</strong></td>
+<td>One per round; some reaction abilities are also once per fight</td>
+</tr>
+<tr class="odd">
+<td><strong>Per session</strong></td>
+<td>A set number per session, reset at check-in</td>
+</tr>
+<tr class="even">
+<td><strong>Always on</strong></td>
+<td>Passive traits and exploration abilities</td>
+</tr>
+</tbody>
+</table>
+<p>At level 1 each class has one Core Technique, one once-per-fight ability or reaction, and two always-on abilities (section 11). Class, specialization and racial skills and gear add more to the bar as you level.</p>
+<h3 id="84-three-ways-an-ability-resolves">8.4 Three ways an ability resolves</h3>
+<table>
+<thead>
+<tr class="header">
+<th>Type</th>
+<th>Who rolls</th>
+<th>Against</th>
+<th>Examples</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Attack roll</strong></td>
+<td>You: d20 + attribute + Training</td>
+<td>The target's <strong>Guard</strong></td>
+<td>Weapons, Shieldbreak, Weavebolt, Radiant Hand (damage)</td>
+</tr>
+<tr class="even">
+<td><strong>Resist</strong></td>
+<td>The target: d20 + its Resist</td>
+<td>Your <strong>Ability DC</strong> (8 + Training + power attribute)</td>
+<td>Predator's Snare, Sigilburst</td>
+</tr>
+<tr class="odd">
+<td><strong>Automatic</strong></td>
+<td>Nobody, or just the effect dice</td>
+<td>—</td>
+<td>Radiant Hand (Shield), Wellspring, Harmonic Cue (buff)</td>
+</tr>
+</tbody>
+</table>
 <ul>
-<li><strong>Natural 20:</strong> critical hit, roll the damage dice
-twice. <strong>Natural 1:</strong> miss.</li>
+<li><strong>Areas:</strong> every creature in the area Resists separately, allies included, unless the ability says otherwise.</li>
+<li><strong>Attack:</strong> d20 + attribute + Training vs Guard. <strong>Damage on an attack roll:</strong> weapon or ability dice + the same attribute. <strong>Natural 20:</strong> critical hit, roll the damage dice twice. <strong>Natural 1:</strong> miss.</li>
+<li><strong>Damage from a Resist effect</strong> (Sigilburst, Harmonic Cue's sonic, a fire flask) is <strong>dice only</strong>, with no attribute added, unless the ability says otherwise.</li>
+<li>A natural 20 or 1 on a <strong>Resist</strong> has no special effect.</li>
 </ul>
-<p><strong>Ability uses:</strong> Core Techniques are unlimited.
-"1/encounter" abilities, Signature abilities and racial Tier III skills
-come back when the encounter ends.</p>
-<p><strong>Conditions:</strong></p>
+<h3 id="85-range-and-cover">8.5 Range and cover</h3>
+<table>
+<thead>
+<tr class="header">
+<th>Weapon</th>
+<th>Normal range</th>
+<th>Long range (Strain)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Thrown (dagger, hand axe)</td>
+<td>4 squares</td>
+<td>8</td>
+</tr>
+<tr class="even">
+<td>Sling, shortbow, hunting bow</td>
+<td>16–24</td>
+<td>Double</td>
+</tr>
+<tr class="odd">
+<td>Longbow</td>
+<td>30</td>
+<td>60</td>
+</tr>
+<tr class="even">
+<td>Spells</td>
+<td>As written</td>
+<td>None</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr class="header">
+<th>Cover</th>
+<th>Effect</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Half (wagon wheel, low wall, another creature)</td>
+<td>+2 Guard</td>
+</tr>
+<tr class="even">
+<td>Heavy (arrow slit, thick tree)</td>
+<td>+4 Guard</td>
+</tr>
+<tr class="odd">
+<td>Full</td>
+<td>Can't be targeted directly</td>
+</tr>
+</tbody>
+</table>
+<p>Melee reach is 1 square, diagonals included.</p>
+<h3 id="86-moving">8.6 Moving</h3>
+<ul>
+<li><strong>Opportunity Strike:</strong> when an enemy leaves your reach, use your reaction for one weapon attack. Abilities that say "without provoking" don't trigger it.</li>
+<li><strong>Difficult terrain</strong> (mud, rubble, deep snow) costs 2 squares of move per square.</li>
+<li><strong>Flying, hovering, swimming and burrowing creatures</strong> use the movement listed in their stat block. The Bestiary's <em>swoop and perch</em> rule keeps flyers within reach of melee characters.</li>
+<li>You can move through allies but can't end your turn in their square. You can't move through enemies unless you are Small and they are larger.</li>
+</ul>
+<h3 id="87-enemies-approved">8.7 Enemies <span class="badge approved">APPROVED</span></h3>
+<p><strong>Threat tiers</strong> (toughness and loot are playtest values):</p>
+<table>
+<thead>
+<tr class="header">
+<th>Tier</th>
+<th>What it is</th>
+<th>Toughness</th>
+<th>Loot</th>
+<th>Morale</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Critter</strong></td>
+<td>Slimes, giant rabbits, beetles: beginner monsters, farmable for materials</td>
+<td>1–4 HP</td>
+<td>Common materials</td>
+<td>Skittish: flees when hurt</td>
+</tr>
+<tr class="even">
+<td><strong>Minion</strong></td>
+<td>Bandits, cultists, wolves</td>
+<td>About 9 HP at level 1</td>
+<td>Common, small chance of Uncommon</td>
+<td>Checks</td>
+</tr>
+<tr class="odd">
+<td><strong>Standard</strong></td>
+<td>A fair one-on-one fight</td>
+<td>About 2× Minion</td>
+<td>Common–Uncommon</td>
+<td>Checks</td>
+</tr>
+<tr class="even">
+<td><strong>Elite</strong></td>
+<td>One signature ability</td>
+<td>About 2× Standard</td>
+<td>Uncommon, chance of Rare</td>
+<td>Checks only when its leader falls</td>
+</tr>
+<tr class="odd">
+<td><strong>Boss</strong></td>
+<td>Its own mechanics and phases</td>
+<td>About 5×+ Standard, scaled to party size</td>
+<td>Guaranteed Uncommon+, chance of Rare/Epic</td>
+<td>Fearless</td>
+</tr>
+<tr class="even">
+<td><strong>Legendary</strong></td>
+<td>Raid-level threats; may act more than once per round; may need several parties</td>
+<td>Scaled to every player in the raid</td>
+<td>Guaranteed Rare+, chance of Epic/Legendary</td>
+<td>Fearless</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Critter packs</strong> take one quick round: everyone gets one attack, then the pack scatters and drops are rolled.</li>
+<li><strong>Stat blocks</strong> use one format: tier, level, HP, Guard, move, initiative, six Resists, actions and traits.</li>
+<li><strong>Large parties:</strong> the Bestiary's <em>boss crowd rule</em> gives Bosses a limited extra activation against 5–6 adventurers.</li>
+</ul>
+<p><strong>Morale.</strong> Gives every GM the same answer to "do they keep fighting?"</p>
+<ol>
+<li><strong>Triggers:</strong> the group's leader falls; half the group is down; a lone enemy drops to a quarter of its HP or less.</li>
+<li>Each enemy still standing rolls <strong>d20 + Presence Resist vs 12</strong>.
+<ul>
+<li><strong>Who checks on what:</strong> Minions and Standard enemies check on <strong>any</strong> trigger. <strong>Elites</strong> check only when <strong>their leader falls</strong>, or when a player forces a check. <strong>Fearless</strong> creatures never check.</li>
+<li><em>Example:</em> the bandit captain (an Elite) is alone at quarter HP: no check, he fights on. His bandits (Minions) check when he falls. A slime (Fearless) never checks.</li>
+</ul></li>
+<li><strong>Fail:</strong> it flees, surrenders or begs (the GM picks what fits). <strong>Pass:</strong> it fights on until a new trigger.</li>
+<li><strong>Fearless</strong> creatures never check: Bosses, Legendary threats, mindless creatures (slimes, constructs, most undead), and anything defending its lair or young.</li>
+<li><strong>Players can force a check:</strong> as an action, a <strong>Command check vs 12</strong> makes enemies who can see you check morale.</li>
+</ol>
+<h3 id="88-casting-approved">8.8 Casting <span class="badge approved">APPROVED</span></h3>
+<p><strong>Spell focus.</strong> Arcanists use a wand, staff or orb; Luminaries a holy symbol; Resonants an instrument or voice charm.</p>
+<table>
+<thead>
+<tr class="header">
+<th></th>
+<th>With a focus</th>
+<th>Without a focus</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Spell attacks</td>
+<td>Normal, plus the focus's rarity bonus</td>
+<td><strong>Strain</strong></td>
+</tr>
+<tr class="even">
+<td>Ability DC</td>
+<td>Normal, plus the focus's rarity bonus</td>
+<td><strong>−2</strong></td>
+</tr>
+<tr class="odd">
+<td>Healing and buffs</td>
+<td>Normal</td>
+<td>Normal</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Hard casting.</strong> A spell attack made while you are Pinned or Prone, or with an enemy adjacent to you, has <strong>Strain</strong>. There is no separate casting roll.</p>
+<p><strong>Sustained spells.</strong> You can sustain <strong>one</strong> effect at a time; starting another ends the first. It lasts until the fight ends (about 10 minutes outside combat) or until you drop it. When you take damage, roll <strong>d20 + your power attribute vs 10, or half the damage if higher</strong>, or the effect ends. Being Downed or Staggered ends it. <strong>Runes</strong> are placed objects, not sustained spells: up to <strong>2 active runes</strong> at a time.</p>
+<h3 id="89-conditions">8.9 Conditions</h3>
 <table>
 <thead>
 <tr class="header">
@@ -602,8 +810,7 @@ come back when the encounter ends.</p>
 </tr>
 <tr class="even">
 <td><strong>Prone</strong></td>
-<td>Melee attacks against you have Edge; standing costs half your
-move</td>
+<td>Melee attacks against you have Edge; standing costs half your move</td>
 <td>You stand up</td>
 </tr>
 <tr class="odd">
@@ -633,33 +840,22 @@ move</td>
 </tr>
 </tbody>
 </table>
-<h3 id="downed-and-last-breath">Downed and Last Breath</h3>
-<p>At <strong>0 HP</strong> you are <strong>Downed</strong>. At the
-start of each of your turns, roll a d20: <strong>10 or more</strong> is
-a success, <strong>9 or less</strong> is a failure. Taking damage while
-Downed counts as one failure.</p>
+<h3 id="810-downed-and-last-breath">8.10 Downed and Last Breath</h3>
+<p>At <strong>0 HP</strong> you are <strong>Downed</strong>. At the start of each of your turns, roll a d20: <strong>10 or more</strong> is a success, <strong>9 or less</strong> is a failure. Taking damage while Downed counts as one failure.</p>
 <ul>
-<li><strong>3 successes:</strong> you are stable at 0 HP.</li>
-<li><strong>Any healing</strong>, or an ally stabilizing you (Medicine
-vs Standard 12, or Rite of Clarity), brings you back.</li>
-<li><strong>3 failures:</strong> you have <strong>Fallen</strong>. You
-are out for the rest of the encounter and wake at 1 HP afterwards with a
-<strong>Lingering Wound</strong>: a story tag the GM uses until your
-next session.</li>
-<li><strong>No permanent death</strong> unless the player chooses a
-Heroic Sacrifice.</li>
+<li><strong>3 successes:</strong> you are <strong>stable</strong>: still Downed at 0 HP, but you stop making Last Breath rolls. You wake at <strong>1 HP</strong> when the fight ends (no Lingering Wound).</li>
+<li><strong>An ally can stabilize you:</strong> Medicine vs Standard 12 as an action, or Rite of Clarity with no roll. That makes you stable, not awake.</li>
+<li><strong>Any healing</strong> gets you back up: you have that much HP, stay Prone, and act normally from your next turn (standing costs half your move).</li>
+<li><strong>3 failures:</strong> you have <strong>Fallen</strong>. You are out for the rest of the encounter and wake at 1 HP afterwards with a <strong>Lingering Wound</strong>: a story tag the GM uses until your next session.</li>
+<li><strong>No permanent death</strong> unless the player chooses a Heroic Sacrifice.</li>
 </ul>
-<h2 id="9-recovery">9. Recovery</h2>
+<h2 id="9-recovery-approved">9. Recovery <span class="badge approved">APPROVED</span></h2>
 <ul>
-<li><strong>Recovery Dice:</strong> you have one per level, of your
-class's Recovery die.</li>
-<li><strong>Breather</strong> (about 10 minutes in the story; up to two
-per session): spend any number of Recovery Dice, rolling each and adding
-Vigor, and heal that much.</li>
-<li><strong>Between sessions:</strong> HP, Recovery Dice and all uses
-reset when you next check in.</li>
+<li><strong>Recovery Dice:</strong> you have one per level, of your class's Recovery die.</li>
+<li><strong>Breather</strong> (about 10 minutes in the story; up to two per session): spend any number of Recovery Dice, rolling each and adding Vigor, and heal that much.</li>
+<li><strong>Between sessions:</strong> HP, Recovery Dice and all uses reset when you next check in.</li>
 </ul>
-<h2 id="10-levels-and-progression">10. Levels and progression</h2>
+<h2 id="10-levels-and-progression-draft">10. Levels and progression <span class="badge draft">DRAFT</span></h2>
 <table>
 <thead>
 <tr class="header">
@@ -755,135 +951,158 @@ reset when you next check in.</li>
 </tbody>
 </table>
 <ul>
-<li><strong>SP</strong> buy class-tree and specialization skills (1
-each). Reaching 5 SP in the class tree (level 4) makes you eligible for
-a <strong>Guild Trial</strong>. Passing a trial also awards <strong>+1
-bonus SP</strong>.</li>
-<li><strong>RP</strong> buy racial skills (1 each). Five RP is exactly
-enough for a capstone by level 9.</li>
-<li><strong>Attribute increases</strong> at levels 4 and 8: +1 to one
-attribute (maximum +5).</li>
+<li><strong>SP</strong> buy class-tree and specialization skills (1 each). Reaching 5 SP in the class tree (level 4) makes you eligible for a <strong>Guild Trial</strong>. Passing a trial also awards <strong>+1 bonus SP</strong>, which must be spent on your new <strong>specialization's</strong> Tier I skill. That keeps the class tree's Tier III at level 5.</li>
+<li><strong>RP</strong> buy racial skills (1 each). Five RP is exactly enough for a capstone by level 9.</li>
+<li><strong>Attribute increases</strong> at levels 4 and 8: +1 to one attribute (maximum +5).</li>
 <li>XP thresholds match the website's current level curve.</li>
 </ul>
-<h2 id="11-starting-abilities-with-numbers-first-pass">11. Starting
-abilities with numbers (first pass)</h2>
-<p>These add numbers to the 24 starting abilities from the Class
-Compendium. Effects at L5 and L9 grow as noted.</p>
+<h3 id="earning-xp-draft">Earning XP <span class="badge draft">DRAFT</span></h3>
+<p><strong>XP comes from finishing quests.</strong> Harder quests are worth more; small side jobs are worth less. Every adventurer in the party gets the full amount (it is never split), so bringing friends never costs you XP. All numbers are playtest values ✎.</p>
+<p><strong>1. Start from the quest's difficulty</strong> (full success):</p>
+<table>
+<thead>
+<tr class="header">
+<th>Difficulty</th>
+<th>Quest XP</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Gentle</td>
+<td>60</td>
+</tr>
+<tr class="even">
+<td>Moderate</td>
+<td>150</td>
+</tr>
+<tr class="odd">
+<td>Hard</td>
+<td>250</td>
+</tr>
+<tr class="even">
+<td>Deadly</td>
+<td>400</td>
+</tr>
+</tbody>
+</table>
+<p><strong>2. Multiply by the quest's type:</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Type</th>
+<th>Multiplier</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Contract (side job)</td>
+<td>×0.5</td>
+<td>A short task, often between bigger quests</td>
+</tr>
+<tr class="even">
+<td>Standard</td>
+<td>×1</td>
+<td>An ordinary quest</td>
+</tr>
+<tr class="odd">
+<td>Story</td>
+<td>×1</td>
+<td>Moves the world's story; difficulty sets the reward</td>
+</tr>
+<tr class="even">
+<td>Party</td>
+<td>×1.2</td>
+<td>Needs a full group working together</td>
+</tr>
+<tr class="odd">
+<td>Elite</td>
+<td>×1.5</td>
+<td>Built for experienced adventurers</td>
+</tr>
+<tr class="even">
+<td>World (raids)</td>
+<td>×2</td>
+<td>Server-wide events like the Crimson Wyrm</td>
+</tr>
+</tbody>
+</table>
+<p><strong>3. Split it across the quest's objectives.</strong> Each objective, including secret ones the party discovers, is worth an equal share. A party that finishes two of three objectives gets two-thirds of the quest XP. Solving an objective by talking, sneaking or bargaining counts exactly as much as fighting.</p>
+<p><strong>4. Add 25 XP for playing the session</strong>, even if the quest fails. Nobody leaves a session with nothing.</p>
+<p><strong>5. Too experienced for it?</strong> An adventurer whose guild rank is <strong>above</strong> the quest's highest rank gets <strong>half</strong> the quest XP (like grey quests in an MMO). The 25 for playing is unchanged.</p>
+<p><strong>Example: The Missing Caravan</strong> (standard, moderate, 3 objectives) is worth 150 quest XP, so <strong>50 per objective</strong>. A full success is <strong>175 XP</strong> per adventurer (150 + 25). Rescuing Oswin but never learning who took the caravan is 100 + 25 = <strong>125</strong>.</p>
+<p><strong>The starting quests:</strong> Herbs for the Apothecary 30 · The Missing Caravan 150 · Ashes of the Watchtower 250 · Whispers Beneath Stone 300 · Clash at the Ashen Crossroads 300 · The Crimson Wyrm 800 (each plus 25 for playing).</p>
+<p><strong>How fast that is:</strong> about two moderate quests reach level 2; level 4 takes roughly ten sessions of mixed moderate and hard quests. Later levels need more XP, so deadly quests and raids matter more as you grow.</p>
+<h2 id="11-starting-abilities-with-numbers-first-pass-draft">11. Starting abilities with numbers (first pass) <span class="badge draft">DRAFT</span></h2>
+<p>These add numbers to the 24 starting abilities from the Class Compendium. Effects at L5 and L9 grow as noted.</p>
 <h3 id="vanguard">Vanguard</h3>
 <ul>
-<li>Iron Resolve — Edge on Resists against being pushed or knocked
-prone.</li>
-<li>Shieldbreak — Weapon attack; on a hit, push the target 1 square OR
-it has Strain on attacks against anyone but you until your next
-turn.</li>
-<li>Stand Before Me (reaction, 1/encounter) — When an ally within 1
-square is hit, take the hit instead and reduce its damage by 1d8 +
-Vigor.</li>
-<li>Siegeborn — Edge on checks to find structural weak points,
-defensible positions or ways through barriers.</li>
+<li>Iron Resolve — Edge on Resists against being pushed or knocked prone.</li>
+<li>Shieldbreak — Weapon attack; on a hit, push the target 1 square OR it has Strain on attacks against anyone but you until your next turn.</li>
+<li>Stand Before Me (reaction, 1/encounter) — When an ally within 1 square is hit, take the hit instead and reduce its damage by 1d8 + Vigor. <strong>At 2 squares</strong>, dive in: d20 + Grace (+2 if trained in Athletics) vs 12. On a success, move next to the ally and take the hit; on a failure your reaction is used but the 1/encounter use is not. Reaching 3+ squares needs a special feat or skill.</li>
+<li>Siegeborn — Edge on checks to find structural weak points, defensible positions or ways through barriers.</li>
 </ul>
 <h3 id="wildstrider">Wildstrider</h3>
 <ul>
-<li>Keen Instinct — +2 Perception to notice tracks, ambushes and
-hazards; you can't be surprised while conscious.</li>
-<li>Skirmisher's Strike — Weapon attack, then move up to 2 squares
-without provoking.</li>
-<li>Predator's Snare (1/encounter) — Target Resists (Grace) vs your
-ability DC or is Pinned; allies have Edge against it until your next
-turn.</li>
-<li>Pathfinder — Edge on Survival to find routes, trails and safer
-paths.</li>
+<li>Keen Instinct — +2 Perception to notice tracks, ambushes and hazards; you can't be surprised while conscious.</li>
+<li>Skirmisher's Strike — Weapon attack, then move up to 2 squares without provoking.</li>
+<li>Predator's Snare (1/encounter) — Target Resists (Grace) vs your ability DC or is Pinned; allies have Edge against it until your next turn.</li>
+<li>Pathfinder — Edge on Survival to find routes, trails and safer paths.</li>
 </ul>
 <h3 id="shadowblade">Shadowblade</h3>
 <ul>
-<li>Exploit Weakness — Once per turn, +1d6 damage against a target that
-is Exposed, unaware, or next to one of your allies (+2d6 at L5, +3d6 at
-L9).</li>
-<li>Feint &amp; Slip — Weapon attack, then move up to 2 squares to cover
-without provoking.</li>
-<li>Veilstep (1/encounter) — Move up to 3 squares to a spot out of an
-enemy's sight; you are Hidden.</li>
-<li>Underhand — Edge on Finesse with locks, traps and hidden
-compartments.</li>
+<li>Exploit Weakness — Once per turn, +1d6 damage against a target that is Exposed, unaware, or next to one of your allies (+2d6 at L5, +3d6 at L9).</li>
+<li>Feint &amp; Slip — Weapon attack, then move up to 2 squares to cover without provoking.</li>
+<li>Veilstep (1/encounter) — Move up to 3 squares to a spot out of an enemy's sight; you are Hidden.</li>
+<li>Underhand — Edge on Finesse with locks, traps and hidden compartments.</li>
 </ul>
 <h3 id="luminary">Luminary</h3>
 <ul>
-<li>Guiding Flame — Edge on Medicine to diagnose and on Perception to
-sense spirits or corruption.</li>
-<li>Radiant Hand — Give an ally within 6 squares Shielded (+2 Guard), OR
-spell attack (Insight) for 1d8 radiant (2d8 at L5, 3d8 at L9).</li>
-<li>Wellspring (1/encounter) — An ally within 6 squares heals 1d8 +
-Insight (+1d8 at L5 and L9) OR ends one minor condition.</li>
-<li>Rite of Clarity — Stabilize a Downed ally without a check; purify a
-small tainted object; Edge on Medicine checks.</li>
+<li>Guiding Flame — Edge on Medicine to diagnose and on Perception to sense spirits or corruption.</li>
+<li>Radiant Hand — Give an ally within 6 squares Shielded (+2 Guard), OR spell attack (Insight), range 6, for <strong>1d8 + Insight</strong> radiant (2d8 + Insight at L5, 3d8 + Insight at L9).</li>
+<li>Wellspring (1/encounter) — An ally within 6 squares heals 1d8 + Insight (+1d8 at L5 and L9) OR ends one minor condition.</li>
+<li>Rite of Clarity — Stabilize a Downed ally without a check; purify a small tainted object; Edge on Medicine checks.</li>
 </ul>
 <h3 id="arcanist">Arcanist</h3>
 <ul>
 <li>Arcane Sense — Sense active magic within 6 squares.</li>
-<li>Weavebolt — Spell attack (Wits), range 12, 1d8 (2d8 at L5, 3d8 at
-L9). Pick: fire (ignites), frost (target moves 1 less), lightning (no
-reactions), force (push 1).</li>
-<li>Sigilburst (1/encounter) — 2-square radius within 8 squares; each
-creature Resists (Grace) vs your DC: 2d6 damage, half on a success (+1d6
-at L5 and L9).</li>
-<li>Runic Insight — Edge on Arcana to read runes, symbols and magical
-devices.</li>
+<li>Weavebolt — Spell attack (Wits), range 12, <strong>1d8 + Wits</strong> (2d8 + Wits at L5, 3d8 + Wits at L9). Pick one element on a hit: <strong>fire</strong> sets flammable things alight; <strong>frost</strong> gives the target −1 move until the end of its next turn; <strong>lightning</strong> means it can't take reactions until the start of your next turn; <strong>force</strong> pushes it 1 square.</li>
+<li>Sigilburst (1/encounter) — 2-square radius within 8 squares; each creature Resists (Grace) vs your DC: 2d6 damage, half on a success (+1d6 at L5 and L9).</li>
+<li>Runic Insight — Edge on Arcana to read runes, symbols and magical devices.</li>
 </ul>
 <h3 id="resonant">Resonant</h3>
 <ul>
-<li>Attunement — Edge on Empathy to read a group's mood; sense
-supernatural sounds.</li>
-<li>Harmonic Cue — An ally within 6 squares adds 1d4 to their next roll,
-OR a target Resists (Presence) vs your DC or takes 1d6 sonic and has
-Strain on its next attack.</li>
-<li>Grand Refrain (reaction, 1/encounter) — An ally within 6 squares
-rerolls a failed roll and adds +2.</li>
-<li>Echo of Words — Edge on Performance; make your voice carry; recall
-faint sounds you heard.</li>
+<li>Attunement — Edge on Empathy to read a group's mood; sense supernatural sounds.</li>
+<li>Harmonic Cue — An ally within 6 squares adds 1d4 to their next roll, OR a target Resists (Presence) vs your DC or takes 1d6 sonic and has Strain on its next attack.</li>
+<li>Grand Refrain (reaction, 1/encounter) — An ally within 6 squares rerolls a failed roll and adds +2.</li>
+<li>Echo of Words — Edge on Performance; make your voice carry; recall faint sounds you heard.</li>
 </ul>
-<h2 id="12-the-session-workflow">12. The session workflow</h2>
-<ol type="1">
-<li><strong>Check in</strong> — Scan your guild card. The GM tablet
-loads your sheet; HP and uses reset.</li>
-<li><strong>Session zero</strong> — Safety tools, quest briefing, who's
-playing what.</li>
-<li><strong>Frame a scene</strong> — The GM sets the scene: explore,
-talk, solve or fight.</li>
-<li><strong>Act and roll</strong> — Say what you do. If it's risky, roll
-d20 + attribute + training vs the Difficulty.</li>
-<li><strong>Encounter</strong> — Initiative, then rounds: Move, Action,
-Reaction. Ends on defeat, retreat, surrender or objective.</li>
-<li><strong>Breather</strong> — Between scenes: spend Recovery Dice to
-heal; plan the next move.</li>
-<li><strong>Finale</strong> — The big choice that can change the
-world.</li>
-<li><strong>Wrap-up</strong> — The GM records XP, gold, loot, renown and
-world changes; a second GM approves.</li>
+<h2 id="12-the-session-workflow-draft">12. The session workflow <span class="badge draft">DRAFT</span></h2>
+<ol>
+<li><strong>Check in</strong> — Scan your guild card. The GM tablet loads your sheet; HP and uses reset.</li>
+<li><strong>Session zero</strong> — Safety tools, quest briefing, who's playing what.</li>
+<li><strong>Frame a scene</strong> — The GM sets the scene: explore, talk, solve or fight.</li>
+<li><strong>Act and roll</strong> — Say what you do. If it's risky, roll d20 + attribute + training vs the Difficulty.</li>
+<li><strong>Encounter</strong> — Initiative, then rounds: Move, Action, Quick action, Reaction. Ends on defeat, retreat, surrender or objective.</li>
+<li><strong>Breather</strong> — Between scenes: spend Recovery Dice to heal; plan the next move.</li>
+<li><strong>Finale</strong> — The big choice that can change the world.</li>
+<li><strong>Wrap-up</strong> — The GM records XP, gold, loot, renown and world changes; a second GM approves.</li>
 </ol>
-<p>A three-hour session usually has 4–6 scenes and 2–3 encounters.
-Between sessions players level up (SP, RP, attributes), run errands,
-craft, trade at the Auction Hall and book Guild Trials.</p>
-<h2 id="13-what-the-website-will-track">13. What the website will
-track</h2>
-<p>Attributes · trained skills and Resists · HP, max HP, Guard, move ·
-Recovery Dice · ability uses · conditions · level, XP, SP and RP spent ·
-specialization and trial status · racial skills · synergy slot ·
-inventory · Lingering Wounds.</p>
-<h2 id="14-decisions-for-you">14. Decisions for you</h2>
+<p>A three-hour session usually has 4–6 scenes and 2–3 encounters. Between sessions players level up (SP, RP, attributes), run errands, craft, trade at the Auction Hall and book Guild Trials.</p>
+<h2 id="13-what-the-website-will-track-draft">13. What the website will track <span class="badge draft">DRAFT</span></h2>
+<p>Attributes · trained skills and Resists · HP, max HP, Guard, move · Recovery Dice · ability uses · conditions · level, XP, SP and RP spent · specialization and trial status · racial skills · synergy slot · inventory · Lingering Wounds.</p>
+<h2 id="14-decided-approved">14. Decided <span class="badge approved">APPROVED</span></h2>
+<p>Approved by the owner on November 24, 2026:</p>
 <ul>
-<li><strong>Dice:</strong> d20 + attribute + training vs a target number
-(closest to D&amp;D).</li>
-<li><strong>Attributes:</strong> Six attributes. The website currently
-has four (Might, Grace, Wits, Spirit) and switches with one ruleset
-edit.</li>
-<li><strong>Death:</strong> No permanent death without the player's
-consent; falling in battle means a lasting wound in the story.</li>
-<li><strong>HP between sessions:</strong> Full reset at the start of
-each session; injuries carry over only as story.</li>
-<li><strong>Numbers:</strong> Starting HP, Guard and damage here are
-first guesses to playtest.</li>
+<li><strong>Dice:</strong> d20 + attribute + training vs a target number.</li>
+<li><strong>Attributes:</strong> six (Might, Grace, Vigor, Wits, Insight, Presence). The website still has four and switches with one ruleset edit.</li>
+<li><strong>Death:</strong> no permanent death without the player's consent; falling in battle leaves a Lingering Wound.</li>
+<li><strong>HP between sessions:</strong> full reset at check-in; injuries carry over only as story.</li>
+<li><strong>Numbers:</strong> HP, Guard, damage, the level table and everything else numeric here are <strong>playtest values</strong>.</li>
+<li><strong>Combat:</strong> the whole of section 8 (Combat Guide v0.2).</li>
+<li><strong>Lineage parity:</strong> no lineage starts stronger in a class; lineage strengths come from gear.</li>
 </ul>
+<p><strong>Still open (Phase 3 of the roadmap):</strong> gear and armor stats by rarity, crafting rarity chances, enemy stat blocks, and numbers for the class-tree and racial skills.</p>
 <hr />
-<p><em>EVERBOUND — The Living Adventurers Guild · Core Rules
-v0.1</em></p>
+<p><em>EVERBOUND — The Living Adventurers Guild · Core Rules v0.2</em></p>
 </body></html>

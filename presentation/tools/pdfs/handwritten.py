@@ -11,10 +11,10 @@ How adventurers choose a side in the world's conflicts, and how party-vs-party (
 | Allegiance | Motto | Description | In two-sided raids |
 |---|---|---|---|
 | **The Adventurers Guild** | Protect the realm | Everyone starts here. Defend the towns, recover the sigils and stand against what wakes beyond the gate. | Raiders |
-| **The Ashen Covenant** *(working name; rename pending)* | Serve the Wyrm | Cultists who want the Crimson Wyrm free. They sabotage sigil hunts and guard the Wyrm's lair. | Defenders |
+| **The Sleeper's Hand** | Serve the Wyrm | Cultists who call the Crimson Wyrm “the Sleeper” and want it free. They sabotage sigil hunts and guard the Wyrm's lair. | Defenders |
 | **The Free Companies** | Gold before glory | Mercenaries loyal to coin. They take contracts from either side and can tip a close fight. | Choose a side at sign-up |
 
-**Open item:** rename the Ashen Covenant. Keep the new name clear of race and lineage words (ash, ember, cinder, smoke, wyrm, crimson). Ideas so far: *The Sealbreakers*, *The Hollow Accord*, *The Order of the Open Gate*. Names are edited in the Command Center (Names & Lore); see EB-11.
+**This season only:** the Sleeper's Hand belongs to this season's world and its threat, the Crimson Wyrm. A new season brings a new rival faction; the Adventurers Guild and the Free Companies carry over. Names are edited in the Command Center (Names & Lore); see EB-11.
 
 ## Pledging {D}
 
@@ -33,7 +33,7 @@ PvP is **opt-in** per adventurer and can be turned off at any time unless they a
 |---|---|
 | **Skirmish** | Two parties of opposing allegiances clash at the store, with a Guild Master refereeing. |
 | **Contested quest** | Rival parties race for the same objective; the winner's side moves the world's counters. Sample: *Clash at the Ashen Crossroads* (rank D+). |
-| **Two-sided raid** | Covenant adventurers defend the lair while Guild adventurers raid it; Free Companies choose. Registration requires PvP to be on. The Crimson Wyrm is set up as two-sided. |
+| **Two-sided raid** | Sleeper's Hand adventurers defend the lair while Guild adventurers raid it; Free Companies choose. Registration requires PvP to be on. The Crimson Wyrm is set up as two-sided. |
 
 ## Safeguards {A}
 
@@ -94,8 +94,6 @@ Rank reflects reputation (renown), separate from character level and skills (EB-
 |---|---|---|---|
 {{RANKS}}
 
-**To review:** rank **C is titled "Vanguard"**, the same as the Vanguard class. Consider renaming the rank title (for example *Warden* or *Sentinel*).
-
 ## Allegiances
 
 The world's factions and how players join them: **EB-07 Allegiances & PvP**.
@@ -104,7 +102,7 @@ The world's factions and how players join them: **EB-07 Allegiances & PvP**.
 CONDUCT = f"""
 ## Purpose
 
-The charter every adventurer agrees to when claiming a guild card. It is **live on the website** at /conduct/. It is marked draft because it has not had a legal review and Oath I is still being reworded.
+The charter every adventurer agrees to when claiming a guild card. It is **live on the website** at /conduct/. It is marked draft because it has not had a legal review.
 
 ## The Ten Oaths of the Guild {D}
 
@@ -112,7 +110,7 @@ The charter every adventurer agrees to when claiming a guild card. It is **live 
 
 | | Oath | What it means |
 |---|---|---|
-| I | Raise no blade against a guildmate. | Respect every player. No harassment or bullying. |
+| I | Raise no blade against a guildmate outside the field of honour. | Respect every player. No harassment or bullying. Fighting other players happens only in opt-in, refereed PvP. |
 | II | Let the X be honoured, and the tale turn aside. | Respect the safety tools, no questions asked. |
 | III | Wear the villain's mask, never the villain's heart. | Your character can be a villain. You can't be a jerk. |
 | IV | Guard the true names of others as your own. | Never share anyone's personal details. |
@@ -123,7 +121,7 @@ The charter every adventurer agrees to when claiming a guild card. It is **live 
 | IX | Honour the Hall that shelters the Guild. | Respect the store, its staff and its stock. |
 | X | Heed the Guild Master's word, and speak your grievance after. | Disagree politely, and appeal through the proper channels. |
 
-**Pending:** Oath I conflicts with opt-in PvP. Suggested: *"Raise no blade against a guildmate outside the field of honour."* The oaths are edited in the Command Center (Names & Lore).
+The oaths are edited in the Command Center (Names & Lore).
 
 ## I. Respect every adventurer
 
@@ -155,7 +153,8 @@ Every session starts with a quick **session zero**: the Guild Master explains th
 
 ## IV. Young adventurers (ages 13–17)
 
-- Everbound is for ages 13 and up; some quests are rated 15+ or 18+.
+- Everbound is for ages 13 and up. Quests are rated all ages or 15+; there are no 18+ quests.
+- A player aged 15–17 can play a 15+ quest only with a **playing adult** booked into the same session: their parent or guardian, or another adult their parent or guardian has named in writing. Under-15s can't book 15+ quests.
 - Under-18s need a parent or guardian's permission, confirmed when they claim their card.
 - Adults must never ask a minor for contact details, invite them to private chats or meet-ups outside Guild events, or message them on other platforms.
 - Content stays appropriate for the youngest player present.
@@ -316,7 +315,7 @@ A record of what the founders have decided, so the other documents can be checke
 | Hosting | Static website on GitHub Pages at everbound.limelizardgames.com; Supabase database. |
 | Accounts | No register page. Scanning an unclaimed guild card creates the account, and the card is then locked to it. |
 | Card links | Each card's QR code opens /card/?t=&lt;token&gt;. |
-| Ages | 13+ (some quests rated 15+); guardian permission under 18. May be raised later. |
+| Ages | 13+; guardian permission under 18. May be raised later. Quests are rated all ages or 15+ (no 18+). Ages 15–17 play 15+ quests only with a playing adult in the same session: a parent or guardian, or an adult the guardian names in writing. |
 | Guild ranks | F through SS. |
 | Auction Hall | Unlocks at rank E; gold only. |
 | Errands | Rewards are materials and small amounts of gold only. |
@@ -337,21 +336,37 @@ A record of what the founders have decided, so the other documents can be checke
 | Lineage art | The Lineage Handbook art is the visual standard. Skyborn have full bird heads. |
 | Synergy names | Keep all 360 technique names as flavour; techniques on the same specialization share one effect. |
 | Recommendations | No specialization is recommended for any lineage. |
+| Lineage parity | No lineage starts stronger in any class: race and class bonuses can't push an attribute past +4 at level 1. Lineage strengths come from gear instead: items that grant other lineages' traits, and lineage-attuned items with an extra bonus for a matching lineage. |
 | Renames | Wolfkin Beastwarden technique: Packtrail Bond. Crystalforged Tier II: Lattice Brace. Frost Orc capstone: Icefang Trek. |
 | Trait and Tier I | Overlap kept; Tier I adds more on top of the trait. |
 | Racial skills in combat | Racial skills stay mostly exploration; class carries combat. |
 | Skill format | Every racial skill and synergy has player-visible Effect and Limits lines. |
 | Skill names kept | Steady Pulse, Measured Blow and Ice Brace stay as written. |
 | Trademark note | "Highlander" trademark concern: ignored. |
+| Guild rank C | Titled **Veteran** (was Vanguard, which clashed with the class). |
+| Rank D and Pathfinder | Rank D stays **Pathfinder**, and the Wildstrider starting ability keeps the same name. Overlap accepted. |
+| Oath I | "Raise no blade against a guildmate outside the field of honour." Opt-in, refereed PvP is the only exception. |
+| Seasons | Everbound is the name of the guild and platform. Each season can have its own world, so names inside a world (places, factions, threats) never use "Everbound". |
+| Season faction | This season's rival faction is **The Sleeper's Hand** (was the Ashen Covenant): cultists who serve the Crimson Wyrm, “the Sleeper”. Each new season brings a new rival faction; the Adventurers Guild and the Free Companies carry over. |
+| Gear matters | Gear helps or hinders a character and changes outcomes at the table; items come in rarities (common to legendary) with better stats at higher rarity. |
+| Crafting rarity | Crafting can turn out a higher rarity than the recipe's base, by percentage chance, with better stats. Chances and stats are set in Gear and Crafting v0.2. |
+| Battle rules | The Combat Guide v0.2 (presentation/docs) is approved for playtest: Ability Bar, quick action, morale, threat tiers Critter to Legendary, spell focus and sustained spells. Example numbers are set in Phase 3. |
+| Attributes | Six: Might, Grace, Vigor, Wits, Insight, Presence. |
+| Dice | d20 + attribute + training vs a target number. |
+| Death | No permanent death without the player's consent; falling leaves a Lingering Wound. |
+| Between sessions | HP, Recovery Dice and ability uses fully reset at check-in; injuries carry over only as story. |
+| Core Rules numbers | All numbers in EB-01 v0.2 are playtest values. The rules framework is Approved. |
+| Gear and crafting | Gear and Crafting v0.2 (presentation/docs) is approved for playtest in full: rarity, equip levels (Rare 3, Epic 5, Legendary 8), caps (+2 to hit, +3 Guard), slots, heavier armor with a penalty, crafting with push the forge, loot odds, Wyrm Scales (15% per raider), prices (×5/×20/×60). Durability and repairs, and binding tags (tradeable, bound when equipped, bound on pickup), are in. Nothing is bound by default, at any rarity; only specific story or special items are bound. |
+| Elemental weaknesses | Enemies can be Weak (+2 damage per hit) or Resistant (−2, minimum 1) to fire, frost or lightning. |
+| Class-tree skills | Draft numbers for Tiers I–III are in presentation/docs. The owner keeps Arcane Frugality, Steady Aim, Read the Mark and Broken Measure as written (2026-11-24). |
+| Stone Drive | The Orcborn skill costs no Recovery Die; after using it, it can't be used again until a Breather (2026-11-24). |
+| XP | XP comes from finishing quests: more for harder quests, less for side jobs; each objective earns its share, and everyone gets the full amount. Formula and playtest numbers in EB-01 §10 (2026-11-26). |
+| Playtest materials | The 43 two-sided creature and NPC cards and *The Missing Caravan* session script are approved as written (2026-11-26). |
 
 ## Still open {D}
 
 | Item | Where |
 |---|---|
-| Rename the Ashen Covenant | EB-07 |
-| Reword Oath I for PvP | EB-08 |
-| Rank C title "Vanguard" clashes with the class name | EB-09 |
-| Core rules: dice, six vs four attributes, death, damage between sessions, starting numbers | EB-01 |
 | Guild Trials: SP milestone, default format, retries, group help, cross-spec training | EB-06 |
 | Seat price, playtest date, legal documents | EB-10 |
 """

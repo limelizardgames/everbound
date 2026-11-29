@@ -10,8 +10,8 @@
   "html": "/home/user/everbound/presentation/pdf_src/EB-01_Core_Rules.html",
   "pdf": "/home/user/everbound/presentation/pdf/Everbound_EB-01_Core_Rules.pdf",
   "land": false,
-  "footer": "EVERBOUND \u00b7 EB-01 \u00b7 Core Rules \u00b7 v0.1",
-  "status": "DRAFT"
+  "footer": "EVERBOUND \u00b7 EB-01 \u00b7 Core Rules \u00b7 v0.2",
+  "status": "MIXED"
  },
  {
   "html": "/home/user/everbound/presentation/pdf_src/EB-02_Classes_and_Specializations.html",
@@ -52,21 +52,21 @@
   "html": "/home/user/everbound/presentation/pdf_src/EB-07_Allegiances_and_PvP.html",
   "pdf": "/home/user/everbound/presentation/pdf/Everbound_EB-07_Allegiances_and_PvP.pdf",
   "land": false,
-  "footer": "EVERBOUND \u00b7 EB-07 \u00b7 Allegiances and PvP \u00b7 v1.0",
+  "footer": "EVERBOUND \u00b7 EB-07 \u00b7 Allegiances and PvP \u00b7 v1.1",
   "status": "DRAFT"
  },
  {
   "html": "/home/user/everbound/presentation/pdf_src/EB-08_Code_of_Conduct.html",
   "pdf": "/home/user/everbound/presentation/pdf/Everbound_EB-08_Code_of_Conduct.pdf",
   "land": false,
-  "footer": "EVERBOUND \u00b7 EB-08 \u00b7 Code of Conduct and the Ten Oaths \u00b7 v1.0",
+  "footer": "EVERBOUND \u00b7 EB-08 \u00b7 Code of Conduct and the Ten Oaths \u00b7 v1.1",
   "status": "DRAFT"
  },
  {
   "html": "/home/user/everbound/presentation/pdf_src/EB-09_World_and_Lore.html",
   "pdf": "/home/user/everbound/presentation/pdf/Everbound_EB-09_World_and_Lore.pdf",
   "land": false,
-  "footer": "EVERBOUND \u00b7 EB-09 \u00b7 World and Lore \u00b7 v1.0",
+  "footer": "EVERBOUND \u00b7 EB-09 \u00b7 World and Lore \u00b7 v1.1",
   "status": "DRAFT"
  },
  {
@@ -87,7 +87,7 @@
   "html": "/home/user/everbound/presentation/pdf_src/EB-12_Decisions_Log.html",
   "pdf": "/home/user/everbound/presentation/pdf/Everbound_EB-12_Decisions_Log.pdf",
   "land": false,
-  "footer": "EVERBOUND \u00b7 EB-12 \u00b7 Decisions Log \u00b7 v1.0",
+  "footer": "EVERBOUND \u00b7 EB-12 \u00b7 Decisions Log \u00b7 v1.1",
   "status": "APPROVED"
  }
 ]

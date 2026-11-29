@@ -1,0 +1,568 @@
+<!doctype html><html><head><meta charset='utf-8'><title>Everbound Cards</title><style>
+@page { size: letter; margin: 0.35in 0.125in; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: "Liberation Sans", "DejaVu Sans", Arial, sans-serif; color: #231a2b; }
+.help { max-width: 7.8in; margin: 0 auto 12pt; font-size: 10pt; border: 1px solid #d9d2c7; padding: 8pt 12pt; background: #fbf8f2; }
+@media print { .help { display: none; } }
+.sheet { display: grid; grid-template-columns: repeat(3, 2.75in); grid-auto-rows: 4.75in; gap: 0; width: 8.25in; margin: 0 auto; page-break-after: always; }
+.card { position: relative; width: 2.75in; height: 4.75in; padding: 0.16in; border: 1px dashed #c9bfb2; overflow: hidden; }
+.front { background: linear-gradient(#fbf8f2, #f1e9dc); display: flex; flex-direction: column; }
+.front.npc { background: linear-gradient(#f6f8fb, #e6ebf2); }
+.kind { font-size: 6.5pt; letter-spacing: .25em; color: #9a7420; font-weight: 700; }
+.art { height: 1.9in; margin: 5pt 0 6pt; border: 1px solid #d9d2c7; border-radius: 4pt; overflow: hidden; background: #efe8df; display: flex; align-items: center; justify-content: center; }
+.art img { width: 100%; height: 100%; object-fit: cover; }
+.emblem { width: 1.1in; height: 1.1in; border-radius: 50%; border: 2px solid #9a7420; display: flex; align-items: center; justify-content: center; background: radial-gradient(#fff9ee, #e8dcc8); }
+.emblem span { font-family: "Liberation Serif", Georgia, serif; font-size: 40pt; color: #4a1d3f; }
+.front h2 { font-family: "Liberation Serif", Georgia, serif; font-size: 15pt; color: #4a1d3f; margin: 0; line-height: 1.1; }
+.subtitle { font-size: 8pt; font-style: italic; color: #6a6170; margin-bottom: 3pt; }
+.danger { font-size: 9pt; color: #8a2b2b; letter-spacing: 1pt; margin-bottom: 3pt; }
+.pips .off { color: #c9bfb2; }
+.desc { font-family: "Liberation Serif", Georgia, serif; font-size: 9pt; line-height: 1.3; margin: 2pt 0 4pt; }
+.tell { font-size: 7.6pt; color: #3b3040; border-left: 2px solid #9a7420; padding-left: 5pt; margin: 2pt 0; font-style: italic; }
+.where { margin-top: auto; font-size: 7pt; color: #6a6170; }
+.brand { position: absolute; bottom: 0.08in; right: 0.16in; font-size: 5.5pt; letter-spacing: .3em; color: #b8ad9e; }
+.back { background: #fff; font-size: 7.8pt; line-height: 1.3; }
+.gmhead { display: flex; justify-content: space-between; align-items: baseline; border-bottom: 1.5px solid #4a1d3f; margin-bottom: 4pt; }
+.gmhead h3 { margin: 0; font-size: 11pt; color: #4a1d3f; }
+.tier { font-size: 6.5pt; font-weight: 700; padding: 1pt 4pt; border-radius: 3pt; color: #fff; background: #6a6170; }
+.tier.t0 { background: #8d8478; } .tier.t1 { background: #4f7a4f; } .tier.t2 { background: #3d6a8f; }
+.tier.t3 { background: #6b3f8f; } .tier.t4 { background: #a3631d; } .tier.t5 { background: #8a2b2b; } .tier.npc { background: #4a1d3f; }
+table { width: 100%; border-collapse: collapse; margin: 0 0 4pt; text-align: center; }
+th { font-size: 5.8pt; color: #6a6170; font-weight: 700; } td { font-size: 8.5pt; font-weight: 700; border-top: 1px solid #e3dcd2; }
+.res td { font-size: 7.5pt; }
+.blk { margin: 0 0 3.5pt; } .blk b { color: #4a1d3f; }
+.blk ul { margin: 1pt 0 0 10pt; padding: 0; } .blk li { margin: 0 0 1pt; }
+.hint { color: #8d8478; font-size: 6pt; }
+.note { margin-top: 3pt; padding: 3pt 5pt; background: #fbf8f2; border-left: 2px solid #9a7420; font-style: italic; }
+</style></head><body><div class="help"><b>Everbound creature and NPC cards</b> · 43 cards. Print on US Letter at <b>100% scale</b>, <b>double-sided, flip on long edge</b>. Pages alternate: player sides, then the matching GM sides (already mirrored). Cut on the dashed lines. Player sides never show numbers; GM sides stay behind the screen.</div><div class="sheet"><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="art/bandit.jpg" alt=""></div>
+  <h2>Bandit</h2><div class="subtitle">Ashen Road highwayman</div>
+  <div class="danger"><span class="pips" title="Danger">◆◆<span class="off">◇◇◇◇</span></span></div><p class="desc">A soot-streaked thug in a patched cloak, cudgel in hand, eyeing your purse more than your blade.</p><p class="tell">Keeps glancing back toward whoever gives the orders.</p><div class="where">The Ashen Road</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="art/bandit-archer.jpg" alt=""></div>
+  <h2>Bandit Archer</h2><div class="subtitle">Lookout with a shortbow</div>
+  <div class="danger"><span class="pips" title="Danger">◆◆<span class="off">◇◇◇◇</span></span></div><p class="desc">A wiry figure crouched behind a broken cart wheel, arrow already on the string.</p><p class="tell">Never leaves the cover of the wreckage unless someone gets around the side.</p><div class="where">The Ashen Road</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="art/rusk.jpg" alt=""></div>
+  <h2>Rusk</h2><div class="subtitle">Bandit captain of the toll house</div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆◆<span class="off">◇◇</span></span></div><p class="desc">A broad, scarred man in a stolen toll-keeper&#x27;s coat, sabre loose at his side, talking terms before he talks blades.</p><p class="tell">He keeps a battered ledger tucked inside his coat and touches it when he lies.</p><div class="where">The toll house, Ashen Road</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="art/giant-rabbit.jpg" alt=""></div>
+  <h2>Giant Rabbit</h2><div class="subtitle">Herb-bed raider</div>
+  <div class="danger"><span class="pips" title="Danger">◆<span class="off">◇◇◇◇◇</span></span></div><p class="desc">A rabbit the size of a sheepdog, nose twitching, sitting in the middle of the moonpetal patch as if it owns it.</p><p class="tell">It keeps sniffing toward your pack. Whatever you&#x27;re carrying smells like grain.</p><div class="where">Edge of Silverfen</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="art/silverfen-slime.jpg" alt=""></div>
+  <h2>Silverfen Slime</h2><div class="subtitle">Marsh ooze</div>
+  <div class="danger"><span class="pips" title="Danger">◆<span class="off">◇◇◇◇◇</span></span></div><p class="desc">A puddle that isn&#x27;t quite a puddle, faintly silver, sliding uphill toward the warmth of your boots.</p><p class="tell">Sour-smelling runoff slides through it without leaving a mark.</p><div class="where">The Glimmering Marsh</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><img src="art/oswin.jpg" alt=""></div>
+  <h2>Oswin</h2><div class="subtitle">The missing caravan&#x27;s merchant</div>
+  <p class="desc">A round, rumpled trader with ink-stained fingers and rope burns on his wrists, trying very hard to look brave.</p><div class="where">Held at the toll house, Ashen Road</div>
+  <div class="brand">EVERBOUND</div></div></div>
+<div class="sheet"><div class="card back">
+  <div class="gmhead"><h3>Rusk</h3><span class="tier t3">Elite · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>34</td><td>14</td><td>6</td><td>+2</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+3</td><td>+2</td><td>+2</td><td>+1</td><td>+1</td><td>+3</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Sabre +5, 1d8+3.</li><li>Rally (quick action, once per fight): one ally within 6 squares who hears him gets Edge on its next attack before Rusk&#x27;s next turn.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Surrender offer: Oswin&#x27;s safe release in exchange for safe passage.</li><li>Checks morale only when his own leader falls (he has none here) or when forced by a Command check.</li></ul></div>
+  <div class="blk"><b>Morale</b> Elite</div>
+  <div class="blk"><b>Loot</b> Sabre, Shield, Torn Caravan Ledger (story item, bound on pickup) <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">His ledger and Oswin matter more than his HP. Spared, he can become an informant.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Bandit Archer</h3><span class="tier t1">Minion · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>7</td><td>13</td><td>6</td><td>+2</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>0</td><td>+2</td><td>+1</td><td>0</td><td>+1</td><td>−1</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Shortbow +4, range 16/32, 1d6+2.</li><li>Knife +3, 1d4+1.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Uses broken cart wheels for half cover (+2 Guard) until flanked.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b> Ashwood Timber, Bow <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Shoots whoever is closest to the captain.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Bandit</h3><span class="tier t1">Minion · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>9</td><td>12</td><td>6</td><td>+1</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+2</td><td>+1</td><td>+1</td><td>0</td><td>0</td><td>−1</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Cudgel +4, 1d6+2.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Wants tolls and live witnesses, not corpses.</li><li>On a failed morale check, surrenders and hands over its weapon.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b> Ashwood Timber, Light weapon <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Works in pairs. Breaks fast once its captain falls.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Oswin</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Merchant whose caravan vanished on the Ashen Road; Rusk&#x27;s prisoner and bargaining chip.</div>
+  <div class="blk"><b>Wants</b> To get out alive, and to get his ledger and goods back.</div>
+  <div class="blk"><b>Knows</b><ul><li>How many bandits are at the toll house and where they sleep.</li><li>Rusk keeps a ledger of every caravan he has taxed, and someone pays him for it.</li><li>The strange symbol in the ledger also appeared on the crates he was hired to carry.</li></ul></div>
+  <div class="blk"><b>Attitude</b> Grateful and talkative once safe; frightened and useless while a blade is near him.</div>
+  
+  <div class="blk"><b>Reward</b> Pays the party in gold at the Guild Hall, and speaks well of them (renown) if his goods survive.</div><div class="note">Getting Oswin out safely matters more to the quest than defeating Rusk.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Silverfen Slime</h3><span class="tier t0">Critter · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>3</td><td>9</td><td>2</td><td>−2</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>0</td><td>−2</td><td>+2</td><td>−3</td><td>−2</td><td>−3</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Splash +2, 1 acid.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Seeps through gaps as narrow as a finger.</li><li>Its puddle ripples just before it moves.</li></ul></div>
+  <div class="blk"><b>Morale</b> Fearless (mindless) · <b>Resistant</b> Acid (proposed)</div>
+  <div class="blk"><b>Loot</b> Marsh Water <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">A gentle first fight: it&#x27;s slow and almost harmless.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Giant Rabbit</h3><span class="tier t0">Critter · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>3</td><td>12</td><td>7</td><td>+3</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>0</td><td>+3</td><td>0</td><td>−2</td><td>+1</td><td>−2</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Kick +3, 1d4.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Bounds across one square of mud at normal cost.</li><li>A dropped handful of grain draws it clear of the herb bed.</li></ul></div>
+  <div class="blk"><b>Morale</b> Skittish</div>
+  <div class="blk"><b>Loot</b> Wild Game <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Critter pack: one quick round, then it scatters. Luring it off is as good as a fight.</div><div class="brand">GM ONLY</div></div></div>
+<div class="sheet"><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><img src="art/bram.jpg" alt=""></div>
+  <h2>Quartermaster Bram</h2><div class="subtitle">Quartermaster of the Highmere Guild Hall</div>
+  <p class="desc">A grey-bearded quartermaster behind a counter of rope, lanterns and draughts, frowning at a half-empty shield rack.</p><div class="where">The Guild Hall, Highmere</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="art/orchard-sprig.jpg" alt=""></div>
+  <h2>Orchard sprig</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆<span class="off">◇◇◇◇◇</span></span></div><p class="desc">A muddy seedling totters on its roots. When you crouch beside it, its little branches fold into the same shape.</p><div class="where">Emberfall orchards</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="art/thimble-fox.jpg" alt=""></div>
+  <h2>Thimble fox</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆<span class="off">◇◇◇◇</span></span></div><p class="desc">A silver-tipped fox pauses at a drain, a tailor&#x27;s thimble held neatly between its teeth.</p><div class="where">Highmere gardens and mill banks</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="art/briarback-badger.jpg" alt=""></div>
+  <h2>Briarback badger</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆<span class="off">◇◇◇</span></span></div><p class="desc">A broad badger shoulders through the hedge. The thorns along its back rasp like a rake on stone.</p><div class="where">Heartlands hedgerows</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="art/ash-moth.jpg" alt=""></div>
+  <h2>Ash moth</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆<span class="off">◇◇◇◇◇</span></span></div><p class="desc">Pale wings rise from the ruin in a silent cloud. The moths settle together on a single warm stone.</p><div class="where">Burned groves along the Ashen Road</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="art/soot-jackal.jpg" alt=""></div>
+  <h2>Soot jackal</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆<span class="off">◇◇◇◇</span></span></div><p class="desc">Black paw prints surround the cooking pot. A lean jackal noses the lid aside and listens for footsteps.</p><div class="where">Ashen Road campsites</div>
+  <div class="brand">EVERBOUND</div></div></div>
+<div class="sheet"><div class="card back">
+  <div class="gmhead"><h3>Thimble fox</h3><span class="tier t1">Minion · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>7</td><td>13</td><td>7</td><td>+3</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>-1</td><td>+3</td><td>0</td><td>+1</td><td>+2</td><td>0</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Nip +4, 1d6+1.</li></ul></div><div class="blk"><b>Traits</b><ul><li>As an action, snatch one unattended palm-sized object within reach. It carries the object to its den and exchanges it for food placed outside.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b> Rough Hide, light weapon from its hoard <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Orchard sprig</h3><span class="tier t0">Critter · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>3</td><td>10</td><td>4</td><td>+1</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>-2</td><td>+1</td><td>+1</td><td>0</td><td>+1</td><td>-2</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Twig scratch +2, 1 damage.</li></ul></div><div class="blk"><b>Traits</b><ul><li>This walking seedling mimics the last pose it saw. Holding still lets it settle and root beside you.</li></ul></div>
+  <div class="blk"><b>Morale</b> Skittish</div>
+  <div class="blk"><b>Loot</b> Moonpetal from its flower patch <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Quartermaster Bram</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Runs the Guild Hall&#x27;s supply shop (the website&#x27;s Supply Shop).</div>
+  <div class="blk"><b>Wants</b> The Ashen Road cleared so his ironwood shields can come up from the south again.</div>
+  <div class="blk"><b>Knows</b><ul><li>Nothing has come up the Ashen Road in a fortnight.</li><li>Caravans that paid a &#x27;toll&#x27; got through; the ones that refused vanished.</li><li>Rope, lanterns and draughts he can still get.</li></ul></div>
+  <div class="blk"><b>Attitude</b> Gruff but fair. Warms up fast to anyone who brings back news of the road.</div>
+  
+  <div class="blk"><b>Reward</b> When the merchant route reopens (world counter), he stocks Rare Ironwood Shields.</div><div class="note">A good first stop before The Missing Caravan: he points the party at the road.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Soot jackal</h3><span class="tier t1">Minion · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>9</td><td>12</td><td>7</td><td>+2</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+1</td><td>+2</td><td>+1</td><td>-1</td><td>+2</td><td>0</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Bite +4, 1d6+2.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Once per fight as a quick action, kick ash into an adjacent creature&#x27;s face. The target Resists Grace vs 12 or has Strain on its next attack before the end of its next turn.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b> Rough Hide, light weapon from a scavenged campsite <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Ash moth</h3><span class="tier t0">Critter · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>2</td><td>11</td><td>6 flying</td><td>+2</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>-3</td><td>+2</td><td>0</td><td>0</td><td>+1</td><td>-2</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Dust flutter +2, 1 damage.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Cold ash clings to its wings. The moths gather around warm stone after sunset and disperse when bright light approaches.</li></ul></div>
+  <div class="blk"><b>Morale</b> Skittish</div>
+  <div class="blk"><b>Loot</b> Ashwood Timber beneath a nesting hollow <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Briarback badger</h3><span class="tier t2">Standard · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>20</td><td>13</td><td>4</td><td>0</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+3</td><td>0</td><td>+3</td><td>-1</td><td>+1</td><td>0</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Claw +4, 1d8+2.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Its thorny coat catches close blows. Once per round as a reaction after a melee hit, deal 2 damage to the attacker. It scrapes the thorns against rocks before charging.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b> Rough Hide, standard weapon beside an abandoned trap <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="brand">GM ONLY</div></div></div>
+<div class="sheet"><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="art/charcoal-prowler.jpg" alt=""></div>
+  <h2>Charcoal prowler</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆◆<span class="off">◇◇</span></span></div><p class="desc">A great dark cat watches from a burned oak. Glowing specks fall where its paws press the bark.</p><p class="tell">Its coat glows beside embers and cracks under cold rain.</p><div class="where">Charred ridge above the Ashen Road</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="art/reed-crab.jpg" alt=""></div>
+  <h2>Reed crab</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆<span class="off">◇◇◇◇</span></span></div><p class="desc">A tuft of living reeds lifts out of the mud on a crab&#x27;s back. Its claw is wrapped around the ferry chain.</p><div class="where">Silverfen jetties</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="art/mirrorfin-eel.jpg" alt=""></div>
+  <h2>Mirrorfin eel</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆<span class="off">◇◇◇</span></span></div><p class="desc">A long silver shape slips beneath the reflected sky. As it turns, your reflection seems to lag behind.</p><p class="tell">Sparks travel along its fins without burning them.</p><div class="where">Silverfen crystal pools</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="art/mossback-ferry-beast.jpg" alt=""></div>
+  <h2>Mossback ferry beast</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆◆◆<span class="off">◇</span></span></div><p class="desc">The island beside the punt blinks. Beneath a broad shelf of moss, a turtle&#x27;s foreleg pulls against a rusty chain.</p><div class="where">Wide channels outside Silverfen</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="art/orelick-gecko.jpg" alt=""></div>
+  <h2>Orelick gecko</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆<span class="off">◇◇◇◇◇</span></span></div><p class="desc">Copper scales shine along the tunnel wall. A tiny gecko tests the rock with the tip of its orange tongue.</p><div class="where">Whisperstone mine entrances</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="art/threadglass-spider.jpg" alt=""></div>
+  <h2>Threadglass spider</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆<span class="off">◇◇◇</span></span></div><p class="desc">A lantern hangs above the tracks. Its light catches a spider easing down a thread almost too fine to see.</p><div class="where">Whisperstone abandoned winches</div>
+  <div class="brand">EVERBOUND</div></div></div>
+<div class="sheet"><div class="card back">
+  <div class="gmhead"><h3>Mirrorfin eel</h3><span class="tier t2">Standard · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>17</td><td>13</td><td>2, swim 7</td><td>+3</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+1</td><td>+3</td><td>+1</td><td>0</td><td>+2</td><td>0</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Shock bite +4, 1d6+3 lightning.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Once per fight as an action, pulse through the water. Creatures in the same pool within 2 squares Resist Vigor vs 12 for half of 1d6 lightning, rounded down. Its mirrored fins flash before the pulse.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks · <b>Resistant</b> Lightning</div>
+  <div class="blk"><b>Loot</b> Marsh Water, Glimmer Dust <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Reed crab</h3><span class="tier t1">Minion · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>9</td><td>13</td><td>4, swim 4</td><td>0</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+2</td><td>0</td><td>+2</td><td>-2</td><td>+1</td><td>-1</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Pincer +4, 1d6+2.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Instead of attacking, clamp an adjacent loose object and hold it. An adjacent creature can use an action and Might vs 12 to free the object. The crab releases it when offered fish.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b> Marsh Water, light weapon from a snagged tackle bag <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Charcoal prowler</h3><span class="tier t3">Elite · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>33</td><td>14</td><td>7</td><td>+3</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+3</td><td>+3</td><td>+2</td><td>0</td><td>+2</td><td>+1</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Claw +5, 1d8+3.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Once per fight after moving at least 3 squares toward a target, a hit also forces Grace Resist vs 13 or Prone. This large cat&#x27;s cracked charcoal coat sheds glowing flecks that reveal its trail.</li></ul></div>
+  <div class="blk"><b>Morale</b> Elite · <b>Weak</b> Frost · <b>Resistant</b> Fire</div>
+  <div class="blk"><b>Loot</b> Ember Root, hunting bow recovered from its territory <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Threadglass spider</h3><span class="tier t2">Standard · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>16</td><td>13</td><td>5, climb 5</td><td>+2</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>0</td><td>+2</td><td>+1</td><td>+1</td><td>+2</td><td>-1</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Bite +4, 1d6+3.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Once per fight as an action, cast a glittering thread at a target within 4 squares. Grace Resist vs 12 or Pinned until the end of its next turn. Escape uses Athletics or Acrobatics vs 12. Lantern light reveals the thread before the spider pulls it taut.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b> Iron Ore, Glimmer Dust caught in its web <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Orelick gecko</h3><span class="tier t0">Critter · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>3</td><td>12</td><td>5, climb 5</td><td>+2</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>-2</td><td>+2</td><td>+1</td><td>0</td><td>+1</td><td>-2</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Tail flick +2, 1 damage.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Coppery scales brighten after licking mineral seams. It pauses to shed worn scales on flat ledges.</li></ul></div>
+  <div class="blk"><b>Morale</b> Skittish</div>
+  <div class="blk"><b>Loot</b> Iron Ore scraped loose from its feeding seam <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Mossback ferry beast</h3><span class="tier t4">Boss · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>23 x players</td><td>13</td><td>4, swim 6</td><td>0</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+4</td><td>0</td><td>+4</td><td>-2</td><td>+2</td><td>+1</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Shell shove +5, 1d10+3, reach 1.</li></ul></div><div class="blk"><b>Traits</b><ul><li>At half HP, this enormous turtle sinks its shell and marks a 2-by-3 area beside it. At the start of its next regular turn a surge strikes that area for 2d6 damage, Grace Resist vs 13 for half, rounded down. This happens once. It then takes its normal action. Use the Boss crowd rule.</li></ul></div>
+  <div class="blk"><b>Morale</b> Fearless</div>
+  <div class="blk"><b>Loot</b> Recovered shield, spell focus from the wreck beneath its resting place <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="brand">GM ONLY</div></div></div>
+<div class="sheet"><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="art/rubblemaw-mole.jpg" alt=""></div>
+  <h2>Rubblemaw mole</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆◆<span class="off">◇◇</span></span></div><p class="desc">A mound of loose rock heaves upward. A blunt muzzle appears between broad claws powdered white with dust.</p><div class="where">Greyridge spoil heaps</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="art/snowveil-hare.jpg" alt=""></div>
+  <h2>Snowveil hare</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆<span class="off">◇◇◇◇</span></span></div><p class="desc">A white hare stops beside a bare patch of stone. Its whiskers twitch in the warm air seeping from the crack.</p><div class="where">Frostmarch snowfields</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="art/hoarfrost-owl.jpg" alt=""></div>
+  <h2>Hoarfrost owl</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆<span class="off">◇◇◇</span></span></div><p class="desc">An owl drops from the pine. Its translucent feathers make a sound like tiny chimes as it banks.</p><p class="tell">Its feather edges melt near a brazier.</p><div class="where">Old King&#x27;s Road pine stands</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="art/cairn-guardian.jpg" alt=""></div>
+  <h2>Cairn guardian</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆<span class="off">◇◇◇</span></span></div><p class="desc">A heap of roadside stones unfolds into a squat figure. It points from the wagon bed to a bare patch of earth.</p><div class="where">Frostmarch roadside cairns</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="art/abbey-bellshade.jpg" alt=""></div>
+  <h2>Abbey bellshade</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆<span class="off">◇◇◇</span></span></div><p class="desc">A translucent attendant raises a handbell. The bell casts a dark shadow across the drowned stair.</p><div class="where">Sunken Abbey galleries after discovery</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="art/hollow-lantern.jpg" alt=""></div>
+  <h2>Hollow lantern</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆<span class="off">◇◇◇◇</span></span></div><p class="desc">A pale glow bobs across the ravine, keeping pace with your lamp. Beneath it hangs a chipped stone cup.</p><p class="tell">Its cold glow shrinks beside an open flame.</p><div class="where">Black Hollow ledges</div>
+  <div class="brand">EVERBOUND</div></div></div>
+<div class="sheet"><div class="card back">
+  <div class="gmhead"><h3>Hoarfrost owl</h3><span class="tier t2">Standard · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>16</td><td>13</td><td>2, fly 8</td><td>+3</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>0</td><td>+3</td><td>+1</td><td>0</td><td>+3</td><td>+1</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Talons +4, 1d6+3.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Instead, shed frost at a target within 4 squares. The target Resists Vigor vs 12 or loses 2 move until the end of its next turn. The owl&#x27;s feathers chime as it gathers frost.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks · <b>Weak</b> Fire · <b>Resistant</b> Frost</div>
+  <div class="blk"><b>Loot</b> Frost Lichen, bow dropped below its roost <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Snowveil hare</h3><span class="tier t1">Minion · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>7</td><td>13</td><td>7</td><td>+3</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>-1</td><td>+3</td><td>+1</td><td>0</td><td>+2</td><td>-1</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Hind kick +4, 1d6+1.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Once per fight as a quick action, scatter loose snow. It gains +2 Guard against ranged attacks until the start of its next turn. Needs snow on the ground.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b> Rough Hide, Frost Lichen from its grazing patch <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Rubblemaw mole</h3><span class="tier t3">Elite · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>36</td><td>13</td><td>4, burrow 3</td><td>0</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+4</td><td>0</td><td>+3</td><td>-1</td><td>+1</td><td>0</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Shovel claw +5, 1d8+3.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Burrows through loose earth only. Once per fight as an action, loosen a 2-by-2 patch of floor within 3 squares. Mark the cracks immediately. At the start of its next turn creatures still there Resist Grace vs 13 or fall Prone. The patch becomes difficult terrain for the fight.</li></ul></div>
+  <div class="blk"><b>Morale</b> Elite</div>
+  <div class="blk"><b>Loot</b> Iron Ore, a miner&#x27;s shield uncovered in its tunnel <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Hollow lantern</h3><span class="tier t1">Minion · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>8</td><td>12</td><td>5 hovering</td><td>+2</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>-2</td><td>+2</td><td>+1</td><td>+1</td><td>+2</td><td>+1</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Cold spark +4, range 4, 1d6+2 frost.</li></ul></div><div class="blk"><b>Traits</b><ul><li>As an action, imitate the glow of a nearby light until its next turn. Carrying the real light behind full cover exposes the imitation. It hovers up to 1 square above a surface.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks · <b>Weak</b> Fire · <b>Resistant</b> Frost</div>
+  <div class="blk"><b>Loot</b> Coal from its stone cup, Glimmer Dust <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Abbey bellshade</h3><span class="tier t2">Standard · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>18</td><td>12</td><td>5 hovering</td><td>+1</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>0</td><td>+1</td><td>+1</td><td>+2</td><td>+2</td><td>+2</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Toll +4, range 6, 1d6+3 sonic.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Instead, ring a warning at a listener within 6 squares. Insight Resist vs 12 or Frightened, repeating the same Resist at each turn&#x27;s end. Restoring its fallen handbell to the altar ends its hostility.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b> Glimmer Dust, a ceremonial focus in the flooded vestry <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Cairn guardian</h3><span class="tier t2">Standard · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>21</td><td>14</td><td>3</td><td>-1</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+3</td><td>-1</td><td>+3</td><td>0</td><td>+1</td><td>0</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Stone fist +4, 1d8+2.</li></ul></div><div class="blk"><b>Traits</b><ul><li>This small stone construct blocks passage while its cairn is disturbed. Replacing a displaced marker takes an adjacent creature&#x27;s action. When all displaced stones are restored, it stops attacking and returns to the cairn.</li></ul></div>
+  <div class="blk"><b>Morale</b> Fearless</div>
+  <div class="blk"><b>Loot</b> Iron Ore, shield recovered beside the cairn <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="brand">GM ONLY</div></div></div>
+<div class="sheet"><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="art/thorncrown-stag.jpg" alt=""></div>
+  <h2>Thorncrown stag</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆◆<span class="off">◇◇</span></span></div><p class="desc">A stag stands over a quiet spring. The flowering thorns on its antlers stir as its hooves press into the roots.</p><div class="where">Northern Ruins overgrown courtyards</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="art/bell-swift.jpg" alt=""></div>
+  <h2>Bell swift</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆<span class="off">◇◇◇◇◇</span></span></div><p class="desc">A swift flashes beneath the eaves with a strip of blue ribbon trailing from its beak.</p><div class="where">Highmere rooftops</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="art/lantern-newt.jpg" alt=""></div>
+  <h2>Lantern newt</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆<span class="off">◇◇◇◇◇</span></span></div><p class="desc">Amber lights rise and fall among the reeds. Look closely and each light is the throat of a calling newt.</p><div class="where">Silverfen reed beds</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="art/cinder-snout.jpg" alt=""></div>
+  <h2>Cinder snout</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆<span class="off">◇◇◇</span></span></div><p class="desc">A tusked boar turns the black earth red with its snout. It flicks a root aside and starts digging again.</p><p class="tell">It roots comfortably beside glowing cinders.</p><div class="where">The Ashen Road</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="art/bellwing-bat.jpg" alt=""></div>
+  <h2>Bellwing bat</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆<span class="off">◇◇◇◇</span></span></div><p class="desc">A bat hangs over a fork in the tunnel. Its ears swivel toward the sound of boots on stone.</p><div class="where">Whisperstone upper galleries</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="art/rimeback-elk.jpg" alt=""></div>
+  <h2>Rimeback elk</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆◆<span class="off">◇◇</span></span></div><p class="desc">An elk with ice furred antlers taps the ford. Behind it the herd stands quite still.</p><p class="tell">Ice gathers on its antlers while it grazes calmly.</p><div class="where">Old King&#x27;s Road</div>
+  <div class="brand">EVERBOUND</div></div></div>
+<div class="sheet"><div class="card back">
+  <div class="gmhead"><h3>Lantern newt</h3><span class="tier t0">Critter · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>3</td><td>10</td><td>4 swimming</td><td>+1</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>-2</td><td>+1</td><td>+1</td><td>0</td><td>+1</td><td>-2</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Tail slap +2, 1 damage.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Moves 2 on land. Its throat lights up amber when it surfaces to breathe. A string of lights rising in place marks submerged footholds.</li></ul></div>
+  <div class="blk"><b>Morale</b> Skittish</div>
+  <div class="blk"><b>Loot</b> Marsh Water <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Bell swift</h3><span class="tier t0">Critter · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>2</td><td>12</td><td>8 flying</td><td>+3</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>-2</td><td>+3</td><td>0</td><td>0</td><td>+2</td><td>-1</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Peck +2, 1 damage.</li></ul></div><div class="blk"><b>Traits</b><ul><li>When startled, the flock wheels back to the nest by the shortest open route. Watch from cover to see which arch they use.</li></ul></div>
+  <div class="blk"><b>Morale</b> Skittish</div>
+  <div class="blk"><b>Loot</b> Ashwood Timber from discarded nesting twigs <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Thorncrown stag</h3><span class="tier t3">Elite · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>34</td><td>14</td><td>7</td><td>+2</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+3</td><td>+2</td><td>+3</td><td>+1</td><td>+3</td><td>+2</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Antlers +5, 1d8+3.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Once per fight as an action, raise roots in a visible 2-by-2 patch within 6 squares. Creatures there Resist Might vs 13 or become Pinned until the end of their next turn, with escape Athletics or Acrobatics vs 13. Roots break the surface before closing.</li></ul></div>
+  <div class="blk"><b>Morale</b> Elite</div>
+  <div class="blk"><b>Loot</b> Moonpetal, focus left as an offering in its grove <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Rimeback elk</h3><span class="tier t3">Elite · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>35</td><td>14</td><td>7</td><td>+2</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+4</td><td>+2</td><td>+3</td><td>0</td><td>+2</td><td>+1</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Antlers +5, 1d8+3.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Once per fight, stamp the ice as an action. Creatures within 2 squares standing on the same ice Resist Grace vs 12 or fall Prone. A low groan from the ice warns of the stamp.</li></ul></div>
+  <div class="blk"><b>Morale</b> Elite · <b>Resistant</b> Frost</div>
+  <div class="blk"><b>Loot</b> Frost Lichen, a trail-warden&#x27;s lost shield <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Bellwing bat</h3><span class="tier t1">Minion · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>7</td><td>13</td><td>7 flying</td><td>+3</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>-2</td><td>+3</td><td>0</td><td>+1</td><td>+2</td><td>-2</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Wing buffet +3, 1d6+1.</li></ul></div><div class="blk"><b>Traits</b><ul><li>It follows the strongest echo. An adventurer can use an action to ring metal against stone within 6 squares. On its next turn the bat spends its movement investigating the sound and its action listening.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b> Iron Ore, Glimmer Dust <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Cinder snout</h3><span class="tier t2">Standard · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>19</td><td>12</td><td>6</td><td>+1</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+3</td><td>+1</td><td>+2</td><td>-1</td><td>+2</td><td>0</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Tusk +4, 1d8+2.</li></ul></div><div class="blk"><b>Traits</b><ul><li>After moving at least 3 squares straight toward its target, a hit also pushes the target 1 square. This boar abandons a chase as soon as it can get back to rooting.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks · <b>Resistant</b> Fire</div>
+  <div class="blk"><b>Loot</b> Rough Hide, Ember Root <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="brand">GM ONLY</div></div></div>
+<div class="sheet"><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="art/cave-beetle.jpg" alt=""></div>
+  <h2>Cave beetle</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆<span class="off">◇◇◇◇◇</span></span></div><p class="desc">A heavy beetle works its way across the roof of the gallery. Grit patters down where its feet scrape.</p><div class="where">Whisperstone Mines</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="art/wolf.jpg" alt=""></div>
+  <h2>Wolf</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆<span class="off">◇◇◇◇</span></span></div><p class="desc">A grey muzzle appears between the trunks. Further along the trail, another pair of ears turns toward it.</p><div class="where">Woodland trails</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="art/sleeper-s-hand-cultist.jpg" alt=""></div>
+  <h2>Sleeper&#x27;s Hand cultist</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆<span class="off">◇◇◇◇</span></span></div><p class="desc">A hooded figure weighs a hooked blade in one hand, watching the path behind you.</p><div class="where">Ashen Road</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="art/roadside-skeleton.jpg" alt=""></div>
+  <h2>Roadside skeleton</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆<span class="off">◇◇◇</span></span></div><p class="desc">A travel-worn belt sags around bare bones. Rust flakes from its spear as it turns at your approach.</p><div class="where">Old King’s Road</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="art/whisperstone-echo-wraith.jpg" alt=""></div>
+  <h2>Whisperstone echo-wraith</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆<span class="off">◇◇◇</span></span></div><p class="desc">A wavering outline hangs beside the track. A familiar voice calls from the wrong end of the gallery.</p><div class="where">Whisperstone Mines</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="art/frost-touched-ghoul.jpg" alt=""></div>
+  <h2>Frost-touched ghoul</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆<span class="off">◇◇◇</span></span></div><p class="desc">White crystals cling to crooked fingers. As the figure reaches out, frost thickens across its knuckles.</p><p class="tell">Torch heat melts the ice binding its joints.</p><div class="where">Northern Watchtower</div>
+  <div class="brand">EVERBOUND</div></div></div>
+<div class="sheet"><div class="card back">
+  <div class="gmhead"><h3>Sleeper&#x27;s Hand cultist</h3><span class="tier t1">Minion · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>9</td><td>12</td><td>6</td><td>+1</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>0</td><td>+1</td><td>+1</td><td>+1</td><td>+1</td><td>+2</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Hooked blade +4, 1d6+2.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Instead of attacking, Help a visible ally within 1 square carry or conceal the objective.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b> Iron Dagger, Ember Root <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Wolf</h3><span class="tier t1">Minion · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>8</td><td>12</td><td>7</td><td>+2</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+1</td><td>+2</td><td>+1</td><td>−2</td><td>+2</td><td>−1</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Bite +4, 1d6+2.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Once per turn after hitting a target beside another wolf, shift 1 square without provoking.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b> Rough Hide, hunter&#x27;s knife from an abandoned camp <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Cave beetle</h3><span class="tier t0">Critter · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>4</td><td>12</td><td>4</td><td>+1</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+1</td><td>+1</td><td>+1</td><td>−2</td><td>0</td><td>−2</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Nip +2, 1d4.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Climbs gallery walls at its move. Scraping sounds give its position away in darkness.</li></ul></div>
+  <div class="blk"><b>Morale</b> Skittish</div>
+  <div class="blk"><b>Loot</b> Iron Ore from its gravel nest <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Frost-touched ghoul</h3><span class="tier t2">Standard · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>18</td><td>13</td><td>5</td><td>+1</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+2</td><td>+1</td><td>+3</td><td>−1</td><td>+1</td><td>−1</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Claws +4, 1d8+2.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Once per fight on a hit, the target Resists Vigor vs 12 or is Pinned by ice. Use the usual Pinned duration and escape DC 12. Frost visibly gathers around its hands before use.</li></ul></div>
+  <div class="blk"><b>Morale</b> Fearless · <b>Weak</b> Fire · <b>Resistant</b> Frost</div>
+  <div class="blk"><b>Loot</b> Iron Ore, Frost Lichen <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Whisperstone echo-wraith</h3><span class="tier t2">Standard · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>18</td><td>13</td><td>5</td><td>+2</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>0</td><td>+2</td><td>+1</td><td>+2</td><td>+2</td><td>+1</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Echo lash +4, range 6, 1d6+3 sonic.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Instead, mimic a companion&#x27;s warning: one listener within 6 Resists Insight vs 12 or becomes Exposed. A listener who identifies the voice&#x27;s impossible echo is immune to that mimic for the fight.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b> Iron Ore, Glimmer Dust <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Roadside skeleton</h3><span class="tier t2">Standard · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>17</td><td>13</td><td>5</td><td>+1</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+2</td><td>+1</td><td>+2</td><td>−2</td><td>0</td><td>−2</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Rusted spear +4, 1d8+2.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Rattling joints reveal it within 6 squares even in fog.</li></ul></div>
+  <div class="blk"><b>Morale</b> Fearless</div>
+  <div class="blk"><b>Loot</b> Iron Ore, shield <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="brand">GM ONLY</div></div></div>
+<div class="sheet"><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="art/gallery-gatekeeper-construct.jpg" alt=""></div>
+  <h2>Gallery gatekeeper (construct)</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆◆◆<span class="off">◇</span></span></div><p class="desc">An iron figure blocks the gallery gate. A great hammer swings from its arm beneath a stone counterweight.</p><p class="tell">Wet seams spark between its metal plates.</p><div class="where">Whisperstone Mines</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="art/crimson-wyrm.jpg" alt=""></div>
+  <h2>Crimson Wyrm</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆◆◆◆<span class="off"></span></span></div><p class="desc">Red stone shifts behind the gate. A vast scaled throat draws in air, pulling dust into a narrow line.</p><div class="where">Crimson Peaks</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><img src="art/bryn-tallow.jpg" alt=""></div>
+  <h2>Bryn Tallow</h2><div class="subtitle">A merchant’s daughter</div>
+  <p class="desc">A traveler with road dust on her cuffs sets a worn wheel pin on the guild counter.</p><div class="where">Highmere</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><img src="art/foreman-dagna.jpg" alt=""></div>
+  <h2>Foreman Dagna</h2><div class="subtitle">Mine foreman</div>
+  <p class="desc">A lamp-blackened foreman holds up a hand for quiet and tilts her head toward the lower tunnel.</p><div class="where">Whisperstone Mines</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><img src="art/mother-wren.jpg" alt=""></div>
+  <h2>Mother Wren</h2><div class="subtitle">Village apothecary</div>
+  <p class="desc">A woman with damp cuffs folds clean cloth into a gathering basket.</p><div class="where">Silverfen</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><img src="art/sergeant-hale.jpg" alt=""></div>
+  <h2>Sergeant Hale</h2><div class="subtitle">Watchtower survivor</div>
+  <p class="desc">A battered uniform sleeve shows through the shutter. A hand taps against the wood.</p><div class="where">Northern Watchtower</div>
+  <div class="brand">EVERBOUND</div></div></div>
+<div class="sheet"><div class="card back">
+  <div class="gmhead"><h3>Bryn Tallow</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> A merchant’s daughter</div>
+  <div class="blk"><b>Wants</b> Find her missing father.</div>
+  <div class="blk"><b>Knows</b><ul><li>Oswin last traveled the Ashen Road near the burned bridge.</li></ul></div>
+  <div class="blk"><b>Attitude</b> Anxious and direct.</div>
+  
+  <div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Crimson Wyrm</h3><span class="tier t5">Legendary · LRaid</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>24 per attacking raider</td><td>18</td><td>8</td><td>+3</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+8</td><td>+3</td><td>+8</td><td>+4</td><td>+6</td><td>+6</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Bite +8, reach 2, 2d8+4.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Its second activation telegraphs or resolves the marked breath lane described below.</li></ul></div>
+  <div class="blk"><b>Morale</b> Fearless</div>
+  <div class="blk"><b>Loot</b> Wyrm-themed weapon or focus, raid catalyst as below <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">At round end mark an 8 x 2 lane. Next round end: Grace vs 15, 3d6 fire, half on success. Mark next lane. At half HP defenders choose between two visible lanes before raiders move.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Gallery gatekeeper (construct)</h3><span class="tier t4">Boss · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>23 × players</td><td>14</td><td>4</td><td>0</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+4</td><td>0</td><td>+4</td><td>−1</td><td>+1</td><td>−3</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Hammer +5, 1d10+3.</li></ul></div><div class="blk"><b>Traits</b><ul><li>At half HP, a cracked counterweight swings free. Mark a 2-by-3 area touching it. At the start of its next turn all creatures still there Resist Grace vs 13 for half of 2d6 damage (round down). This happens once. Its hammer still takes its normal action.</li></ul></div>
+  <div class="blk"><b>Morale</b> Fearless · <b>Weak</b> Lightning</div>
+  <div class="blk"><b>Loot</b> Hammer, shield <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Sergeant Hale</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Watchtower survivor</div>
+  <div class="blk"><b>Wants</b> Get safely out of hiding.</div>
+  <div class="blk"><b>Knows</b><ul><li>The garrison passed through a gate beneath the tower. Direct the party toward the captain’s quarters.</li></ul></div>
+  <div class="blk"><b>Attitude</b> Quiet until reassured.</div>
+  
+  <div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Mother Wren</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Village apothecary</div>
+  <div class="blk"><b>Wants</b> Bring in moonpetal before the frost.</div>
+  <div class="blk"><b>Knows</b><ul><li>Moonpetal grows at the marsh edge. The lights take a different route.</li></ul></div>
+  <div class="blk"><b>Attitude</b> Patient with first-time gatherers.</div>
+  
+  <div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Foreman Dagna</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Mine foreman</div>
+  <div class="blk"><b>Wants</b> Bring the miners back safely.</div>
+  <div class="blk"><b>Knows</b><ul><li>Voices carry up from the lower galleries. Ask her to distinguish a real call from an echo.</li></ul></div>
+  <div class="blk"><b>Attitude</b> Practical and alert.</div>
+  
+  <div class="brand">GM ONLY</div></div></div>
+<div class="sheet"><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><img src="art/wounded-courier.jpg" alt=""></div>
+  <h2>Wounded courier</h2><div class="subtitle">Road courier</div>
+  <p class="desc">A traveler with a torn dispatch strap leans against the overturned cart.</p><div class="where">Ashen Crossroads</div>
+  <div class="brand">EVERBOUND</div></div><div class="card"></div><div class="card"></div><div class="card"></div><div class="card"></div><div class="card"></div></div>
+<div class="sheet"><div class="card"></div><div class="card"></div><div class="card back">
+  <div class="gmhead"><h3>Wounded courier</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Road courier</div>
+  <div class="blk"><b>Wants</b> Receive help and survive the clash.</div>
+  <div class="blk"><b>Knows</b><ul><li>Saw where the cart overturned. Can direct a helpful party toward the hidden fragment.</li></ul></div>
+  <div class="blk"><b>Attitude</b> Neutral toward both parties.</div>
+  
+  <div class="brand">GM ONLY</div></div><div class="card"></div><div class="card"></div><div class="card"></div></div></body></html>

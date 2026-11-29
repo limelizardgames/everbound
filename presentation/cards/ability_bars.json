@@ -1,0 +1,131 @@
+{
+  "_about": "Ability Bar cards, one per class. Sources: EB-01 v0.2 §6 and §11 (level-1 numbers) and the Class-Tree Numbers draft (Tier I-III). Build: python3 presentation/tools/cards/build_ability_cards.py",
+  "common": {
+    "actions": "Attack · Dash (move again) · Defend (+2 Guard, Edge on Resists) · Help (an ally gets Edge) · Use an item · Make a check",
+    "quick": "Drink a draught from your belt · Swap weapons · Open a door · Grab an item · Abilities marked Quick",
+    "reaction": "Opportunity Strike: when an enemy leaves your reach, one weapon attack",
+    "tier_rule": "1 SP each. Buy a path's tiers in order. Tier II needs 2 SP already spent in your class tree; Tier III needs 5 (level 5+)."
+  },
+  "classes": [
+    {
+      "id": "vanguard", "name": "Vanguard", "tagline": "The Unyielding Front",
+      "role": "Hold the line. Stand between your friends and danger, and shove enemies where you want them.",
+      "numbers": "HP 12 (+7/level) · Guard 14 + Grace (max +1) · Heavy armor · Primary: Might · Resists: Might, Vigor · Recovery die d10",
+      "bar": [
+        {"slot": "Core Technique", "freq": "Every turn", "name": "Shieldbreak", "text": "Weapon attack. On a hit, push the target 1 square, OR it has Strain on attacks against anyone but you until your next turn."},
+        {"slot": "Reaction", "freq": "Once per fight", "token": true, "name": "Stand Before Me", "text": "An ally next to you is hit: take the hit instead, and reduce it by 1d8 + Vigor. At 2 squares, dive in: d20 + Grace (+2 if trained in Athletics) vs 12."},
+        {"slot": "Always on", "freq": "Passive", "name": "Iron Resolve", "text": "Edge on Resists against being pushed or knocked Prone."},
+        {"slot": "Always on", "freq": "Exploring", "name": "Siegeborn", "text": "Edge on checks to find weak points, defensible spots and ways through barriers."}
+      ],
+      "grow": [
+        {"tier": "I", "path": "Bulwark", "name": "Brace", "use": "Always on", "text": "If you haven't moved since the start of your last turn, each weapon hit on you deals 2 less (minimum 1)."},
+        {"tier": "I", "path": "Breaker", "name": "Driving Blow", "use": "Always on, once per turn", "text": "When you hit with a melee weapon, you may push the target 1 square."},
+        {"tier": "I", "path": "Command", "name": "Mark the Threat", "use": "Quick, once per fight", "text": "Name an enemy. An ally's next attack on it before your next turn has Edge."},
+        {"tier": "II", "path": "Bulwark", "name": "Holdfast", "use": "Always on", "text": "With an ally next to you, Minions and Standards can't push you or knock you Prone; that ally has Edge against being pushed."},
+        {"tier": "II", "path": "Breaker", "name": "Staggering Strike", "use": "Action, once per fight", "text": "Weapon attack. On a hit, the target is Staggered until the end of its next turn."},
+        {"tier": "II", "path": "Command", "name": "Steady the Line", "use": "Reaction, once per fight", "text": "An ally within 6 fails a Resist against Frightened or Staggered (or a sustain roll): they reroll with +2."}
+      ],
+      "tier3": "Extended Guard · Pursuing Step · Tactical Exchange"
+    },
+    {
+      "id": "wildstrider", "name": "Wildstrider", "tagline": "The Path Unseen",
+      "role": "Strike and keep moving. Read the land, spot the ambush first, and pin down what you're hunting.",
+      "numbers": "HP 9 (+5/level) · Guard 12 + Grace · Light armor · Primary: Grace · Resists: Grace, Insight · Recovery die d8",
+      "bar": [
+        {"slot": "Core Technique", "freq": "Every turn", "name": "Skirmisher's Strike", "text": "Weapon attack, then move up to 2 squares without provoking Opportunity Strikes."},
+        {"slot": "Once per fight", "freq": "Action", "token": true, "name": "Predator's Snare", "text": "A target Resists (Grace) vs your DC or is Pinned. Allies have Edge against it until your next turn."},
+        {"slot": "Always on", "freq": "Passive", "name": "Keen Instinct", "text": "+2 Perception to notice tracks, ambushes and hazards. You can't be surprised while conscious."},
+        {"slot": "Always on", "freq": "Exploring", "name": "Pathfinder", "text": "Edge on Survival to find routes, trails and safer paths."}
+      ],
+      "grow": [
+        {"tier": "I", "path": "Sharpshot", "name": "Steady Aim", "use": "Always on", "text": "+1 to ranged attacks if you didn't move on your previous turn."},
+        {"tier": "I", "path": "Wayfinding", "name": "Trailstep", "use": "Always on", "text": "Ignore difficult terrain made of natural ground: roots, mud, snow, scree."},
+        {"tier": "I", "path": "Fieldcraft", "name": "Spot the Snare", "use": "Always on", "text": "Edge on finding traps and hazards; passive Perception +2 against them."},
+        {"tier": "II", "path": "Sharpshot", "name": "Angle Shot", "use": "Always on", "text": "Your ranged attacks ignore half cover; heavy cover counts as half."},
+        {"tier": "II", "path": "Wayfinding", "name": "Signs in Silence", "use": "Action, exploring", "text": "Edge on Survival to read a trail: on a success learn how many, which way and roughly when."},
+        {"tier": "II", "path": "Fieldcraft", "name": "Snarecraft", "use": "Action, once per fight", "text": "Set a snare next to you. The first enemy in it Resists (Grace) vs your DC or is Pinned."}
+      ],
+      "tier3": "Quarry Mark · Evasive Route · Shape the Ground"
+    },
+    {
+      "id": "shadowblade", "name": "Shadowblade", "tagline": "The Silent Edge",
+      "role": "Find the opening. Hit hardest when an enemy is distracted, then vanish before it can answer.",
+      "numbers": "HP 8 (+5/level) · Guard 12 + Grace · Light armor · Primary: Grace · Resists: Grace, Wits · Recovery die d8",
+      "bar": [
+        {"slot": "Core Technique", "freq": "Every turn", "name": "Feint & Slip", "text": "Weapon attack, then move up to 2 squares to cover without provoking Opportunity Strikes."},
+        {"slot": "Once per fight", "freq": "Action", "token": true, "name": "Veilstep", "text": "Move up to 3 squares to a spot out of an enemy's sight. You are Hidden."},
+        {"slot": "Always on", "freq": "Once per turn", "name": "Exploit Weakness", "text": "+1d6 damage against a target that is Exposed, unaware, or next to one of your allies (+2d6 at level 5, +3d6 at 9)."},
+        {"slot": "Always on", "freq": "Exploring", "name": "Underhand", "text": "Edge on Finesse with locks, traps and hidden compartments."}
+      ],
+      "grow": [
+        {"tier": "I", "path": "Precision", "name": "Opening Cut", "use": "Always on", "text": "When Exploit Weakness triggers, +2 damage."},
+        {"tier": "I", "path": "Veil", "name": "Quiet Steps", "use": "Always on", "text": "Edge on Stealth on any turn you move no more than half your move."},
+        {"tier": "I", "path": "Guile", "name": "Quick Hands", "use": "Always on", "text": "Use a small object as a quick action (simple lock, palm or pass an item); Edge on sleight of hand."},
+        {"tier": "II", "path": "Precision", "name": "Disarming Flick", "use": "Action, once per fight", "text": "Weapon attack for half damage; the target Resists (Grace) vs your DC or drops what it holds."},
+        {"tier": "II", "path": "Veil", "name": "Blend with the Scene", "use": "Always on", "text": "In a crowd or busy place, hide as a quick action, even while watched."},
+        {"tier": "II", "path": "Guile", "name": "Read the Mark", "use": "Quick, once per fight", "text": "Learn an enemy's lowest Resist, or one Weakness or Resistance it has."}
+      ],
+      "tier3": "Follow Through · Slip the Gaze · False Trail"
+    },
+    {
+      "id": "luminary", "name": "Luminary", "tagline": "The Light That Endures",
+      "role": "Keep everyone standing. Shield, heal, and see what's hidden from everyone else.",
+      "numbers": "HP 8 (+5/level) · Guard 13 + Grace (max +2) · Medium armor · Primary: Insight · Resists: Insight, Presence · Recovery die d8 · Focus: holy symbol",
+      "bar": [
+        {"slot": "Core Technique", "freq": "Every turn", "name": "Radiant Hand", "text": "An ally within 6 squares is Shielded (+2 Guard), OR spell attack (Insight), range 6: 1d8 + Insight radiant."},
+        {"slot": "Once per fight", "freq": "Action", "token": true, "name": "Wellspring", "text": "An ally within 6 squares heals 1d8 + Insight, or ends one minor condition."},
+        {"slot": "Always on", "freq": "No roll", "name": "Rite of Clarity", "text": "Stabilize a Downed ally with no check. Purify a small tainted object. Edge on Medicine."},
+        {"slot": "Always on", "freq": "Exploring", "name": "Guiding Flame", "text": "Edge on Medicine to diagnose, and on Perception to sense spirits or corruption."}
+      ],
+      "grow": [
+        {"tier": "I", "path": "Renewal", "name": "Gentle Mend", "use": "Action, 2 per session", "text": "An ally you touch heals 1d4 + Insight."},
+        {"tier": "I", "path": "Aegis", "name": "Flicker Ward", "use": "Reaction, once per fight", "text": "An ally within 6 takes damage: reduce it by 1d6."},
+        {"tier": "I", "path": "Revelation", "name": "Residual Light", "use": "Always on", "text": "Sense corruption within 6 squares and its direction; Edge on Arcana to find its source."},
+        {"tier": "II", "path": "Renewal", "name": "Respite", "use": "Always on", "text": "In a Breather, you and allies you tend add +2 to each Recovery Die."},
+        {"tier": "II", "path": "Aegis", "name": "Bound Ward", "use": "Always on", "text": "Radiant Hand's Shielded lasts through the end of your next turn (the extra time ends early if the ally is hit)."},
+        {"tier": "II", "path": "Revelation", "name": "Truthglimmer", "use": "Action", "text": "Reveal hidden inscriptions and minor illusions within 6 with Arcana vs 12."}
+      ],
+      "tier3": "Purging Touch · Hallowed Circle · Purity Seal"
+    },
+    {
+      "id": "arcanist", "name": "Arcanist", "tagline": "The Weaver of the Arcane",
+      "role": "Bend the elements. Strike from range, hit whole groups, and read the magic around you.",
+      "numbers": "HP 6 (+4/level) · Guard 11 + Grace · Cloth · Primary: Wits · Resists: Wits, Insight · Recovery die d6 · Focus: wand, staff or orb",
+      "bar": [
+        {"slot": "Core Technique", "freq": "Every turn", "name": "Weavebolt", "text": "Spell attack (Wits), range 12: 1d8 + Wits. Pick an element: fire (ignites), frost (−1 move), lightning (no reactions), force (push 1)."},
+        {"slot": "Once per fight", "freq": "Action", "token": true, "name": "Sigilburst", "text": "2-square radius within 8. EVERY creature there, allies too, Resists (Grace) vs your DC: 2d6, half on a success."},
+        {"slot": "Always on", "freq": "Passive", "name": "Arcane Sense", "text": "You sense active magic within 6 squares."},
+        {"slot": "Always on", "freq": "Exploring", "name": "Runic Insight", "text": "Edge on Arcana to read runes, symbols and magical devices."}
+      ],
+      "grow": [
+        {"tier": "I", "path": "Weaving", "name": "Steady Weave", "use": "Always on", "text": "Edge on rolls to keep a sustained spell."},
+        {"tier": "I", "path": "Shaping", "name": "Elemental Guard", "use": "Reaction, once per round", "text": "Cut one hit of fire, frost or lightning to you or an adjacent ally by 3."},
+        {"tier": "I", "path": "Runecraft", "name": "Script Sense", "use": "Always on", "text": "Read common arcane symbols; Edge on Arcana for inscriptions and devices."},
+        {"tier": "II", "path": "Weaving", "name": "Arcane Frugality", "use": "Free, once per session", "text": "A once-per-fight spell you just used isn't spent: use it again this fight."},
+        {"tier": "II", "path": "Shaping", "name": "Arc Bend", "use": "Always on", "text": "Spell attacks ignore half cover; Weavebolt can curve around one corner."},
+        {"tier": "II", "path": "Runecraft", "name": "Glyphmaker", "use": "Action", "text": "A glyph that glows as a signal or alerts you when something passes (counts as a rune; 2 max)."}
+      ],
+      "tier3": "Spellthread · Safe Burst · Counterglyph"
+    },
+    {
+      "id": "resonant", "name": "Resonant", "tagline": "The Voice That Moves Worlds",
+      "role": "Make the whole party better. Boost a friend's roll, rattle an enemy, and hear what others miss.",
+      "numbers": "HP 7 (+4/level) · Guard 11 + Grace · Cloth · Primary: Presence · Resists: Presence, Grace · Recovery die d6 · Focus: instrument or voice charm",
+      "bar": [
+        {"slot": "Core Technique", "freq": "Every turn", "name": "Harmonic Cue", "text": "An ally within 6 adds 1d4 to their next roll, OR a target Resists (Presence) vs your DC or takes 1d6 sonic and has Strain on its next attack."},
+        {"slot": "Reaction", "freq": "Once per fight", "token": true, "name": "Grand Refrain", "text": "An ally within 6 fails a roll: they reroll it and add +2."},
+        {"slot": "Always on", "freq": "Exploring", "name": "Attunement", "text": "Edge on Empathy to read a group's mood. You sense supernatural sounds."},
+        {"slot": "Always on", "freq": "Exploring", "name": "Echo of Words", "text": "Edge on Performance. Your voice carries; you recall faint sounds you heard."}
+      ],
+      "grow": [
+        {"tier": "I", "path": "Harmony", "name": "Stable Tempo", "use": "Always on", "text": "Edge on sustain rolls; an ally may save Harmonic Cue's +1d4 for any one roll until the end of their next turn."},
+        {"tier": "I", "path": "Dissonance", "name": "Needle Note", "use": "Quick, once per fight", "text": "An enemy within 6 that hears you has Strain on its next attack or check."},
+        {"tier": "I", "path": "Echo", "name": "Empathic Ear", "use": "Always on", "text": "When someone within 6 has a sharp change of feeling, the GM tells you who."},
+        {"tier": "II", "path": "Harmony", "name": "Tandem Beat", "use": "Action, once per fight", "text": "Two willing allies within 6 each move up to 2 squares without provoking."},
+        {"tier": "II", "path": "Dissonance", "name": "Broken Measure", "use": "Reaction, once per fight", "text": "An enemy starts a big or telegraphed move: it Resists (Presence) vs your DC or the move is wasted (bosses: delayed)."},
+        {"tier": "II", "path": "Echo", "name": "Carrying Voice", "use": "Always on", "text": "Your voice carries through any noise; Harmonic Cue reaches 10 squares."}
+      ],
+      "tier3": "Rising Chorus · Feedback Loop · Echo Trace"
+    }
+  ]
+}

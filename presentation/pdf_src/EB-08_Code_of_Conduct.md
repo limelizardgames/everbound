@@ -2,7 +2,7 @@
 <div class="brand">EVERBOUND · The Living Adventurers Guild</div>
 <div class="docid">EB-08</div>
 <h1 class="title">Code of Conduct and the Ten Oaths</h1>
-<div class="meta">Version 1.0 · November 23, 2026 · <span class="badge draft">DRAFT</span></div>
+<div class="meta">Version 1.1 · November 24, 2026 · <span class="badge draft">DRAFT</span></div>
 <p class="purpose">The player charter, safety tools, consequences and appeals.</p>
 <div class="legend"><span class="badge approved">APPROVED</span> decided by the founders &nbsp; <span class="badge draft">DRAFT</span> proposed, expect changes after playtesting</div>
 <div class="related"><b>Related documents</b><ul><li><b>EB-07</b> Allegiances and PvP</li><li><b>EB-11</b> Platform and GM Handbook</li></ul></div>
@@ -11,7 +11,7 @@
 
 ## Purpose
 
-The charter every adventurer agrees to when claiming a guild card. It is **live on the website** at /conduct/. It is marked draft because it has not had a legal review and Oath I is still being reworded.
+The charter every adventurer agrees to when claiming a guild card. It is **live on the website** at /conduct/. It is marked draft because it has not had a legal review.
 
 ## The Ten Oaths of the Guild <span class="badge draft">DRAFT</span>
 
@@ -19,7 +19,7 @@ The charter every adventurer agrees to when claiming a guild card. It is **live 
 
 | | Oath | What it means |
 |---|---|---|
-| I | Raise no blade against a guildmate. | Respect every player. No harassment or bullying. |
+| I | Raise no blade against a guildmate outside the field of honour. | Respect every player. No harassment or bullying. Fighting other players happens only in opt-in, refereed PvP. |
 | II | Let the X be honoured, and the tale turn aside. | Respect the safety tools, no questions asked. |
 | III | Wear the villain's mask, never the villain's heart. | Your character can be a villain. You can't be a jerk. |
 | IV | Guard the true names of others as your own. | Never share anyone's personal details. |
@@ -30,7 +30,7 @@ The charter every adventurer agrees to when claiming a guild card. It is **live 
 | IX | Honour the Hall that shelters the Guild. | Respect the store, its staff and its stock. |
 | X | Heed the Guild Master's word, and speak your grievance after. | Disagree politely, and appeal through the proper channels. |
 
-**Pending:** Oath I conflicts with opt-in PvP. Suggested: *"Raise no blade against a guildmate outside the field of honour."* The oaths are edited in the Command Center (Names & Lore).
+The oaths are edited in the Command Center (Names & Lore).
 
 ## I. Respect every adventurer
 
@@ -62,7 +62,8 @@ Every session starts with a quick **session zero**: the Guild Master explains th
 
 ## IV. Young adventurers (ages 13–17)
 
-- Everbound is for ages 13 and up; some quests are rated 15+ or 18+.
+- Everbound is for ages 13 and up. Quests are rated all ages or 15+; there are no 18+ quests.
+- A player aged 15–17 can play a 15+ quest only with a **playing adult** booked into the same session: their parent or guardian, or another adult their parent or guardian has named in writing. Under-15s can't book 15+ quests.
 - Under-18s need a parent or guardian's permission, confirmed when they claim their card.
 - Adults must never ask a minor for contact details, invite them to private chats or meet-ups outside Guild events, or message them on other platforms.
 - Content stays appropriate for the youngest player present.

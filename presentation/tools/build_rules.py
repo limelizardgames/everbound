@@ -1,3 +1,5 @@
+# SUPERSEDED: this script generates Core Rules v0.1. The current source is presentation/pdf_src/EB-01_Core_Rules.md (v0.2).
+# Don't run it: it would overwrite the old v0.1 file and remove its 'superseded' warning.
 import json, os, sys
 sys.path.insert(0, os.path.dirname(__file__))
 from rules_data import *
@@ -39,7 +41,7 @@ w("""
 1. **Choose a race.** Gain its HP bonus, **+1 to one attribute** and its movement.
 2. **Choose a lineage.** Gain the free lineage trait and **one trained skill** (table in section 5).
 3. **Choose a class.** Gain its HP, Guard, **+1 to its primary attribute**, two trained Resists, its trained skills and its four starting abilities.
-4. **Spend 6 attribute points.** Every attribute starts at 0. Each point adds +1, up to +3 before race and class bonuses. You may lower one attribute to −1 for one extra point. Highest possible at level 1: +4.
+4. **Spend 6 attribute points.** Every attribute starts at 0. Each point adds +1, up to +3 before race and class bonuses. You may lower one attribute to −1 for one extra point. Highest possible at level 1: +4, counting race and class bonuses. If a bonus would push an attribute past +4, put that +1 on a different attribute.
 5. **Work out HP and Guard** (section 6).
 6. **Pick starting gear:** your class weapons, armor if your class uses it, an adventurer's pack and 50 gold.
 

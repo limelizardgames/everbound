@@ -1,0 +1,121 @@
+<!doctype html><html><head><meta charset='utf-8'><title>Everbound Character Sheet</title><style>
+@page { size: letter; margin: 0.4in; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: "Liberation Sans", "DejaVu Sans", Arial, sans-serif; color: #231a2b; font-size: 8pt; }
+.page { width: 7.7in; height: 10.15in; margin: 0 auto; display: flex; flex-direction: column; page-break-after: always; overflow: hidden; }
+header { display: flex; align-items: baseline; gap: 10pt; border-bottom: 2px solid #4a1d3f; padding-bottom: 3pt; margin-bottom: 5pt; }
+.logo { font-family: "Liberation Serif", Georgia, serif; font-size: 15pt; letter-spacing: .2em; color: #4a1d3f; font-weight: 700; }
+.ttl { font-size: 10pt; color: #9a7420; letter-spacing: .1em; text-transform: uppercase; flex: 1; }
+.card { font-size: 8pt; color: #6a6170; }
+h4 { margin: 6pt 0 3pt; font-size: 8.5pt; color: #4a1d3f; text-transform: uppercase; letter-spacing: .06em; }
+.mut { color: #8d8478; font-weight: 400; text-transform: none; letter-spacing: 0; } .small { font-size: 6.8pt; margin: 2pt 0; }
+.row { display: flex; gap: 4pt; margin-bottom: 4pt; }
+.box { flex: 1; border: 1px solid #b8ad9e; border-radius: 3pt; padding: 2pt 4pt; min-height: 0.42in; display: flex; flex-direction: column; justify-content: space-between; }
+.box .v { font-size: 10pt; font-weight: 700; min-height: 12pt; } .box .l { font-size: 6pt; color: #6a6170; text-transform: uppercase; letter-spacing: .05em; }
+.w2 { flex: 2; } .w3 { flex: 3; } .w6 { flex: 6; } .tall { min-height: 0.42in; }
+.cols { display: flex; gap: 8pt; }
+.left { width: 2.55in; } .right { flex: 1; }
+.attrs { display: grid; grid-template-columns: 1fr 1fr; gap: 4pt; }
+.attr { border: 1.5px solid #4a1d3f; border-radius: 4pt; padding: 2pt 4pt; text-align: center; }
+.an { font-size: 7pt; font-weight: 700; color: #4a1d3f; text-transform: uppercase; } .av { font-size: 15pt; font-weight: 700; min-height: 18pt; }
+.ar { font-size: 6.8pt; color: #6a6170; }
+table { width: 100%; border-collapse: collapse; }
+th { text-align: left; font-size: 6.2pt; color: #6a6170; text-transform: uppercase; border-bottom: 1px solid #b8ad9e; }
+td { border-bottom: 1px solid #e3dcd2; padding: 1.6pt 3pt; vertical-align: top; }
+.skills td { padding: 1.2pt 3pt; } .ck { width: 10pt; } .num { width: 30pt; text-align: center; font-weight: 700; }
+.bar td { height: 0.24in; font-size: 7.2pt; } .bar tr.blank td { height: 0.24in; }
+.conds .v { font-size: 7pt; font-weight: 400; display: flex; flex-wrap: wrap; gap: 2pt 8pt; }
+.gear td { height: 0.3in; font-size: 7.5pt; } .dur { font-size: 9pt; letter-spacing: 1pt; white-space: nowrap; }
+.belts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 3pt; }
+.belt { border: 1px solid #b8ad9e; border-radius: 3pt; height: 0.32in; padding: 2pt; font-size: 7pt; } .belt.off { background: repeating-linear-gradient(45deg, #eee8df, #eee8df 4px, #f7f3ec 4px, #f7f3ec 8px); }
+.line { border-bottom: 1px solid #cfc6b9; height: 0.24in; font-size: 7.5pt; padding-top: 4pt; }
+.racial td { font-size: 7.2pt; height: 0.26in; }
+.circ { letter-spacing: 1pt; } .faint { color: #cfc6b9; }
+.ref { margin-top: 8pt; border: 1px solid #b8ad9e; border-radius: 4pt; padding: 5pt 6pt; background: #fbf8f2; font-size: 7.2pt; line-height: 1.5; }
+.notes { min-height: 1.3in; flex: 1; } .page > .row:last-of-type { flex: 1; } .notes .v { font-size: 8pt; font-weight: 400; }
+footer { margin-top: auto; font-size: 7pt; color: #4a1d3f; border-top: 1px solid #b8ad9e; padding-top: 3pt; }
+</style></head><body>
+<section class="page">
+  <header><div class="logo">EVERBOUND</div><div class="ttl">Adventurer's Sheet</div><div class="card">Guild card # </div></header>
+  <div class="row id">
+    <div class="box w3"><div class="v"></div><div class="l">Character name</div></div><div class="box w2"><div class="v"></div><div class="l">Player</div></div><div class="box "><div class="v"></div><div class="l">Pronouns</div></div>
+  </div>
+  <div class="row id">
+    <div class="box w2"><div class="v"></div><div class="l">Race / Lineage</div></div><div class="box w2"><div class="v"></div><div class="l">Class</div></div><div class="box w2"><div class="v"></div><div class="l">Specialization (from level 4)</div></div>
+  </div>
+  <div class="row id">
+    <div class="box "><div class="v"></div><div class="l">Level</div></div><div class="box "><div class="v"></div><div class="l">XP</div></div><div class="box "><div class="v"></div><div class="l">Training bonus</div></div><div class="box "><div class="v"></div><div class="l">Guild rank</div></div><div class="box "><div class="v"></div><div class="l">Renown</div></div><div class="box w2"><div class="v"></div><div class="l">Allegiance · PvP</div></div>
+  </div>
+  <div class="cols">
+    <div class="left">
+      <h4>Attributes <span class="mut">(■ = trained Resist: add Training)</span></h4>
+      <div class="attrs"><div class="attr"><div class="an">Might</div><div class="av"></div>
+        <div class="ar"><span class="ck">□</span> Resist </div></div><div class="attr"><div class="an">Grace</div><div class="av"></div>
+        <div class="ar"><span class="ck">□</span> Resist </div></div><div class="attr"><div class="an">Vigor</div><div class="av"></div>
+        <div class="ar"><span class="ck">□</span> Resist </div></div><div class="attr"><div class="an">Wits</div><div class="av"></div>
+        <div class="ar"><span class="ck">□</span> Resist </div></div><div class="attr"><div class="an">Insight</div><div class="av"></div>
+        <div class="ar"><span class="ck">□</span> Resist </div></div><div class="attr"><div class="an">Presence</div><div class="av"></div>
+        <div class="ar"><span class="ck">□</span> Resist </div></div></div>
+      <h4>Skills <span class="mut">(■ = trained)</span></h4>
+      <table class="skills"><tr><th></th><th>Skill</th><th>Attr</th><th>Total</th></tr><tr><td class="ck">□</td><td>Athletics</td><td class="mut">Mig</td><td class="num"></td></tr><tr><td class="ck">□</td><td>Force</td><td class="mut">Mig</td><td class="num"></td></tr><tr><td class="ck">□</td><td>Acrobatics</td><td class="mut">Gra</td><td class="num"></td></tr><tr><td class="ck">□</td><td>Stealth</td><td class="mut">Gra</td><td class="num"></td></tr><tr><td class="ck">□</td><td>Finesse</td><td class="mut">Gra</td><td class="num"></td></tr><tr><td class="ck">□</td><td>Endurance</td><td class="mut">Vig</td><td class="num"></td></tr><tr><td class="ck">□</td><td>Arcana</td><td class="mut">Wit</td><td class="num"></td></tr><tr><td class="ck">□</td><td>Lore</td><td class="mut">Wit</td><td class="num"></td></tr><tr><td class="ck">□</td><td>Investigation</td><td class="mut">Wit</td><td class="num"></td></tr><tr><td class="ck">□</td><td>Craft</td><td class="mut">Wit</td><td class="num"></td></tr><tr><td class="ck">□</td><td>Perception</td><td class="mut">Ins</td><td class="num"></td></tr><tr><td class="ck">□</td><td>Empathy</td><td class="mut">Ins</td><td class="num"></td></tr><tr><td class="ck">□</td><td>Survival</td><td class="mut">Ins</td><td class="num"></td></tr><tr><td class="ck">□</td><td>Medicine</td><td class="mut">Ins</td><td class="num"></td></tr><tr><td class="ck">□</td><td>Persuasion</td><td class="mut">Pre</td><td class="num"></td></tr><tr><td class="ck">□</td><td>Deception</td><td class="mut">Pre</td><td class="num"></td></tr><tr><td class="ck">□</td><td>Performance</td><td class="mut">Pre</td><td class="num"></td></tr><tr><td class="ck">□</td><td>Command</td><td class="mut">Pre</td><td class="num"></td></tr></table>
+      <div class="ref"><b>Difficulty</b> Easy 8 · Standard 12 · Hard 15 · Heroic 18 · Legendary 21<br>
+        <b>Edge</b> roll 2 d20, keep the higher · <b>Strain</b> keep the lower · they cancel<br>
+        <b>Natural 20</b> on an attack: roll damage dice twice · <b>Natural 1</b>: miss<br>
+        <b>Morale, cover, range:</b> ask your Guild Master</div>
+    </div>
+    <div class="right">
+      <div class="row core">
+        <div class="box "><div class="v"></div><div class="l">Max HP</div></div><div class="box tall"><div class="v"></div><div class="l">Current HP</div></div><div class="box "><div class="v"></div><div class="l">Guard</div></div><div class="box "><div class="v"></div><div class="l">Move</div></div><div class="box "><div class="v"></div><div class="l">Initiative</div></div>
+      </div>
+      <div class="row core">
+        <div class="box "><div class="v"></div><div class="l">Ability DC</div></div><div class="box "><div class="v"></div><div class="l">Passive Perception</div></div>
+        <div class="box w2"><div class="v"> </div><div class="l">Recovery Dice (one per level)</div></div>
+        <div class="box"><div class="v">○ ○</div><div class="l">Breathers</div></div>
+      </div>
+      <h4>Ability Bar <span class="mut">(○ = once per fight / per session: mark when used)</span></h4>
+      <table class="bar"><tr><th>Ability</th><th>Use · how often</th><th>What it does</th></tr><tr class="blank"><td></td><td></td><td></td></tr><tr class="blank"><td></td><td></td><td></td></tr><tr class="blank"><td></td><td></td><td></td></tr><tr class="blank"><td></td><td></td><td></td></tr><tr class="blank"><td></td><td></td><td></td></tr><tr class="blank"><td></td><td></td><td></td></tr><tr class="blank"><td></td><td></td><td></td></tr><tr class="blank"><td></td><td></td><td></td></tr><tr class="blank"><td></td><td></td><td></td></tr><tr class="blank"><td></td><td></td><td></td></tr><tr class="blank"><td></td><td></td><td></td></tr></table>
+      <div class="row">
+        <div class="box w3 conds"><div class="v"><span>□ Exposed</span> <span>□ Staggered</span> <span>□ Pinned</span> <span>□ Prone</span> <span>□ Frightened</span> <span>□ Hidden</span> <span>□ Poisoned</span> <span>□ Shielded</span> <span>□ Downed</span></div><div class="l">Conditions</div></div>
+      </div>
+      <div class="row">
+        <div class="box w2"><div class="v">Successes ○○○ &nbsp; Failures ○○○</div><div class="l">Downed: Last Breath (d20, 10+ succeeds)</div></div>
+        <div class="box w2"><div class="v"></div><div class="l">Lingering Wound</div></div>
+      </div>
+    </div>
+  </div>
+  <footer>Your turn: <b>Move</b> · <b>Action</b> · <b>Quick action</b> · <b>Reaction</b> (once per round). Roll <b>d20 + attribute + Training</b>, meet or beat the number. Edge: roll 2, keep higher. Strain: keep lower.</footer>
+</section>
+<section class="page">
+  <header><div class="logo">EVERBOUND</div><div class="ttl">Gear, growth and story</div><div class="card">Gold: </div></header>
+  <h4>Equipment <span class="mut">(durability: one box per point; Common 3 · Uncommon 4 · Rare 5 · Epic 6 · Legendary 8. Cross one off when the item loses a point; at none left it's Broken)</span></h4>
+  <table class="gear"><tr><th>Slot</th><th>Item</th><th>Rarity</th><th>Stats and properties</th><th>Durability</th></tr><tr><td class="mut">Main hand</td><td><b></b></td><td></td><td></td>
+            <td class="dur"><span class="faint">□□□□□□□□</span></td></tr><tr><td class="mut">Off hand</td><td><b></b></td><td></td><td></td>
+            <td class="dur"><span class="faint">□□□□□□□□</span></td></tr><tr><td class="mut">Armor</td><td><b></b></td><td></td><td></td>
+            <td class="dur"><span class="faint">□□□□□□□□</span></td></tr><tr><td class="mut">Trinket 1</td><td><b></b></td><td></td><td></td>
+            <td class="dur"><span class="faint">□□□□□□□□</span></td></tr><tr><td class="mut">Trinket 2</td><td><b></b></td><td></td><td></td>
+            <td class="dur"><span class="faint">□□□□□□□□</span></td></tr><tr><td class="mut">Trinket 3</td><td><b></b></td><td></td><td></td>
+            <td class="dur"><span class="faint">□□□□□□□□</span></td></tr><tr><td class="mut">Trinket 4</td><td><b></b></td><td></td><td></td>
+            <td class="dur"><span class="faint">□□□□□□□□</span></td></tr></table>
+  <div class="cols">
+    <div class="left">
+      <h4>Belt <span class="mut">(quick action to use; grey = no slot)</span></h4><div class="belts"><div class="belt"></div><div class="belt"></div><div class="belt"></div><div class="belt off"></div><div class="belt off"></div><div class="belt off"></div></div>
+      <h4>Pack</h4><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div>
+      <div class="row"><div class="box w3"><div class="v"></div><div class="l">Crafting materials and essences</div></div></div>
+      <div class="row"><div class="box w2"><div class="v"></div><div class="l">Profession 1 · skill (1–10)</div></div><div class="box w2"><div class="v"></div><div class="l">Profession 2 · skill (1–10)</div></div></div>
+    </div>
+    <div class="right">
+      <h4>Skill Points (SP) <span class="mut">class tree and specialization, 1 each</span></h4>
+      <div class="row"><div class="box "><div class="v"></div><div class="l">SP total</div></div><div class="box "><div class="v"></div><div class="l">SP spent</div></div><div class="box w2"><div class="v"></div><div class="l">Guild Trial</div></div></div>
+      <div class="mut small">Class tree tiers unlock at 0 / 2 / 5 / 8 SP already spent in the tree.</div>
+      <div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div>
+      <h4>Racial Points (RP) <span class="mut">racial tree, 1 each</span></h4>
+      <div class="row"><div class="box "><div class="v"></div><div class="l">RP total</div></div><div class="box "><div class="v"></div><div class="l">RP spent</div></div><div class="box w2"><div class="v"></div><div class="l">Synergy slot</div></div></div>
+      <table class="racial"><tr><td class="mut">Free trait</td><td colspan="3"><b></b></td></tr>
+        <tr><td class="mut">Branch A</td><td>I: </td><td>II: </td><td>III: </td></tr>
+        <tr><td class="mut">Branch B</td><td>I: </td><td>II: </td><td>III: </td></tr>
+        <tr><td class="mut">Capstone</td><td colspan="3"></td></tr></table>
+    </div>
+  </div>
+  <div class="row"><div class="box w6 notes"><div class="v"></div><div class="l">Notes, backstory, allies, rivals, quests</div></div></div>
+  <footer>Between sessions: level up (SP, RP, attributes at 4 and 8) · run errands · craft · trade on the Auction Hall · book Guild Trials. HP, Recovery Dice and uses reset at check-in.</footer>
+</section></body></html>

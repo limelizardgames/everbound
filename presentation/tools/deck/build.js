@@ -415,7 +415,7 @@ pres.addSection({ title: "The Journey" });
   T(s, "Live at /allegiances · working names", { x: 9.7, y: 1.6, w: 3.0, h: 0.28, fontSize: 10, color: MUTED, italic: true, align: "right" });
   const factions = [
     [null, "The Adventurers Guild", "PROTECT THE REALM", "Everyone starts here. Defend the towns, recover the sigils and stand against what wakes beyond the gate.", GOLD, GOLDL],
-    ["GiDragonHead", "The Ashen Covenant", "SERVE THE WYRM", "Cultists who want the Crimson Wyrm free. They sabotage sigil hunts and guard the Wyrm's lair.", EMBER, EMBER],
+    ["GiDragonHead", "The Sleeper's Hand", "SERVE THE WYRM", "Cultists who want the Crimson Wyrm free. They sabotage sigil hunts and guard the Wyrm's lair.", EMBER, EMBER],
     ["GiCrossedSwords", "The Free Companies", "GOLD BEFORE GLORY", "Mercenaries loyal to coin. They take contracts from either side and can tip a close fight.", ARCANE, ARCANE],
   ];
   factions.forEach(([icon, name, motto, body, line, col], i) => {
@@ -436,12 +436,12 @@ pres.addSection({ title: "The Journey" });
 
 // 12c. Party vs party
 {
-  const s = content("The Journey", "STEP 7 OF 8  ·  RIVALRIES", "Party vs party, and raids with two sides", "Once allegiances exist, parties can meet as rivals. Skirmishes are short refereed fights between two parties. Contested quests send rival parties after the same objective, and the winner's faction moves the world. The biggest change is raids: players pledged to the Ashen Covenant join the Wyrm's side, so a raid becomes Guild players against Covenant players with the Wyrm as the prize. All of it is opt-in and refereed by a Guild Master. The sample quest Clash at the Ashen Crossroads is already on the Quest Board, and the Crimson Wyrm raid is set up as two-sided.");
+  const s = content("The Journey", "STEP 7 OF 8  ·  RIVALRIES", "Party vs party, and raids with two sides", "Once allegiances exist, parties can meet as rivals. Skirmishes are short refereed fights between two parties. Contested quests send rival parties after the same objective, and the winner's faction moves the world. The biggest change is raids: players pledged to the Sleeper's Hand join the Wyrm's side, so a raid becomes Guild players against Sleeper's Hand players with the Wyrm as the prize. All of it is opt-in and refereed by a Guild Master. The sample quest Clash at the Ashen Crossroads is already on the Quest Board, and the Crimson Wyrm raid is set up as two-sided.");
   T(s, "Live on the site", { x: 9.7, y: 1.6, w: 3.0, h: 0.28, fontSize: 10, color: MUTED, italic: true, align: "right" });
   const modes = [
     ["GiSwordsEmblem", "Skirmishes", "Two parties of opposing allegiances clash at the store, with a Guild Master refereeing."],
     ["GiTreasureMap", "Contested quests", "Rival parties race for the same objective. The winner's faction moves the world."],
-    ["GiDragonHead", "Raids with two sides", "Covenant players defend the Wyrm's lair. Every raid becomes a battle between players."],
+    ["GiDragonHead", "Raids with two sides", "Sleeper's Hand players defend the Wyrm's lair. Every raid becomes a battle between players."],
   ];
   modes.forEach(([icon, h, b], i) => iconRow(s, 0.6, 1.95 + i * 1.3, 5.5, icon, h, b, { bodyH: 0.8 }));
 
@@ -454,7 +454,7 @@ pres.addSection({ title: "The Journey" });
     T(s, sub, { x: c - 1.2, y: 4.46, w: 2.4, h: 0.3, fontSize: 12, color: MUTED, align: "center" });
   };
   side(7.75, null, "Guild raiders", "break the seal", GOLD, GOLDL);
-  side(11.45, "GiCloakDagger", "Covenant defenders", "guard the Wyrm", EMBER, EMBER);
+  side(11.45, "GiCloakDagger", "Sleeper's Hand", "guard the Wyrm", EMBER, EMBER);
   diamond(s, 9.6, 3.35, 1.25, "GiDragonHead", { line: EMBER, lineWidth: 2.25 });
   T(s, "The Wyrm", { x: 8.4, y: 4.1, w: 2.4, h: 0.36, fontSize: 15, bold: true, color: TEXT, align: "center", fontFace: THEME.headFontFace });
   T(s, "the prize", { x: 8.4, y: 4.46, w: 2.4, h: 0.3, fontSize: 12, color: MUTED, align: "center" });

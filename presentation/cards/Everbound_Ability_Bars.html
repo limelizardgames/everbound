@@ -1,0 +1,173 @@
+<!doctype html><html><head><meta charset='utf-8'><title>Everbound Ability Bars</title><style>
+@page { size: letter portrait; margin: 0; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: "Liberation Sans", "DejaVu Sans", Arial, sans-serif; color: #231a2b; }
+.help { max-width: 8in; margin: 10pt auto; font-size: 10pt; border: 1px solid #d9d2c7; padding: 8pt 12pt; background: #fbf8f2; }
+@media print { .help { display: none; } }
+.sheet { width: 8.5in; height: 11in; page-break-after: always; overflow: hidden; }
+.card { width: 8.5in; height: 5.5in; padding: 0.3in 0.35in 0.25in; position: relative; border-bottom: 1px dashed #c9bfb2;
+        background: linear-gradient(#fbf8f2, #f3ecdf); display: flex; flex-direction: column; }
+.card.back { background: #fff; }
+.top { display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 2px solid #4a1d3f; padding-bottom: 3pt; }
+.cls { font-family: "Liberation Serif", Georgia, serif; font-size: 24pt; color: #4a1d3f; font-weight: 700; line-height: 1; }
+.tag { font-size: 9pt; color: #9a7420; letter-spacing: .12em; text-transform: uppercase; margin-top: 2pt; }
+.lvl { text-align: right; font-size: 8pt; font-weight: 700; color: #6a6170; letter-spacing: .15em; line-height: 1.3; }
+.role { font-family: "Liberation Serif", Georgia, serif; font-style: italic; font-size: 10.5pt; margin: 6pt 0 7pt; }
+.bar { display: grid; grid-template-columns: 1.25fr 1.25fr 1fr 1fr; gap: 6pt; }
+.tile { border: 1.5px solid #b8ad9e; border-radius: 6pt; padding: 6pt 7pt; background: #fff; min-height: 1.45in; }
+.tile.core { border-color: #4a1d3f; box-shadow: inset 0 0 0 1px #4a1d3f; }
+.slot { font-size: 6.6pt; font-weight: 700; letter-spacing: .06em; color: #9a7420; text-transform: uppercase; }
+.tok { float: right; font-size: 12pt; line-height: 0.8; color: #4a1d3f; }
+.nm { font-size: 12pt; font-weight: 700; color: #4a1d3f; margin: 3pt 0 3pt; }
+.tx { font-size: 8.6pt; line-height: 1.32; }
+.extra { display: grid; grid-template-columns: repeat(5, 1fr); gap: 5pt; margin-top: 6pt; }
+.slotx { border: 1.2px dashed #b8ad9e; border-radius: 5pt; height: 0.62in; padding: 3pt 5pt; font-size: 6.6pt; color: #9a8f80; letter-spacing: .05em; text-transform: uppercase; background: rgba(255,255,255,.5); }
+.std { margin-top: 6pt; font-size: 7.8pt; line-height: 1.5; border: 1px solid #d9d2c7; border-radius: 5pt; padding: 5pt 8pt; background: #fffdf8; }
+.std b { color: #4a1d3f; }
+.nums { margin-top: 6pt; font-size: 8pt; color: #3b3040; }
+.foot { margin-top: auto; font-size: 6.8pt; color: #8d8478; }
+.how { font-size: 8.6pt; margin: 7pt 0 6pt; line-height: 1.4; }
+table.grow { width: 100%; border-collapse: collapse; font-size: 8.3pt; }
+.grow th { text-align: left; font-size: 6.6pt; color: #6a6170; text-transform: uppercase; border-bottom: 1.5px solid #4a1d3f; padding: 2pt 4pt; }
+.grow td { border-bottom: 1px solid #e3dcd2; padding: 4pt 4pt; vertical-align: top; line-height: 1.3; }
+.grow .t { font-weight: 700; color: #4a1d3f; width: 26pt; } .grow .p { color: #6a6170; width: 62pt; } .grow .u { color: #6a6170; width: 92pt; font-size: 7.6pt; }
+.t3 { margin-top: 7pt; font-size: 8pt; color: #3b3040; }
+</style></head><body><div class="help"><b>Everbound Ability Bar cards</b> · one per class. Print on US Letter at 100%, <b>double-sided, flip on long edge</b>, then cut each page in half. Front: your level-1 bar. Back: the skills you can add as you level.</div><div class="sheet"><div class="card">
+  <div class="top"><div><div class="cls">Vanguard</div><div class="tag">The Unyielding Front</div></div>
+    <div class="lvl">LEVEL 1<br>ABILITY BAR</div></div>
+  <div class="role">Hold the line. Stand between your friends and danger, and shove enemies where you want them.</div>
+  <div class="bar"><div class="tile core">
+          <div class="slot">Core Technique · Every turn</div><div class="nm">Shieldbreak</div><div class="tx">Weapon attack. On a hit, push the target 1 square, OR it has Strain on attacks against anyone but you until your next turn.</div></div><div class="tile ">
+          <div class="slot">Reaction · Once per fight<span class="tok">○</span></div><div class="nm">Stand Before Me</div><div class="tx">An ally next to you is hit: take the hit instead, and reduce it by 1d8 + Vigor. At 2 squares, dive in: d20 + Grace (+2 if trained in Athletics) vs 12.</div></div><div class="tile ">
+          <div class="slot">Always on · Passive</div><div class="nm">Iron Resolve</div><div class="tx">Edge on Resists against being pushed or knocked Prone.</div></div><div class="tile ">
+          <div class="slot">Always on · Exploring</div><div class="nm">Siegeborn</div><div class="tx">Edge on checks to find weak points, defensible spots and ways through barriers.</div></div></div>
+  <div class="extra"><div class="slotx">+ Your skill</div><div class="slotx">+ Your skill</div><div class="slotx">+ Your skill</div><div class="slotx">+ Racial skill</div><div class="slotx">+ Gear or item</div></div>
+  <div class="std"><div><b>ACTION</b> (one) · Attack · Dash (move again) · Defend (+2 Guard, Edge on Resists) · Help (an ally gets Edge) · Use an item · Make a check</div>
+    <div><b>QUICK ACTION</b> (one) · Drink a draught from your belt · Swap weapons · Open a door · Grab an item · Abilities marked Quick</div>
+    <div><b>REACTION</b> (one per round) · Opportunity Strike: when an enemy leaves your reach, one weapon attack</div>
+    <div><b>MOVE</b> · up to your move, before and/or after your action</div></div>
+  <div class="nums">HP 12 (+7/level) · Guard 14 + Grace (max +1) · Heavy armor · Primary: Might · Resists: Might, Vigor · Recovery die d10</div>
+  <div class="foot">○ = flip a token when used; it comes back when the fight ends · Roll d20 + attribute + Training vs Guard or the Difficulty</div>
+</div><div class="card">
+  <div class="top"><div><div class="cls">Wildstrider</div><div class="tag">The Path Unseen</div></div>
+    <div class="lvl">LEVEL 1<br>ABILITY BAR</div></div>
+  <div class="role">Strike and keep moving. Read the land, spot the ambush first, and pin down what you&#x27;re hunting.</div>
+  <div class="bar"><div class="tile core">
+          <div class="slot">Core Technique · Every turn</div><div class="nm">Skirmisher&#x27;s Strike</div><div class="tx">Weapon attack, then move up to 2 squares without provoking Opportunity Strikes.</div></div><div class="tile ">
+          <div class="slot">Once per fight · Action<span class="tok">○</span></div><div class="nm">Predator&#x27;s Snare</div><div class="tx">A target Resists (Grace) vs your DC or is Pinned. Allies have Edge against it until your next turn.</div></div><div class="tile ">
+          <div class="slot">Always on · Passive</div><div class="nm">Keen Instinct</div><div class="tx">+2 Perception to notice tracks, ambushes and hazards. You can&#x27;t be surprised while conscious.</div></div><div class="tile ">
+          <div class="slot">Always on · Exploring</div><div class="nm">Pathfinder</div><div class="tx">Edge on Survival to find routes, trails and safer paths.</div></div></div>
+  <div class="extra"><div class="slotx">+ Your skill</div><div class="slotx">+ Your skill</div><div class="slotx">+ Your skill</div><div class="slotx">+ Racial skill</div><div class="slotx">+ Gear or item</div></div>
+  <div class="std"><div><b>ACTION</b> (one) · Attack · Dash (move again) · Defend (+2 Guard, Edge on Resists) · Help (an ally gets Edge) · Use an item · Make a check</div>
+    <div><b>QUICK ACTION</b> (one) · Drink a draught from your belt · Swap weapons · Open a door · Grab an item · Abilities marked Quick</div>
+    <div><b>REACTION</b> (one per round) · Opportunity Strike: when an enemy leaves your reach, one weapon attack</div>
+    <div><b>MOVE</b> · up to your move, before and/or after your action</div></div>
+  <div class="nums">HP 9 (+5/level) · Guard 12 + Grace · Light armor · Primary: Grace · Resists: Grace, Insight · Recovery die d8</div>
+  <div class="foot">○ = flip a token when used; it comes back when the fight ends · Roll d20 + attribute + Training vs Guard or the Difficulty</div>
+</div></div><div class="sheet"><div class="card back">
+  <div class="top"><div><div class="cls">Vanguard</div><div class="tag">Grow your bar</div></div>
+    <div class="lvl">LEVELS 1–4<br>CLASS TREE</div></div>
+  <div class="how">You get <b>2 Skill Points</b> at level 1 and <b>1 more each level</b>. 1 SP each. Buy a path&#x27;s tiers in order. Tier II needs 2 SP already spent in your class tree; Tier III needs 5 (level 5+). Each skill you buy goes on your bar.</div>
+  <table class="grow"><tr><th>Tier</th><th>Path</th><th>Skill</th><th>Use</th><th>What it does</th></tr><tr><td class="t">I</td><td class="p">Bulwark</td><td><b>Brace</b></td><td class="u">Always on</td><td>If you haven&#x27;t moved since the start of your last turn, each weapon hit on you deals 2 less (minimum 1).</td></tr><tr><td class="t">I</td><td class="p">Breaker</td><td><b>Driving Blow</b></td><td class="u">Always on, once per turn</td><td>When you hit with a melee weapon, you may push the target 1 square.</td></tr><tr><td class="t">I</td><td class="p">Command</td><td><b>Mark the Threat</b></td><td class="u">Quick, once per fight</td><td>Name an enemy. An ally&#x27;s next attack on it before your next turn has Edge.</td></tr><tr><td class="t">II</td><td class="p">Bulwark</td><td><b>Holdfast</b></td><td class="u">Always on</td><td>With an ally next to you, Minions and Standards can&#x27;t push you or knock you Prone; that ally has Edge against being pushed.</td></tr><tr><td class="t">II</td><td class="p">Breaker</td><td><b>Staggering Strike</b></td><td class="u">Action, once per fight</td><td>Weapon attack. On a hit, the target is Staggered until the end of its next turn.</td></tr><tr><td class="t">II</td><td class="p">Command</td><td><b>Steady the Line</b></td><td class="u">Reaction, once per fight</td><td>An ally within 6 fails a Resist against Frightened or Staggered (or a sustain roll): they reroll with +2.</td></tr></table>
+  <div class="t3"><b>Tier III (from level 5):</b> Extended Guard · Pursuing Step · Tactical Exchange · <b>Level 4:</b> pass a Guild Trial to choose your specialization (its bonus point buys the specialization's Tier I).</div>
+  <div class="foot">Full rules: EB-01 Core Rules §8 and §11 · Class-Tree Numbers · Your racial skills go on the bar too.</div>
+</div><div class="card back">
+  <div class="top"><div><div class="cls">Wildstrider</div><div class="tag">Grow your bar</div></div>
+    <div class="lvl">LEVELS 1–4<br>CLASS TREE</div></div>
+  <div class="how">You get <b>2 Skill Points</b> at level 1 and <b>1 more each level</b>. 1 SP each. Buy a path&#x27;s tiers in order. Tier II needs 2 SP already spent in your class tree; Tier III needs 5 (level 5+). Each skill you buy goes on your bar.</div>
+  <table class="grow"><tr><th>Tier</th><th>Path</th><th>Skill</th><th>Use</th><th>What it does</th></tr><tr><td class="t">I</td><td class="p">Sharpshot</td><td><b>Steady Aim</b></td><td class="u">Always on</td><td>+1 to ranged attacks if you didn&#x27;t move on your previous turn.</td></tr><tr><td class="t">I</td><td class="p">Wayfinding</td><td><b>Trailstep</b></td><td class="u">Always on</td><td>Ignore difficult terrain made of natural ground: roots, mud, snow, scree.</td></tr><tr><td class="t">I</td><td class="p">Fieldcraft</td><td><b>Spot the Snare</b></td><td class="u">Always on</td><td>Edge on finding traps and hazards; passive Perception +2 against them.</td></tr><tr><td class="t">II</td><td class="p">Sharpshot</td><td><b>Angle Shot</b></td><td class="u">Always on</td><td>Your ranged attacks ignore half cover; heavy cover counts as half.</td></tr><tr><td class="t">II</td><td class="p">Wayfinding</td><td><b>Signs in Silence</b></td><td class="u">Action, exploring</td><td>Edge on Survival to read a trail: on a success learn how many, which way and roughly when.</td></tr><tr><td class="t">II</td><td class="p">Fieldcraft</td><td><b>Snarecraft</b></td><td class="u">Action, once per fight</td><td>Set a snare next to you. The first enemy in it Resists (Grace) vs your DC or is Pinned.</td></tr></table>
+  <div class="t3"><b>Tier III (from level 5):</b> Quarry Mark · Evasive Route · Shape the Ground · <b>Level 4:</b> pass a Guild Trial to choose your specialization (its bonus point buys the specialization's Tier I).</div>
+  <div class="foot">Full rules: EB-01 Core Rules §8 and §11 · Class-Tree Numbers · Your racial skills go on the bar too.</div>
+</div></div><div class="sheet"><div class="card">
+  <div class="top"><div><div class="cls">Shadowblade</div><div class="tag">The Silent Edge</div></div>
+    <div class="lvl">LEVEL 1<br>ABILITY BAR</div></div>
+  <div class="role">Find the opening. Hit hardest when an enemy is distracted, then vanish before it can answer.</div>
+  <div class="bar"><div class="tile core">
+          <div class="slot">Core Technique · Every turn</div><div class="nm">Feint &amp; Slip</div><div class="tx">Weapon attack, then move up to 2 squares to cover without provoking Opportunity Strikes.</div></div><div class="tile ">
+          <div class="slot">Once per fight · Action<span class="tok">○</span></div><div class="nm">Veilstep</div><div class="tx">Move up to 3 squares to a spot out of an enemy&#x27;s sight. You are Hidden.</div></div><div class="tile ">
+          <div class="slot">Always on · Once per turn</div><div class="nm">Exploit Weakness</div><div class="tx">+1d6 damage against a target that is Exposed, unaware, or next to one of your allies (+2d6 at level 5, +3d6 at 9).</div></div><div class="tile ">
+          <div class="slot">Always on · Exploring</div><div class="nm">Underhand</div><div class="tx">Edge on Finesse with locks, traps and hidden compartments.</div></div></div>
+  <div class="extra"><div class="slotx">+ Your skill</div><div class="slotx">+ Your skill</div><div class="slotx">+ Your skill</div><div class="slotx">+ Racial skill</div><div class="slotx">+ Gear or item</div></div>
+  <div class="std"><div><b>ACTION</b> (one) · Attack · Dash (move again) · Defend (+2 Guard, Edge on Resists) · Help (an ally gets Edge) · Use an item · Make a check</div>
+    <div><b>QUICK ACTION</b> (one) · Drink a draught from your belt · Swap weapons · Open a door · Grab an item · Abilities marked Quick</div>
+    <div><b>REACTION</b> (one per round) · Opportunity Strike: when an enemy leaves your reach, one weapon attack</div>
+    <div><b>MOVE</b> · up to your move, before and/or after your action</div></div>
+  <div class="nums">HP 8 (+5/level) · Guard 12 + Grace · Light armor · Primary: Grace · Resists: Grace, Wits · Recovery die d8</div>
+  <div class="foot">○ = flip a token when used; it comes back when the fight ends · Roll d20 + attribute + Training vs Guard or the Difficulty</div>
+</div><div class="card">
+  <div class="top"><div><div class="cls">Luminary</div><div class="tag">The Light That Endures</div></div>
+    <div class="lvl">LEVEL 1<br>ABILITY BAR</div></div>
+  <div class="role">Keep everyone standing. Shield, heal, and see what&#x27;s hidden from everyone else.</div>
+  <div class="bar"><div class="tile core">
+          <div class="slot">Core Technique · Every turn</div><div class="nm">Radiant Hand</div><div class="tx">An ally within 6 squares is Shielded (+2 Guard), OR spell attack (Insight), range 6: 1d8 + Insight radiant.</div></div><div class="tile ">
+          <div class="slot">Once per fight · Action<span class="tok">○</span></div><div class="nm">Wellspring</div><div class="tx">An ally within 6 squares heals 1d8 + Insight, or ends one minor condition.</div></div><div class="tile ">
+          <div class="slot">Always on · No roll</div><div class="nm">Rite of Clarity</div><div class="tx">Stabilize a Downed ally with no check. Purify a small tainted object. Edge on Medicine.</div></div><div class="tile ">
+          <div class="slot">Always on · Exploring</div><div class="nm">Guiding Flame</div><div class="tx">Edge on Medicine to diagnose, and on Perception to sense spirits or corruption.</div></div></div>
+  <div class="extra"><div class="slotx">+ Your skill</div><div class="slotx">+ Your skill</div><div class="slotx">+ Your skill</div><div class="slotx">+ Racial skill</div><div class="slotx">+ Gear or item</div></div>
+  <div class="std"><div><b>ACTION</b> (one) · Attack · Dash (move again) · Defend (+2 Guard, Edge on Resists) · Help (an ally gets Edge) · Use an item · Make a check</div>
+    <div><b>QUICK ACTION</b> (one) · Drink a draught from your belt · Swap weapons · Open a door · Grab an item · Abilities marked Quick</div>
+    <div><b>REACTION</b> (one per round) · Opportunity Strike: when an enemy leaves your reach, one weapon attack</div>
+    <div><b>MOVE</b> · up to your move, before and/or after your action</div></div>
+  <div class="nums">HP 8 (+5/level) · Guard 13 + Grace (max +2) · Medium armor · Primary: Insight · Resists: Insight, Presence · Recovery die d8 · Focus: holy symbol</div>
+  <div class="foot">○ = flip a token when used; it comes back when the fight ends · Roll d20 + attribute + Training vs Guard or the Difficulty</div>
+</div></div><div class="sheet"><div class="card back">
+  <div class="top"><div><div class="cls">Shadowblade</div><div class="tag">Grow your bar</div></div>
+    <div class="lvl">LEVELS 1–4<br>CLASS TREE</div></div>
+  <div class="how">You get <b>2 Skill Points</b> at level 1 and <b>1 more each level</b>. 1 SP each. Buy a path&#x27;s tiers in order. Tier II needs 2 SP already spent in your class tree; Tier III needs 5 (level 5+). Each skill you buy goes on your bar.</div>
+  <table class="grow"><tr><th>Tier</th><th>Path</th><th>Skill</th><th>Use</th><th>What it does</th></tr><tr><td class="t">I</td><td class="p">Precision</td><td><b>Opening Cut</b></td><td class="u">Always on</td><td>When Exploit Weakness triggers, +2 damage.</td></tr><tr><td class="t">I</td><td class="p">Veil</td><td><b>Quiet Steps</b></td><td class="u">Always on</td><td>Edge on Stealth on any turn you move no more than half your move.</td></tr><tr><td class="t">I</td><td class="p">Guile</td><td><b>Quick Hands</b></td><td class="u">Always on</td><td>Use a small object as a quick action (simple lock, palm or pass an item); Edge on sleight of hand.</td></tr><tr><td class="t">II</td><td class="p">Precision</td><td><b>Disarming Flick</b></td><td class="u">Action, once per fight</td><td>Weapon attack for half damage; the target Resists (Grace) vs your DC or drops what it holds.</td></tr><tr><td class="t">II</td><td class="p">Veil</td><td><b>Blend with the Scene</b></td><td class="u">Always on</td><td>In a crowd or busy place, hide as a quick action, even while watched.</td></tr><tr><td class="t">II</td><td class="p">Guile</td><td><b>Read the Mark</b></td><td class="u">Quick, once per fight</td><td>Learn an enemy&#x27;s lowest Resist, or one Weakness or Resistance it has.</td></tr></table>
+  <div class="t3"><b>Tier III (from level 5):</b> Follow Through · Slip the Gaze · False Trail · <b>Level 4:</b> pass a Guild Trial to choose your specialization (its bonus point buys the specialization's Tier I).</div>
+  <div class="foot">Full rules: EB-01 Core Rules §8 and §11 · Class-Tree Numbers · Your racial skills go on the bar too.</div>
+</div><div class="card back">
+  <div class="top"><div><div class="cls">Luminary</div><div class="tag">Grow your bar</div></div>
+    <div class="lvl">LEVELS 1–4<br>CLASS TREE</div></div>
+  <div class="how">You get <b>2 Skill Points</b> at level 1 and <b>1 more each level</b>. 1 SP each. Buy a path&#x27;s tiers in order. Tier II needs 2 SP already spent in your class tree; Tier III needs 5 (level 5+). Each skill you buy goes on your bar.</div>
+  <table class="grow"><tr><th>Tier</th><th>Path</th><th>Skill</th><th>Use</th><th>What it does</th></tr><tr><td class="t">I</td><td class="p">Renewal</td><td><b>Gentle Mend</b></td><td class="u">Action, 2 per session</td><td>An ally you touch heals 1d4 + Insight.</td></tr><tr><td class="t">I</td><td class="p">Aegis</td><td><b>Flicker Ward</b></td><td class="u">Reaction, once per fight</td><td>An ally within 6 takes damage: reduce it by 1d6.</td></tr><tr><td class="t">I</td><td class="p">Revelation</td><td><b>Residual Light</b></td><td class="u">Always on</td><td>Sense corruption within 6 squares and its direction; Edge on Arcana to find its source.</td></tr><tr><td class="t">II</td><td class="p">Renewal</td><td><b>Respite</b></td><td class="u">Always on</td><td>In a Breather, you and allies you tend add +2 to each Recovery Die.</td></tr><tr><td class="t">II</td><td class="p">Aegis</td><td><b>Bound Ward</b></td><td class="u">Always on</td><td>Radiant Hand&#x27;s Shielded lasts through the end of your next turn (the extra time ends early if the ally is hit).</td></tr><tr><td class="t">II</td><td class="p">Revelation</td><td><b>Truthglimmer</b></td><td class="u">Action</td><td>Reveal hidden inscriptions and minor illusions within 6 with Arcana vs 12.</td></tr></table>
+  <div class="t3"><b>Tier III (from level 5):</b> Purging Touch · Hallowed Circle · Purity Seal · <b>Level 4:</b> pass a Guild Trial to choose your specialization (its bonus point buys the specialization's Tier I).</div>
+  <div class="foot">Full rules: EB-01 Core Rules §8 and §11 · Class-Tree Numbers · Your racial skills go on the bar too.</div>
+</div></div><div class="sheet"><div class="card">
+  <div class="top"><div><div class="cls">Arcanist</div><div class="tag">The Weaver of the Arcane</div></div>
+    <div class="lvl">LEVEL 1<br>ABILITY BAR</div></div>
+  <div class="role">Bend the elements. Strike from range, hit whole groups, and read the magic around you.</div>
+  <div class="bar"><div class="tile core">
+          <div class="slot">Core Technique · Every turn</div><div class="nm">Weavebolt</div><div class="tx">Spell attack (Wits), range 12: 1d8 + Wits. Pick an element: fire (ignites), frost (−1 move), lightning (no reactions), force (push 1).</div></div><div class="tile ">
+          <div class="slot">Once per fight · Action<span class="tok">○</span></div><div class="nm">Sigilburst</div><div class="tx">2-square radius within 8. EVERY creature there, allies too, Resists (Grace) vs your DC: 2d6, half on a success.</div></div><div class="tile ">
+          <div class="slot">Always on · Passive</div><div class="nm">Arcane Sense</div><div class="tx">You sense active magic within 6 squares.</div></div><div class="tile ">
+          <div class="slot">Always on · Exploring</div><div class="nm">Runic Insight</div><div class="tx">Edge on Arcana to read runes, symbols and magical devices.</div></div></div>
+  <div class="extra"><div class="slotx">+ Your skill</div><div class="slotx">+ Your skill</div><div class="slotx">+ Your skill</div><div class="slotx">+ Racial skill</div><div class="slotx">+ Gear or item</div></div>
+  <div class="std"><div><b>ACTION</b> (one) · Attack · Dash (move again) · Defend (+2 Guard, Edge on Resists) · Help (an ally gets Edge) · Use an item · Make a check</div>
+    <div><b>QUICK ACTION</b> (one) · Drink a draught from your belt · Swap weapons · Open a door · Grab an item · Abilities marked Quick</div>
+    <div><b>REACTION</b> (one per round) · Opportunity Strike: when an enemy leaves your reach, one weapon attack</div>
+    <div><b>MOVE</b> · up to your move, before and/or after your action</div></div>
+  <div class="nums">HP 6 (+4/level) · Guard 11 + Grace · Cloth · Primary: Wits · Resists: Wits, Insight · Recovery die d6 · Focus: wand, staff or orb</div>
+  <div class="foot">○ = flip a token when used; it comes back when the fight ends · Roll d20 + attribute + Training vs Guard or the Difficulty</div>
+</div><div class="card">
+  <div class="top"><div><div class="cls">Resonant</div><div class="tag">The Voice That Moves Worlds</div></div>
+    <div class="lvl">LEVEL 1<br>ABILITY BAR</div></div>
+  <div class="role">Make the whole party better. Boost a friend&#x27;s roll, rattle an enemy, and hear what others miss.</div>
+  <div class="bar"><div class="tile core">
+          <div class="slot">Core Technique · Every turn</div><div class="nm">Harmonic Cue</div><div class="tx">An ally within 6 adds 1d4 to their next roll, OR a target Resists (Presence) vs your DC or takes 1d6 sonic and has Strain on its next attack.</div></div><div class="tile ">
+          <div class="slot">Reaction · Once per fight<span class="tok">○</span></div><div class="nm">Grand Refrain</div><div class="tx">An ally within 6 fails a roll: they reroll it and add +2.</div></div><div class="tile ">
+          <div class="slot">Always on · Exploring</div><div class="nm">Attunement</div><div class="tx">Edge on Empathy to read a group&#x27;s mood. You sense supernatural sounds.</div></div><div class="tile ">
+          <div class="slot">Always on · Exploring</div><div class="nm">Echo of Words</div><div class="tx">Edge on Performance. Your voice carries; you recall faint sounds you heard.</div></div></div>
+  <div class="extra"><div class="slotx">+ Your skill</div><div class="slotx">+ Your skill</div><div class="slotx">+ Your skill</div><div class="slotx">+ Racial skill</div><div class="slotx">+ Gear or item</div></div>
+  <div class="std"><div><b>ACTION</b> (one) · Attack · Dash (move again) · Defend (+2 Guard, Edge on Resists) · Help (an ally gets Edge) · Use an item · Make a check</div>
+    <div><b>QUICK ACTION</b> (one) · Drink a draught from your belt · Swap weapons · Open a door · Grab an item · Abilities marked Quick</div>
+    <div><b>REACTION</b> (one per round) · Opportunity Strike: when an enemy leaves your reach, one weapon attack</div>
+    <div><b>MOVE</b> · up to your move, before and/or after your action</div></div>
+  <div class="nums">HP 7 (+4/level) · Guard 11 + Grace · Cloth · Primary: Presence · Resists: Presence, Grace · Recovery die d6 · Focus: instrument or voice charm</div>
+  <div class="foot">○ = flip a token when used; it comes back when the fight ends · Roll d20 + attribute + Training vs Guard or the Difficulty</div>
+</div></div><div class="sheet"><div class="card back">
+  <div class="top"><div><div class="cls">Arcanist</div><div class="tag">Grow your bar</div></div>
+    <div class="lvl">LEVELS 1–4<br>CLASS TREE</div></div>
+  <div class="how">You get <b>2 Skill Points</b> at level 1 and <b>1 more each level</b>. 1 SP each. Buy a path&#x27;s tiers in order. Tier II needs 2 SP already spent in your class tree; Tier III needs 5 (level 5+). Each skill you buy goes on your bar.</div>
+  <table class="grow"><tr><th>Tier</th><th>Path</th><th>Skill</th><th>Use</th><th>What it does</th></tr><tr><td class="t">I</td><td class="p">Weaving</td><td><b>Steady Weave</b></td><td class="u">Always on</td><td>Edge on rolls to keep a sustained spell.</td></tr><tr><td class="t">I</td><td class="p">Shaping</td><td><b>Elemental Guard</b></td><td class="u">Reaction, once per round</td><td>Cut one hit of fire, frost or lightning to you or an adjacent ally by 3.</td></tr><tr><td class="t">I</td><td class="p">Runecraft</td><td><b>Script Sense</b></td><td class="u">Always on</td><td>Read common arcane symbols; Edge on Arcana for inscriptions and devices.</td></tr><tr><td class="t">II</td><td class="p">Weaving</td><td><b>Arcane Frugality</b></td><td class="u">Free, once per session</td><td>A once-per-fight spell you just used isn&#x27;t spent: use it again this fight.</td></tr><tr><td class="t">II</td><td class="p">Shaping</td><td><b>Arc Bend</b></td><td class="u">Always on</td><td>Spell attacks ignore half cover; Weavebolt can curve around one corner.</td></tr><tr><td class="t">II</td><td class="p">Runecraft</td><td><b>Glyphmaker</b></td><td class="u">Action</td><td>A glyph that glows as a signal or alerts you when something passes (counts as a rune; 2 max).</td></tr></table>
+  <div class="t3"><b>Tier III (from level 5):</b> Spellthread · Safe Burst · Counterglyph · <b>Level 4:</b> pass a Guild Trial to choose your specialization (its bonus point buys the specialization's Tier I).</div>
+  <div class="foot">Full rules: EB-01 Core Rules §8 and §11 · Class-Tree Numbers · Your racial skills go on the bar too.</div>
+</div><div class="card back">
+  <div class="top"><div><div class="cls">Resonant</div><div class="tag">Grow your bar</div></div>
+    <div class="lvl">LEVELS 1–4<br>CLASS TREE</div></div>
+  <div class="how">You get <b>2 Skill Points</b> at level 1 and <b>1 more each level</b>. 1 SP each. Buy a path&#x27;s tiers in order. Tier II needs 2 SP already spent in your class tree; Tier III needs 5 (level 5+). Each skill you buy goes on your bar.</div>
+  <table class="grow"><tr><th>Tier</th><th>Path</th><th>Skill</th><th>Use</th><th>What it does</th></tr><tr><td class="t">I</td><td class="p">Harmony</td><td><b>Stable Tempo</b></td><td class="u">Always on</td><td>Edge on sustain rolls; an ally may save Harmonic Cue&#x27;s +1d4 for any one roll until the end of their next turn.</td></tr><tr><td class="t">I</td><td class="p">Dissonance</td><td><b>Needle Note</b></td><td class="u">Quick, once per fight</td><td>An enemy within 6 that hears you has Strain on its next attack or check.</td></tr><tr><td class="t">I</td><td class="p">Echo</td><td><b>Empathic Ear</b></td><td class="u">Always on</td><td>When someone within 6 has a sharp change of feeling, the GM tells you who.</td></tr><tr><td class="t">II</td><td class="p">Harmony</td><td><b>Tandem Beat</b></td><td class="u">Action, once per fight</td><td>Two willing allies within 6 each move up to 2 squares without provoking.</td></tr><tr><td class="t">II</td><td class="p">Dissonance</td><td><b>Broken Measure</b></td><td class="u">Reaction, once per fight</td><td>An enemy starts a big or telegraphed move: it Resists (Presence) vs your DC or the move is wasted (bosses: delayed).</td></tr><tr><td class="t">II</td><td class="p">Echo</td><td><b>Carrying Voice</b></td><td class="u">Always on</td><td>Your voice carries through any noise; Harmonic Cue reaches 10 squares.</td></tr></table>
+  <div class="t3"><b>Tier III (from level 5):</b> Rising Chorus · Feedback Loop · Echo Trace · <b>Level 4:</b> pass a Guild Trial to choose your specialization (its bonus point buys the specialization's Tier I).</div>
+  <div class="foot">Full rules: EB-01 Core Rules §8 and §11 · Class-Tree Numbers · Your racial skills go on the bar too.</div>
+</div></div></body></html>

@@ -646,7 +646,7 @@ Limits: Free · always on · gives a clue, never an automatic success
 | Flowing Steps | I | **Slipcurve** | Change direction in a crowded reachable lane. | 1 RP · minor effect |
 | Flowing Steps | II | **Coil Balance** | Hold a narrow stance while twisting to see behind. | 1 RP · needs this branch's Tier I · only in the stated situation |
 | Flowing Steps | III | **Thread Passage** | Find a safe path through a winding but unobstructed course. | 1 RP · needs this branch's Tier II · once per encounter in combat |
-| Evasive Form | I | **Narrow Bend** | Release a shallow nonmagical snag through flexibility. | 1 RP · minor effect |
+| Evasive Form | I | **Narrow Bend** | Twist free when something ordinary has caught you: a snagged cloak, grasping brambles, a tight crack or a tangled net. | 1 RP · minor effect |
 | Evasive Form | II | **Glancing Turn** | Reduce the force of an ordinary sidelong collision through timely positioning. | 1 RP · needs this branch's Tier I · only in the stated situation |
 | Evasive Form | III | **Flexible Escape** | Withdraw from a constrained space when there is a physical opening. | 1 RP · needs this branch's Tier II · once per encounter in combat |
 | Capstone | — | **Serpent Flow** | Traverse a complex series of bends without wasting steps. | Normal movement and action limits · 1 RP · needs 4 racial skills including a Tier III · once per encounter |
