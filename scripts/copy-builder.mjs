@@ -3,7 +3,7 @@
 //   supabase/functions/_shared/builder/    ES-module copies of the rules engine, portrait prompts and data
 // Both targets are git-ignored: edit presentation/builder/, then run `node scripts/copy-builder.mjs`
 // (npm runs it automatically before `dev` and `build`; the functions deploy workflow runs it too).
-import { cpSync, mkdirSync, readFileSync, rmSync, writeFileSync, existsSync } from "node:fs";
+import { cpSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync, existsSync } from "node:fs";
 
 const SRC = "presentation/builder";
 const WEB = "public/builder/app";
@@ -26,5 +26,12 @@ writeFileSync(`${FN}/rules-engine.mjs`, asModule("rules-engine.js"));
 writeFileSync(`${FN}/portrait-prompt.mjs`, asModule("portrait-prompt.js"));
 cpSync(`${SRC}/rules-data.json`, `${FN}/rules-data.json`);
 cpSync(`${SRC}/appearance-data.json`, `${FN}/appearance-data.json`);
+
+// Reference figures for portrait-generate, embedded so the function never has to fetch them over the web.
+const crops = {};
+for (const f of readdirSync(`${SRC}/refs/crops`).filter((x) => x.endsWith(".webp")).sort()) {
+  crops[f] = readFileSync(`${SRC}/refs/crops/${f}`).toString("base64");
+}
+writeFileSync(`${FN}/crops.mjs`, `// GENERATED from ${SRC}/refs/crops by scripts/copy-builder.mjs. Do not edit.\nexport default ${JSON.stringify(crops)};\n`);
 
 console.log(`builder copied to ${WEB} and ${FN}`);

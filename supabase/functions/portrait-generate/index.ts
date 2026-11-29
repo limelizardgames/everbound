@@ -4,8 +4,26 @@
 import { admin, caller, fail, json, readBody, requireBudget, requireBuilderAccess, serve, setting, uuidOk } from "../_shared/ctx.ts";
 import { AP, PP, DATA, cleanBuild } from "../_shared/rules.ts";
 import { b64ToBytes, imageCost, paintPortrait } from "../_shared/openai.ts";
+// deno-lint-ignore no-explicit-any
+import CROPS from "../_shared/builder/crops.mjs";
 
 const SITE = (Deno.env.get("SITE_URL") ?? "https://everbound.limelizardgames.com").replace(/\/$/, "");
+
+/** The lineage's handbook figure: embedded in the function (scripts/copy-builder.mjs), with the live site as a fallback. */
+async function referenceFigure(name: string): Promise<Blob> {
+  const b64 = (CROPS as Record<string, string>)[name];
+  if (b64) return new Blob([b64ToBytes(b64).buffer as ArrayBuffer], { type: "image/webp" });
+  const tried: string[] = [];
+  for (const base of [SITE, "https://everbound.limelizardgames.com"]) {
+    try {
+      const res = await fetch(`${base}/builder/app/refs/crops/${name}`);
+      if (res.ok) return new Blob([await res.arrayBuffer()], { type: "image/webp" });
+      tried.push(`${base} ${res.status}`);
+    } catch (e) { tried.push(`${base} ${(e as Error).message}`); }
+  }
+  console.error("reference figure not found", name, tried);
+  return fail(502, `Couldn't load your lineage's handbook figure (${name}). Tell your GM.`);
+}
 
 serve(async (req) => {
   const db = admin();
@@ -63,9 +81,7 @@ serve(async (req) => {
   if (grant) await db.from("portrait_grants").update({ uses_left: grant.uses_left - 1 }).eq("id", grant.id);
 
   try {
-    const refRes = await fetch(`${SITE}/builder/refs/crops/${PP.cropName(lin.key, look.gender)}`);
-    if (!refRes.ok) fail(502, "Couldn't load your lineage's handbook figure. Try again.");
-    const reference = new Blob([await refRes.arrayBuffer()], { type: "image/webp" });
+    const reference = await referenceFigure(PP.cropName(lin.key, look.gender));
     const { b64, usage } = await paintPortrait({ model, prompt, quality, reference, user: who.user.id });
     const path = `${who.user.id}/${job.id}.webp`;
     const { error: up } = await db.storage.from("portraits").upload(path, b64ToBytes(b64), { contentType: "image/webp", upsert: false });
