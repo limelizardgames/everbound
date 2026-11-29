@@ -22,7 +22,7 @@ const STEPS: [string, string, string][] = [
   ["◈", "Get your guild card", "Visit the Guild at our partner store. A Guild Master hands you your own printed card."],
   ["⌁", "Scan the QR code", "Point your phone camera at the card. It opens your card's page on this site."],
   ["✦", "Create your account", "Pick a name, email and password. The card is bound to you — no one else can ever claim it."],
-  ["⚔", "Create your adventurer", "Choose a species and class, then book your first quest."],
+  ["⚔", "Create your adventurer", "Choose a race, lineage and class, then book your first quest."],
 ];
 
 /**

@@ -8,10 +8,13 @@ const PATHS: Record<string, React.ReactNode> = {
   bard: (<><path d="M16 8 C8 20 10 34 24 40 C38 34 40 20 32 8" /><path d="M16 8 H32" /><path d="M20 10 V37 M24 10 V40 M28 10 V37" /></>),
 };
 
+/** EB-02 classes reuse the starter icons that fit them. */
+const ALIASES: Record<string, string> = { vanguard: "warrior", wildstrider: "ranger", shadowblade: "rogue", luminary: "cleric", arcanist: "mage", resonant: "bard" };
+
 export function ClassIcon({ name, className = "h-10 w-10" }: { name: string; className?: string }) {
   return (
     <svg viewBox="0 0 48 48" className={className} fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
-      {PATHS[name] ?? <path d="M24 6 L28.5 18 L41 19 L31.5 27 L34.5 40 L24 33 L13.5 40 L16.5 27 L7 19 L19.5 18 Z" />}
+      {PATHS[ALIASES[name.toLowerCase()] ?? name.toLowerCase()] ?? <path d="M24 6 L28.5 18 L41 19 L31.5 27 L34.5 40 L24 33 L13.5 40 L16.5 27 L7 19 L19.5 18 Z" />}
     </svg>
   );
 }

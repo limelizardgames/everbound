@@ -6,27 +6,29 @@ import { Meter, SystemWindow } from "@/components/ui";
 
 type Cls = { key: string; label: string; hp_base: number; role?: string };
 
-/** Flavor for the starter rules; unknown classes still render from rule-set data. */
-const FLAVOR: Record<string, { quote: string; body: string; stats: [number, number, number, number]; color: string }> = {
-  warrior: { quote: "Stand behind me.", body: "First through the door and last to fall. Warriors hold the line so the rest of the party can shine.", stats: [4, 2, 1, 1], color: "#E0533D" },
-  ranger: { quote: "I saw them an hour ago.", body: "Scouts, trackers and deadly shots. Rangers read the wild like a book and strike before the enemy knows.", stats: [1, 4, 2, 1], color: "#4ADE80" },
-  rogue: { quote: "It was unlocked. Eventually.", body: "Locks, traps, pockets and plans. Rogues solve problems sideways and always know another way out.", stats: [1, 4, 3, 0], color: "#B07CFF" },
-  cleric: { quote: "Hold still. This will sting.", body: "Menders of wounds and breakers of curses. A party with a cleric walks home; a party without one is carried.", stats: [2, 1, 1, 4], color: "#F0D79A" },
-  mage: { quote: "Technically, that was the plan.", body: "Scholars of the arcane who bend the rules of the world. Fragile, brilliant, and occasionally on fire.", stats: [0, 1, 4, 3], color: "#46BDD6" },
-  bard: { quote: "Everyone remember where we parked the cart.", body: "Voices that turn the tide. Bards inspire allies, talk down trouble and remember every story worth telling.", stats: [0, 2, 2, 4], color: "#F2A541" },
+/** Flavor for the EB-02 classes (Core Rules v0.2); unknown classes still render from rule-set data.
+ *  stats = the builder's suggested starting points (Might, Grace, Vigor, Wits, Insight, Presence). */
+const FLAVOR: Record<string, { quote: string; body: string; stats: number[]; color: string }> = {
+  Vanguard: { quote: "Stand behind me.", body: "Hold the line. Stand between your friends and danger, and shove enemies where you want them.", stats: [3, 1, 2, 0, 0, 0], color: "#E0533D" },
+  Wildstrider: { quote: "I saw them an hour ago.", body: "Strike and keep moving. Read the land, spot the ambush first, and pin down what you're hunting.", stats: [0, 2, 1, 1, 2, 0], color: "#4ADE80" },
+  Shadowblade: { quote: "It was unlocked. Eventually.", body: "Find the opening. Hit hardest when an enemy is distracted, then vanish before it can answer.", stats: [0, 3, 1, 1, 1, 0], color: "#B07CFF" },
+  Luminary: { quote: "Hold still. This will sting.", body: "Keep everyone standing. Shield, heal, and see what's hidden from everyone else.", stats: [0, 1, 1, 0, 3, 1], color: "#F0D79A" },
+  Arcanist: { quote: "Technically, that was the plan.", body: "Bend the elements. Strike from range, hit whole groups, and read the magic around you.", stats: [0, 2, 1, 3, 0, 0], color: "#46BDD6" },
+  Resonant: { quote: "Everyone remember where we parked the cart.", body: "Make the whole party better. Boost a friend's roll, rattle an enemy, and hear what others miss.", stats: [0, 1, 1, 0, 1, 3], color: "#F2A541" },
 };
-const ATTRS = ["Might", "Grace", "Wits", "Spirit"];
+const ATTRS = ["Might", "Grace", "Vigor", "Wits", "Insight", "Presence"];
+const TONES = ["hp", "forest", "hp", "arcane", "xp", "xp"] as const;
 const DEFAULTS: Cls[] = [
-  { key: "warrior", label: "Warrior", hp_base: 14, role: "Frontline defender" }, { key: "ranger", label: "Ranger", hp_base: 12, role: "Scout and marksman" },
-  { key: "rogue", label: "Rogue", hp_base: 10, role: "Infiltrator and trickster" }, { key: "cleric", label: "Cleric", hp_base: 10, role: "Healer and protector" },
-  { key: "mage", label: "Mage", hp_base: 8, role: "Wielder of arcane power" }, { key: "bard", label: "Bard", hp_base: 9, role: "Inspiration and lore" },
+  { key: "Vanguard", label: "Vanguard", hp_base: 12, role: "The Unyielding Front" }, { key: "Wildstrider", label: "Wildstrider", hp_base: 9, role: "The Path Unseen" },
+  { key: "Shadowblade", label: "Shadowblade", hp_base: 8, role: "The Silent Edge" }, { key: "Luminary", label: "Luminary", hp_base: 8, role: "The Light That Endures" },
+  { key: "Arcanist", label: "Arcanist", hp_base: 6, role: "The Weaver of the Arcane" }, { key: "Resonant", label: "Resonant", hp_base: 7, role: "The Voice That Moves Worlds" },
 ];
 
 export function ClassShowcase({ classes }: { classes?: Cls[] }) {
   const list = classes?.length ? classes : DEFAULTS;
   const [sel, setSel] = useState(list[0].key);
   const c = list.find((x) => x.key === sel) ?? list[0];
-  const f = FLAVOR[c.key] ?? { quote: "A new path.", body: c.role ?? "", stats: [2, 2, 2, 2] as [number, number, number, number], color: "#46BDD6" };
+  const f = FLAVOR[c.key] ?? { quote: "A new path.", body: c.role ?? "", stats: [1, 1, 1, 1, 1, 1], color: "#46BDD6" };
   return (
     <div className="grid gap-5 lg:grid-cols-[minmax(0,320px),1fr]">
       <div role="group" aria-label="Choose a class" className="grid grid-cols-2 gap-2 lg:grid-cols-1">
@@ -40,7 +42,7 @@ export function ClassShowcase({ classes }: { classes?: Cls[] }) {
           </button>
         ))}
       </div>
-      <SystemWindow title="Class Preview" right={<span className="hud-num text-[13px] uppercase tracking-[0.2em] text-parchment/60">Base HP {c.hp_base}</span>}>
+      <SystemWindow title="Class Preview" right={<span className="hud-num text-[13px] uppercase tracking-[0.2em] text-parchment/60">Class HP +{c.hp_base}</span>}>
         <div key={c.key} className="animate-popin grid gap-6 sm:grid-cols-[auto,1fr] sm:items-center">
           <div className="relative mx-auto flex h-40 w-40 items-center justify-center rounded-full border border-white/10" style={{ background: `radial-gradient(circle, ${f.color}33, transparent 68%)`, color: f.color }}>
             <span aria-hidden className="absolute inset-2 rounded-full border border-dashed opacity-40" style={{ borderColor: f.color }} />
@@ -52,9 +54,9 @@ export function ClassShowcase({ classes }: { classes?: Cls[] }) {
             <p className="mt-3 font-display italic text-gold-light">“{f.quote}”</p>
             <p className="muted mt-2 text-sm">{f.body}</p>
             <div className="mt-4 grid grid-cols-2 gap-x-5 gap-y-2">
-              {ATTRS.map((a, i) => <Meter key={a} label={a} value={f.stats[i]} max={4} tone={i === 0 ? "hp" : i === 1 ? "forest" : i === 2 ? "arcane" : "xp"} />)}
+              {ATTRS.map((a, i) => <Meter key={a} label={a} value={f.stats[i] ?? 0} max={3} tone={TONES[i]} />)}
             </div>
-            <p className="muted mt-2 text-xs">Suggested build. You assign your own points at character creation.</p>
+            <p className="muted mt-2 text-xs">A suggested start (before race and class bonuses). You spend your own points in the character builder.</p>
           </div>
         </div>
         <div className="mt-6 text-right"><Link href="/join/" className="btn-gold btn-sm">▸ Play a {c.label}</Link></div>

@@ -82,6 +82,11 @@ function Builder() {
     return (
       <Splash text="The character builder opens soon">
         <p className="muted mt-2 text-sm">The Guild is putting the finishing touches on it. For now, your GM will help you make your adventurer at the table.</p>
+        {!viewer && (
+          <p className="muted mt-3 text-sm">
+            Guild staff: <a className="link" href={`${BASE_PATH}/join/?next=${encodeURIComponent("/builder/")}`}>sign in</a> to try the builder before it opens.
+          </p>
+        )}
         <a className="btn mt-4 inline-block" href={`${BASE_PATH}/`}>Back to the Guild</a>
       </Splash>
     );
