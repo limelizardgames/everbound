@@ -61,7 +61,7 @@ function SettingsPage() {
           <input type="hidden" name="key" value="min_age" />
           <label className="label" htmlFor="ma">Minimum age to join</label>
           <select id="ma" className="input" name="value" defaultValue={String(get("min_age") ?? 13)}>{[13, 14, 15, 16, 17, 18].map((a) => <option key={a} value={a}>{a}+</option>)}</select>
-          <p className="muted text-xs">Applies to new sign-ups. Rate individual quests 15+/18+ in the Quest Creator.</p>
+          <p className="muted text-xs">Applies to new sign-ups. Rate individual quests 15+ in the Quest Creator.</p>
           <SubmitButton className="btn-ghost">Save</SubmitButton>
         </form>
         <form action={act(saveSetting, after)} className="panel grid gap-2">
@@ -117,6 +117,38 @@ function SettingsPage() {
           <SubmitButton className="btn-ghost">Save</SubmitButton>
         </form>
       </div>
+
+      <section id="character-builder" className="mt-10">
+        <h2 className="heading mb-3 text-xl">Character builder</h2>
+        <div className="grid gap-4 lg:grid-cols-3">
+          <form action={act(saveSetting, after)} className="panel grid content-start gap-2">
+            <input type="hidden" name="key" value="builder_access" />
+            <label className="label" htmlFor="builder-access">Builder access</label>
+            <select id="builder-access" name="value" className="input" defaultValue={get("builder_access") === "everyone" ? "everyone" : "staff"}>
+              <option value="staff">Staff only</option>
+              <option value="everyone">Everyone</option>
+            </select>
+            <p className="muted text-xs">Use Staff only while testing. Everyone opens the builder to players.</p>
+            <SubmitButton className="btn-ghost">Save access</SubmitButton>
+          </form>
+          <form action={act(saveSetting, after)} className="panel grid content-start gap-2">
+            <input type="hidden" name="key" value="portrait_daily_limit" />
+            <label className="label" htmlFor="portrait-daily-limit">Daily portraits per account</label>
+            <input id="portrait-daily-limit" name="value" className="input" type="number" min={0} step={1}
+              defaultValue={Number(get("portrait_daily_limit") ?? 3)} required />
+            <p className="muted text-xs">Resets at midnight Chicago time. Set to 0 to pause portrait generation for players. Staff are exempt from this limit.</p>
+            <SubmitButton className="btn-ghost">Save daily limit</SubmitButton>
+          </form>
+          <form action={act(saveSetting, after)} className="panel grid content-start gap-2">
+            <input type="hidden" name="key" value="portrait_monthly_budget_usd" />
+            <label className="label" htmlFor="portrait-monthly-budget">Monthly site budget (USD)</label>
+            <input id="portrait-monthly-budget" name="value" className="input" type="number" min={0} step={0.01}
+              defaultValue={Number(get("portrait_monthly_budget_usd") ?? 20)} required />
+            <p className="muted text-xs">Shared by portrait generation and appearance reviews. A budget of 0 pauses both.</p>
+            <SubmitButton className="btn-ghost">Save monthly budget</SubmitButton>
+          </form>
+        </div>
+      </section>
 
       <section id="orders" className="mt-10">
         <h2 className="heading text-xl">Store orders</h2>

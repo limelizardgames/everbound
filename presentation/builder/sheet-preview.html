@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Everbound sheet preview</title>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Crimson+Pro:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>body{margin:0;background:#3a3f4a;padding:24px}.note{max-width:8.5in;margin:0 auto 14px;color:#eee;font:14px/1.5 system-ui,sans-serif}.note b{color:#f0d79a}@media screen and (max-width:700px){body{padding:8px}}@media print{.note{display:none}body{padding:0;background:#fff}}</style>
+<style id="sheetcss"></style>
+</head><body>
+<p class="note"><b>Sheet design workbench.</b> Open this file in a browser; edit <code>sheet.js</code> (its <code>CSS</code> block and markup) and refresh. Sample character: Mara, Riverfoot Halfling Wildstrider. Ctrl+P must give exactly two Letter pages. The numbers come from the rules engine; never type them into the sheet.</p>
+<div id="out"></div>
+<script src="rules-data.js"></script><script src="rules-engine.js"></script><script src="sheet.js"></script>
+<script>
+{
+  const data = window.EVERBOUND_DATA, R = window.EverboundRules, E = R.create(data);
+  const b = R.blankBuild();
+  Object.assign(b, { name: 'Mara Tallowbrook', player: 'Sam', race: 'Halfling', lineage: 'Riverfoot', cls: 'Wildstrider' });
+  b.points = { Might: 0, Grace: 2, Vigor: 1, Wits: 1, Insight: 2, Presence: 0 };
+  b.classSkills = ['Survival', 'Perception', 'Stealth']; b.kit = { pkg: 'A', bundles: ['Explorer', 'Healer'] };
+  const t = data.classes.find((c) => c.key === 'Wildstrider').tree; b.sp = ['Wildstrider:' + t[0].name, 'Wildstrider:' + t[1].name]; b.rp = ['Riverfoot:0:1'];
+  b.story = { answers: ['Mara, small and quick, with river-weed green eyes.', 'The mill town on the Silverfen; the mill burned.', 'My brother was posted at the Northern Watchtower.', 'A pressed moonpetal in a little book.', 'Leave someone behind in the water.'], bond: 'Owes Pip a debt she hasn’t paid back.', keepsake: 'Pressed moonpetal', notes: '' };
+  const d = E.derive(b);
+  document.getElementById('sheetcss').textContent = window.EverboundSheet.CSS;
+  document.getElementById('out').innerHTML = window.EverboundSheet.render(d, { conditions: ['Hidden'], lastBreath: { s: 1, f: 0 }, tokens: { 1: true } }, { portrait: 'portrait-sample.png', questions: data.backstory.questions, interactive: true });
+}
+</script>
+</body></html>

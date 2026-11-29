@@ -208,7 +208,7 @@ export function SectionHeading({ eyebrow, title, children }: { eyebrow: string; 
 
 export const RANK_LADDER = [
   { code: "F", title: "Initiate", renown: 0 }, { code: "E", title: "Explorer", renown: 100 }, { code: "D", title: "Pathfinder", renown: 300 },
-  { code: "C", title: "Vanguard", renown: 750 }, { code: "B", title: "Champion", renown: 1500 }, { code: "A", title: "Hero", renown: 3000 }, { code: "S", title: "Legend", renown: 6000 }, { code: "SS", title: "Mythic", renown: 12000 },
+  { code: "C", title: "Veteran", renown: 750 }, { code: "B", title: "Champion", renown: 1500 }, { code: "A", title: "Hero", renown: 3000 }, { code: "S", title: "Legend", renown: 6000 }, { code: "SS", title: "Mythic", renown: 12000 },
 ];
 
 /** F → SS progression track. `current` highlights a rank (e.g. the viewer's). */

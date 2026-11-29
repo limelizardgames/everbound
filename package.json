@@ -3,7 +3,9 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
+    "predev": "node scripts/copy-builder.mjs",
     "dev": "next dev",
+    "prebuild": "node scripts/copy-builder.mjs",
     "build": "next build",
     "lint": "next lint",
     "typecheck": "tsc --noEmit",

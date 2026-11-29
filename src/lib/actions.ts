@@ -499,7 +499,14 @@ export async function resolveReport(reportId: string, messageId: string, remove:
 export async function saveSetting(fd: FormData): Promise<ActionResult> {
   const key = str(fd, "key");
   const raw = str(fd, "value");
-  const value = ["chat_retention_days", "min_age", "gm_max_suspension_days", "suspension_response_hours", "allegiance_cooldown_days"].includes(key) ? Number(raw) : key === "season_start" ? new Date(raw).toISOString() : raw;
+  if (key === "builder_access" && raw !== "staff" && raw !== "everyone") throw new Error("Choose staff or everyone.");
+  if (key === "portrait_daily_limit" && (!raw || !Number.isSafeInteger(Number(raw)) || Number(raw) < 0)) {
+    throw new Error("The portrait daily limit must be a nonnegative whole number.");
+  }
+  if (key === "portrait_monthly_budget_usd" && (!raw || !Number.isFinite(Number(raw)) || Number(raw) < 0)) {
+    throw new Error("The monthly portrait budget must be a nonnegative amount.");
+  }
+  const value = ["portrait_daily_limit", "portrait_monthly_budget_usd", "chat_retention_days", "min_age", "gm_max_suspension_days", "suspension_response_hours", "allegiance_cooldown_days"].includes(key) ? Number(raw) : key === "season_start" ? new Date(raw).toISOString() : raw;
   await must(sb().from("admin_settings").upsert({ key, value, updated_at: new Date().toISOString() }));
   return "Setting saved.";
 }

@@ -3,7 +3,7 @@
 ## Running a session (Game Master)
 
 1. **Command Center → Session Manager → Schedule a session.** This creates the bookable instance and a private party room in the Tavern.
-2. At the table, open the session on a tablet. The **Roster** shows each adventurer's level, rank, seat and payment. Update HP and conditions live.
+2. At the table, open the session on a tablet. The **Roster** shows each adventurer's level, rank, seat and payment. Use **Live character sheets** for approved sheets and the roster HP and condition fields for older characters.
 3. **End session → results & rewards**: tick attendance, enter XP, gold and renown, choose loot and achievements, and write a spoiler-safe recap. Optionally add world consequences (flag ± changes, location status changes, a Chronicle story).
 4. **Submit for approval.** A Senior GM or admin reviews and clicks **Approve & publish**. Everything is applied in one database transaction: ledgers, inventory, attendance, rank-ups, quest completions, world flags, location changes, Chronicle post, and raid evaluation.
 
@@ -12,6 +12,33 @@ Safeguards built into the database:
 - Approval runs once. Re-submitting or double-clicking cannot pay out twice (idempotency keys).
 - If two tables change the same location, the second change is parked under **World Editor → Conflicting updates** for an admin to decide.
 - Rewards outside sane per-session limits are rejected.
+
+## Character sheets and approvals
+
+1. Open **Command Center → Character Approvals**. The newest requests appear first. Filter by request type and select an adventurer.
+2. Read the before-and-after changes, check the rendered sheet, and look for rules-engine to-dos. For a first submission, review the full sheet as there is no earlier build to compare.
+3. Select **Approve** to run the server check and make the sheet official. To return it, explain what the player should fix and select **Reject**. Players see the decision and your note under **My character → Character requests**.
+4. Use this queue for new sheets, older-character rebuilds, level-ups, gear or skill changes and backstory amendments. Player notes stay editable from the portal at any time.
+
+### Running live play
+
+- From **Session Manager**, open the session and select **Start session** in **Live character sheets**. Confirmed and attended seats with official sheets start at full HP. If another seat confirms during play, select **Add newly confirmed sheets** to add it without resetting the other sheets.
+- Use the compact cards or **Show full sheet** to mark HP, ability uses, conditions, Last Breath and Recovery. Use the **Lingering wound** field to record a wound that carries until the next check-in.
+- **Players can mark their own** starts off. Switch it on to let players mark their own live sheet from **My character**. The GM still handles lingering wounds.
+- Select **End fight** to clear fight-only marks and wake stable Downed adventurers at 1 HP. For a breather, enter the Recovery Dice spent and total healing rolled, then select **Record breather**. The card shows how many dice and breathers have been used.
+- Record consumed inventory items with **Use** in the roster pack. Select **End session** to close the live sheets. Play marks reset for the next session. Record attendance, rewards and the recap below in **Results & rewards**, and submit them for the existing Senior GM approval.
+
+### Granting a portrait repaint
+
+In **Character Approvals → Grant portrait**, find the approved adventurer, write the cosmetic they earned, and select **Grant repaint**. The grant gives them three attempts. They open **My character → Use a portrait grant**, paint and choose the portrait to keep. The daily account limit and the shared monthly budget still apply.
+
+### Staff rollout test and cleanup
+
+1. Keep **Settings & Orders → Character builder → Builder access** on **Staff only**. After the owner applies the additive character builder migration and Claude deploys the site and the Edge Functions, use an existing staff account, a character named exactly `TEST`, and a session with venue exactly `TEST`.
+2. Submit a sheet, review its diff and approve it. Check the updated official sheet and print view. Try notes, a request withdrawal and a rejection with a note. If testing a repaint, grant it on the test character and verify that the player can select the generated portrait.
+3. Check in the test character. Start live play, mark a few fields, check that another view updates, and verify that a player cannot mark until the GM enables the switch. Test a breather, End fight and End session. Leave real bookings and rewards alone.
+4. Confirm the test names and venue, then run [the test cleanup SQL](../supabase/undo/cleanup_test_character.sql) in the Supabase SQL Editor. Confirm the test rows are gone. If a portrait was generated, remove only the recorded test image paths from the portraits bucket, since database cleanup does not remove Storage objects.
+5. The owner can change **Builder access** to **Everyone** after the staff test passes. The same settings panel controls daily portrait attempts and the site-wide monthly spending budget.
 
 ## Fixing mistakes
 
@@ -25,7 +52,8 @@ Raids watch a world flag. The seeded *Crimson Wyrm* unlocks automatically when `
 
 - **Minimum age** to create an account: Command Center → Settings & Orders → *Minimum age to join* (default **13**). Raising it affects new sign-ups only.
 - **Under 18:** sign-up requires the player to confirm a parent or guardian's permission. Only birth month and year are stored.
-- **Age-rated quests:** in the Quest Creator, set *Age rating* (13+ to 18+) on mature quests. Booking is refused for younger players, or for anyone who hasn't added their birth month and year (they can add it once in Settings; after that only an admin can change it).
+- **Age-rated quests:** in the Quest Creator, set *Age rating* to **15+** on mature quests (there are no 18+ quests). Booking is refused for younger players, or for anyone who hasn't added their birth month and year (they can add it once in Settings; after that only an admin can change it).
+- **Playing adult for ages 15–17:** a 15–17-year-old may play a 15+ quest only if a playing adult is booked into the same session: their parent or guardian, or an adult the guardian has named in writing. *The website doesn't check this yet*: the Guild Master confirms it at check-in.
 - Content advisories on each quest tell players and guardians what to expect.
 
 ## Guild Errands & Professions
@@ -50,11 +78,11 @@ Players at Rank E and above can auction tradeable items to each other for gold. 
 
 ## Allegiances & party-vs-party (PvP)
 
-Every adventurer starts in **The Adventurers Guild**. From guild rank `allegiance_min_rank` (default **D**) they can pledge to another allegiance on **Portal → Allegiance**: **The Ashen Covenant** (defends in two-sided raids) or **The Free Companies** (choose a side at raid sign-up). Changing again is blocked for `allegiance_cooldown_days` (default **90**), and nobody can switch sides while signed up for a raid or a PvP quest. Both settings are in **Settings & Orders**.
+Every adventurer starts in **The Adventurers Guild**. From guild rank `allegiance_min_rank` (default **D**) they can pledge to another allegiance on **Portal → Allegiance**: **The Sleeper's Hand** (this season's rival faction; defends in two-sided raids) or **The Free Companies** (choose a side at raid sign-up). Changing again is blocked for `allegiance_cooldown_days` (default **90**), and nobody can switch sides while signed up for a raid or a PvP quest. Both settings are in **Settings & Orders**.
 
 - **PvP is opt-in** per adventurer (Portal → Allegiance). It can be turned off at any time unless they are signed up for a PvP quest or two-sided raid.
 - **PvP quests:** in the Quest Creator set *Party vs party* to **Skirmish** (rival parties clash) or **Contested** (rival parties race for an objective). Only opted-in adventurers can book them, and the Quest Board shows a ⚔ PvP tag. Split the table by allegiance at session zero.
-- **Two-sided raids:** in the Raid Controller tick *Two-sided raid*. Registration then requires PvP, records each adventurer's side (Covenant → defenders, Guild → raiders, Free Companies choose), and the Raid Center shows the count per side. The seeded Crimson Wyrm is two-sided.
+- **Two-sided raids:** in the Raid Controller tick *Two-sided raid*. Registration then requires PvP, records each adventurer's side (Sleeper's Hand → defenders, Guild → raiders, Free Companies choose), and the Raid Center shows the count per side. The seeded Crimson Wyrm is two-sided.
 - **Corrections:** administrators can set any adventurer's allegiance from **Players & Moderation** (reason required, ignores rank and cooldown, written to the Audit Log).
 - **Rename allegiances** (name, motto, description, colour) in **Command Center → Names & Lore** (administrators). Members stay in place. To add a new faction, insert a row in the `factions` table with a `slug` and `raid_side`.
 - Faction names are working names: check them in the trademark review along with "Everbound".

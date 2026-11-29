@@ -10,6 +10,8 @@ import {
   approveResults, cancelReservation, gmUseItem, rejectResults, saveResults, saveSessionNotes, setPaymentStatus, updateLiveState, updateSession,
 } from "@/lib/actions";
 import { Empty, PageHeader, StatusPill } from "@/components/ui";
+import { LiveCharacterPanel } from "@/components/LiveCharacterPanel";
+import type { Sheet } from "@/lib/characterTypes";
 import { SubmitButton } from "@/components/SubmitButton";
 import { Loading, useTitle } from "@/components/Guard";
 import { CHRONICLE_LABEL, LOCATION_STATUSES, dateTime, money } from "@/lib/format";
@@ -17,7 +19,7 @@ import { roleAtLeast } from "@/lib/types";
 
 type Reward = { character_id: string; attended?: boolean; xp?: number; gold?: number; renown?: number; items?: { item_id: string }[]; achievements?: string[]; note?: string };
 type Opt = { id: string; name: string };
-type R = { id: string; status: string; payment_status: string; amount_cents: number; suspension_deadline: string | null; live_hp: number | null; live_conditions: string | null; profile_id: string; character: { id: string; name: string; species: string; class: string; hp_current: number; hp_max: number; conditions: string | null; profile_id: string } };
+type R = { id: string; status: string; payment_status: string; amount_cents: number; suspension_deadline: string | null; live_hp: number | null; live_conditions: string | null; profile_id: string; character: { id: string; name: string; species: string; class: string; hp_current: number; hp_max: number; conditions: string | null; profile_id: string; sheet?: Sheet | null; portrait_url: string | null } };
 
 async function loadSession(id: string) {
   const c = sb();
@@ -25,7 +27,7 @@ async function loadSession(id: string) {
   const session = (await must(c.from("quest_sessions").select("*, template:quest_templates(id, title, slug, reward_preview)").eq("id", id).maybeSingle())) as any;
   if (!session) return null;
   const [roster, notes, results, secrets, items, achievements, flags, locations, staff] = await Promise.all([
-    must(c.from("reservations").select("id, status, payment_status, amount_cents, suspension_deadline, live_hp, live_conditions, created_at, profile_id, character:characters(id, name, species, class, hp_current, hp_max, conditions, profile_id)").eq("session_id", id).order("created_at")),
+    must(c.from("reservations").select("id, status, payment_status, amount_cents, suspension_deadline, live_hp, live_conditions, created_at, profile_id, character:characters(*)").eq("session_id", id).order("created_at")),
     must(c.from("quest_session_notes").select("notes").eq("session_id", id).maybeSingle()),
     must(c.from("session_results").select("*").eq("session_id", id).maybeSingle()),
     must(c.from("quest_template_secrets").select("*").eq("template_id", session.template.id).maybeSingle()),
@@ -55,6 +57,10 @@ export default function Page() {
 
 function SessionDetail() {
   const id = useSearchParams().get("id") ?? "";
+  return <SessionContent key={id} id={id} />;
+}
+
+function SessionContent({ id }: { id: string }) {
   const { viewer } = useViewer();
   const act = useAct();
   const { data, loading, reload } = useData(() => loadSession(id), [id]);
@@ -82,7 +88,9 @@ function SessionDetail() {
       </PageHeader>
       {!canRun && <p className="panel mb-6 text-sm">You are not the assigned GM for this session. You can view it, but only the assigned GM or a Senior GM can record results.</p>}
 
-      <div className="grid gap-6 xl:grid-cols-[1.4fr,1fr]">
+      <LiveCharacterPanel key={id} session={session} roster={all} canRun={canRun} locked={locked} onSessionChange={reload} />
+
+      <div className="mt-6 grid gap-6 xl:grid-cols-[1.4fr,1fr]">
         <section id="roster" className="panel overflow-x-auto">
           <h2 className="heading text-xl">Roster &amp; live table</h2>
           <table className="table-eb mt-3">
@@ -113,7 +121,7 @@ function SessionDetail() {
                     </td>
                     <td>{t?.level ?? "?"} / {t?.rank_code ?? "?"}</td>
                     <td>
-                      <form action={act(updateLiveState, after)} className="flex flex-wrap items-center gap-1">
+                      {r.character.sheet ? <a className="link text-xs" href="#live-play">Live sheet</a> : <form action={act(updateLiveState, after)} className="flex flex-wrap items-center gap-1">
                         <input type="hidden" name="reservation_id" value={r.id} />
                         <label className="sr-only" htmlFor={`hp-${r.id}`}>HP</label>
                         <input id={`hp-${r.id}`} name="hp" type="number" className="input w-16 min-h-[36px] py-1" defaultValue={r.live_hp ?? r.character.hp_current} max={r.character.hp_max} min={0} />
@@ -121,7 +129,7 @@ function SessionDetail() {
                         <label className="sr-only" htmlFor={`cond-${r.id}`}>Conditions</label>
                         <input id={`cond-${r.id}`} name="conditions" className="input min-h-[36px] w-28 py-1 text-xs" placeholder="conditions" defaultValue={r.live_conditions ?? r.character.conditions ?? ""} />
                         <SubmitButton className="btn-arcane btn-sm" pendingText="…">Set</SubmitButton>
-                      </form>
+                      </form>}
                     </td>
                     <td><StatusPill status={r.status} /><span className="muted block text-[11px]">{r.payment_status.replace("_", " ")}</span>{r.suspension_deadline && <span className="mt-1 block text-[11px] font-semibold text-ember-light">Suspended: must reschedule/cancel by {dateTime(r.suspension_deadline)}</span>}</td>
                     <td className="space-y-1">

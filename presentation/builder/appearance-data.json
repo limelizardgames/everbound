@@ -1,0 +1,757 @@
+{
+ "commonHair": "Short textured cut|Chin-length layers|Shoulder-length loose hair|Long tied-back hair|Practical braid|Close-cropped hair",
+ "classes": {
+  "Vanguard": {
+   "kit": "a plain padded vest over the lineage clothing, simple forearm guards, a plain iron sword, and a small undecorated wooden shield",
+   "purpose": "a beginning front-line defender"
+  },
+  "Wildstrider": {
+   "kit": "a short practical weather cape, a simple wooden bow, a small quiver, and a belt knife",
+   "purpose": "a beginning wilderness scout"
+  },
+  "Shadowblade": {
+   "kit": "a close-fitting plain leather vest, soft wrist wraps, one simple dagger, and a small utility pouch",
+   "purpose": "a beginning agile skirmisher"
+  },
+  "Luminary": {
+   "kit": "a short plain cloth stole, a simple wooden focus pendant, a small linen supply satchel, and an unadorned walking staff",
+   "purpose": "a beginning support caster"
+  },
+  "Arcanist": {
+   "kit": "a plain short over-robe with practical sleeves, a small worn spellbook, a component pouch, and a simple wooden focus rod",
+   "purpose": "a beginning arcane practitioner"
+  },
+  "Resonant": {
+   "kit": "a short practical performance vest, one narrow accent sash, a small plain wooden lute, and a leather songbook pouch",
+   "purpose": "a beginning musical adventurer"
+  }
+ },
+ "palettes": {
+  "Forest & flax": [
+   "muted forest green, flax linen, and brown leather",
+   "#53684d",
+   "#d8c9a7",
+   "#785640"
+  ],
+  "Indigo & oatmeal": [
+   "muted indigo, oatmeal linen, and dark leather",
+   "#515977",
+   "#d7ccb4",
+   "#594238"
+  ],
+  "Burgundy & stone": [
+   "muted burgundy, stone-grey cloth, and brown leather",
+   "#774955",
+   "#a7a39b",
+   "#73533e"
+  ],
+  "Ochre & charcoal": [
+   "muted ochre, charcoal cloth, and dark leather",
+   "#b28a47",
+   "#4a4d4b",
+   "#624b3c"
+  ],
+  "Teal & warm grey": [
+   "muted teal, warm grey cloth, and brown leather",
+   "#447675",
+   "#b6afa0",
+   "#7b5944"
+  ],
+  "Plum & moss": [
+   "muted plum, moss cloth, and dark leather",
+   "#705571",
+   "#6a7457",
+   "#57463a"
+  ]
+ },
+ "traits": {
+  "Human": {
+   "standard": "Human adult anatomy and natural proportions. Lineage describes a visual clothing tradition; it does not restrict ethnicity.",
+   "build": "Lean|Average|Broad|Stocky",
+   "eyes": "Brown|Hazel|Amber|Green|Grey|Blue"
+  },
+  "Elf": {
+   "standard": "Long pointed ears, elegant adult proportions, subtly angular but approachable features.",
+   "build": "Slender|Lean athletic|Moderately broad",
+   "eyes": "Brown|Hazel|Green|Grey|Blue|Muted violet"
+  },
+  "Dwarf": {
+   "standard": "Short, broad, sturdy adult proportions remain visible in every presentation.",
+   "build": "Compact and sturdy|Broad and muscular|Stocky and soft",
+   "style": "Short practical cut|Single thick braid|Paired braids|Long tied-back hair|Short hair with full beard|Braided hair and beard",
+   "eyes": "Brown|Hazel|Amber|Grey|Blue"
+  },
+  "Halfling": {
+   "standard": "Small adult stature, rounded features, broad bare feet, curly hair; never childlike or chibi.",
+   "build": "Compact and lean|Compact and average|Compact and round",
+   "style": "Short loose curls|Tousled curls|Chin-length curls|Tied-back curls|Braided curls",
+   "eyes": "Brown|Hazel|Green|Grey|Blue"
+  },
+  "Orcborn": {
+   "standard": "Strong, broad adult anatomy, pointed ears, visible lower tusks, and a humanoid face.",
+   "build": "Broad and lean|Broad and muscular|Heavy and powerful",
+   "eyes": "Brown|Hazel|Amber|Grey|Green"
+  },
+  "Beastkin": {
+   "standard": "Predominantly human face with lineage-specific animal ears and tail. No added muzzle, wings, horns, or extra tails.",
+   "build": "Lean|Average|Athletic",
+   "eyes": "Brown|Hazel|Amber|Green|Grey|Blue"
+  },
+  "Drakari": {
+   "standard": "Humanoid face with lineage-specific horns and scale patches. Preserve the handbook silhouette; do not invent wings or extra limbs.",
+   "build": "Lean|Athletic|Broad",
+   "eyes": "Amber|Gold-brown|Green|Grey|Blue"
+  },
+  "Ashborn": {
+   "standard": "Humanoid face, lineage-specific horns, and one slender tail. Horns and tail stay visible and clothing accommodates them.",
+   "build": "Lean|Average|Athletic|Broad",
+   "eyes": "Amber|Copper-brown|Grey|Green|Muted violet"
+  },
+  "Sylph": {
+   "standard": "Adult humanoid body with lineage-specific insect wings and antennae. Keep wing count, shape, and attachment consistent.",
+   "build": "Slender|Light athletic|Average",
+   "eyes": "Brown|Hazel|Green|Grey|Blue|Muted violet"
+  },
+  "Tidekin": {
+   "standard": "Aquatic humanoid anatomy with gills, fins, and webbed extremities consistent with the lineage reference.",
+   "build": "Lean|Athletic|Broad",
+   "eyes": "Amber|Sea green|Grey|Deep blue",
+   "style": "Short swept-back hair|Long tied-back hair|Practical braid|Shoulder-length hair",
+   "adapt": "Leave gills and fins unobstructed; use simple open footwear or bare webbed feet as in the reference."
+  },
+  "Skyborn": {
+   "standard": "Fully avian head and face: real beak, feathered facial structure, large feathered wings, and taloned feet. No human face or human hair.",
+   "build": "Lean avian frame|Balanced avian frame|Broad avian frame",
+   "surface": "Plumage palette",
+   "color": "Crown / face feathers",
+   "groom": "Feather arrangement",
+   "style": "Smooth natural feathers|Lightly swept crown feathers|Softly tousled crown feathers",
+   "eyes": "Amber|Gold-brown|Dark brown|Grey",
+   "personal": "No added accessory|Small carved wooden pendant|Plain woven wrist cord|Small leather belt pouch",
+   "adapt": "Use wing-root openings and split-back garments; talons stay uncovered and wings remain unobstructed."
+  },
+  "Forgeborn": {
+   "standard": "Entirely constructed face and body, including facial planes and joints. No human face, skin, organic hair, or conventional human ears.",
+   "build": "Slender articulated frame|Balanced articulated frame|Broad articulated frame",
+   "surface": "Body material",
+   "color": "Crest material",
+   "groom": "Crest arrangement",
+   "style": "Low swept-back crest|Short upright crest|Layered swept-back crest",
+   "eyes": "Soft cyan glow|Soft amber glow|Soft green glow|Soft violet glow",
+   "personal": "No added accessory|Small cloth keepsake tied to belt|Plain woven wrist cord|Small leather belt pouch",
+   "adapt": "Fit garments around projections and articulated joints; retain visible constructed hands and feet."
+  }
+ },
+ "lineages": {
+  "Highlander": {
+   "race": "Human",
+   "signature": "Human anatomy; the highland identity is carried by practical woven layers, not exclusive physical traits.",
+   "surface": "Porcelain|Fair|Warm beige|Olive|Brown|Deep brown",
+   "hair": "Black|Dark brown|Chestnut|Copper|Golden blond|Silver",
+   "detail": "Plain weave|Subtle checked weave|Narrow geometric woven border",
+   "outfit": "a wool tunic, simple woven shoulder wrap, sturdy trousers, and walking boots"
+  },
+  "Coastlander": {
+   "race": "Human",
+   "signature": "Human anatomy; coastal identity is carried by light layered clothing and useful cord fastenings.",
+   "surface": "Porcelain|Fair|Warm beige|Olive|Brown|Deep brown",
+   "hair": "Black|Dark brown|Chestnut|Copper|Golden blond|Silver",
+   "detail": "Twisted cord fastening|Flat braided fastening|Simple wooden toggle",
+   "outfit": "a linen shirt, short weather cape, cuffed trousers, and soft leather boots"
+  },
+  "Plainsfolk": {
+   "race": "Human",
+   "signature": "Human anatomy; plains identity is carried by travel-ready woven cloth and an easy-moving silhouette.",
+   "surface": "Porcelain|Fair|Warm beige|Olive|Brown|Deep brown",
+   "hair": "Black|Dark brown|Chestnut|Copper|Golden blond|Silver",
+   "detail": "Narrow woven stripe|Small geometric border|Plain contrasting hem",
+   "outfit": "a loose linen tunic, short woven mantle, practical trousers, and worn boots"
+  },
+  "Dune Dweller": {
+   "race": "Human",
+   "signature": "Human anatomy; desert identity is carried by breathable coverage and sun protection.",
+   "surface": "Porcelain|Fair|Warm beige|Olive|Brown|Deep brown",
+   "hair": "Black|Dark brown|Chestnut|Copper|Golden blond|Silver",
+   "detail": "Plain scarf edge|Thin geometric scarf border|Small knotted scarf fringe",
+   "outfit": "a breathable long-sleeved tunic, light head scarf worn back from the face, loose trousers, and wrapped boots"
+  },
+  "Frostlander": {
+   "race": "Human",
+   "signature": "Human anatomy; cold-country identity is carried by insulated layers and covered extremities.",
+   "surface": "Porcelain|Fair|Warm beige|Olive|Brown|Deep brown",
+   "hair": "Black|Dark brown|Chestnut|Copper|Golden blond|Silver",
+   "detail": "Plain wool border|Narrow woven snow-pattern border|Simple contrasting blanket stitch",
+   "outfit": "a wool tunic, modest fur-trimmed shoulder wrap, warm trousers, gloves, and lined boots"
+  },
+  "High Elf": {
+   "race": "Elf",
+   "signature": "Long pointed ears; graceful adult elven anatomy and refined facial planes.",
+   "surface": "Porcelain|Fair|Warm beige|Olive|Brown|Deep brown",
+   "hair": "Golden blond|Honey blond|Chestnut|Black|Silver",
+   "detail": "Narrow tapered ear tips|Gently upswept ear tips|Slightly longer tapered ear tips",
+   "outfit": "a plain long tunic with a narrow woven border, short mantle, fitted trousers, and light boots"
+  },
+  "Wood Elf": {
+   "race": "Elf",
+   "signature": "Long pointed ears; lean elven anatomy with an outdoors-ready silhouette.",
+   "surface": "Porcelain|Fair|Warm beige|Olive|Brown|Deep brown",
+   "hair": "Chestnut|Dark brown|Black|Copper|Moss-brown",
+   "detail": "Narrow tapered ear tips|Gently upswept ear tips|Slightly longer tapered ear tips",
+   "outfit": "a simple linen tunic, leaf-cut cloth shoulder wrap, leather belt, trousers, and flexible boots"
+  },
+  "Moon Elf": {
+   "race": "Elf",
+   "signature": "Cool pale skin, long pointed ears, and silver-toned hair consistent with the reference.",
+   "surface": "Cool ivory|Pale pearl|Soft blue-grey",
+   "hair": "Silver|Pearl white|Pale lavender",
+   "detail": "Narrow tapered ear tips|Gently upswept ear tips|Slightly longer tapered ear tips",
+   "outfit": "a simple long tunic, soft draped shawl, trousers, and light boots with restrained crescent-shaped stitching"
+  },
+  "Deep Elf": {
+   "race": "Elf",
+   "signature": "Dusky cool skin and long pointed ears; retain the reference\u2019s elven face.",
+   "surface": "Slate grey|Dusky violet|Charcoal-grey",
+   "hair": "Black|Dark plum|Silver-grey",
+   "detail": "Narrow tapered ear tips|Gently upswept ear tips|Slightly longer tapered ear tips",
+   "outfit": "a close-fitting cloth tunic, short layered wrap, practical trousers, and quiet leather boots"
+  },
+  "Frost Elf": {
+   "race": "Elf",
+   "signature": "Cool pale skin, long pointed ears, and light hair; insulated elven clothing.",
+   "surface": "Pale ivory|Cool pearl|Pale blue-grey",
+   "hair": "White|Ice silver|Pale ash blond",
+   "detail": "Narrow tapered ear tips|Gently upswept ear tips|Slightly longer tapered ear tips",
+   "outfit": "a wool tunic, small fur-edged mantle, warm trousers, gloves, and lined boots"
+  },
+  "Mountain Dwarf": {
+   "race": "Dwarf",
+   "signature": "Short, broad, dense dwarven proportions; substantial hands and strong facial structure.",
+   "surface": "Porcelain|Fair|Warm beige|Olive|Brown|Deep brown",
+   "hair": "Copper|Auburn|Dark brown|Black|Grey",
+   "detail": "Plain braid tie|One small iron braid ring|One carved stone braid bead",
+   "outfit": "a stout wool tunic, small fur shoulder wrap, reinforced trousers, and heavy boots"
+  },
+  "Hill Dwarf": {
+   "race": "Dwarf",
+   "signature": "Short, broad dwarven proportions with a grounded, sturdy silhouette.",
+   "surface": "Porcelain|Fair|Warm beige|Olive|Brown|Deep brown",
+   "hair": "Chestnut|Dark brown|Copper|Honey blond|Grey",
+   "detail": "Plain braid tie|One wooden braid bead|One small brass braid ring",
+   "outfit": "a rolled-sleeve linen shirt, simple wool vest, sturdy trousers, and walking boots"
+  },
+  "Deep Dwarf": {
+   "race": "Dwarf",
+   "signature": "Short, dense dwarven proportions and cool stone-toned skin.",
+   "surface": "Slate grey|Cool taupe|Deep stone grey",
+   "hair": "White|Silver|Ash grey|Black",
+   "detail": "Plain braid tie|One dark iron braid ring|One slate braid bead",
+   "outfit": "a thick cloth tunic, short hooded mantle, reinforced trousers, and sturdy boots"
+  },
+  "Ember Dwarf": {
+   "race": "Dwarf",
+   "signature": "Short, broad dwarven proportions; warm coloring and a practical forged-work silhouette.",
+   "surface": "Porcelain|Fair|Warm beige|Olive|Brown|Deep brown",
+   "hair": "Copper|Red auburn|Dark brown|Soot black",
+   "detail": "Plain braid tie|One copper braid ring|One dark iron braid ring",
+   "outfit": "a durable linen shirt, small plain leather apron panel, tough trousers, and heavy boots"
+  },
+  "Crystal Dwarf": {
+   "race": "Dwarf",
+   "signature": "Short, broad dwarven proportions; pale hair and restrained crystal ornament consistent with the sheet.",
+   "surface": "Fair|Cool beige|Brown|Cool taupe",
+   "hair": "White|Silver|Pale lavender",
+   "detail": "One clear crystal hair bead|One pale violet crystal hair bead|One smoky crystal hair bead",
+   "outfit": "a plain tunic, short cloth mantle with one small crystal clasp, practical trousers, and sturdy boots"
+  },
+  "Hillfoot": {
+   "race": "Halfling",
+   "signature": "Small adult halfling proportions, rounded ears, broad bare feet, and naturally curly hair.",
+   "surface": "Porcelain|Fair|Warm beige|Olive|Brown|Deep brown",
+   "hair": "Chestnut|Copper|Dark brown|Honey blond|Grey",
+   "detail": "Light foot-hair coverage|Soft foot-hair curls|Thicker foot-hair curls",
+   "outfit": "a simple shirt, short vest, knee-length trousers, and a small belt pouch"
+  },
+  "Woodfoot": {
+   "race": "Halfling",
+   "signature": "Small adult halfling proportions, broad bare feet, and curly hair.",
+   "surface": "Porcelain|Fair|Warm beige|Olive|Brown|Deep brown",
+   "hair": "Dark brown|Black|Chestnut|Copper",
+   "detail": "Light foot-hair coverage|Soft foot-hair curls|Thicker foot-hair curls",
+   "outfit": "a linen tunic, short leaf-edged cloth cape, cropped trousers, and a light belt"
+  },
+  "Riverfoot": {
+   "race": "Halfling",
+   "signature": "Small adult halfling proportions, broad bare feet, and curly hair.",
+   "surface": "Porcelain|Fair|Warm beige|Olive|Brown|Deep brown",
+   "hair": "Chestnut|Dark brown|Black|Sandy blond",
+   "detail": "Light foot-hair coverage|Soft foot-hair curls|Thicker foot-hair curls",
+   "outfit": "a rolled-sleeve shirt, short scarf, cropped trousers, and simple cord belt"
+  },
+  "Marshfoot": {
+   "race": "Halfling",
+   "signature": "Small adult halfling proportions, broad bare feet, and curly hair.",
+   "surface": "Porcelain|Fair|Warm beige|Olive|Brown|Deep brown",
+   "hair": "Black|Dark brown|Chestnut|Ash brown",
+   "detail": "Light foot-hair coverage|Soft foot-hair curls|Thicker foot-hair curls",
+   "outfit": "a simple tunic, short weather wrap, cropped trousers, and a small woven pouch"
+  },
+  "Cavefoot": {
+   "race": "Halfling",
+   "signature": "Small adult halfling proportions, broad bare feet, and curly hair.",
+   "surface": "Porcelain|Fair|Warm beige|Olive|Brown|Deep brown",
+   "hair": "Silver|Ash grey|Dark brown|Black",
+   "detail": "Light foot-hair coverage|Soft foot-hair curls|Thicker foot-hair curls",
+   "outfit": "a thick shirt, short hooded cape, cropped trousers, and a small utility belt"
+  },
+  "Mountain Orc": {
+   "race": "Orcborn",
+   "signature": "Tall, broad, muscular Orcborn anatomy; visible lower tusks and pointed ears.",
+   "surface": "Olive green|Earthy green|Warm grey-green",
+   "hair": "Black|Dark brown|Auburn",
+   "detail": "Short paired lower tusks|Medium paired lower tusks|Slightly outward-curving lower tusks",
+   "outfit": "a sturdy tunic, modest fur shoulder wrap, tough trousers, and heavy boots"
+  },
+  "Steppe Orc": {
+   "race": "Orcborn",
+   "signature": "Strong Orcborn anatomy; lower tusks, pointed ears, and a travel-ready silhouette.",
+   "surface": "Warm olive|Tan olive|Earthy brown-green",
+   "hair": "Black|Dark brown|Chestnut",
+   "detail": "Short paired lower tusks|Medium paired lower tusks|Slightly outward-curving lower tusks",
+   "outfit": "a light tunic, plain neck wrap, loose riding trousers, and worn boots"
+  },
+  "Ash Orc": {
+   "race": "Orcborn",
+   "signature": "Broad Orcborn anatomy; ash-grey skin, pointed ears, and lower tusks.",
+   "surface": "Ash grey|Charcoal-grey|Cool slate",
+   "hair": "Black|Dark grey|Silver-grey",
+   "detail": "Short paired lower tusks|Medium paired lower tusks|Slightly outward-curving lower tusks",
+   "outfit": "a dark cloth tunic, short dust wrap, reinforced trousers, and sturdy boots"
+  },
+  "Marsh Orc": {
+   "race": "Orcborn",
+   "signature": "Strong Orcborn anatomy; green skin, pointed ears, and lower tusks.",
+   "surface": "Moss green|Olive green|Deep reed green",
+   "hair": "Dark brown|Black|Moss-brown",
+   "detail": "Short paired lower tusks|Medium paired lower tusks|Slightly outward-curving lower tusks",
+   "outfit": "a simple tunic, short woven weather cape, cropped sturdy trousers, and practical boots"
+  },
+  "Frost Orc": {
+   "race": "Orcborn",
+   "signature": "Broad muscular Orcborn anatomy; pale cool skin, pointed ears, and lower tusks.",
+   "surface": "Pale grey|Cold ivory-grey|Light blue-grey",
+   "hair": "White|Silver|Pale grey",
+   "detail": "Short paired lower tusks|Medium paired lower tusks|Slightly outward-curving lower tusks",
+   "outfit": "a heavy wool tunic, small fur mantle, lined trousers, gloves, and winter boots"
+  },
+  "Wolfkin": {
+   "race": "Beastkin",
+   "signature": "Predominantly human face; upright wolf ears and one full wolf tail. No muzzle.",
+   "surface": "Fair|Warm beige|Olive|Brown|Deep brown",
+   "hair": "Ash grey|Charcoal|Silver|Warm brown",
+   "detail": "Grey fur with pale tail underside|Charcoal fur with silver tips|Brown fur with cream underside",
+   "outfit": "a linen tunic, short wool shoulder wrap, practical trousers with a tail opening, and walking boots"
+  },
+  "Foxkin": {
+   "race": "Beastkin",
+   "signature": "Predominantly human face; pointed fox ears and one bushy fox tail. No muzzle or extra tails.",
+   "surface": "Fair|Warm beige|Olive|Brown|Deep brown",
+   "hair": "Copper|Auburn|Dark brown|Cream blond",
+   "detail": "Russet fur with cream tail tip|Dark brown fur with pale tail tip|Cream fur with warm ear tips",
+   "outfit": "a simple tunic, short split mantle, flexible trousers with a tail opening, and soft boots"
+  },
+  "Catkin": {
+   "race": "Beastkin",
+   "signature": "Predominantly human face; triangular cat ears and one long feline tail. No muzzle.",
+   "surface": "Fair|Warm beige|Olive|Brown|Deep brown",
+   "hair": "Black|Dark brown|Ash grey|Copper",
+   "detail": "Dark fur with subtle tail rings|Grey tabby ears and tail|Russet striped ears and tail",
+   "outfit": "a close-fitting cloth tunic, short shoulder wrap, flexible trousers with a tail opening, and quiet boots"
+  },
+  "Rabbitkin": {
+   "race": "Beastkin",
+   "signature": "Predominantly human face; long rabbit ears and a small round rabbit tail. No muzzle.",
+   "surface": "Fair|Warm beige|Olive|Brown|Deep brown",
+   "hair": "Sandy blond|Cream|Chestnut|Ash brown",
+   "detail": "Cream ears and tail|Sandy ears with pale inner fur|Brown ears with pale tail",
+   "outfit": "a simple linen shirt, light vest, easy-moving trousers with a small tail opening, and flexible boots"
+  },
+  "Bearkin": {
+   "race": "Beastkin",
+   "signature": "Predominantly human face; rounded bear ears, small bear tail, and a broad powerful build. No muzzle.",
+   "surface": "Fair|Warm beige|Olive|Brown|Deep brown",
+   "hair": "Dark brown|Chestnut|Black|Honey brown",
+   "detail": "Brown ears and tail|Black ears and tail|Honey-brown ears and tail",
+   "outfit": "a broad-cut tunic, small wool mantle, sturdy trousers with a small tail opening, and heavy boots"
+  },
+  "Wyrmkin": {
+   "race": "Drakari",
+   "signature": "Humanoid face with swept-back horns and warm red scale patches on the temples, shoulders, and arms. No added wings.",
+   "surface": "Porcelain|Fair|Warm beige|Olive|Brown|Deep brown",
+   "hair": "Auburn|Copper|Dark brown",
+   "detail": "Rust-red scale patches|Deep crimson scale patches|Copper-red scale patches",
+   "outfit": "a plain tunic tailored clear of shoulder scales, short mantle, trousers, and sturdy boots"
+  },
+  "Serpentkin": {
+   "race": "Drakari",
+   "signature": "Humanoid face, swept-back horns, and fine cool-toned scales along the temples, neck, and arms. No added wings.",
+   "surface": "Porcelain|Fair|Warm beige|Olive|Brown|Deep brown",
+   "hair": "Black|Blue-black|Dark teal",
+   "detail": "Blue-green fine scales|Deep teal fine scales|Slate-blue fine scales",
+   "outfit": "a light wrap tunic, narrow sash, flexible trousers, and soft boots"
+  },
+  "Drakekin": {
+   "race": "Drakari",
+   "signature": "Strong humanoid frame, backward-pointing horns, and dark robust scales on shoulders and arms. No added wings.",
+   "surface": "Porcelain|Fair|Warm beige|Olive|Brown|Deep brown",
+   "hair": "Black|Deep violet-black|Charcoal",
+   "detail": "Charcoal scale patches|Dark violet scale patches|Deep slate scale patches",
+   "outfit": "a reinforced cloth tunic, plain shoulder wrap, tough trousers, and sturdy boots"
+  },
+  "Crystaldrake": {
+   "race": "Drakari",
+   "signature": "Humanoid face with faceted crystalline horns and small iridescent scale patches. No added wings.",
+   "surface": "Fair|Cool beige|Olive|Brown|Deep brown",
+   "hair": "Silver|Pale lavender|Pearl white",
+   "detail": "Lavender crystal facets|Pale blue crystal facets|Pearl crystal facets",
+   "outfit": "a plain tunic, short mantle fastened around rather than over crystal growths, trousers, and light boots"
+  },
+  "Thornscale": {
+   "race": "Drakari",
+   "signature": "Humanoid face with branching thorn-like horns and angular earth-toned scale ridges. No added wings.",
+   "surface": "Porcelain|Fair|Warm beige|Olive|Brown|Deep brown",
+   "hair": "Auburn|Dark brown|Copper",
+   "detail": "Bronze-brown scale ridges|Rust-brown scale ridges|Dark umber scale ridges",
+   "outfit": "a simple tunic with reinforced scale openings, short weather wrap, trousers, and rugged boots"
+  },
+  "Cinderborn": {
+   "race": "Ashborn",
+   "signature": "Humanoid face; curved horns, red-toned skin, and one slender pointed tail.",
+   "surface": "Muted brick red|Warm russet|Deep ember red",
+   "hair": "Black|Auburn|Dark brown",
+   "detail": "Dark swept-back horns|Dark gently curled horns|Dark close-curved horns",
+   "outfit": "a plain wrap tunic, short split mantle, trousers with a tail opening, and leather boots"
+  },
+  "Duskhorn": {
+   "race": "Ashborn",
+   "signature": "Humanoid face; curved dark horns, violet-grey skin, and one slender pointed tail.",
+   "surface": "Dusky violet|Cool mauve-grey|Deep violet-grey",
+   "hair": "Black|Dark plum|Silver-grey",
+   "detail": "Swept-back dark horns|Gently curled dark horns|Close-curved dark horns",
+   "outfit": "a layered cloth tunic, short shawl, trousers with a tail opening, and soft boots"
+  },
+  "Paleash": {
+   "race": "Ashborn",
+   "signature": "Humanoid face; pale skin, pale hair, small swept-back horns, and one slender tail.",
+   "surface": "Ash ivory|Pale warm grey|Cool pearl",
+   "hair": "White|Silver|Pale ash blond",
+   "detail": "Light grey horn tips|Warm ivory horn tips|Soft charcoal horn tips",
+   "outfit": "a simple tunic, light short mantle, trousers with a tail opening, and worn boots"
+  },
+  "Thornhorn": {
+   "race": "Ashborn",
+   "signature": "Humanoid face; branching antler-like horns with small leaves and a slender tail with sparse leafy growths.",
+   "surface": "Warm beige|Olive|Brown|Deep brown",
+   "hair": "Auburn|Chestnut|Dark brown",
+   "detail": "Small muted green leaves|Small olive leaves|Sparse amber leaves",
+   "outfit": "a plain tunic, short leaf-edged wrap, trousers with a tail opening, and practical boots"
+  },
+  "Smokeborn": {
+   "race": "Ashborn",
+   "signature": "Humanoid face; curled horns, dark smoky skin with pale flowing markings, and one slender tail.",
+   "surface": "Smoke grey|Charcoal-grey|Deep blue-grey",
+   "hair": "Silver|Ash grey|Black",
+   "detail": "Fine pale swirling markings|Soft broken smoke-like markings|Narrow flowing pale markings",
+   "outfit": "a plain tunic, short dust scarf, trousers with a tail opening, and sturdy boots"
+  },
+  "Butterfly Sylph": {
+   "race": "Sylph",
+   "signature": "Adult humanoid proportions with paired broad butterfly wings and slender antennae; preserve reference wing anatomy.",
+   "surface": "Porcelain|Fair|Warm beige|Olive|Brown|Deep brown",
+   "hair": "Chestnut|Auburn|Black|Honey blond",
+   "detail": "Muted violet wings with ochre borders|Dusty rose wings with cream borders|Warm amber wings with plum borders",
+   "outfit": "a light linen tunic with wing-root openings, split-back short vest, flexible trousers, and light boots"
+  },
+  "Moth Sylph": {
+   "race": "Sylph",
+   "signature": "Adult humanoid proportions with soft broad moth wings and feathered antennae.",
+   "surface": "Porcelain|Fair|Warm beige|Olive|Brown|Deep brown",
+   "hair": "Cream blond|White|Chestnut|Ash brown",
+   "detail": "Cream wings with soft brown eyespots|Taupe wings with muted ochre eyespots|Warm grey wings with pale eyespots",
+   "outfit": "a soft linen tunic with wing-root openings, short open-backed shoulder wrap, trousers, and light boots"
+  },
+  "Dragonfly Sylph": {
+   "race": "Sylph",
+   "signature": "Adult humanoid proportions; four long narrow translucent dragonfly wings and fine antennae.",
+   "surface": "Porcelain|Fair|Warm beige|Olive|Brown|Deep brown",
+   "hair": "Deep teal|Blue-black|Black|Silver",
+   "detail": "Pale teal translucent wing veins|Pale blue translucent wing veins|Soft violet translucent wing veins",
+   "outfit": "a fitted linen tunic with clear wing-root openings, narrow belt, flexible trousers, and light boots"
+  },
+  "Cicada Sylph": {
+   "race": "Sylph",
+   "signature": "Adult humanoid proportions; long clear veined cicada wings carried downward and fine antennae.",
+   "surface": "Porcelain|Fair|Warm beige|Olive|Brown|Deep brown",
+   "hair": "Copper|Chestnut|Dark brown|Honey blond",
+   "detail": "Warm amber wing veins|Muted copper wing veins|Pale olive-gold wing veins",
+   "outfit": "a simple linen tunic, split-back vest clear of the wings, practical trousers, and light boots"
+  },
+  "Lacewing Sylph": {
+   "race": "Sylph",
+   "signature": "Adult humanoid proportions; delicate translucent lace-veined wings and slender antennae.",
+   "surface": "Porcelain|Fair|Warm beige|Olive|Brown|Deep brown",
+   "hair": "Black|Silver|Pale lavender|Dark brown",
+   "detail": "Pale green lace-like wing veins|Pearl lace-like wing veins|Pale lavender lace-like wing veins",
+   "outfit": "a fine linen tunic with wing-root openings, short split shoulder drape, flexible trousers, and soft boots"
+  },
+  "Riverkin": {
+   "race": "Tidekin",
+   "signature": "Humanoid aquatic face with visible gills, small fin-like ears, scales, and webbed extremities.",
+   "surface": "Muted river green|Soft blue-green|Grey-green",
+   "hair": "Dark teal|Black|River green",
+   "detail": "Fine pale flank speckles|Subtle darker scale mottling|Soft pale fin edges",
+   "outfit": "a simple quick-drying linen tunic, short woven wrap, cropped trousers, and straps clear of gills and fins"
+  },
+  "Sharkkin": {
+   "race": "Tidekin",
+   "signature": "Angular aquatic face with shark-like features, gills, dorsal and limb fins, and webbed extremities.",
+   "surface": "Slate blue-grey|Steel grey|Deep blue-grey",
+   "hair": "Charcoal|Blue-black|Slate grey",
+   "detail": "Pale underside shading|Subtle darker back shading|Fine pale fin edging",
+   "outfit": "a durable sleeveless tunic, narrow belt, cropped trousers, and openings for dorsal and limb fins"
+  },
+  "Reefkin": {
+   "race": "Tidekin",
+   "signature": "Humanoid aquatic face, gills, colorful scaled skin, and prominent coral-like fin crests.",
+   "surface": "Muted turquoise|Reef blue-green|Soft sea green",
+   "hair": "Deep teal|Dark blue|Auburn",
+   "detail": "Muted coral fin edges|Muted golden fin edges|Muted rose fin edges",
+   "outfit": "a plain sleeveless tunic, short woven sash, cropped trousers, and one small shell fastening clear of fins"
+  },
+  "Raykin": {
+   "race": "Tidekin",
+   "signature": "Humanoid aquatic face, gills, broad ray-like head fins, smooth aquatic skin, and webbed extremities.",
+   "surface": "Soft blue-grey|Muted sea blue|Slate teal",
+   "hair": "Blue-black|Dark brown|Slate grey",
+   "detail": "Small pale fin spots|Soft pale fin edging|Faint mottled fin pattern",
+   "outfit": "a loose simple tunic with a broad open neckline, narrow belt, and cropped trousers clear of fins"
+  },
+  "Deepkin": {
+   "race": "Tidekin",
+   "signature": "Dark aquatic skin, gills, fin-like ears, and restrained luminous body markings; retain the humanoid aquatic face.",
+   "surface": "Deep indigo|Dark ocean blue|Blue-black",
+   "hair": "Black|Midnight blue|Deep violet",
+   "detail": "Sparse pale cyan luminous dots|Fine soft blue luminous lines|Small muted violet luminous spots",
+   "outfit": "a dark plain tunic with clear gill openings, short split wrap, and practical cropped trousers"
+  },
+  "Hawkin": {
+   "race": "Skyborn",
+   "signature": "True hawk head with a hooked beak; feathered body, large feathered wings, and taloned feet. Never a human face.",
+   "surface": "Russet-brown plumage|Warm brown plumage|Dark brown plumage",
+   "hair": "Russet crown feathers|Dark brown crown feathers|Tawny crown feathers",
+   "detail": "Fine breast streaks|Soft barred wing feathers|Darker shoulder feather tips",
+   "outfit": "a simple linen tunic with wing openings, short split mantle, cropped trousers, and leg wraps above exposed talons"
+  },
+  "Eaglekin": {
+   "race": "Skyborn",
+   "signature": "True eagle head with a strong hooked beak; feathered body, broad wings, and taloned feet. Never a human face.",
+   "surface": "Brown plumage with pale head|Golden-brown plumage with cream head|Dark brown plumage with ivory head",
+   "hair": "White crown feathers|Cream crown feathers|Pale gold crown feathers",
+   "detail": "Subtle dark wing tips|Warm mottled shoulder feathers|Soft pale neck feather edging",
+   "outfit": "a plain broad-cut tunic with wing openings, short split mantle, cropped trousers, and leg wraps above exposed talons"
+  },
+  "Falconkin": {
+   "race": "Skyborn",
+   "signature": "True falcon head with compact hooked beak and dark cheek markings; feathered wings and taloned feet. Never a human face.",
+   "surface": "Slate-brown plumage|Cool grey plumage|Warm brown plumage",
+   "hair": "Slate crown feathers|Dark grey crown feathers|Brown crown feathers",
+   "detail": "Narrow dark cheek marks|Broader dark cheek marks|Dark cheek marks with fine breast barring",
+   "outfit": "a close-fitting tunic with wing openings, short split shoulder cloth, cropped trousers, and light leg wraps"
+  },
+  "Owlkin": {
+   "race": "Skyborn",
+   "signature": "True owl head with a round facial disc and short hooked beak; soft broad wings and taloned feet. Never a human face.",
+   "surface": "Tawny cream plumage|Warm grey plumage|Soft brown plumage",
+   "hair": "Cream facial-disc feathers|Pale grey facial-disc feathers|Warm ivory facial-disc feathers",
+   "detail": "Fine speckled facial-disc border|Soft dark facial-disc border|Subtle mottled facial-disc border",
+   "outfit": "a soft tunic with wing openings, short split hoodless mantle, cropped trousers, and leg wraps"
+  },
+  "Ravenkin": {
+   "race": "Skyborn",
+   "signature": "True raven head with a dark pointed beak; dark feathered body, broad wings, and taloned feet. Never a human face.",
+   "surface": "Black plumage with blue sheen|Charcoal plumage with violet sheen|Soft black plumage with green sheen",
+   "hair": "Blue-black crown feathers|Violet-black crown feathers|Charcoal crown feathers",
+   "detail": "Sleek throat feathers|Slightly shaggy throat feathers|Layered throat feathers",
+   "outfit": "a plain tunic with wing openings, short split weather mantle, cropped trousers, and leg wraps"
+  },
+  "Stoneforged": {
+   "race": "Forgeborn",
+   "signature": "Fully constructed face and body of fitted stone plates; visible crafted joints and inset luminous eyes. No human skin.",
+   "surface": "Warm granite|Cool grey stone|Sandy stone",
+   "hair": "Matching stone crest|Darker stone crest|Paler stone crest",
+   "detail": "Subtle chiselled edges|Fine shallow carved borders|Gently weathered plate edges",
+   "outfit": "a plain cloth tabard, short wool shoulder wrap, utility belt, and straps clear of articulated joints"
+  },
+  "Ironforged": {
+   "race": "Forgeborn",
+   "signature": "Fully constructed iron face and body with articulated metal joints and inset luminous eyes. No human skin.",
+   "surface": "Dark iron|Brushed steel-grey|Blackened iron",
+   "hair": "Matching iron crest|Dark steel crest|Brushed steel crest",
+   "detail": "Light brushed finish|Subtle hammered finish|Small honest wear marks",
+   "outfit": "a simple cloth tabard, narrow scarf, utility belt, and protective cloth ties clear of joints"
+  },
+  "Bronzeforged": {
+   "race": "Forgeborn",
+   "signature": "Fully constructed bronze face and body with articulated metal joints and inset luminous eyes. No human skin.",
+   "surface": "Warm bronze|Aged bronze|Dark bronze",
+   "hair": "Bronze crest|Dark bronze crest|Golden bronze crest",
+   "detail": "Light engraved borders|Subtle hammered finish|Small areas of green patina",
+   "outfit": "a plain linen tabard, small cloth shoulder drape, utility belt, and flexible ties clear of joints"
+  },
+  "Woodforged": {
+   "race": "Forgeborn",
+   "signature": "Fully constructed carved wooden face and body; articulated branch-like joints and small leafy growths. No human skin.",
+   "surface": "Warm oak|Dark walnut|Honey ash wood",
+   "hair": "Carved wooden crest|Braided wooden tendrils|Short branch-like crest",
+   "detail": "Sparse small green leaves|Sparse small olive leaves|Sparse small amber leaves",
+   "outfit": "a simple cloth tunic fitted around wooden growths, narrow woven sash, and belt clear of joints"
+  },
+  "Crystalforged": {
+   "race": "Forgeborn",
+   "signature": "Fully constructed faceted crystal face and body with articulated joints and inset luminous eyes. No human skin.",
+   "surface": "Pale lavender crystal|Pale blue crystal|Pearl-clear crystal",
+   "hair": "Lavender crystal crest|Pale blue crystal crest|Pearl crystal crest",
+   "detail": "Fine angular facets|Broad polished facets|Mixed small and medium facets",
+   "outfit": "a plain cloth tabard, short split mantle, and simple belt fitted between crystal projections"
+  }
+ },
+ "refBounds": {
+  "Ashborn": {
+   "Male": [
+    60,
+    455
+   ],
+   "Female": [
+    525,
+    944
+   ]
+  },
+  "Beastkin": {
+   "Male": [
+    60,
+    511
+   ],
+   "Female": [
+    546,
+    979
+   ]
+  },
+  "Drakari": {
+   "Male": [
+    60,
+    476
+   ],
+   "Female": [
+    548,
+    942
+   ]
+  },
+  "Dwarf": {
+   "Male": [
+    60,
+    453
+   ],
+   "Female": [
+    528,
+    932
+   ]
+  },
+  "Elf": {
+   "Male": [
+    60,
+    460
+   ],
+   "Female": [
+    525,
+    941
+   ]
+  },
+  "Forgeborn": {
+   "Male": [
+    60,
+    472
+   ],
+   "Female": [
+    532,
+    946
+   ]
+  },
+  "Halfling": {
+   "Male": [
+    60,
+    465
+   ],
+   "Female": [
+    533,
+    945
+   ]
+  },
+  "Human": {
+   "Male": [
+    60,
+    457
+   ],
+   "Female": [
+    525,
+    937
+   ]
+  },
+  "Orcborn": {
+   "Male": [
+    60,
+    476
+   ],
+   "Female": [
+    538,
+    955
+   ]
+  },
+  "Skyborn": {
+   "Male": [
+    60,
+    453
+   ],
+   "Female": [
+    519,
+    936
+   ]
+  },
+  "Sylph": {
+   "Male": [
+    60,
+    448
+   ],
+   "Female": [
+    521,
+    927
+   ]
+  },
+  "Tidekin": {
+   "Male": [
+    60,
+    467
+   ],
+   "Female": [
+    533,
+    952
+   ]
+  }
+ },
+ "refColumns": [
+  4,
+  318,
+  618,
+  918,
+  1218,
+  1532
+ ]
+}

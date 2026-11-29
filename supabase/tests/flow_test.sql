@@ -515,7 +515,7 @@ reset role;
 update admin_settings set value = '"F"' where key = 'allegiance_min_rank';
 select set_config('request.jwt.claim.sub', '00000000-0000-0000-0000-00000000000a', false);
 set role authenticated;
-select t_assert(pledge_allegiance((select v from ids where k='charA'), (select v from ids where k='fCov')) like 'You now serve The Ashen Covenant%', 'pledge to the Covenant');
+select t_assert(pledge_allegiance((select v from ids where k='charA'), (select v from ids where k='fCov')) like 'You now serve The Sleeper''s Hand%', 'pledge to the Covenant');
 select t_assert((select count(*) from allegiance_changes where character_id = (select v from ids where k='charA')) = 1, 'change recorded and visible to owner');
 select t_expect_error($$select pledge_allegiance((select v from ids where k='charA'), (select v from ids where k='fFree'))$$, 'changed allegiance recently');
 -- PvP quest needs opt-in
@@ -551,7 +551,7 @@ set role authenticated;
 update factions set name = 'Hacked' where slug = 'ashen-covenant';
 select t_expect_error($$insert into admin_settings (key, value) values ('guild_oaths', '[{"oath":"x","plain":"y"}]')$$, 'row-level security|permission');
 reset role;
-select t_assert((select name from factions where slug = 'ashen-covenant') = 'The Ashen Covenant', 'players cannot rename allegiances');
+select t_assert((select name from factions where slug = 'ashen-covenant') = 'The Sleeper''s Hand', 'players cannot rename allegiances');
 select set_config('request.jwt.claim.sub', '00000000-0000-0000-0000-0000000000f2', false);
 set role authenticated;
 update factions set name = 'The Cinder Pact', motto = 'Feed the flame' where slug = 'ashen-covenant';

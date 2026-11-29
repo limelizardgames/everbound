@@ -18,8 +18,8 @@ export default function HowItWorks() {
           shows a verified public profile.
         </Section>
         <Section n="2" title="Register your adventurer">
-          Choose a species, a class and a handful of attribute points. That is it — the Guild Master teaches the rest at the table. New to tabletop roleplaying? You are
-          exactly who we built this for.
+          Sign in and open <Link className="link" href="/portal/character/">My character</Link> to get started. The character builder guides you through lineage,
+          class, attributes, starting gear and story. Submit your choices for Guild Master approval when the builder is open to players.
         </Section>
         <Section n="3" title="Accept quests">
           The Quest Board lists hosted adventures at our partner game store. Reserve a seat, join a waitlist if the table is full, and see every upcoming booking on your
@@ -42,6 +42,17 @@ export default function HowItWorks() {
           Auction Hall. Errands never grant XP or renown, so rank is always earned at the table.
         </Section>
       </div>
+
+      <section id="character-sheets" className="panel mt-6">
+        <h2 className="heading text-2xl">Build, print and play</h2>
+        <ol className="muted mt-3 list-decimal space-y-3 pl-5 text-sm leading-relaxed">
+          <li>Once the builder is open to players, anyone can build a character and print a draft. Sign in to save across devices, request a portrait or submit your sheet for review.</li>
+          <li>Check <Link className="link" href="/portal/character/">My character</Link> for your request status and any message from your GM. You can withdraw a pending request there. After approval, use <strong>Print official sheet</strong> for a two-page Letter copy.</li>
+          <li>Use <strong>Request a change</strong>, <strong>Request a level-up</strong> or <strong>Request a backstory amendment</strong> to propose an update to your official sheet. You can save your personal notes any time. If you see <strong>Rebuild needed</strong>, open the builder to bring your older character up to the current rules.</li>
+          <li>At the table, open <strong>Live session</strong> in My character. You can see the GM&apos;s marks as they happen. Your GM can let you mark your own sheet for that session. Your next session starts with fresh HP, ability uses and Recovery Dice.</li>
+          <li>You can generate up to three portraits per day by default while building. After approval, ask your GM about earned cosmetic repaints. If you receive a grant, open <strong>Use a portrait grant</strong> to paint and choose a replacement.</li>
+        </ol>
+      </section>
 
       <div className="divider-ornament" aria-hidden>✦</div>
 

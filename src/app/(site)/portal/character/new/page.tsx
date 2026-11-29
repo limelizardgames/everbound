@@ -2,7 +2,7 @@
 import { useEffect } from "react";
 import { useRouter } from "next/navigation";
 import { sb, must } from "@/lib/supabase";
-import { useViewer } from "@/lib/viewer";
+import { isStaff, useViewer } from "@/lib/viewer";
 import { useData } from "@/lib/useData";
 import { useAct } from "@/lib/toast";
 import { createCharacter } from "@/lib/actions";
@@ -17,11 +17,17 @@ export default function NewCharacter() {
   const { viewer, refresh } = useViewer();
   const router = useRouter();
   const act = useAct();
+  const { data: builderAccess, loading: accessLoading } = useData(async () => {
+    const row = await must(sb().from("admin_settings").select("value").eq("key", "builder_access").maybeSingle());
+    return row?.value === "everyone";
+  }, []);
+  const useBuilder = isStaff(viewer) || builderAccess === true;
   const { data: rs, loading } = useData(async () => (await must(sb().from("rule_sets").select("name, version, definition").eq("is_active", true).maybeSingle())) as { name: string; version: number; definition: RuleSetDefinition } | null, []);
   useEffect(() => {
-    if (viewer?.character) router.replace("/portal/character/");
-  }, [viewer?.character, router]);
-  if (loading) return <Loading />;
+    if (viewer?.character || useBuilder) router.replace("/portal/character/");
+  }, [viewer?.character, router, useBuilder]);
+  if (loading || accessLoading || viewer?.character || useBuilder) return <Loading />;
+  if (builderAccess === undefined) return <p role="alert" className="muted">Registration is temporarily unavailable. Reload to try again.</p>;
   if (!rs) return <p className="muted">No rule set is active yet. Ask a Guild Master.</p>;
   const def = rs.definition;
   return (

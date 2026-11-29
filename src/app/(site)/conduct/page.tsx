@@ -73,9 +73,10 @@ export default function ConductPage() {
         </Article>
 
         <Article n="IV" title="Young Adventurers (ages 13–17)">
-          <p>Everbound is for ages 13 and up. Some quests carry a higher age rating (for example 15+) because of their themes, and only adventurers of that age can book them.</p>
+          <p>Everbound is for ages 13 and up. Some quests are rated 15+ because of their themes, and only adventurers aged 15 or older can book them. There are no 18+ quests.</p>
           <ul>
             <li>Adventurers under 18 need a parent or guardian&apos;s permission, confirmed when they claim their card.</li>
+            <li>Adventurers aged 15–17 can play a 15+ quest only with a <strong>playing adult</strong> booked into the same session: their parent or guardian, or another adult their parent or guardian has named in writing.</li>
             <li>Adults must never ask a minor for personal contact details, invite them to private chats or meet-ups outside Guild events, or send them private messages on other platforms.</li>
             <li>Content at a table with players under 18 stays appropriate for the youngest player present.</li>
             <li>If an adventurer under 18 is suspended, we will contact their parent or guardian.</li>

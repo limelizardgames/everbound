@@ -40,3 +40,7 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# character builder copies (scripts/copy-builder.mjs)
+/public/builder/
+/supabase/functions/_shared/builder/

@@ -34,8 +34,8 @@ create unique index if not exists factions_one_default on public.factions (is_de
 insert into public.factions (slug, name, motto, description, color, raid_side, is_default, sort) values
   ('adventurers-guild', 'The Adventurers Guild', 'Protect the realm',
    'Everyone starts here. Defend the towns, recover the sigils and stand against what wakes beyond the gate.', 'gold', 'attackers', true, 1),
-  ('ashen-covenant', 'The Ashen Covenant', 'Serve the Wyrm',
-   'Cultists who want the Crimson Wyrm free. They sabotage sigil hunts and guard the Wyrm''s lair when the raid comes.', 'ember', 'defenders', false, 2),
+  ('ashen-covenant', 'The Sleeper''s Hand', 'Serve the Wyrm',
+   'Cultists who call the Crimson Wyrm "the Sleeper" and want it free. They sabotage sigil hunts and guard the Wyrm''s lair when the raid comes.', 'ember', 'defenders', false, 2),
   ('free-companies', 'The Free Companies', 'Gold before glory',
    'Mercenaries loyal to coin. They take contracts from either side and can tip a close fight.', 'arcane', 'either', false, 3)
 on conflict (slug) do nothing;

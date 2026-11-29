@@ -7,7 +7,7 @@ export type Oath = { oath: string; plain: string };
 const NUMERALS = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X"];
 
 const DEFAULTS: [string, string, string][] = [
-  ["I", "Raise no blade against a guildmate.", "Respect every player. No harassment or bullying."],
+  ["I", "Raise no blade against a guildmate outside the field of honour.", "Respect every player. No harassment or bullying. Fighting other players happens only in opt-in, refereed PvP."],
   ["II", "Let the X be honoured, and the tale turn aside.", "Respect the safety tools, no questions asked."],
   ["III", "Wear the villain's mask, never the villain's heart.", "Your character can be a villain. You can't be a jerk."],
   ["IV", "Guard the true names of others as your own.", "Never share anyone's personal details."],

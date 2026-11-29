@@ -15,7 +15,7 @@ insert into public.rank_definitions (code, title, renown_required, sort, card_de
   ('F', 'Initiate', 0, 1, 'iron'),
   ('E', 'Explorer', 100, 2, 'bronze'),
   ('D', 'Pathfinder', 300, 3, 'bronze'),
-  ('C', 'Vanguard', 750, 4, 'silver'),
+  ('C', 'Veteran', 750, 4, 'silver'),
   ('B', 'Champion', 1500, 5, 'silver'),
   ('A', 'Hero', 3000, 6, 'gold'),
   ('S', 'Legend', 6000, 7, 'mythril'),

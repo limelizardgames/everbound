@@ -7,7 +7,7 @@ insert into public.quest_templates (slug, title, quest_type, status, summary, de
   suggested_level, party_min, party_max, est_minutes, location_id, reward_preview, content_advisories, pvp_mode) values
   ('clash-at-the-ashen-crossroads', 'Clash at the Ashen Crossroads', 'party', 'published',
    'Two rival parties race to claim a lost sigil fragment on the Ashen Road.',
-   E'A courier carrying a fragment of an ancient sigil was ambushed where the Ashen Road meets the old King''s Road. Both the Guild and the Ashen Covenant know where it fell.\n\nThis is a party-vs-party quest: two parties of opposing allegiances, one table, one Guild Master refereeing. Whoever holds the fragment at sundown moves the world toward their side.',
+   E'A courier carrying a fragment of an ancient sigil was ambushed where the Ashen Road meets the old King''s Road. Both the Guild and the Sleeper''s Hand know where it fell.\n\nThis is a party-vs-party quest: two parties of opposing allegiances, one table, one Guild Master refereeing. Whoever holds the fragment at sundown moves the world toward their side.',
    'D', 'SS', 'hard', 3, 4, 8, 180, (select id from public.locations where slug = 'ashen-road'),
    '80 gold · 50 renown · sigil fragment for your side', array['Player-vs-player combat', 'Combat'], 'contested')
 on conflict (slug) do nothing;
@@ -16,7 +16,7 @@ insert into public.quest_template_secrets (template_id, gm_notes, npcs, encounte
 select id, 'Split the table into two parties by allegiance. The fragment is hidden in the overturned cart; both sides get one clue at the start.',
        'Wounded courier (neutral, will help whoever treats him kindly)',
        'Fog rolls in at the halfway mark: ranged attacks at disadvantage. Free Companies characters may switch sides once, if paid.',
-       'Guild win: ancient_sigils +1. Covenant win: the fragment is lost and the Covenant gains a foothold on the Ashen Road.'
+       'Guild win: ancient_sigils +1. Sleeper''s Hand win: the fragment is lost and the Hand gains a foothold on the Ashen Road.'
 from public.quest_templates where slug = 'clash-at-the-ashen-crossroads'
 on conflict (template_id) do nothing;
 
