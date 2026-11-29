@@ -13,6 +13,7 @@ on:
       - "presentation/builder/rules-data.json"
       - "presentation/builder/portrait-prompt.js"
       - "presentation/builder/appearance-data.json"
+      - "presentation/builder/refs/crops/**"
       - "scripts/copy-builder.mjs"
       - ".github/workflows/functions.yml"
   workflow_dispatch:
