@@ -7,7 +7,7 @@ import { useData } from "@/lib/useData";
 import { useViewer } from "@/lib/viewer";
 import { Loading } from "@/components/Guard";
 import { QuestCard } from "@/components/QuestCard";
-import { Crest } from "@/components/Crest";
+import { BRAND, Crest } from "@/components/Crest";
 import { MagicCircle } from "@/components/MagicCircle";
 import { HeroAtlas } from "@/components/HeroAtlas";
 import { RankLadder, SectionHeading, StatusPill, SystemWindow } from "@/components/ui";
@@ -200,8 +200,9 @@ function Hero({ stats }: { stats: Stats | null }) {
       <HeroAtlas />
       <div className="container-eb relative grid items-center gap-10 py-16 sm:py-24 lg:grid-cols-[1.1fr,1fr]">
         <div className="text-center lg:text-left">
-          <p className="eyebrow">Everbound · The Living Adventurers Guild</p>
-          <h1 className="heading mt-4 text-4xl font-bold leading-tight sm:text-6xl">Your Legend<br />Begins Here</h1>
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src={BRAND.fancy} alt="Everbound: The Living Adventurers Guild" width={1400} height={467} className="mx-auto w-full max-w-lg drop-shadow-[0_8px_24px_rgba(0,0,0,.6)] lg:mx-0" />
+          <h1 className="heading mt-6 text-4xl font-bold leading-tight sm:text-6xl">Your Legend<br />Begins Here</h1>
           <p className="mx-auto mt-5 max-w-xl text-lg text-parchment/85 lg:mx-0">
             A real-world tabletop adventure with a persistent online guild. Your character, your loot and your choices carry over from table to table — and the world remembers.
           </p>

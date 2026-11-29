@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Crest } from "@/components/Crest";
+import { BRAND } from "@/components/Crest";
 import { CalmToggle } from "@/components/CalmToggle";
 
 const COLS: [string, [string, string][]][] = [
@@ -15,13 +15,8 @@ export function SiteFooter() {
       <div aria-hidden className="pointer-events-none absolute -bottom-10 left-1/2 -translate-x-1/2 select-none whitespace-nowrap font-display text-[18vw] font-bold leading-none tracking-[0.08em] text-white/[0.025]">EVERBOUND</div>
       <div className="container-eb relative grid gap-10 py-14 md:grid-cols-[1.4fr,2fr]">
         <div>
-          <div className="flex items-center gap-3">
-            <Crest className="h-12 w-12" glow />
-            <div>
-              <p className="font-display text-xl font-bold tracking-[0.2em] text-gold-light">EVERBOUND</p>
-              <p className="font-ui text-[12px] font-semibold uppercase tracking-[0.3em] text-parchment/60">The Living Adventurers Guild</p>
-            </div>
-          </div>
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src={BRAND.full} alt="Everbound: The Living Adventurers Guild" className="h-28 w-auto" />
           <p className="muted mt-4 max-w-sm text-sm">A real-world tabletop adventure with a persistent online guild. The world remembers what its players have done.</p>
           <Link href="/join/" className="btn-gold btn-sm mt-5">How to Join</Link>
         </div>

@@ -1,4 +1,4 @@
-import { Crest } from "@/components/Crest";
+import { BRAND } from "@/components/Crest";
 
 const TIER: Record<string, string> = {
   founding: "from-[#2a2114] via-[#101827] to-[#2a2114] border-gold",
@@ -26,13 +26,8 @@ export function GuildCard({ cardNumber, name, rank, tier = "standard", qrSvg, cl
       <div className="absolute inset-[5px] rounded-[8px] border border-gold/30" />
       <div className="relative flex h-full p-[7%]">
         <div className="flex flex-1 flex-col justify-between pr-2">
-          <div className="flex items-center gap-1.5">
-            <Crest className="h-[2.2em] w-[2.2em]" />
-            <div className="leading-tight">
-              <div className="font-display text-[0.95em] font-bold tracking-[0.18em] text-gold-light">EVERBOUND</div>
-              <div className="text-[0.45em] uppercase tracking-[0.25em] text-parchment/70">Adventurers Guild</div>
-            </div>
-          </div>
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src={BRAND.side} alt="Everbound: The Living Adventurers Guild" className="h-[2.3em] w-auto max-w-full self-start" />
           <div>
             <div className="text-[0.45em] uppercase tracking-[0.25em] text-parchment/60">{tier === "founding" ? "Founding Member" : "Guild Member"}</div>
             <div className="font-display text-[1.05em] leading-tight text-parchment">{name || "Adventurer"}</div>
