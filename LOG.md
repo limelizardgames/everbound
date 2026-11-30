@@ -1317,3 +1317,25 @@ Don't edit the migration, `characterTypes.ts`, `characterActions.ts`, or anythin
 - Best crafted gear equal to top loot, or just below it?
 - Keep 5 professions with gathering through errands and contracts, or add gathering professions?
 - Real-time crafting, or instant?
+
+### 2026-11-30 11:19 CT — Claude (cloud session, via desktop app)
+**Task:** Owner answered the four crafting questions (2026-11-30):
+- Website plus quick table crafting.
+- Crafted gear just below top loot.
+- Add gathering professions.
+- Instant for small crafts, timed for big ones.
+**Done:**
+- Recorded the crafting direction in EB-12 (Approved); the details are listed under Still open.
+- Wrote the **Crafting and Gathering Proposal** (Claude doc: claude.ai/artifact/BxgA9xatSowQNPC8fij4Qd):
+  - **Professions:** 3 gathering professions (Mining, Herbalism, Skinning) with their own slot (2 crafting + 1 gathering).
+  - **Gathering:** tier limits, four sources (expeditions with profession bonuses, gathering spots at the table, after-fight harvest, contracts), DCs 10/13/16.
+  - **Crafting on the website:** the approved §10 rules unchanged, plus craft times (instant up to Novice gear and consumables; 2h / 8h / 24h) and a queue.
+  - **Quick crafts at the table:** 7 of them, one per Breather, always Common.
+  - **Keeping loot on top:** signature items and unique raid Legendary powers.
+  - **Materials:** about 55 across 10 regions by tier, with Epic trophies and parts.
+  - **Recipes:** 66 (the 16 existing keep their materials and levels).
+  - **Build plan:** 3 steps.
+**Changed (pushed to `main`):** `presentation/pdf_src/EB-12_Decisions_Log.md`, `LOG.md`.
+**Next / open:**
+- **Owner:** review the proposal and its decisions list (everything marked ✎).
+- **After approval:** item rarity and durability per item (Phase 5 gear part), then crafting and gathering on the site, then the GM Table Gather & Craft panel.
