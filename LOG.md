@@ -1223,3 +1223,34 @@ Don't edit the migration, `characterTypes.ts`, `characterActions.ts`, or anythin
 - **Not yet built:** scripts for the 47 outline-only quests, written one act ahead of the tables. Claude can draft Act 1's next scripts on request.
 - **If v0.3 changes after the playtest:** rerun the 28 new cards to match.
 - **ChatGPT:** sync the device folder to `main`.
+
+### 2026-11-30 08:36 CT — Claude (cloud session, via desktop app)
+**Task:** Owner (08:15): "Let's work on building out more then. If this is going to work, we need to make it last and have players able to really dive into the world and take their time." (After asking whether the world would last about a year with many players.)
+**Done (all draft until approved in EB-12):**
+- **Pacing for a year:** each act now has season weeks (Act 1: 1-12, Act 2: 11-25, Act 3: 23-40, Act 4: 39-52). An act ends when its gate is met and its earliest week has passed. Key story quests have "not before" weeks.
+- **46 more quests (101 total, 105 sessions):** Acts 2 and 3 filled out. Act 4 is now a ten-week War for the Sealgate (muster, war fronts, oaths, a PvP tourney, the Breach and the Antechamber as world quests) before raid nights in weeks 50-52.
+  - Act 3's *The Prophet Unmasked* exposes the Hand's agent inside the Guild, since Calloway already flees in Act 1.
+- **Six new Act 4 creatures** and a war readiness counter (public).
+- **Contract board:** repeatable jobs for 10 regions, drawn by code (for example HL-0417), with foes fitted to party level, size and difficulty.
+  - The GM Table has a new **Contracts** tab that draws contracts, opens codes, and adds level-scaled foes to the fight.
+  - The site and Python generators match on 8,130 test draws.
+  - Gold and renown amounts are a proposal.
+- **Twelve monthly world events**, each with a combined world result.
+- **GM Table Search** now covers events and act pacing.
+- **Docs:**
+  - The atlas doc has a new "Making it last a year" section, a twelve-week Act 1 plan and the new quests and creatures.
+  - The atlas page has a year-at-a-glance chart, the events and a contract sampler.
+**Changed (pushed to `main`: 8ee495d, 341f077, 8b7732d):**
+- New: `presentation/world/data/quests_more.py`, `contracts.py`, `events.py`, `src/lib/contracts.ts`.
+- Changed:
+  - World: `presentation/world/data/quests.py`, `creatures.py`, `build_world.py`, `README.md`, `world.json`, `world_creatures.json`.
+  - GM Table: `src/lib/gmReference.ts`, `src/app/(site)/gm/table/page.tsx`, `presentation/tools/gm/build_gm_reference.py`, `supabase/functions/gm-reference/reference.json`.
+  - Database and repo: `supabase/world_season1.sql` (adds war_readiness), `.gitignore` (Python caches), `LOG.md`.
+**Next / open:**
+- **Owner:**
+  - Run the updated `supabase/world_season1.sql` (it replaces the earlier copy; safe to run again).
+  - Decide: the pacing weeks, contract gold and renown, event rewards, and Act 4 as a ten-week war.
+  - When the raid unlocks, set its registration and start dates for weeks 50-52.
+- **Not done:** the acts diagram in the atlas doc still shows Act 4 as "The Sealgate" (the doc tool refused the widget update).
+- **Claude:** script Act 1's outline quests ahead of the tables.
+- **ChatGPT:** sync the device folder to `main`; art for the 34 new creature cards.
