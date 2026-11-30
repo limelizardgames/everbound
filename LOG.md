@@ -1201,3 +1201,25 @@ Don't edit the migration, `characterTypes.ts`, `characterActions.ts`, or anythin
 **Next / open:**
 - **Owner:** approve v0.3 (checklist at the end of the doc). On approval, Claude will update `cards.json` (27 cards) and the Bestiary (ghouls 29 HP at L3, gatekeeper 85 HP for four L2 players), record the decision in EB-12, and rebuild the GM Table reference. Optional: a party-level box on the GM Table that scales foes as they're added.
 - ChatGPT: sync the device folder to `main`.
+
+### 2026-11-30 01:08 CT — Claude (cloud session, via desktop app)
+**Task:** Owner (2026-11-29): "I now want you to fully into creating the full world and map. Along with creatures in each area. This will be the full map of the game once it is up and going. I want you to work on this as much as you can. I need to know how I'm going to get the stories, quests, and full world play going."
+**Done (all draft until the owner approves it in EB-12; approved cards and the Missing Caravan script untouched):**
+- **The realm of Caldreth:** history, five sigils, six factions, 12 regions (two frontier regions stay fogged all season).
+- **Places:** 45 in total. The 10 existing places keep their coordinates and text; 35 are new and load hidden.
+- **Quests and acts:** four acts with gates; 55 quests (8 already scripted); 6 new world counters, added beside the existing ones.
+- **Creatures:** 28 new region creature cards using the v0.3 numbers.
+- **Site (live):** new World map with terrain art, fog until a region is discovered, the Underdeep inset, and hidden places shown faded to staff. GM Table Search now finds places, quests and the draft creatures.
+- **Docs:**
+  - Atlas and campaign plan: claude.ai/artifact/Kokbzn8tu2vrCVGimhKGrL (one open comment for the owner: is Brother Calloway OK as the Hollow Prophet?).
+  - Clickable atlas page: claude.ai/artifact/KwBXz9n3r3JyGrvUyEYTmz.
+**Changed (pushed to `main`, df767ef):**
+- New: `presentation/world/` (`README.md`, `data/realm.py`, `data/places.py`, `data/creatures.py`, `data/quests.py`, `build_world.py`, `draw_map.py`, `world.json`, `world_creatures.json`, `map/caldreth_atlas.svg`, `map/caldreth_atlas_parchment.svg`), `public/world/map-terrain.webp`, `src/lib/worldGeo.ts`, `supabase/world_season1.sql`.
+- Changed: `src/components/WorldMap.tsx`, `src/app/(site)/world/page.tsx`, `src/app/(site)/gm/table/page.tsx`, `src/lib/gmReference.ts`, `presentation/tools/gm/build_gm_reference.py`, `supabase/functions/gm-reference/reference.json`.
+- `LOG.md`.
+**Next / open:**
+- **Owner:** run `supabase/world_season1.sql` in the SQL Editor (sent as `Everbound_World_Season1_Database_Update.txt`). It adds the new places hidden and the new counters, and files the Crimson Peaks under their own region.
+- **Owner decisions:** the realm and its premise; Calloway as the Prophet; v0.3 numbers for the new creatures; art for the 28 new cards. Record each approval in EB-12.
+- **Not yet built:** scripts for the 47 outline-only quests, written one act ahead of the tables. Claude can draft Act 1's next scripts on request.
+- **If v0.3 changes after the playtest:** rerun the 28 new cards to match.
+- **ChatGPT:** sync the device folder to `main`.
