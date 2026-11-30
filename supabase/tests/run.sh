@@ -14,3 +14,4 @@ psql "$DB" -q -v ON_ERROR_STOP=1 -f supabase/content_rules_v02.sql
 psql "$DB" -v ON_ERROR_STOP=1 -f supabase/tests/builder_test.sql | grep -E '^(---|BUILDER TESTS)'
 psql "$DB" -v ON_ERROR_STOP=1 -f supabase/tests/gm_table_test.sql | grep -E '^(---|GM TABLE TESTS)'
 psql "$DB" -v ON_ERROR_STOP=1 -f supabase/tests/crafting_test.sql | grep -E '^(---|CRAFTING TESTS)'
+psql "$DB" -v ON_ERROR_STOP=1 -f supabase/tests/crafting_v2_test.sql | grep -E '^(---|CRAFTING V2 TESTS)'

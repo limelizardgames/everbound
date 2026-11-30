@@ -12,7 +12,7 @@ import { shortDate } from "@/lib/format";
 
 type Row = { quantity: number; item: { id: string; name: string; description: string; rarity: string; item_type: string; gear_slot: string | null; rune_property: string | null; rune_slots: string[] | null } };
 type Piece = { id: string; rarity: string; durability: number; max_durability: number; properties: string[]; maker_name: string | null; created_at: string;
-  item: { id: string; name: string; description: string | null; gear_slot: string; built_in: string | null; repair_profession: string | null } };
+  item: { id: string; name: string; description: string | null; gear_slot: string; built_in: string | null; repair_profession: string | null; recipe_by: string | null } };
 type L = { id: number; resource: string; amount: number; reason: string; created_at: string };
 
 const GEAR = ["weapon", "focus", "armor", "shield", "trinket"];
@@ -33,7 +33,7 @@ export default function Inventory() {
   const { data, reload } = useData(async () => {
     const [inv, pieces, ledger] = await Promise.all([
       must(sb().from("inventory_balances").select("quantity, item:items(id, name, description, rarity, item_type, gear_slot, rune_property, rune_slots)").eq("character_id", cid!)),
-      must(sb().from("item_instances").select("id, rarity, durability, max_durability, properties, maker_name, created_at, item:items(id, name, description, gear_slot, built_in, repair_profession)").eq("character_id", cid!).eq("status", "held").order("created_at", { ascending: false })),
+      must(sb().from("item_instances").select("id, rarity, durability, max_durability, properties, maker_name, created_at, item:items(id, name, description, gear_slot, built_in, repair_profession, recipe_by)").eq("character_id", cid!).eq("status", "held").order("created_at", { ascending: false })),
       must(sb().from("ledger_entries").select("id, resource, amount, reason, created_at").eq("character_id", cid!).order("created_at", { ascending: false }).limit(40)),
     ]);
     return { inv: inv as unknown as Row[], pieces: pieces as unknown as Piece[], ledger: ledger as L[] };
@@ -68,7 +68,7 @@ export default function Inventory() {
                   <span className={p.durability === 0 ? "text-ember-light" : "text-parchment"}>{"■".repeat(p.durability)}</span><span className="text-parchment/30">{"□".repeat(p.max_durability - p.durability)}</span>
                   {p.durability === 0 && <span className="ml-2 text-ember-light">Broken</span>}
                 </p>
-                {p.maker_name && <p className="muted text-xs">Made by {p.maker_name}</p>}
+                {(p.maker_name || p.item.recipe_by) && <p className="muted text-xs">{[p.maker_name && `Made by ${p.maker_name}`, p.item.recipe_by && `Recipe by ${p.item.recipe_by}`].filter(Boolean).join(" · ")}</p>}
                 <div className="mt-auto flex flex-wrap gap-2 pt-3">
                   {p.durability < p.max_durability && <>
                     <form action={act(() => repairItem(viewer.character!.id, p.id, "guild"), after)}><SubmitButton className="btn-ghost btn-sm">Guild repair</SubmitButton></form>

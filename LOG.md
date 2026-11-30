@@ -1529,3 +1529,48 @@ The Recipe Workshop and the GM Gather & Craft panel come next.
 - **Owner:** check the Workshop, Inventory and Auction Hall on the live site.
   - The check query from 14:30 should show 24 masters, 124 recipes, 5 gathering roles and RLS on.
 - **Then:** the Recipe Workshop and the GM Gather & Craft panel, then the beta rule books.
+
+### 2026-11-30 14:55 CT — Claude (cloud session, via desktop app)
+**Task:** Owner (14:38) said "Work on that next": crafting build steps 3–4, the Recipe Workshop and the GM Table Gather & Craft panel.
+**Done:**
+- **Migration `20261130000002_crafting_v2.sql`, the Recipe Workshop:**
+  - `propose_invention` checks the written budget.
+    - Gear is a plain catalog base item with one property allowed on that slot.
+    - Consumables and food get one effect, capped by tier ✎. Journeyman heals average 9 or less (about 2d6+2) and Master 14 or less (about 3d6+3). Bombs are 2d6 in 1 square or 3d6 in 3. Bonuses are +1 or +2. Resist DCs are 12–13 or 12–14. Meals give up to +3/+4 max HP.
+    - Materials: Journeyman uses 5–8 with at least one Uncommon (Rare at most); Master uses 8–12 with at least one Rare.
+    - Limits: skill 4 and a specialization, one invention in progress, and 3 per profession per season. One special case per profession per season, flagged for a Senior GM.
+  - **Rediscovery:** the same profession, kind and effect, plus two-thirds of the materials of an approved invention, counts as a rediscovery.
+  - **Trial craft:** fails on 1–20 (1–40 for a rediscovery) and the materials are lost. A success makes the item, whose card carries "Recipe by" from the start, and goes to review. A rediscovery learns the recipe straight away and gets 3× XP.
+  - **Review:** `review_invention` is Senior GM only and can't be used on your own invention. It can rename the recipe. Approval gives 3× recipe XP and sends a notification; sending it back needs a note.
+  - **Secret recipes:** the recipe and ingredient read policies now hide an invented recipe's materials from anyone who hasn't learned it (`_knows_recipe`). The items stay public.
+  - **Licences:** `set_recipe_sharing` (private, licence, or free) and `learn_licence`.
+    - Paid licences need Auction Hall rank E. The inventor gets the price minus the 5% house cut.
+    - Licences can't be resold. You can make the recipe only while you specialize in its craft.
+  - `get_licences` lists the item, inventor, price, learner count and "also worked out by". `craft()` now handles invented recipes. `get_auctions` adds `recipe_by`.
+- **Same migration, the GM Table tools:**
+  - **`gm_gather`:**
+    - **Spots:** the player's check plus the gathering bonus (+1/+2/+3) and the +2 tie, against DC 10, 13 or 16. Success gives 1d3, +1 per 5 over the DC; failure gives 1. The tie adds +1, and a natural 1 is flagged as noise. One haul per adventurer per spot; a spot runs dry after 3.
+    - **Harvests:** 1 material per adventurer per fight, and each creature once.
+    - Materials must be within the gathering tier, and Epic/Legendary can never be gathered. Both modes grant gathering XP.
+  - **`gm_quick_craft`:** the 7 quick crafts. Specialists get +2. Success spends the materials. A failed field draught still loses 1 Moonpetal. A field repair restores +1, or +2 on 17+, once per piece per session.
+  - Both require the assigned GM (or a Senior GM) and are logged.
+- **Content:** added Camp Meal, Miner's Pick (3 g) and Skinner's Knife (2 g).
+- **Site:**
+  - **Workshop:** new Inventions tab (`InventionsPanel`) with a guided proposal form, trial craft, status and review notes, and sharing controls. Invented and licensed recipes show in the recipe list.
+  - **Auction Hall:** new "Recipe licences" tab.
+  - **GM:** `/gm/inventions` Senior GM review queue, linked in the GM nav. GM Table gets a "Gather & craft" tab (`GatherCraftTab`) with gathering and harvests, quick crafts, masters' marks and wear. The GM Table tabs now wrap on phones.
+  - **Inventory and Auction Hall** show "Recipe by". The sheet's recipe book lists invented, licensed and rediscovered recipes and the My inventions rows.
+  - **How it works** has an inventions line.
+- **Tests:** new `supabase/tests/crafting_v2_test.sql` (34 checks), and the full suite passes.
+  - Undo was tested, then redo twice.
+  - The owner's two update files were applied twice on a simulated live database that already had v1.
+  - tsc, lint and the build pass.
+  - A mocked-browser smoke test covered the Inventions tab, the licences tab, the GM review queue and the GM Table tab at 1280px and 390px. The only console errors were the mock's realtime socket.
+  - The GM Table Party tab already overflowed 85px on phones before this change (not fixed here).
+**Changed (on `claude/character-builder`, not on `main` until the owner runs the SQL):**
+- Added: `supabase/migrations/20261130000002_crafting_v2.sql`, `supabase/undo/20261130000002_crafting_v2_undo.sql`, `supabase/tests/crafting_v2_test.sql`, `src/components/InventionsPanel.tsx`, `src/components/GatherCraftTab.tsx`, `src/app/(site)/gm/inventions/page.tsx`.
+- Changed: `supabase/content_crafting_v1.sql`, `supabase/setup.sql`, `supabase/tests/run.sh`, `presentation/tools/crafting/crafting_data.py`, `presentation/tools/crafting/build_crafting.py`, `src/lib/actions.ts`, `src/lib/gmTable.ts`, `src/lib/craftingSheet.ts`, `src/components/GmNav.tsx`, `src/app/(site)/portal/workshop/page.tsx`, `src/app/(site)/portal/inventory/page.tsx`, `src/app/(site)/auction/page.tsx`, `src/app/(site)/gm/table/page.tsx`, `src/app/(site)/how-it-works/page.tsx`, `LOG.md`.
+**Next / open:**
+- **Owner:** run `Everbound_Crafting2_Part1_Database.txt` and then `Everbound_Crafting2_Part2_Content.txt`, both "without RLS", then say "push".
+- **Not built:** Guild Map and Survey Map bonuses, and recipe scrolls teaching recipes (still manual). Invention trial crafts are instant even for Journeyman/Master gear.
+- **Then:** the printable rule books for the beta demo (no quest book).

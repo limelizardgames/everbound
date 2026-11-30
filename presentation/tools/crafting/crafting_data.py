@@ -214,6 +214,9 @@ GEAR = [
     ('mothlight-shawl', 'Mothlight Shawl', 'trinket', 10, 'tailoring', 'Steady', 'Trinket with Steady built in. Fenn Lacewing\'s signature.'),
     ('ravens-eye-monocle', 'Raven\'s-eye Monocle', 'trinket', 15, 'artificing', None, 'Trinket: Edge on Lore to study magic. Corvin Ashbury\'s signature.'),
     ('clockwork-sparrow', 'Clockwork Sparrow', 'trinket', 15, 'artificing', None, 'Trinket: once per session it scouts one room ahead and reports back. Tinker Brassjaw\'s signature.'),
+    # gathering tools: Edge at gathering spots
+    ('miners-pick', 'Miner\'s Pick', None, 3, None, None, 'Gathering tool: Edge on checks at Mining spots.'),
+    ('skinners-knife', 'Skinner\'s Knife', None, 2, None, None, 'Gathering tool: Edge on checks at Skinning spots and harvests.'),
     # belt items (no durability, no quality roll)
     ('travelers-pack', 'Traveler\'s Pack', 'belt', 10, None, None, '+1 belt slot.'),
     ('herb-pouch', 'Herb Pouch', 'belt', 5, None, None, '+1 belt slot, for draughts and herbs only.'),
@@ -258,6 +261,7 @@ GOODS = [
     ('saltmere-grand-platter', 'Saltmere Grand Platter', 'consumable', 'rare', 'Party meal. Well Fed: +4 max HP. Barnaby Gills\'s signature.'),
     ('glowing-cup-ale', 'Glowing Cup Ale', 'consumable', 'rare', 'Well Fed: see in the dark for the session. Grub Foamcap\'s signature.'),
     # runescribing
+    ('camp-meal', 'Camp Meal', 'consumable', 'common', 'A quick craft at the table. Well Fed for up to 4 people: one Common food buff each.'),
     ('guild-map', 'Guild Map', 'consumable', 'common', 'Show it to the quartermaster: +1 of each material on your next expedition in that region.'),
     ('scroll-of-light', 'Scroll of Light', 'consumable', 'common', 'Bright for a scene.'),
     ('scroll-of-warding', 'Scroll of Warding', 'consumable', 'common', 'One ally gets +1 Guard for a fight (counts toward the gear cap).'),

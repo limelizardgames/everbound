@@ -17,6 +17,7 @@ import { ATTRS, FIGHT_CONDITIONS, type Sheet } from "@/lib/characterTypes";
 import { Empty, PageHeader, StatusPill } from "@/components/ui";
 import { Loading, useTitle } from "@/components/Guard";
 import { LiveCharacterPanel } from "@/components/LiveCharacterPanel";
+import { GatherCraftTab } from "@/components/GatherCraftTab";
 import {
   KIND_LABEL, creature, loadReference, mdToHtml, searchReference, statNum, type QuestScript, type RefEntry, type RefKind, type Reference,
 } from "@/lib/gmReference";
@@ -40,7 +41,12 @@ type Session = {
 type Secrets = { gm_notes: string | null; npcs: string | null; encounter_notes: string | null; consequence_hooks: string | null } | null;
 
 const SEATED = ["confirmed", "pending_payment", "attended", "waitlisted", "no_show"];
-const TABS = [["party", "Party"], ["story", "Story"], ["foes", "Foes"], ["board", "Contracts"], ["search", "Search"]] as const;
+/** Tonight's party: the checked-in adventurers, or everyone confirmed before anyone is checked in. */
+function partyFor(roster: Seat[]) {
+  const anyIn = roster.some((r) => r.checked_in_at && r.status !== "canceled");
+  return roster.filter((r) => SEATED.includes(r.status) && (anyIn ? r.checked_in_at : ["confirmed", "attended"].includes(r.status)));
+}
+const TABS = [["party", "Party"], ["story", "Story"], ["foes", "Foes"], ["board", "Contracts"], ["craft", "Gather & craft"], ["search", "Search"]] as const;
 type Tab = (typeof TABS)[number][0];
 
 export default function Page() {
@@ -147,7 +153,7 @@ function TableContent({ id }: { id: string }) {
 
       <div className="sticky top-0 z-20 -mx-4 mb-5 border-b border-arcane/30 bg-midnight-950/95 px-4 py-2 backdrop-blur no-print">
         <div className="flex flex-wrap items-center gap-2">
-          <nav className="flex gap-1" aria-label="GM Table">
+          <nav className="flex flex-wrap gap-1" aria-label="GM Table">
             {TABS.map(([k, label]) => (
               <button key={k} type="button" onClick={() => setTab(k)} aria-current={tab === k ? "page" : undefined}
                 className={`btn-sm ${tab === k ? "btn-gold" : "btn-ghost"}`}>{label}{k === "foes" && foes.data?.some((f) => !f.defeated) ? ` · ${foes.data.filter((f) => !f.defeated).length}` : ""}</button>
@@ -164,6 +170,7 @@ function TableContent({ id }: { id: string }) {
       {tab === "story" && <StoryTab session={session} secrets={secrets} scripts={scripts} script={script} canRun={canRun} reload={reload} run={run} ref_={ref} openEntry={setOpen} foesReload={foes.reload} />}
       {tab === "foes" && <FoesTab session={session} roster={roster} foes={foes.data ?? []} reload={foes.reload} canRun={canRun} run={run} ref_={ref} openEntry={setOpen} />}
       {tab === "board" && <BoardTab session={session} roster={roster} canRun={canRun} run={run} ref_={ref} openEntry={setOpen} onAdded={async () => { await foes.reload(); setTab("foes"); }} />}
+      {tab === "craft" && <GatherCraftTab party={partyFor(roster)} canRun={canRun} run={run} />}
       {tab === "search" && <SearchTab q={q} setQ={setQ} ref_={ref} openEntry={setOpen} />}
 
       {open && <EntryDrawer entry={open} onClose={() => setOpen(null)} canAdd={canRun} onAddFoe={async (n) => {

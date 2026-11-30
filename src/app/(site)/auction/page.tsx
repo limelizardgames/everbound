@@ -7,7 +7,7 @@ import { isSupabaseConfigured } from "@/lib/env";
 import { useData } from "@/lib/useData";
 import { useViewer, isStaff } from "@/lib/viewer";
 import { useAct } from "@/lib/toast";
-import { cancelAuction, createAuction, createInstanceAuction, placeBid } from "@/lib/actions";
+import { cancelAuction, createAuction, createInstanceAuction, learnLicence, placeBid } from "@/lib/actions";
 import { Empty, PageHeader, RankBadge, StatusPill, SystemWindow } from "@/components/ui";
 import { SubmitButton } from "@/components/SubmitButton";
 import { SetupNotice } from "@/components/SetupNotice";
@@ -17,9 +17,11 @@ type Auction = {
   id: string; item_id: string; item_name: string; item_description: string | null; item_type: string; rarity: string; quantity: number;
   start_price: number; buy_now_price: number | null; current_bid: number | null; min_next_bid: number; bid_count: number; status: string;
   final_price: number | null; ends_at: string; seller_name: string; is_mine: boolean; i_am_top: boolean;
-  instance_id: string | null; durability: number | null; max_durability: number | null; properties: string[] | null; built_in: string | null; maker_name: string | null;
+  instance_id: string | null; durability: number | null; max_durability: number | null; properties: string[] | null; built_in: string | null; maker_name: string | null; recipe_by: string | null;
 };
 type Owned = { quantity: number; item: { id: string; name: string; rarity: string; is_tradeable: boolean; item_type: string; gear_slot: string | null } };
+type Licence = { recipe_id: string; name: string; profession_key: string; required_level: number; item_name: string; item_description: string | null; item_type: string; gear_slot: string | null;
+  inventor_name: string | null; sharing: string; price: number; learners: number; rediscovered_by: string[]; i_know: boolean };
 type Piece = { id: string; rarity: string; bound: boolean; properties: string[]; item: { name: string; is_tradeable: boolean; built_in: string | null } };
 const GEAR = ["weapon", "focus", "armor", "shield", "trinket"];
 const RANKS = ["F", "E", "D", "C", "B", "A", "S", "SS"];
@@ -42,20 +44,22 @@ function timeLeft(endsAt: string, now: number) {
 
 function AuctionHall() {
   useTitle("Auction Hall");
-  const tab = useSearchParams().get("tab") === "mine" ? "mine" : "active";
+  const q = useSearchParams().get("tab");
+  const tab = q === "mine" ? "mine" : q === "licences" ? "licences" : "active";
   const { viewer, refresh } = useViewer();
   const act = useAct();
   const now = useNow();
   const charId = viewer?.character?.id;
   const { data, reload } = useData(async () => {
-    const [auctions, settings, owned, pieces] = await Promise.all([
-      must(sb().rpc("get_auctions", { p_tab: tab })),
+    const [auctions, licences, settings, owned, pieces] = await Promise.all([
+      tab === "licences" ? Promise.resolve([]) : must(sb().rpc("get_auctions", { p_tab: tab })),
+      tab === "licences" ? must(sb().rpc("get_licences")) : Promise.resolve([]),
       must(sb().from("admin_settings").select("key, value").in("key", ["auction_min_rank", "auction_listing_fee", "auction_fee_percent"])),
       charId ? must(sb().from("inventory_balances").select("quantity, item:items(id, name, rarity, is_tradeable, item_type, gear_slot)").eq("character_id", charId)) : Promise.resolve([]),
       charId ? must(sb().from("item_instances").select("id, rarity, bound, properties, item:items(name, is_tradeable, built_in)").eq("character_id", charId).eq("status", "held")) : Promise.resolve([]),
     ]);
     const set = Object.fromEntries((settings as { key: string; value: unknown }[]).map((s) => [s.key, s.value]));
-    return { auctions: auctions as Auction[], minRank: String(set.auction_min_rank ?? "E"), listFee: Number(set.auction_listing_fee ?? 2), cut: Number(set.auction_fee_percent ?? 5), owned: (owned as unknown as Owned[]).filter((o) => o.item.is_tradeable && !(o.item.item_type === "gear" && o.item.gear_slot && GEAR.includes(o.item.gear_slot))),
+    return { licences: licences as Licence[], auctions: auctions as Auction[], minRank: String(set.auction_min_rank ?? "E"), listFee: Number(set.auction_listing_fee ?? 2), cut: Number(set.auction_fee_percent ?? 5), owned: (owned as unknown as Owned[]).filter((o) => o.item.is_tradeable && !(o.item.item_type === "gear" && o.item.gear_slot && GEAR.includes(o.item.gear_slot))),
       pieces: (pieces as unknown as Piece[]).filter((p) => p.item.is_tradeable && !p.bound) };
   }, [tab, charId]);
   // Refresh when an auction on screen runs out, so settlement shows up.
@@ -77,13 +81,14 @@ function AuctionHall() {
       <div className="mb-6 flex flex-wrap items-center gap-2">
         <Link href="/auction/" className={`btn-sm ${tab === "active" ? "btn-gold" : "btn-ghost"}`}>Browse</Link>
         <Link href="/auction/?tab=mine" className={`btn-sm ${tab === "mine" ? "btn-gold" : "btn-ghost"}`}>My bids &amp; listings</Link>
+        <Link href="/auction/?tab=licences" className={`btn-sm ${tab === "licences" ? "btn-gold" : "btn-ghost"}`}>Recipe licences</Link>
         <Link href="/store/?tab=exchange" className="btn-arcane btn-sm">Arcane Exchange ▸</Link>
       </div>
 
       {!data ? <Loading /> : (
         <div className="grid gap-6 lg:grid-cols-[1fr,340px]">
           <div>
-            {data.auctions.length === 0 ? (
+            {tab === "licences" ? <Licences list={data.licences} charId={charId} unlocked={unlocked} minRank={data.minRank} act={act} after={after} /> : data.auctions.length === 0 ? (
               <Empty title={tab === "mine" ? "No bids or listings yet" : "The hall is quiet"}>{tab === "mine" ? "Your auctions and bids will appear here." : "No items are up for auction right now. Be the first to list one."}</Empty>
             ) : (
               <ul className="grid gap-3 sm:grid-cols-2">
@@ -100,6 +105,7 @@ function AuctionHall() {
                       {a.instance_id && ((a.built_in || a.properties?.length) ? <p className="text-sm text-gold-light">{[a.built_in, ...(a.properties ?? [])].filter(Boolean).join(" · ")}</p> : null)}
                       <p className="muted mt-1 line-clamp-2 flex-1 text-sm">{a.item_description}</p>
                       {a.instance_id && <p className="muted text-xs">Durability {a.durability}/{a.max_durability}{a.maker_name ? ` · Made by ${a.maker_name}` : ""}</p>}
+                      {a.recipe_by && <p className="text-xs text-gold-light">Recipe by {a.recipe_by}</p>}
                       <dl className="mt-3 grid grid-cols-2 gap-x-4 gap-y-1 font-ui text-[13px] font-semibold uppercase tracking-[0.1em]">
                         <dt className="text-parchment/55">{active ? (a.current_bid ? "Current bid" : "Starting bid") : "Result"}</dt>
                         <dd className="hud-num text-right text-lg text-gold-light">{active ? `${a.current_bid ?? a.start_price} G` : a.status === "sold" ? `${a.final_price} G` : a.status}</dd>
@@ -195,6 +201,36 @@ function AuctionHall() {
             </div>
           </aside>
         </div>
+      )}
+    </div>
+  );
+}
+
+function Licences({ list, charId, unlocked, minRank, act, after }: { list: Licence[]; charId?: string; unlocked: boolean; minRank: string; act: ReturnType<typeof useAct>; after: { after: () => Promise<void> } }) {
+  const offered = list.filter((l) => l.sharing !== "private");
+  return (
+    <div className="grid gap-4">
+      <p className="muted text-sm">Recipes invented by players. Anyone can see the item and who invented it, never the materials. A licence teaches you the recipe for your own use: you can&apos;t resell it, and you can make it only while you specialize in its craft.</p>
+      {offered.length === 0 ? <Empty title="No licences on offer yet">When an inventor puts a recipe up for licence, it appears here.</Empty> : (
+        <ul className="grid gap-3 sm:grid-cols-2">
+          {offered.map((l) => (
+            <li key={l.recipe_id} className="panel flex flex-col">
+              <div className="flex items-center justify-between gap-2">
+                <span className="font-ui text-[12px] font-bold uppercase tracking-[0.2em] text-arcane-light/80">{l.profession_key} · skill {l.required_level}</span>
+                <span className="hud-num text-gold-light">{l.sharing === "free" ? "Free" : `${l.price} G`}</span>
+              </div>
+              <h2 className="mt-1 font-display text-xl text-parchment">{l.item_name}</h2>
+              <p className="muted mt-1 flex-1 text-sm">{l.item_description}</p>
+              <p className="mt-2 text-xs text-gold-light">Recipe by {l.inventor_name}{l.rediscovered_by.length ? ` · also worked out by ${l.rediscovered_by.join(", ")}` : ""} · {l.learners} learned</p>
+              <div className="mt-3">
+                {l.i_know ? <StatusPill status="confirmed" label="You know it" />
+                  : !charId ? <p className="muted text-xs">Sign in to learn recipes.</p>
+                  : l.sharing === "licence" && !unlocked ? <p className="muted text-xs">Licences open at Rank {minRank}.</p>
+                  : <form action={act(() => learnLicence(charId, l.recipe_id), after)}><SubmitButton className="btn-gold btn-sm w-full" confirm={l.sharing === "free" ? `Learn ${l.name}?` : `Buy a licence for ${l.name} at ${l.price} gold?`}>{l.sharing === "free" ? "Learn it" : `Buy licence · ${l.price} G`}</SubmitButton></form>}
+              </div>
+            </li>
+          ))}
+        </ul>
       )}
     </div>
   );

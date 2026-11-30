@@ -49,3 +49,19 @@ export async function liveFoes(sessionId: string): Promise<LiveFoe[]> {
   return (await must(sb().from("live_foes").select("*").eq("session_id", sessionId).order("sort"))) as LiveFoe[];
 }
 export const d20 = () => 1 + Math.floor(Math.random() * 20);
+
+// ------------------------------------------------------------------ Gather & craft at the table
+export type GatherResult = { adventurer: string; item: string; quantity: number; dc: number | null; total: number | null; success: boolean; noise: boolean; xp: number; tied: boolean };
+export function gmGather(reservationId: string, role: string, itemId: string, mode: "spot" | "harvest", spot: string, total: number | null, nat1: boolean): Promise<GatherResult> {
+  return rpc<GatherResult>("gm_gather", { p_reservation: reservationId, p_role: role, p_item: itemId, p_mode: mode, p_spot: spot, p_total: total, p_nat1: nat1 });
+}
+export type QuickResult = { adventurer: string; success: boolean; total: number; dc: number; specialist: boolean; result: string };
+export function gmQuickCraft(reservationId: string, kind: string, total: number, target: string | null): Promise<QuickResult> {
+  return rpc<QuickResult>("gm_quick_craft", { p_reservation: reservationId, p_kind: kind, p_total: total, p_target: target });
+}
+export async function gmWearItem(instanceId: string): Promise<number> {
+  return rpc<number>("gm_wear_item", { p_instance: instanceId, p_points: 1 });
+}
+export async function gmMark(characterId: string, masterId: string): Promise<void> {
+  await rpc("gm_record_mark", { p_character: characterId, p_master: masterId });
+}

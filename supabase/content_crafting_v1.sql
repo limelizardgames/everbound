@@ -182,6 +182,8 @@ insert into public.items (slug, name, description, item_type, rarity, is_tradeab
   ('mothlight-shawl', 'Mothlight Shawl', 'Trinket with Steady built in. Fenn Lacewing''s signature.', 'gear', 'common', true, 'trinket', 10, 'Steady', 0, false, 'tailoring', null, null, null, null),
   ('ravens-eye-monocle', 'Raven''s-eye Monocle', 'Trinket: Edge on Lore to study magic. Corvin Ashbury''s signature.', 'gear', 'common', true, 'trinket', 15, null, 0, false, 'artificing', null, null, null, null),
   ('clockwork-sparrow', 'Clockwork Sparrow', 'Trinket: once per session it scouts one room ahead and reports back. Tinker Brassjaw''s signature.', 'gear', 'common', true, 'trinket', 15, null, 0, false, 'artificing', null, null, null, null),
+  ('miners-pick', 'Miner''s Pick', 'Gathering tool: Edge on checks at Mining spots.', 'gear', 'common', true, null, 3, null, 0, false, null, null, null, null, null),
+  ('skinners-knife', 'Skinner''s Knife', 'Gathering tool: Edge on checks at Skinning spots and harvests.', 'gear', 'common', true, null, 2, null, 0, false, null, null, null, null, null),
   ('travelers-pack', 'Traveler''s Pack', '+1 belt slot.', 'gear', 'common', true, 'belt', 10, null, 0, false, null, null, null, null, null),
   ('herb-pouch', 'Herb Pouch', '+1 belt slot, for draughts and herbs only.', 'gear', 'common', true, 'belt', 5, null, 0, false, null, null, null, null, null),
   ('healing-draught', 'Healing Draught', 'Heal 2d4+2.', 'consumable', 'common', true, null, null, null, 0, false, null, null, null, null, null),
@@ -219,6 +221,7 @@ insert into public.items (slug, name, description, item_type, rarity, is_tradeab
   ('elks-rest-mead', 'Elk''s Rest Mead', 'Well Fed: Edge against cold and Frightened. Old Torfi''s signature.', 'consumable', 'uncommon', true, null, null, null, 0, false, null, null, null, null, null),
   ('saltmere-grand-platter', 'Saltmere Grand Platter', 'Party meal. Well Fed: +4 max HP. Barnaby Gills''s signature.', 'consumable', 'rare', true, null, null, null, 0, false, null, null, null, null, null),
   ('glowing-cup-ale', 'Glowing Cup Ale', 'Well Fed: see in the dark for the session. Grub Foamcap''s signature.', 'consumable', 'rare', true, null, null, null, 0, false, null, null, null, null, null),
+  ('camp-meal', 'Camp Meal', 'A quick craft at the table. Well Fed for up to 4 people: one Common food buff each.', 'consumable', 'common', true, null, null, null, 0, false, null, null, null, null, null),
   ('guild-map', 'Guild Map', 'Show it to the quartermaster: +1 of each material on your next expedition in that region.', 'consumable', 'common', true, null, null, null, 0, false, null, null, null, null, null),
   ('scroll-of-light', 'Scroll of Light', 'Bright for a scene.', 'consumable', 'common', true, null, null, null, 0, false, null, null, null, null, null),
   ('scroll-of-warding', 'Scroll of Warding', 'One ally gets +1 Guard for a fight (counts toward the gear cap).', 'consumable', 'common', true, null, null, null, 0, false, null, null, null, null, null),
@@ -243,6 +246,8 @@ on conflict (slug) do update set description = excluded.description, gear_slot =
   gathered_by = excluded.gathered_by, region = excluded.region;
 
 update public.items set catalyst_bonus = 10 where slug = 'silverfen-crystal-shard';
+update public.items set gold_price = 3 where slug = 'miners-pick' and gold_price is null;
+update public.items set gold_price = 2 where slug = 'skinners-knife' and gold_price is null;
 insert into public.masters (slug, name, title, profession_key, tier, location_id, location_slug, npc_slug, fee_gold, journey_hours, asks, sort)
 select v.slug, v.name, v.title, v.prof, v.tier, l.id, v.loc, v.npc, v.fee, v.hours, v.asks, v.sort from (values
   ('torvald-ashgrin', 'Torvald Ashgrin', 'Smith of the Guild forge', 'blacksmithing', 'journeyman', 'highmere', 'torvald-ashgrin', 15, 24, 'A test piece: bring the iron, and he watches you work it.', 1),

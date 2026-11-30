@@ -631,6 +631,41 @@ export async function applyRune(characterId: string, instanceId: string, runeId:
   return `Carved in: ${await rpc<string>("apply_rune", { p_character: characterId, p_instance: instanceId, p_rune: runeId })}.`;
 }
 
+// ------------------------------------------------------------------ Recipe Workshop: inventions and licences
+export type InventionInput = {
+  characterId: string; profession: string; name: string; kind: "gear" | "consumable" | "food"; level: number;
+  base: string | null; property: string | null; effect: Record<string, unknown> | null; materials: { item_id: string; quantity: number }[]; story: string; special: boolean;
+};
+export async function proposeInvention(v: InventionInput): Promise<ActionResult> {
+  const r = await rpc<{ rediscovery: boolean; inventor?: string; flagged: boolean; reason?: string }>("propose_invention", {
+    p_character: v.characterId, p_profession: v.profession, p_name: v.name, p_kind: v.kind, p_level: v.level, p_base: v.base, p_property: v.property,
+    p_effect: v.effect, p_materials: v.materials, p_story: v.story, p_special: v.special,
+  });
+  if (r.rediscovery) return `You've worked out ${r.inventor}'s recipe on your own. Make the trial craft to learn it (it fails on 1–40). The item will still say Recipe by ${r.inventor}.`;
+  return r.flagged ? `Proposal saved as a special case (${r.reason}). A Senior GM will decide after your trial craft.` : "Inside the budget. Make the trial craft when you have the materials.";
+}
+export async function inventionTrial(id: string): Promise<ActionResult> {
+  const r = await rpc<{ success: boolean; roll: number; fail_on?: number; item?: string; rarity?: string; rediscovered?: boolean }>("invention_trial", { p_invention: id });
+  if (!r.success) return `The experiment failed (rolled ${r.roll}; it fails on 1–${r.fail_on}). The materials are lost. Try again when you're ready.`;
+  return r.rediscovered ? `Success! You now know the recipe and made your first ${r.item}.` : `Success! You made the first ${r.rarity ? `${r.rarity} ` : ""}${r.item}. A Senior GM will review the recipe, usually within a day or two.`;
+}
+export async function withdrawInvention(id: string): Promise<ActionResult> {
+  await rpc("withdraw_invention", { p_invention: id });
+  return "Invention withdrawn.";
+}
+export async function reviewInvention(id: string, approve: boolean, note: string | null, name: string | null): Promise<ActionResult> {
+  await rpc("review_invention", { p_invention: id, p_approve: approve, p_note: note || null, p_name: name || null });
+  return approve ? "Approved. The inventor has been told." : "Sent back with your note.";
+}
+export async function setRecipeSharing(recipeId: string, sharing: string, price: number): Promise<ActionResult> {
+  await rpc("set_recipe_sharing", { p_recipe: recipeId, p_sharing: sharing, p_price: price });
+  return sharing === "licence" ? `Licences on sale for ${price} gold in the Auction Hall.` : sharing === "free" ? "Your recipe is free for anyone to learn." : "Your recipe is yours alone again. Licences already sold keep working.";
+}
+export async function learnLicence(characterId: string, recipeId: string): Promise<ActionResult> {
+  const r = await rpc<{ recipe: string; price: number }>("learn_licence", { p_character: characterId, p_recipe: recipeId });
+  return `You learned ${r.recipe}${r.price ? ` for ${r.price} gold` : ""}. Find it in the Workshop.`;
+}
+
 export async function createInstanceAuction(fd: FormData, characterId: string): Promise<ActionResult> {
   const buyNow = num(fd, "buy_now");
   await rpc("create_instance_auction", {

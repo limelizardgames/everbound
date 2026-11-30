@@ -87,6 +87,8 @@ def main():
     L.append('  repair_profession = excluded.repair_profession, rune_property = excluded.rune_property, rune_slots = excluded.rune_slots,')
     L.append('  gathered_by = excluded.gathered_by, region = excluded.region;\n')
     L.append("update public.items set catalyst_bonus = 10 where slug = 'silverfen-crystal-shard';")
+    L.append("update public.items set gold_price = 3 where slug = 'miners-pick' and gold_price is null;")
+    L.append("update public.items set gold_price = 2 where slug = 'skinners-knife' and gold_price is null;")
 
     # Masters (before recipes, so signatures can point at them).
     L.append('insert into public.masters (slug, name, title, profession_key, tier, location_id, location_slug, npc_slug, fee_gold, journey_hours, asks, sort)')

@@ -11,6 +11,7 @@ import { Empty, Meter, PageHeader, StatusPill, SystemWindow } from "@/components
 import { SubmitButton } from "@/components/SubmitButton";
 import { Loading, useTitle } from "@/components/Guard";
 import { PROFESSION_COLOR, ProfessionIcon } from "@/components/ProfessionIcon";
+import { InventionsPanel } from "@/components/InventionsPanel";
 
 type ProfState = { key: string; name: string; description: string; ties: string[]; xp: number; level: number; skill: number; cap: number; specialized: boolean; banked: boolean; next_xp: number | null };
 type GatherState = { key: string; name: string; description: string; check: string; ties: string[]; xp: number; level: number; next_xp: number | null; tier: string; tied: boolean };
@@ -19,7 +20,7 @@ type Journey = { id: string; master_id: string; master: string; started_at: stri
 type Job = { id: string; recipe: string; profession: string; item: string; status: string; started_at: string; ready_at: string; rarity: string | null; total: number | null; pushed: boolean; can_push: boolean };
 type State = { specializations: number; professions: ProfState[]; gathering: GatherState[]; marks: Mark[]; journeys: Journey[]; jobs: Job[]; swap: { free_available: boolean; next_paid_at: string | null; fee_per_tier: number } };
 type ItemRef = { id: string; name: string; rarity: string; description?: string | null; gear_slot?: string | null; built_in?: string | null };
-type Recipe = { id: string; name: string; profession_key: string; required_level: number; output_quantity: number; prof_xp: number; gold_cost: number; kind: string; description: string | null; master_id: string | null;
+type Recipe = { id: string; name: string; profession_key: string; required_level: number; output_quantity: number; prof_xp: number; gold_cost: number; kind: string; description: string | null; master_id: string | null; inventor_name: string | null; inventor_character_id: string | null;
   output: ItemRef; ingredients: { quantity: number; item: ItemRef }[]; outputs: { item: ItemRef }[] };
 type Master = { id: string; slug: string; name: string; title: string; profession_key: string; tier: string; fee_gold: number; journey_hours: number; asks: string; location_slug: string | null;
   location: { name: string; is_discovered: boolean } | null; requirements: { quantity: number; item: ItemRef }[] };
@@ -47,7 +48,7 @@ function left(ms: number) {
 function Workshop() {
   useTitle("Workshop");
   const params = useSearchParams();
-  const tab = params.get("tab") === "masters" ? "masters" : params.get("tab") === "gathering" ? "gathering" : "craft";
+  const tab = (["masters", "gathering", "inventions"] as const).find((t) => t === params.get("tab")) ?? "craft";
   const pick = params.get("p");
   const { viewer, refresh } = useViewer();
   const act = useAct();
@@ -56,7 +57,7 @@ function Workshop() {
   const { data, reload } = useData(async () => {
     const [state, recipes, masters, inv] = await Promise.all([
       must(sb().rpc("crafting_state", { p_character: c!.id })),
-      must(sb().from("recipes").select("id, name, profession_key, required_level, output_quantity, prof_xp, gold_cost, kind, description, master_id, output:items!recipes_output_item_id_fkey(id, name, rarity, description, gear_slot, built_in), ingredients:recipe_ingredients(quantity, item:items(id, name, rarity)), outputs:recipe_outputs(item:items(id, name, rarity, gear_slot, built_in))").eq("is_active", true).in("kind", ["guild", "signature"]).order("required_level").order("sort")),
+      must(sb().from("recipes").select("id, name, profession_key, required_level, output_quantity, prof_xp, gold_cost, kind, description, master_id, inventor_name, inventor_character_id, output:items!recipes_output_item_id_fkey(id, name, rarity, description, gear_slot, built_in), ingredients:recipe_ingredients(quantity, item:items(id, name, rarity)), outputs:recipe_outputs(item:items(id, name, rarity, gear_slot, built_in))").eq("is_active", true).in("kind", ["guild", "signature", "invented"]).order("required_level").order("sort")),
       must(sb().from("masters").select("id, slug, name, title, profession_key, tier, fee_gold, journey_hours, asks, location_slug, location:locations(name, is_discovered), requirements:master_requirements(quantity, item:items(id, name, rarity))").eq("is_active", true).order("sort")),
       must(sb().from("inventory_balances").select("item_id, quantity, item:items(name, catalyst_bonus, legendary_catalyst)").eq("character_id", c!.id)),
     ]);
@@ -81,7 +82,7 @@ function Workshop() {
       </PageHeader>
 
       <nav className="mb-6 flex flex-wrap gap-2" aria-label="Workshop sections">
-        {[["craft", "Crafting"], ["masters", "Masters & specializations"], ["gathering", "Gathering"]].map(([k, label]) => (
+        {[["craft", "Crafting"], ["masters", "Masters & specializations"], ["inventions", "Inventions"], ["gathering", "Gathering"]].map(([k, label]) => (
           <Link key={k} href={`/portal/workshop/?tab=${k}${active ? `&p=${active.key}` : ""}`} aria-current={tab === k ? "page" : undefined} className={`btn-sm ${tab === k ? "btn-gold" : "btn-ghost"}`}>{label}</Link>
         ))}
       </nav>
@@ -141,6 +142,7 @@ function Workshop() {
       {tab === "craft" && active && <CraftPanel {...{ p: active, s, recipes: data.recipes, have, held: data.held, marks, cid: c.id, gold: viewer.totals?.gold ?? 0, act, after, link }} />}
       {tab === "masters" && active && <MastersPanel {...{ p: active, s, masters: data.masters, recipes: data.recipes, have, marks, cid: c.id, now, act, after }} />}
       {tab === "gathering" && <GatheringPanel s={s} />}
+      {tab === "inventions" && active && <InventionsPanel cid={c.id} prof={active} act={act} after={after} />}
     </div>
   );
 }
@@ -149,7 +151,7 @@ type Act = ReturnType<typeof useAct>;
 type After = { after: () => Promise<void> };
 
 function CraftPanel({ p, s, recipes, have, held, marks, cid, gold, act, after }: { p: ProfState; s: State; recipes: Recipe[]; have: Map<string, number>; held: Held[]; marks: Set<string>; cid: string; gold: number; act: Act; after: After; link: (q: Record<string, string>) => string }) {
-  const mine = recipes.filter((r) => r.profession_key === p.key && (r.kind === "guild" || (r.master_id && marks.has(r.master_id))));
+  const mine = recipes.filter((r) => r.profession_key === p.key && (r.kind === "guild" || r.kind === "invented" || (r.master_id && marks.has(r.master_id))));
   const catalysts = held.filter((h) => h.item.catalyst_bonus > 0);
   const canSpecialize = !p.specialized && s.professions.filter((x) => x.specialized).length < s.specializations;
   const capNote = !p.specialized
@@ -186,12 +188,13 @@ function RecipeCard({ r, p, have, catalysts, cid, gold, act, after }: { r: Recip
   const maxTimes = gear ? 1 : Math.min(20, ...r.ingredients.map((g) => Math.floor((have.get(g.item.id) ?? 0) / g.quantity)), r.gold_cost ? Math.floor(gold / r.gold_cost) : 20);
   const ready = r.ingredients.every((g) => (have.get(g.item.id) ?? 0) >= g.quantity) && gold >= r.gold_cost;
   return (
-    <li className={`rounded-sm border bg-white/[0.03] p-4 ${r.kind === "signature" ? "border-gold/40" : "border-white/10"} ${locked ? "opacity-55" : ""}`}>
+    <li className={`rounded-sm border bg-white/[0.03] p-4 ${r.kind !== "guild" ? "border-gold/40" : "border-white/10"} ${locked ? "opacity-55" : ""}`}>
       <div className="flex items-start justify-between gap-2">
         <div>
           <p className={`font-display text-lg ${gear ? "text-parchment" : `rarity-${r.output.rarity}`}`}>{r.output_quantity > 1 ? `${r.output_quantity}× ` : ""}{r.name}</p>
           <p className="muted text-xs">{r.description ?? r.output.description}{r.output.built_in && !r.outputs.length ? ` Built in: ${r.output.built_in}.` : ""}</p>
           {r.kind === "signature" && <p className="mt-1 font-ui text-[11px] font-bold uppercase tracking-wider text-gold-light">Signature recipe</p>}
+          {r.kind === "invented" && <p className="mt-1 font-ui text-[11px] font-bold uppercase tracking-wider text-gold-light">{r.inventor_character_id === cid ? "Your invention" : `Recipe by ${r.inventor_name}`}</p>}
         </div>
         {locked ? <StatusPill status="locked" label={`Skill ${r.required_level}`} /> : grey ? <StatusPill status="draft" label="Mastered" /> : <span className="hud-num shrink-0 text-[13px] text-gold-light">+{r.prof_xp} XP</span>}
       </div>
