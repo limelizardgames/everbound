@@ -6,7 +6,7 @@
  */
 import { sb } from "@/lib/supabase";
 
-export type RefKind = "creature" | "npc" | "rule" | "condition" | "item" | "shop" | "ability" | "scene";
+export type RefKind = "creature" | "npc" | "place" | "quest" | "rule" | "condition" | "item" | "shop" | "ability" | "scene";
 export type CreatureStats = {
   tier?: string; level?: number; hp?: string; guard?: number; move?: string; init?: string; resists?: string[];
   actions?: string[]; traits?: string[]; morale?: string; weak?: string; resistant?: string; loot?: string[]; notes?: string; where?: string; subtitle?: string;
@@ -17,7 +17,7 @@ export type QuestScript = { slug: string; title: string; source: string; scenes:
 export type Reference = { version: number; generated: string; entries: RefEntry[]; scripts: QuestScript[] };
 
 export const KIND_LABEL: Record<RefKind, string> = {
-  creature: "Creature", npc: "NPC", rule: "Rule", condition: "Condition", item: "Item", shop: "Shop", ability: "Ability", scene: "Quest scene",
+  creature: "Creature", npc: "NPC", place: "Place", quest: "Quest", rule: "Rule", condition: "Condition", item: "Item", shop: "Shop", ability: "Ability", scene: "Quest scene",
 };
 
 let cache: Promise<Reference> | null = null;

@@ -535,7 +535,7 @@ function CustomFoe({ sessionId, run, reload }: { sessionId: string; run: Run; re
 }
 
 // ------------------------------------------------------------------ Search
-const KINDS: (RefKind | "all")[] = ["all", "creature", "npc", "rule", "condition", "item", "ability", "scene", "shop"];
+const KINDS: (RefKind | "all")[] = ["all", "creature", "npc", "place", "quest", "rule", "condition", "item", "ability", "scene", "shop"];
 
 function SearchTab({ q, setQ, ref_, openEntry }: { q: string; setQ: (v: string) => void; ref_: Reference | null; openEntry: (e: RefEntry) => void }) {
   const [kind, setKind] = useState<RefKind | "all">("all");

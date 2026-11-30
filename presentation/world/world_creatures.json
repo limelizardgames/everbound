@@ -1,0 +1,1291 @@
+{
+ "_format": "Same card format as presentation/cards/cards.json. Draft, v0.3 level-1 numbers.",
+ "cards": [
+  {
+   "id": "barrow-warden",
+   "kind": "creature",
+   "name": "Barrow warden",
+   "region": "heartlands",
+   "draft": true,
+   "player": {
+    "art": "art/barrow-warden.jpg",
+    "subtitle": "",
+    "description": "A road-warden of the old kingdom in rusted scale, still walking the mile it swore to keep.",
+    "danger": 4,
+    "where": "The Kingsmile Barrows",
+    "tell": "It stops at every milestone and taps it twice with its spear."
+   },
+   "gm": {
+    "tier": "Elite",
+    "level": 1,
+    "hp": "44",
+    "guard": 15,
+    "move": "5",
+    "init": "+1",
+    "resists": [
+     "+3",
+     "+1",
+     "+3",
+     "0",
+     "+2",
+     "+2"
+    ],
+    "actions": [
+     "Spear +6, 1d8+8, reach 2."
+    ],
+    "traits": [
+     "Warden's challenge (once per fight, quick action): one creature within 6 squares Resists Presence vs 14 or can't move away from the warden on its next turn.",
+     "Anyone who speaks the warden's oath aloud ('the mile is kept') gets Edge on Persuasion with it. It will stop fighting for one who carries a road-warden's token."
+    ],
+    "morale": "Fearless (bound by oath)",
+    "weak": "Fire",
+    "resistant": "",
+    "loot": [
+     "Iron Ore",
+     "a road-warden's spear from its barrow"
+    ],
+    "notes": "Can be laid to rest instead of destroyed: return its stolen grave goods."
+   }
+  },
+  {
+   "id": "fenwisp",
+   "kind": "creature",
+   "name": "Fenwisp",
+   "region": "glimmering-marsh",
+   "draft": true,
+   "player": {
+    "art": "art/fenwisp.jpg",
+    "subtitle": "",
+    "description": "A pale light over dark water, swinging like a lantern in an invisible hand.",
+    "danger": 2,
+    "where": "Deep pools of the Glimmering Marsh",
+    "tell": "It always stops above the deepest water."
+   },
+   "gm": {
+    "tier": "Minion",
+    "level": 1,
+    "hp": "10",
+    "guard": 14,
+    "move": "6 flying",
+    "init": "+3",
+    "resists": [
+     "-2",
+     "+3",
+     "0",
+     "+1",
+     "+2",
+     "0"
+    ],
+    "actions": [
+     "Cold touch +4, 1d6+3 frost."
+    ],
+    "traits": [
+     "Lure: a creature that starts its turn within 3 squares and can see the wisp Resists Insight vs 12 or moves 2 squares toward it, even into water.",
+     "Covering every light source nearby makes it lose interest."
+    ],
+    "morale": "Skittish",
+    "weak": "",
+    "resistant": "Frost",
+    "loot": [
+     "Marsh Water",
+     "Glimmer Dust"
+    ],
+    "notes": ""
+   }
+  },
+  {
+   "id": "mire-lurker",
+   "kind": "creature",
+   "name": "Mire lurker",
+   "region": "glimmering-marsh",
+   "draft": true,
+   "player": {
+    "art": "art/mire-lurker.jpg",
+    "subtitle": "",
+    "description": "A heap of weed and black mud that rises from the causeway, ribs of old boats sticking out of its back.",
+    "danger": 4,
+    "where": "Sunken causeways of the Glimmering Marsh",
+    "tell": "Bubbles rise in a straight line toward you before it surfaces."
+   },
+   "gm": {
+    "tier": "Elite",
+    "level": 1,
+    "hp": "45",
+    "guard": 14,
+    "move": "4, swim 6",
+    "init": "0",
+    "resists": [
+     "+4",
+     "0",
+     "+4",
+     "-2",
+     "+1",
+     "0"
+    ],
+    "actions": [
+     "Mud fist +6, 1d8+8."
+    ],
+    "traits": [
+     "Drag under (once per fight, action): a creature it hit this turn Resists Might vs 14 or is Pinned and pulled 2 squares into deep water, taking 1d6 at the start of each of its turns until it escapes (Athletics vs 14).",
+     "Fire makes it pull back into the water for a turn."
+    ],
+    "morale": "Elite",
+    "weak": "Fire",
+    "resistant": "Lightning",
+    "loot": [
+     "Marsh Water",
+     "a lost punt-pole focus tangled in its weed"
+    ],
+    "notes": ""
+   }
+  },
+  {
+   "id": "drowned-abbot",
+   "kind": "creature",
+   "name": "The Drowned Abbot",
+   "region": "glimmering-marsh",
+   "draft": true,
+   "player": {
+    "art": "art/drowned-abbot.jpg",
+    "subtitle": "",
+    "description": "The last abbot of the Tide in waterlogged vestments, a bell in one hand and the drowned stair at his back.",
+    "danger": 5,
+    "where": "The Sunken Abbey",
+    "tell": "Every bell in the Abbey rings once before he moves."
+   },
+   "gm": {
+    "tier": "Boss",
+    "level": 1,
+    "hp": "20 x players",
+    "guard": 15,
+    "move": "4, swim 6",
+    "init": "+1",
+    "resists": [
+     "+2",
+     "0",
+     "+4",
+     "+2",
+     "+4",
+     "+3"
+    ],
+    "actions": [
+     "Bell staff +7, 1d10+5. Attacks once per two adventurers each turn (3: one, 4-5: two, 6: three)."
+    ],
+    "traits": [
+     "Low tide, high tide: at half HP, the Abbey floods. Mark the lowest third of the map. At the start of his next turn everyone there Resists Vigor vs 14 or takes 2d6 frost and has their move halved until the end of their next turn (half damage and full move on a success). This happens once.",
+     "He will stop fighting if someone shows him the Tide Sigil is safe in Highmere (a Guild letter or a sketch of the vault will do)."
+    ],
+    "morale": "Fearless",
+    "weak": "Lightning",
+    "resistant": "Frost",
+    "loot": [
+     "a ceremonial focus in the flooded vestry",
+     "Glimmer Dust"
+    ],
+    "notes": "A sad boss. Players who learn his story (Abbey records, Mother Wren) can end the fight with words."
+   }
+  },
+  {
+   "id": "knocker",
+   "kind": "creature",
+   "name": "Knocker",
+   "region": "greyridge",
+   "draft": true,
+   "player": {
+    "art": "art/knocker.jpg",
+    "subtitle": "",
+    "description": "A grey, knob-knuckled little creature with a miner's hammer and a grin full of gravel.",
+    "danger": 2,
+    "where": "Whisperstone and the Deepgate",
+    "tell": "Three knocks on the wall, then silence. Then three more, closer."
+   },
+   "gm": {
+    "tier": "Minion",
+    "level": 1,
+    "hp": "11",
+    "guard": 13,
+    "move": "5, climb 4",
+    "init": "+3",
+    "resists": [
+     "+1",
+     "+2",
+     "+1",
+     "0",
+     "+1",
+     "-1"
+    ],
+    "actions": [
+     "Hammer +4, 1d6+3."
+    ],
+    "traits": [
+     "Tunnel rap: once per fight, every knocker within earshot knocks; the party Resists Insight vs 12 or can't tell which tunnel the knocks come from (no surprise round for them, Edge for the knockers' first attack).",
+     "A gift of food left on a rail cart buys safe passage for an hour."
+    ],
+    "morale": "Checks",
+    "weak": "",
+    "resistant": "",
+    "loot": [
+     "Iron Ore"
+    ],
+    "notes": ""
+   }
+  },
+  {
+   "id": "rustbound-sentry",
+   "kind": "creature",
+   "name": "Rustbound sentry",
+   "region": "greyridge",
+   "draft": true,
+   "player": {
+    "art": "art/rustbound-sentry.jpg",
+    "subtitle": "",
+    "description": "A foundry guard construct with a cracked boiler for a chest, still patrolling a gate that was moved a century ago.",
+    "danger": 3,
+    "where": "The Forgeworks slag pits",
+    "tell": "Steam whistles from its joints as it turns."
+   },
+   "gm": {
+    "tier": "Standard",
+    "level": 1,
+    "hp": "28",
+    "guard": 15,
+    "move": "4",
+    "init": "0",
+    "resists": [
+     "+3",
+     "-1",
+     "+3",
+     "-1",
+     "0",
+     "-2"
+    ],
+    "actions": [
+     "Piston fist +5, 1d8+4."
+    ],
+    "traits": [
+     "Scald vent (once per fight, quick action): creatures adjacent to it Resist Grace vs 13 or take 1d6 fire.",
+     "Shows the Forgeworks' old pass-sigil and it stands aside. A Forgeborn can try Persuasion vs 13 to give it new orders."
+    ],
+    "morale": "Fearless (construct)",
+    "weak": "Lightning",
+    "resistant": "Fire",
+    "loot": [
+     "Iron Ore",
+     "a foundry shield from its patrol cart"
+    ],
+    "notes": ""
+   }
+  },
+  {
+   "id": "thornling",
+   "kind": "creature",
+   "name": "Thornling",
+   "region": "thornwood",
+   "draft": true,
+   "player": {
+    "art": "art/thornling.jpg",
+    "subtitle": "",
+    "description": "A child-sized bundle of thorns and bark with seed-pod eyes, quick and spiteful.",
+    "danger": 2,
+    "where": "Thornwood bramble walls",
+    "tell": "Brambles lean toward you a moment before they attack."
+   },
+   "gm": {
+    "tier": "Minion",
+    "level": 1,
+    "hp": "11",
+    "guard": 14,
+    "move": "6",
+    "init": "+2",
+    "resists": [
+     "0",
+     "+2",
+     "+1",
+     "-1",
+     "+1",
+     "-1"
+    ],
+    "actions": [
+     "Thorn rake +4, 1d6+3."
+    ],
+    "traits": [
+     "When it drops, it leaves a 1-square patch of difficult brambles.",
+     "Thornlings obey the Thornwood Court's horn; Warden Ilsevel's people can call them off."
+    ],
+    "morale": "Checks",
+    "weak": "Fire",
+    "resistant": "",
+    "loot": [
+     "Ashwood Timber"
+    ],
+    "notes": ""
+   }
+  },
+  {
+   "id": "mothlight-swarm",
+   "kind": "creature",
+   "name": "Mothlight swarm",
+   "region": "thornwood",
+   "draft": true,
+   "player": {
+    "art": "art/mothlight-swarm.jpg",
+    "subtitle": "",
+    "description": "A cloud of hand-sized moths whose wings glow like embers, swirling into the shape of a face.",
+    "danger": 3,
+    "where": "The Mothlight Glades",
+    "tell": "The glade goes silent, then every moth turns toward you at once."
+   },
+   "gm": {
+    "tier": "Standard",
+    "level": 1,
+    "hp": "24",
+    "guard": 14,
+    "move": "6 flying",
+    "init": "+3",
+    "resists": [
+     "-2",
+     "+3",
+     "0",
+     "0",
+     "+3",
+     "+1"
+    ],
+    "actions": [
+     "Wing storm +5, 1d6+5, hits up to two adjacent creatures."
+    ],
+    "traits": [
+     "Dream dust (once per fight, action): creatures within 2 squares Resist Insight vs 13 or are Staggered, seeing visions of fire.",
+     "Takes half damage from weapons that target one creature; area effects deal full damage."
+    ],
+    "morale": "Skittish (scatters at half HP)",
+    "weak": "Fire",
+    "resistant": "",
+    "loot": [
+     "Glimmer Dust",
+     "Moonpetal"
+    ],
+    "notes": "A sylph can try to read the swarm's dream (Insight vs 13) and learn where the Thorn Sigil was taken."
+   }
+  },
+  {
+   "id": "old-mossjaw",
+   "kind": "creature",
+   "name": "Old Mossjaw",
+   "region": "thornwood",
+   "draft": true,
+   "player": {
+    "art": "art/old-mossjaw.jpg",
+    "subtitle": "",
+    "description": "A bear the size of a cart, moss growing in its fur and three broken spears in its back.",
+    "danger": 4,
+    "where": "Packstone Moot and the deep Thornwood",
+    "tell": "Saplings near its den are clawed bare to the height of a rider."
+   },
+   "gm": {
+    "tier": "Elite",
+    "level": 1,
+    "hp": "46",
+    "guard": 14,
+    "move": "6",
+    "init": "+1",
+    "resists": [
+     "+4",
+     "+1",
+     "+4",
+     "-1",
+     "+2",
+     "+1"
+    ],
+    "actions": [
+     "Maul +6, 1d8+8."
+    ],
+    "traits": [
+     "Rearing roar (once per fight, quick action): creatures within 3 squares Resist Presence vs 14 or are Frightened of it until the end of their next turn.",
+     "It is in pain, not hungry. A healer who pulls one spear (Medicine vs 14, adjacent, action) makes it check morale."
+    ],
+    "morale": "Elite",
+    "weak": "",
+    "resistant": "Frost",
+    "loot": [
+     "Rough Hide",
+     "a hunter's spear with a Thornwood mark"
+    ],
+    "notes": "The beastkin clans revere it. Killing it angers Packstone; healing it earns their trust."
+   }
+  },
+  {
+   "id": "briar-queen",
+   "kind": "creature",
+   "name": "The Briar Queen",
+   "region": "thornwood",
+   "draft": true,
+   "player": {
+    "art": "art/briar-queen.jpg",
+    "subtitle": "",
+    "description": "A tall figure of living root and black thorn on a throne of coffin wood, crowned with dead flowers.",
+    "danger": 5,
+    "where": "Beneath the Hollow Oak",
+    "tell": "Roots in the walls tighten whenever someone speaks her name."
+   },
+   "gm": {
+    "tier": "Boss",
+    "level": 1,
+    "hp": "20 x players",
+    "guard": 15,
+    "move": "4",
+    "init": "+2",
+    "resists": [
+     "+2",
+     "+2",
+     "+3",
+     "+2",
+     "+4",
+     "+4"
+    ],
+    "actions": [
+     "Thorn lash +7, 1d10+5, reach 2. Attacks once per two adventurers each turn (3: one, 4-5: two, 6: three)."
+    ],
+    "traits": [
+     "Grasping court: at half HP, roots erupt in a 3-by-3 area of her choice. At the start of her next turn creatures there Resist Might vs 14 or take 2d6 and are Pinned until the end of their next turn (half and not Pinned on a success). This happens once.",
+     "She knows who stole the Thorn Sigil and will trade the name for a promise to burn the Thornwood's roads."
+    ],
+    "morale": "Fearless",
+    "weak": "Fire",
+    "resistant": "",
+    "loot": [
+     "Ashwood Timber",
+     "a crown of black thorns (focus)"
+    ],
+    "notes": "Her bargain is a real choice: the name is true, and the price is a world counter (Thornwood roads)."
+   }
+  },
+  {
+   "id": "rime-wolf",
+   "kind": "creature",
+   "name": "Rime wolf",
+   "region": "frostmarch",
+   "draft": true,
+   "player": {
+    "art": "art/rime-wolf.jpg",
+    "subtitle": "",
+    "description": "A grey wolf with frost on its muzzle that doesn't melt, breath freezing in the air in front of it.",
+    "danger": 2,
+    "where": "The Old King's Road at night",
+    "tell": "Howls answer each other from both sides of the road."
+   },
+   "gm": {
+    "tier": "Minion",
+    "level": 1,
+    "hp": "12",
+    "guard": 13,
+    "move": "7",
+    "init": "+3",
+    "resists": [
+     "+1",
+     "+2",
+     "+2",
+     "-2",
+     "+2",
+     "-1"
+    ],
+    "actions": [
+     "Bite +4, 1d6+3 frost."
+    ],
+    "traits": [
+     "Pack tactics: gets Edge on an attack against a creature that another rime wolf hit this round.",
+     "Fire held high makes it check morale."
+    ],
+    "morale": "Checks",
+    "weak": "Fire",
+    "resistant": "Frost",
+    "loot": [
+     "Rough Hide",
+     "Frost Lichen"
+    ],
+    "notes": ""
+   }
+  },
+  {
+   "id": "frostbound-captain",
+   "kind": "creature",
+   "name": "Captain Ysra Coldwater",
+   "region": "frostmarch",
+   "draft": true,
+   "player": {
+    "art": "art/frostbound-captain.jpg",
+    "subtitle": "The Frostbound Captain",
+    "description": "The Watch's last captain, ice in her armor's seams and the Watch Sigil's empty case on her belt.",
+    "danger": 5,
+    "where": "The Northern Watchtower",
+    "tell": "Her breath frosts the air, but she speaks as if she's still alive."
+   },
+   "gm": {
+    "tier": "Boss",
+    "level": 1,
+    "hp": "20 x players",
+    "guard": 15,
+    "move": "5",
+    "init": "+2",
+    "resists": [
+     "+3",
+     "+2",
+     "+3",
+     "+1",
+     "+2",
+     "+3"
+    ],
+    "actions": [
+     "Longsword +7, 1d10+5 frost. Attacks once per two adventurers each turn (3: one, 4-5: two, 6: three)."
+    ],
+    "traits": [
+     "Hold the line: at half HP, she calls the Watch. Two frost-touched ghouls rise from the barracks floor at the start of her next turn.",
+     "She swore to give the Watch Sigil only to 'the one who holds the road'. Proof that the party reopened the Old King's Road ends the fight."
+    ],
+    "morale": "Fearless",
+    "weak": "Fire",
+    "resistant": "Frost",
+    "loot": [
+     "a Watch officer's longsword",
+     "Frost Lichen"
+    ],
+    "notes": "Run her in the captain's quarters in Ashes of the Watchtower (part 2). The Watch Sigil is in her quarters."
+   }
+  },
+  {
+   "id": "gullwing-raider",
+   "kind": "creature",
+   "name": "Gullwing raider",
+   "region": "brinecoast",
+   "draft": true,
+   "player": {
+    "art": "art/gullwing-raider.jpg",
+    "subtitle": "",
+    "description": "A wrecker in a gull-feather cloak, cutlass in hand, a lantern on a pole at their back.",
+    "danger": 2,
+    "where": "Wreckers' Cove and the outer rocks",
+    "tell": "A second light appears on the cliffs, just where a lighthouse should be."
+   },
+   "gm": {
+    "tier": "Minion",
+    "level": 1,
+    "hp": "11",
+    "guard": 13,
+    "move": "6, swim 4",
+    "init": "+2",
+    "resists": [
+     "+1",
+     "+2",
+     "+1",
+     "0",
+     "0",
+     "0"
+    ],
+    "actions": [
+     "Cutlass +4, 1d6+3."
+    ],
+    "traits": [
+     "Wreckers fight dirty: Edge against a creature that is Prone or in water.",
+     "They surrender quickly once their captain falls or flees."
+    ],
+    "morale": "Checks",
+    "weak": "",
+    "resistant": "",
+    "loot": [
+     "Light weapon",
+     "a few coins of red gold"
+    ],
+    "notes": ""
+   }
+  },
+  {
+   "id": "reefstalker",
+   "kind": "creature",
+   "name": "Reefstalker",
+   "region": "brinecoast",
+   "draft": true,
+   "player": {
+    "art": "art/reefstalker.jpg",
+    "subtitle": "",
+    "description": "A blue-grey shark with a reef of coral grown along its spine, gliding through water no deeper than your waist.",
+    "danger": 3,
+    "where": "The Reefward shallows",
+    "tell": "The fish around you scatter in one silver flash."
+   },
+   "gm": {
+    "tier": "Standard",
+    "level": 1,
+    "hp": "27",
+    "guard": 14,
+    "move": "2, swim 8",
+    "init": "+3",
+    "resists": [
+     "+3",
+     "+2",
+     "+2",
+     "-2",
+     "+2",
+     "-1"
+    ],
+    "actions": [
+     "Bite +5, 1d8+4."
+    ],
+    "traits": [
+     "Blood in the water: Edge on attacks against a creature below half HP.",
+     "On land or in very shallow water it has Strain on attacks."
+    ],
+    "morale": "Checks",
+    "weak": "",
+    "resistant": "Frost",
+    "loot": [
+     "Rough Hide",
+     "a pearl from its coral spine"
+    ],
+    "notes": ""
+   }
+  },
+  {
+   "id": "tide-witch",
+   "kind": "creature",
+   "name": "The Tide-witch",
+   "region": "brinecoast",
+   "draft": true,
+   "player": {
+    "art": "art/tide-witch.jpg",
+    "subtitle": "",
+    "description": "A woman in a coat of fishing nets, her hair full of shells, singing to the lanterns.",
+    "danger": 4,
+    "where": "Wreckers' Cove",
+    "tell": "Every lantern in the cove dims when she breathes in."
+   },
+   "gm": {
+    "tier": "Elite",
+    "level": 1,
+    "hp": "43",
+    "guard": 14,
+    "move": "5, swim 6",
+    "init": "+2",
+    "resists": [
+     "+1",
+     "+2",
+     "+2",
+     "+2",
+     "+3",
+     "+3"
+    ],
+    "actions": [
+     "Brine bolt +6, 1d8+8 frost, range 8."
+    ],
+    "traits": [
+     "False light (once per fight, action): one creature within 8 squares Resists Insight vs 14 or uses its next move walking toward the nearest water.",
+     "She is the wreckers' captain's paymaster and carries the Hand's red gold ledger."
+    ],
+    "morale": "Elite",
+    "weak": "Lightning",
+    "resistant": "",
+    "loot": [
+     "a net-and-shell focus",
+     "the Red Gold Ledger (story item)"
+    ],
+    "notes": ""
+   }
+  },
+  {
+   "id": "brinemaw",
+   "kind": "creature",
+   "name": "The Brinemaw",
+   "region": "brinecoast",
+   "draft": true,
+   "player": {
+    "art": "art/brinemaw.jpg",
+    "subtitle": "",
+    "description": "A crab the size of a house, its shell grown into the reef, a mouth full of broken masts.",
+    "danger": 5,
+    "where": "Beneath the Reefward",
+    "tell": "The tide goes out much too fast."
+   },
+   "gm": {
+    "tier": "Boss",
+    "level": 1,
+    "hp": "20 x players",
+    "guard": 15,
+    "move": "4, swim 6",
+    "init": "0",
+    "resists": [
+     "+4",
+     "0",
+     "+4",
+     "-2",
+     "+1",
+     "-1"
+    ],
+    "actions": [
+     "Claw +7, 1d10+5, reach 2. Attacks once per two adventurers each turn (3: one, 4-5: two, 6: three)."
+    ],
+    "traits": [
+     "The tide returns: at half HP it pulls back and a wave crashes over a 3-by-3 area. At the start of its next turn creatures there Resist Might vs 14 or take 2d6 and are knocked Prone (half and not Prone on a success). This happens once.",
+     "Lightning across its shell leaves it Staggered, once per fight."
+    ],
+    "morale": "Fearless",
+    "weak": "Lightning",
+    "resistant": "",
+    "loot": [
+     "a ship's shield from its shell",
+     "Marsh Water"
+    ],
+    "notes": "The reef's song woke it. Silencing the singing crystal (a Silverfen shard) can end the fight in the Reefward's favor."
+   }
+  },
+  {
+   "id": "emberling",
+   "kind": "creature",
+   "name": "Emberling",
+   "region": "cinderlands",
+   "draft": true,
+   "player": {
+    "art": "art/emberling.jpg",
+    "subtitle": "",
+    "description": "A flicker of living flame the size of a cat, with coal-black eyes.",
+    "danger": 2,
+    "where": "Lava tubes and steam vents of the Cinderlands",
+    "tell": "Ash on the ground smokes where it's about to step."
+   },
+   "gm": {
+    "tier": "Minion",
+    "level": 1,
+    "hp": "10",
+    "guard": 14,
+    "move": "6",
+    "init": "+3",
+    "resists": [
+     "-1",
+     "+3",
+     "0",
+     "0",
+     "+1",
+     "0"
+    ],
+    "actions": [
+     "Burn +4, 1d6+3 fire."
+    ],
+    "traits": [
+     "When it drops, its square burns: anyone ending a turn there takes 1 fire.",
+     "Water poured on it (an action) deals 1d6."
+    ],
+    "morale": "Skittish",
+    "weak": "Frost",
+    "resistant": "Fire",
+    "loot": [
+     "Ember Root"
+    ],
+    "notes": ""
+   }
+  },
+  {
+   "id": "glassback-lizard",
+   "kind": "creature",
+   "name": "Glassback lizard",
+   "region": "cinderlands",
+   "draft": true,
+   "player": {
+    "art": "art/glassback-lizard.jpg",
+    "subtitle": "",
+    "description": "A lizard as long as a horse, its back plated in black glass that throws the sun into your eyes.",
+    "danger": 3,
+    "where": "The Glass Flats",
+    "tell": "A blinding glint from the flats where there was nothing a moment ago."
+   },
+   "gm": {
+    "tier": "Standard",
+    "level": 1,
+    "hp": "26",
+    "guard": 15,
+    "move": "6",
+    "init": "+1",
+    "resists": [
+     "+3",
+     "+1",
+     "+3",
+     "-2",
+     "+1",
+     "-1"
+    ],
+    "actions": [
+     "Bite +5, 1d8+4."
+    ],
+    "traits": [
+     "Sun-flash (once per fight, quick action, daylight only): one creature within 6 squares Resists Grace vs 13 or has Strain on its attacks until the end of its next turn.",
+     "Its glass plates crack under heavy blows: once it drops below half HP, its Guard falls by 2."
+    ],
+    "morale": "Checks",
+    "weak": "Frost",
+    "resistant": "Fire",
+    "loot": [
+     "Iron Ore",
+     "volcanic glass (Glimmer Dust)"
+    ],
+    "notes": ""
+   }
+  },
+  {
+   "id": "ashfang-drake",
+   "kind": "creature",
+   "name": "Ashfang drake",
+   "region": "cinderlands",
+   "draft": true,
+   "player": {
+    "art": "art/ashfang-drake.jpg",
+    "subtitle": "",
+    "description": "A red-black drake with ash-grey wings, the size of a warhorse, smoke curling from its jaws.",
+    "danger": 4,
+    "where": "Mount Kharrow and the Cinderhold skies",
+    "tell": "A shadow passes, then the smell of struck flint."
+   },
+   "gm": {
+    "tier": "Elite",
+    "level": 1,
+    "hp": "44",
+    "guard": 15,
+    "move": "5, fly 8",
+    "init": "+3",
+    "resists": [
+     "+3",
+     "+3",
+     "+3",
+     "0",
+     "+2",
+     "+2"
+    ],
+    "actions": [
+     "Bite +6, 1d8+8 fire."
+    ],
+    "traits": [
+     "Cinder breath (once per fight, action): a 4-square line. Creatures in it Resist Grace vs 14 for half of 2d6 fire.",
+     "Wyrm-blooded: Sleeper's Hand cultists won't attack it, and it won't attack them."
+    ],
+    "morale": "Elite",
+    "weak": "Frost",
+    "resistant": "Fire",
+    "loot": [
+     "Ember Root",
+     "a drake scale (crafting, Rare)"
+    ],
+    "notes": ""
+   }
+  },
+  {
+   "id": "brood-mother",
+   "kind": "creature",
+   "name": "Kharrow's Brood-mother",
+   "region": "cinderlands",
+   "draft": true,
+   "player": {
+    "art": "art/brood-mother.jpg",
+    "subtitle": "",
+    "description": "A great drake curled around a clutch of glowing eggs, older and redder than the mountain.",
+    "danger": 5,
+    "where": "The heart of Mount Kharrow",
+    "tell": "The cave floor is warm as an oven, and the eggs pulse in time with your heartbeat."
+   },
+   "gm": {
+    "tier": "Boss",
+    "level": 1,
+    "hp": "20 x players",
+    "guard": 15,
+    "move": "5, fly 8",
+    "init": "+2",
+    "resists": [
+     "+4",
+     "+2",
+     "+4",
+     "+1",
+     "+3",
+     "+3"
+    ],
+    "actions": [
+     "Bite +7, 1d10+5 fire. Attacks once per two adventurers each turn (3: one, 4-5: two, 6: three)."
+    ],
+    "traits": [
+     "Firestorm: at half HP she rises and beats her wings. Mark a 3-by-3 area. At the start of her next turn creatures there Resist Grace vs 14 or take 2d6 fire (half on a success). This happens once.",
+     "Threaten the clutch and she spends her next turn shielding it instead of attacking."
+    ],
+    "morale": "Fearless",
+    "weak": "Frost",
+    "resistant": "Fire",
+    "loot": [
+     "a drake-heart focus",
+     "Wyrm Scale (15% per adventurer, as raid loot)"
+    ],
+    "notes": "A rehearsal for the Crimson Wyrm. Smoke-reader Vesh knows what the eggs mean."
+   }
+  },
+  {
+   "id": "kingsfall-shade",
+   "kind": "creature",
+   "name": "Kingsfall shade",
+   "region": "northern-ruins",
+   "draft": true,
+   "player": {
+    "art": "art/kingsfall-shade.jpg",
+    "subtitle": "",
+    "description": "A courtier of the burned capital, grey as smoke, still wearing the fashions of two hundred years ago.",
+    "danger": 3,
+    "where": "Kingsfall and the Thornbriar Courts",
+    "tell": "Cold drafts carry snatches of a dance tune."
+   },
+   "gm": {
+    "tier": "Standard",
+    "level": 1,
+    "hp": "25",
+    "guard": 14,
+    "move": "6, through walls",
+    "init": "+2",
+    "resists": [
+     "-2",
+     "+2",
+     "0",
+     "+2",
+     "+3",
+     "+3"
+    ],
+    "actions": [
+     "Grave touch +5, 1d6+5 frost."
+    ],
+    "traits": [
+     "Incorporeal: Resistant to nonmagical weapons (-2 damage, minimum 1).",
+     "Answer its question ('Where is the king?') truthfully, and it fades for the night."
+    ],
+    "morale": "Fearless (undead)",
+    "weak": "Fire",
+    "resistant": "",
+    "loot": [
+     "Glimmer Dust",
+     "a courtier's ring (story item)"
+    ],
+    "notes": ""
+   }
+  },
+  {
+   "id": "wyrmspawn",
+   "kind": "creature",
+   "name": "Wyrmspawn",
+   "region": "northern-ruins",
+   "draft": true,
+   "player": {
+    "art": "art/wyrmspawn.jpg",
+    "subtitle": "",
+    "description": "A red, wingless thing of scales and claws that crawled out of a crack in the Sealgate.",
+    "danger": 4,
+    "where": "The Sealgate and the Crimson Peaks",
+    "tell": "The ground near it is warm and cracked like a dry riverbed."
+   },
+   "gm": {
+    "tier": "Standard",
+    "level": 1,
+    "hp": "29",
+    "guard": 15,
+    "move": "6, climb 4",
+    "init": "+2",
+    "resists": [
+     "+3",
+     "+2",
+     "+3",
+     "-1",
+     "+1",
+     "0"
+    ],
+    "actions": [
+     "Claw +5, 1d8+4 fire."
+    ],
+    "traits": [
+     "When it drops, it bursts: adjacent creatures Resist Grace vs 13 or take 1d6 fire.",
+     "Each wyrmspawn seen at the Sealgate raises the Seal pressure counter by 1 (GM's call)."
+    ],
+    "morale": "Fearless",
+    "weak": "Frost",
+    "resistant": "Fire",
+    "loot": [
+     "Ember Root",
+     "Wyrm Scale fragment (story item)"
+    ],
+    "notes": ""
+   }
+  },
+  {
+   "id": "hand-ashpriest",
+   "kind": "creature",
+   "name": "Ashpriest of the Hand",
+   "region": "northern-ruins",
+   "draft": true,
+   "player": {
+    "art": "art/hand-ashpriest.jpg",
+    "subtitle": "",
+    "description": "A Sleeper's Hand cultist in a red mask of fired clay, holding a censer full of glowing ash.",
+    "danger": 4,
+    "where": "The Black Hollow",
+    "tell": "The censer's smoke flows toward the north no matter how the wind blows."
+   },
+   "gm": {
+    "tier": "Elite",
+    "level": 1,
+    "hp": "43",
+    "guard": 14,
+    "move": "5",
+    "init": "+2",
+    "resists": [
+     "+1",
+     "+2",
+     "+2",
+     "+2",
+     "+3",
+     "+3"
+    ],
+    "actions": [
+     "Ash censer +6, 1d8+8 fire, reach 2.",
+     "Command the faithful (quick action, once per round): one cultist within 6 squares moves 3 and attacks."
+    ],
+    "traits": [
+     "The Sleeper's blessing (once per fight, action): every Sleeper's Hand ally within 6 squares gains 2d6 temporary HP.",
+     "Carries orders from the Hollow Prophet (story item) naming the next sigil target."
+    ],
+    "morale": "Elite",
+    "weak": "Frost",
+    "resistant": "",
+    "loot": [
+     "a clay-mask focus",
+     "a pouch of red gold"
+    ],
+    "notes": ""
+   }
+  },
+  {
+   "id": "hollow-prophet",
+   "kind": "creature",
+   "name": "The Hollow Prophet",
+   "region": "northern-ruins",
+   "draft": true,
+   "player": {
+    "art": "art/hollow-prophet.jpg",
+    "subtitle": "",
+    "description": "The masked leader of the Sleeper's Hand, standing in a ring of green fire with the Thorn Sigil burning in one hand.",
+    "danger": 5,
+    "where": "The heart of the Black Hollow",
+    "tell": "Every cultist in the Hollow speaks the same word at the same moment."
+   },
+   "gm": {
+    "tier": "Boss",
+    "level": 1,
+    "hp": "20 x players",
+    "guard": 15,
+    "move": "5",
+    "init": "+3",
+    "resists": [
+     "+2",
+     "+2",
+     "+3",
+     "+3",
+     "+4",
+     "+4"
+    ],
+    "actions": [
+     "Wyrmfire +7, 1d10+5 fire, range 6. Attacks once per two adventurers each turn (3: one, 4-5: two, 6: three)."
+    ],
+    "traits": [
+     "The Sleeper stirs: at half HP the green fire flares. Mark a 3-by-3 area around the Prophet. At the start of the Prophet's next turn creatures there Resist Insight vs 14 or take 2d6 fire and are Frightened until the end of their next turn (half and not Frightened on a success). This happens once.",
+     "Unmasked, the Prophet is someone the players have met (GM's choice: Brother Calloway is the default)."
+    ],
+    "morale": "Fearless",
+    "weak": "Frost",
+    "resistant": "",
+    "loot": [
+     "The Thorn Sigil (fifth sigil, story item)",
+     "a red-gold focus"
+    ],
+    "notes": "Act III finale. Recovering the Thorn Sigil takes the sigil counter to 5 and unlocks the raid."
+   }
+  },
+  {
+   "id": "gloomcap-sporeling",
+   "kind": "creature",
+   "name": "Gloomcap sporeling",
+   "region": "underdeep",
+   "draft": true,
+   "player": {
+    "art": "art/gloomcap-sporeling.jpg",
+    "subtitle": "",
+    "description": "A waddling mushroom on root legs, cap glowing a faint violet.",
+    "danger": 2,
+    "where": "The Gloomcap Warrens",
+    "tell": "A puff of violet spores drifts by against the draft."
+   },
+   "gm": {
+    "tier": "Minion",
+    "level": 1,
+    "hp": "12",
+    "guard": 13,
+    "move": "4",
+    "init": "+1",
+    "resists": [
+     "+1",
+     "0",
+     "+3",
+     "-3",
+     "+1",
+     "-2"
+    ],
+    "actions": [
+     "Spore slam +3, 1d6+3."
+    ],
+    "traits": [
+     "When it drops, spores burst: adjacent creatures Resist Vigor vs 12 or have Strain on their next attack.",
+     "Light from the surface (sunstone, daylight) makes it freeze in place."
+    ],
+    "morale": "Fearless (mindless)",
+    "weak": "Fire",
+    "resistant": "",
+    "loot": [
+     "Glimmer Dust",
+     "Moonpetal"
+    ],
+    "notes": ""
+   }
+  },
+  {
+   "id": "deep-stalker",
+   "kind": "creature",
+   "name": "Deep stalker",
+   "region": "underdeep",
+   "draft": true,
+   "player": {
+    "art": "art/deep-stalker.jpg",
+    "subtitle": "",
+    "description": "A long, eyeless hunter with skin like wet slate, moving on six legs along the ceiling.",
+    "danger": 3,
+    "where": "Lightless tunnels of the Underdeep",
+    "tell": "Pebbles fall from above, one at a time."
+   },
+   "gm": {
+    "tier": "Standard",
+    "level": 1,
+    "hp": "26",
+    "guard": 15,
+    "move": "6, climb 6",
+    "init": "+3",
+    "resists": [
+     "+2",
+     "+3",
+     "+2",
+     "-1",
+     "+3",
+     "-1"
+    ],
+    "actions": [
+     "Barbed tongue +5, 1d6+5, reach 3; a hit pulls the target 2 squares closer."
+    ],
+    "traits": [
+     "Ambusher: Edge on attacks against a creature that hasn't acted yet this fight.",
+     "Blind: it hunts by sound. A silenced creature it can't hear can't be targeted by its tongue."
+    ],
+    "morale": "Checks",
+    "weak": "",
+    "resistant": "",
+    "loot": [
+     "Rough Hide",
+     "Iron Ore"
+    ],
+    "notes": ""
+   }
+  },
+  {
+   "id": "lanternless",
+   "kind": "creature",
+   "name": "The Lanternless",
+   "region": "underdeep",
+   "draft": true,
+   "player": {
+    "art": "art/lanternless.jpg",
+    "subtitle": "",
+    "description": "A deep elf hunter who put out their own eyes to hear the lattice better, moving in total silence.",
+    "danger": 4,
+    "where": "The Gloomcap Warrens and the Pale Lattice",
+    "tell": "Every lantern within 10 squares gutters and goes out."
+   },
+   "gm": {
+    "tier": "Elite",
+    "level": 1,
+    "hp": "44",
+    "guard": 15,
+    "move": "6",
+    "init": "+4",
+    "resists": [
+     "+2",
+     "+4",
+     "+2",
+     "+2",
+     "+3",
+     "+1"
+    ],
+    "actions": [
+     "Twin blades +6, 1d8+8."
+    ],
+    "traits": [
+     "Darkness walks with it: magical and mundane light within 3 squares of it goes out. Creatures without darkvision have Strain on attacks against it.",
+     "It serves the lattice willingly. Speaker Nyx Veyl will pay well for it brought back alive."
+    ],
+    "morale": "Elite",
+    "weak": "",
+    "resistant": "",
+    "loot": [
+     "paired light blades",
+     "a deep-elf lattice shard focus"
+    ],
+    "notes": ""
+   }
+  },
+  {
+   "id": "pale-lattice",
+   "kind": "creature",
+   "name": "The Pale Lattice",
+   "region": "underdeep",
+   "draft": true,
+   "player": {
+    "art": "art/pale-lattice.jpg",
+    "subtitle": "",
+    "description": "A cavern-sized web of white crystal pulsing with red light, humming the same note as the Silverfen shards.",
+    "danger": 5,
+    "where": "The Pale Lattice",
+    "tell": "The hum gets inside your teeth, and for a moment you hear a heartbeat that isn't yours."
+   },
+   "gm": {
+    "tier": "Boss",
+    "level": 1,
+    "hp": "20 x players",
+    "guard": 15,
+    "move": "0 (fixed)",
+    "init": "+2",
+    "resists": [
+     "+4",
+     "-2",
+     "+4",
+     "+3",
+     "+4",
+     "+4"
+    ],
+    "actions": [
+     "Crystal lance +7, 1d10+5 lightning, range 8. Attacks once per two adventurers each turn (3: one, 4-5: two, 6: three)."
+    ],
+    "traits": [
+     "Resonance: at half HP the lattice sings. Every creature in the cavern Resists Insight vs 14 or takes 2d6 lightning and is Staggered (half and not Staggered on a success). This happens once.",
+     "Its three anchor crystals (Guard 13, 10 HP each, no actions) feed it; each one broken removes 1 attack from its next turn."
+    ],
+    "morale": "Fearless",
+    "weak": "Fire",
+    "resistant": "Lightning",
+    "loot": [
+     "Glimmer Dust",
+     "a lattice-heart crystal (Epic crafting catalyst)"
+    ],
+    "notes": "Breaking the lattice weakens the Wyrm: lower Seal pressure by 2."
+   }
+  }
+ ]
+}

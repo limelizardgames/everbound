@@ -22,14 +22,14 @@ export default function WorldPage() {
   const locations = data?.locations ?? [];
   return (
     <div className="container-eb py-12">
-      <PageHeader eyebrow="Atlas of the realm" title="Explore the World">
+      <PageHeader eyebrow="The realm of Caldreth" title="Explore the World">
         Locations appear here as the Guild discovers them. Their status changes with every adventure — the world remembers what its players have done.
       </PageHeader>
       {!data ? <Loading /> : (
         <>
           <WorldMap locations={locations} />
           {data.flags.length > 0 && (
-            <div className="mt-6 grid gap-3 sm:grid-cols-3">
+            <div className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
               {data.flags.map((f) => (
                 <div key={f.key} className="panel py-3 text-center">
                   <div className="text-[10px] uppercase tracking-[0.2em] text-parchment/60">{f.label}</div>
@@ -42,7 +42,9 @@ export default function WorldPage() {
           <div className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
             {locations.map((l) => (
               <Link key={l.id} href={`/place/?s=${l.slug}`} className="reveal panel block transition hover:-translate-y-0.5 hover:border-gold/60">
-                <p className="font-ui text-[12px] font-bold uppercase tracking-[0.2em] text-arcane-light/80">{l.region}</p>
+                <p className="font-ui text-[12px] font-bold uppercase tracking-[0.2em] text-arcane-light/80">
+                  {l.region}{!l.is_discovered && <span className="ml-2 text-parchment/50">· hidden from players</span>}
+                </p>
                 <div className="mt-1 flex items-center justify-between gap-2">
                   <span className="font-display text-xl text-gold-light">{l.name}</span>
                   <StatusPill status={l.status} />

@@ -8,7 +8,8 @@ Output: supabase/functions/gm-reference/reference.json (committed; deployed with
 Sources (edit these, then re-run): presentation/cards/cards.json, pdf_src/EB-01_Core_Rules.md,
 docs/Everbound_GM_Screen_v0.1_draft.md, docs/Everbound_Bestiary_v0.1_draft.md,
 docs/Everbound_Highmere_Shops_v0.1_draft.md, docs/Everbound_Missing_Caravan_Session_Script_v0.1_draft.md,
-docs/Everbound_Test_Pilot_Session_v0.1_draft.md, builder/rules-data.json.
+docs/Everbound_Test_Pilot_Session_v0.1_draft.md, builder/rules-data.json,
+presentation/world/world.json and world_creatures.json (Caldreth places, quests and draft creatures).
 """
 import json, re, os, datetime
 
@@ -69,6 +70,49 @@ for c in cards:
                                        f"**Attitude:** {gm['attitude']}" if gm.get('attitude') else '',
                                        f"**Reward:** {gm['reward']}" if gm.get('reward') else '', f"**GM note:** {gm['notes']}" if gm.get('notes') else ''] if x)
         add('npc', c['name'], body, f"{pl.get('subtitle', '')} · {pl.get('where', '')}", [pl.get('where', '')], {'where': pl.get('where', '')}, id_=f"npc:{c['id']}")
+
+# ---------------------------------------------------------------- Caldreth world (presentation/world, DRAFT)
+# New creatures, places and quests from the Season 1 world build. Marked draft until approved in EB-12.
+WORLD = P('world', 'world.json')
+if os.path.exists(WORLD):
+    world = json.load(open(WORLD, encoding='utf-8'))
+    wc = json.load(open(P('world', 'world_creatures.json'), encoding='utf-8'))['cards']
+    RNAME = {r['id']: r['name'] for r in world['regions']}
+    for c in wc:
+        pl, gm = c.get('player', {}), c.get('gm', {})
+        name = re.sub(r'\s*\(.*?\)$', '', c['name'])
+        CREATURES[c['id']] = {'name': c['name'], **gm}
+        body = '\n\n'.join(x for x in [f"*{pl.get('description', '')}*", f"**Tell:** {pl['tell']}" if pl.get('tell') else '',
+                                       '**Actions:** ' + ' '.join(gm.get('actions', [])), '**Traits:** ' + ' '.join(gm.get('traits', [])) if gm.get('traits') else '',
+                                       f"**Weak:** {gm['weak']}" if gm.get('weak') else '', f"**Resistant:** {gm['resistant']}" if gm.get('resistant') else '',
+                                       '**Loot:** ' + ', '.join(gm.get('loot', [])) if gm.get('loot') else '', f"**GM note:** {gm['notes']}" if gm.get('notes') else '',
+                                       '*Draft card (v0.3 numbers), not yet approved.*'] if x)
+        add('creature', c['name'], body, f"{gm.get('tier', '')} · level {gm.get('level', 1)} · {pl.get('where', '')} · draft",
+            [gm.get('tier', ''), pl.get('where', ''), RNAME.get(c.get('region'), ''), name, 'draft', 'caldreth'],
+            {**gm, 'where': pl.get('where', ''), 'subtitle': pl.get('subtitle', ''), 'draft': True}, id_=f"creature:{c['id']}")
+    QT = {q['slug']: q['title'] for q in world['quests']}
+    PN = {pl['slug']: pl['name'] for pl in world['places']}
+    def cname(cid):
+        return CREATURES.get(cid, {}).get('name', cid)
+    for pl in world['places']:
+        body = '\n\n'.join(x for x in [f"*{pl['summary']}*", pl.get('lore') or '', f"**Threat:** {pl['threat']}" if pl.get('threat') else '',
+                                       '**Creatures here:** ' + ', '.join(cname(c) for c in pl.get('creatures', [])) if pl.get('creatures') else '',
+                                       '**People:** ' + ', '.join(pl.get('npcs', [])) if pl.get('npcs') else '',
+                                       '**Quests that start here:** ' + ', '.join(QT.get(h, h) for h in pl.get('hooks', [])) if pl.get('hooks') else '',
+                                       '' if pl.get('discovered') else '*Hidden from players until a session reveals it.*'] if x)
+        add('place', pl['name'], body, f"{RNAME.get(pl['region'], '')} · {pl['kind']}" + ('' if pl.get('discovered') else ' · hidden'),
+            [RNAME.get(pl['region'], ''), pl['kind'], pl.get('status', '')], {'region': pl['region'], 'slug': pl['slug']}, id_=f"place:{pl['slug']}")
+    for q in world['quests']:
+        fl = ', '.join(f"{k} {'+' if v > 0 else ''}{v}" for k, v in q.get('flags', {}).items())
+        body = '\n\n'.join(x for x in [f"*{q['pitch']}*", f"**The truth:** {q['truth']}",
+                                       '**Beats:**\n' + '\n'.join(f"{i + 1}. {b}" for i, b in enumerate(q.get('beats', []))) if q.get('beats') else '',
+                                       '**Foes:** ' + ', '.join(f"{n}× {cname(c)}" for c, n in q['foes']) if q.get('foes') else '',
+                                       f"**World changes on success:** {fl}" if fl else '',
+                                       '**Unlocks:** ' + ', '.join(QT.get(u, u) for u in q['unlocks']) if q.get('unlocks') else '',
+                                       f"**Script:** {'written (see Story tab)' if q.get('status') == 'scripted' else 'outline only; run from the beats'}"] if x)
+        add('quest', q['title'], body, f"Act {q['act']} · {q['type']} · level {q['level']} · {q['difficulty']} · {PN.get(q['place'], RNAME.get(q['region'], ''))}",
+            [RNAME.get(q['region'], ''), PN.get(q['place'], ''), q['type'], q['difficulty'], 'spine' if q.get('spine') else '', 'pvp' if q.get('pvp') else ''],
+            {'slug': q['slug'], 'act': q['act']}, id_=f"quest:{q['slug']}")
 
 # ---------------------------------------------------------------- core rules and conditions (EB-01)
 eb01 = read(P('pdf_src', 'EB-01_Core_Rules.md'))
@@ -215,6 +259,12 @@ for m in re.finditer(r'^### ([A-F])\. (.+?) \*\((.+?)\)\*\n(.*?)(?=^### |^## |\Z
     if letter == 'B':
         override[1] = [{'ref': 'thimble-fox', 'count': 1}]
     script(sl, title + (' (Whispers in the Upper Galleries)' if letter == 'F' else ''), 'Everbound_Test_Pilot_Session_v0.1_draft.md', scenes, override)
+
+# Quest entries point at the Story tab only when a script for them is loaded there.
+SCRIPTED = {x['slug'] for x in scripts}
+for e in entries:
+    if e['kind'] == 'quest' and 'written (see Story tab)' in e['body'] and e['data']['slug'] not in SCRIPTED:
+        e['body'] = e['body'].replace('written (see Story tab)', 'written in the Test Pilot session doc (not on the Story tab)')
 
 data = {'version': 1, 'generated': datetime.datetime.now().strftime('%Y-%m-%d %H:%M'), 'entries': entries, 'scripts': scripts}
 os.makedirs(os.path.dirname(OUT), exist_ok=True)

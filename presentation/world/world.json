@@ -1,0 +1,5484 @@
+{
+ "version": "season-1-draft",
+ "generated": "2026-11-30",
+ "realm": {
+  "name": "Caldreth",
+  "tagline": "A broken kingdom that still keeps one promise: the Wyrm stays asleep.",
+  "summary": "Caldreth is a temperate realm between a cold northern sea and the warm southern Saltreach. Two hundred years ago its last king died holding the north against the Crimson Wyrm. The twelve peoples of the realm sealed the Wyrm beneath the Crimson Peaks with five sigils, then split the sigils between five keepers so no single hand could open the seal. The kingdom never recovered. Its roads became trade routes, its forts became ruins, and its capital, Kingsfall, became a name on old maps. Highmere's Adventurers Guild is the closest thing Caldreth has to a crown today.",
+  "history": [
+   [
+    "The Burning",
+    "The Crimson Wyrm rises from the northern peaks and burns the old north for a generation. The Black Hollow is the scar of its first landing."
+   ],
+   [
+    "The Sealing",
+    "The last king of Caldreth falls at the Sealgate. The twelve peoples bind the Wyrm with five sigils and give one to each of five keepers: the Kingsfall crown, the Northern Watch, the Abbey of the Tide, the Whisperstone deep-hall and the Thornwood court."
+   ],
+   [
+    "The Long Quiet",
+    "Two hundred years of peace. The Old King's Road and the Ashen Road carry trade. The keepers die out or forget. Three sigils pass into the Guild's vault in Highmere as heirlooms and gifts."
+   ],
+   [
+    "The Waking (now)",
+    "The seal weakens. A cult called the Sleeper's Hand begins hunting the two missing sigils so the Wyrm can wake at full strength. The Northern Watchtower falls, caravans vanish on the Ashen Road and the Guild opens its founding charter."
+   ]
+  ],
+  "sigils": [
+   {
+    "n": 1,
+    "name": "The Crown Sigil",
+    "status": "In the Guild vault",
+    "note": "Recovered from Kingsfall long ago."
+   },
+   {
+    "n": 2,
+    "name": "The Tide Sigil",
+    "status": "In the Guild vault",
+    "note": "A gift from the last abbot of the Sunken Abbey before the waters rose."
+   },
+   {
+    "n": 3,
+    "name": "The Deep Sigil",
+    "status": "In the Guild vault",
+    "note": "Traded by the dwarves of Hammerdeep for the Guild's oath of aid."
+   },
+   {
+    "n": 4,
+    "name": "The Watch Sigil",
+    "status": "Lost at the Northern Watchtower",
+    "note": "In the captain's quarters (Ashes of the Watchtower)."
+   },
+   {
+    "n": 5,
+    "name": "The Thorn Sigil",
+    "status": "Taken by the Sleeper's Hand",
+    "note": "Stolen from the Thornwood court and carried to the Black Hollow (Act III)."
+   }
+  ],
+  "why_sigils": "With all five sigils the Guild can open the Sealgate on its own terms and face a half-woken Wyrm. If the Hand gathers them first, the Wyrm wakes whole. Reaching five sigils unlocks the Crimson Wyrm raid (EB-09)."
+ },
+ "factions": [
+  {
+   "name": "The Adventurers Guild",
+   "seat": "Highmere",
+   "role": "Every adventurer starts here. Recover the sigils, protect the realm, keep the Wyrm asleep or face it on our terms.",
+   "people": [
+    "High Warden Aldric Venn (the Guild's in-world head; stern, keeps the sigil vault)",
+    "Quartermaster Bram (Guild Hall supply)",
+    "Bryn Tallow (merchant's daughter who brings The Missing Caravan to the Guild)"
+   ]
+  },
+  {
+   "name": "The Sleeper's Hand",
+   "seat": "The Black Hollow",
+   "role": "This season's rival faction. Cultists who call the Crimson Wyrm 'the Sleeper' and want it free. Recruit the desperate, pay in red gold, sabotage sigil hunts.",
+   "people": [
+    "The Hollow Prophet (leader, never seen unmasked)",
+    "Rusk (bandit captain on their payroll, may not know who pays him)",
+    "Brother Calloway (Highmere recruiter posing as a priest of the Tide)"
+   ]
+  },
+  {
+   "name": "The Free Companies",
+   "seat": "Port Saltmere and the Ashen Crossroads",
+   "role": "Mercenary companies loyal to coin. They take contracts from either side.",
+   "people": [
+    "Captain Mara Quell of the Gull Company (Port Saltmere)",
+    "Old Teodric of the Lantern Company (Ashen Crossroads)"
+   ]
+  },
+  {
+   "name": "The Thornwood Court",
+   "seat": "Briarwatch",
+   "role": "Elven and beastkin court that kept the Thorn Sigil. Split between those who blame the Guild and those who want its help.",
+   "people": [
+    "Warden Ilsevel (wood elf, wants the sigil back quietly)",
+    "Packmother Hrenna (wolfkin, wants blood)"
+   ]
+  },
+  {
+   "name": "The Hammerdeep Compact",
+   "seat": "Hammerdeep Hold",
+   "role": "Dwarven and forgeborn holds of the Greyridge. Gave the Deep Sigil to the Guild; owe and are owed.",
+   "people": [
+    "Thane Borga Ironsworn (mountain dwarf)",
+    "Foreman Dagna (Whisperstone)",
+    "Mother-Forge Unit Seven (ironforged foundry speaker)"
+   ]
+  },
+  {
+   "name": "The Saltreach Traders",
+   "seat": "Port Saltmere",
+   "role": "Merchant houses and the Reefward pearl guilds. Rich, nervous, and quietly paying wreckers' protection money.",
+   "people": [
+    "Harbormistress Ysolde Brine",
+    "Pearl-speaker Ommu (reefkin)"
+   ]
+  }
+ ],
+ "acts": [
+  {
+   "n": 1,
+   "name": "The Roads Go Quiet",
+   "levels": "1-3",
+   "regions": [
+    "heartlands",
+    "glimmering-marsh",
+    "greyridge"
+   ],
+   "summary": "Caravans vanish and the Guild opens its charter. The party learns the bandits are paid in red gold, the Sleeper's Hand is real, and the Watchtower fell because the Hand wanted the Watch Sigil.",
+   "ends_when": "Clues about the Watchtower's fall reach 2 (for example, The Red Gold Ledger plus Whispers Beneath Stone).",
+   "spine": [
+    "founding-charter",
+    "the-missing-caravan",
+    "the-red-gold-ledger",
+    "whispers-beneath-stone",
+    "the-false-priest"
+   ]
+  },
+  {
+   "n": 2,
+   "name": "The Watch Has Fallen",
+   "levels": "3-6",
+   "regions": [
+    "frostmarch",
+    "thornwood",
+    "brinecoast"
+   ],
+   "summary": "The Guild retakes the north road and the Watchtower and recovers the fourth sigil. Thornwood and the coast reveal where the fifth went: the Black Hollow.",
+   "ends_when": "Ancient sigils reach 4 (The Captain's Oath) and the Thorn Sigil's trail is known (The Cut Reliquary or Beneath the Hollow Oak).",
+   "spine": [
+    "the-road-at-night",
+    "ashes-of-the-watchtower",
+    "the-captains-oath",
+    "the-cut-reliquary"
+   ]
+  },
+  {
+   "n": 3,
+   "name": "Beneath and Beyond",
+   "levels": "5-8",
+   "regions": [
+    "northern-ruins",
+    "cinderlands",
+    "underdeep"
+   ],
+   "summary": "The Guild strikes at the Black Hollow for the last sigil while the Wyrm's influence rises in the Cinderlands and the Underdeep. Side arcs lower the Seal pressure before the finale.",
+   "ends_when": "Ancient sigils reach 5 (The Thorn Sigil). The Crimson Wyrm raid opens on its own.",
+   "spine": [
+    "the-black-hollow-stirs",
+    "the-empty-throne",
+    "the-thorn-sigil"
+   ]
+  },
+  {
+   "n": 4,
+   "name": "The Sealgate",
+   "levels": "8-10, rehearsed at 5-8",
+   "regions": [
+    "crimson-peaks"
+   ],
+   "summary": "The two-sided raid. Guild raiders open the Sealgate; Sleeper's Hand players defend; Free Companies pick a side. Seal pressure sets how awake the Wyrm is.",
+   "ends_when": "The raid resolves. The result carries into Season 2.",
+   "spine": [
+    "the-crimson-wyrm"
+   ]
+  }
+ ],
+ "flags": [
+  {
+   "key": "ancient_sigils",
+   "label": "Ancient sigils recovered",
+   "start": 3,
+   "public": true,
+   "existing": true,
+   "meaning": "At 5 the Crimson Wyrm raid unlocks."
+  },
+  {
+   "key": "bandit_threat",
+   "label": "Bandit threat on the Ashen Road",
+   "start": 2,
+   "public": false,
+   "existing": true,
+   "meaning": "0-5. At 0 the Ashen Road becomes peaceful."
+  },
+  {
+   "key": "merchant_route_open",
+   "label": "Merchant route to Highmere reopened",
+   "start": 0,
+   "public": false,
+   "existing": true,
+   "meaning": "At 1 Bram stocks Rare Ironwood Shields."
+  },
+  {
+   "key": "crystal_research",
+   "label": "Silverfen crystal research progress",
+   "start": 1,
+   "public": true,
+   "existing": true,
+   "meaning": "At 3 scholars learn the crystals echo the Wyrm; at 5 they can build a crystal ward for the raid."
+  },
+  {
+   "key": "watchtower_clues",
+   "label": "Clues about the Watchtower's fall",
+   "start": 0,
+   "public": false,
+   "existing": true,
+   "meaning": "At 2 Ashes of the Watchtower opens (Act II)."
+  },
+  {
+   "key": "seal_pressure",
+   "label": "Pressure on the Sealgate",
+   "start": 3,
+   "public": true,
+   "existing": false,
+   "meaning": "0-10. Rises when the Hand wins, falls when its plots are broken. At raid time, each point above 3 gives the Wyrm 5% more HP per raider; each point below 3 gives the raiders one extra rally."
+  },
+  {
+   "key": "hand_influence",
+   "label": "Sleeper's Hand influence in Highmere",
+   "start": 2,
+   "public": false,
+   "existing": false,
+   "meaning": "0-5. At 4 the Hand can recruit openly; at 0 Brother Calloway flees north."
+  },
+  {
+   "key": "compact_favor",
+   "label": "Favor with the Hammerdeep Compact",
+   "start": 1,
+   "public": false,
+   "existing": false,
+   "meaning": "At 3 the Compact opens the Deepgate to the Guild (Underdeep)."
+  },
+  {
+   "key": "thornwood_trust",
+   "label": "Trust of the Thornwood Court",
+   "start": 0,
+   "public": false,
+   "existing": false,
+   "meaning": "At 2 the Court reveals where the Thorn Sigil went."
+  },
+  {
+   "key": "coast_safety",
+   "label": "Safety of the Brinecoast",
+   "start": 1,
+   "public": false,
+   "existing": false,
+   "meaning": "At 3 Port Saltmere sells Saltreach goods; at 0 wrecker raids reach Emberfall."
+  },
+  {
+   "key": "drake_brood",
+   "label": "Drake brood on Mount Kharrow",
+   "start": 3,
+   "public": false,
+   "existing": false,
+   "meaning": "Each point adds an ashfang drake to the raid's defenders. Lowered by Cinderlands quests."
+  }
+ ],
+ "regions": [
+  {
+   "id": "heartlands",
+   "name": "The Heartlands",
+   "act": 1,
+   "levels": "1-3",
+   "ranks": "F-D",
+   "color": "#C9A55A",
+   "climate": "Rolling farmland, hedgerows and river meadows",
+   "peoples": [
+    "Plainsfolk humans",
+    "Hillfoot and Riverfoot halflings",
+    "Rabbitkin and Foxkin beastkin",
+    "Woodforged forgeborn"
+   ],
+   "summary": "The safe middle of Caldreth, and the Guild's home. Farms, mills and market towns along the River Aldwen.",
+   "tension": "The Ashen Road is choked by bandits who answer to someone else. The Hand recruits in the taverns.",
+   "landmarks": "The River Aldwen, the Ashen Road, the Highmere bell tower",
+   "status": "known",
+   "creatures": [
+    {
+     "id": "ash-moth",
+     "name": "Ash moth",
+     "tier": "Critter",
+     "new": false
+    },
+    {
+     "id": "bell-swift",
+     "name": "Bell swift",
+     "tier": "Critter",
+     "new": false
+    },
+    {
+     "id": "cave-beetle",
+     "name": "Cave beetle",
+     "tier": "Critter",
+     "new": false
+    },
+    {
+     "id": "giant-rabbit",
+     "name": "Giant Rabbit",
+     "tier": "Critter",
+     "new": false
+    },
+    {
+     "id": "orchard-sprig",
+     "name": "Orchard sprig",
+     "tier": "Critter",
+     "new": false
+    },
+    {
+     "id": "bandit",
+     "name": "Bandit",
+     "tier": "Minion",
+     "new": false
+    },
+    {
+     "id": "bandit-archer",
+     "name": "Bandit Archer",
+     "tier": "Minion",
+     "new": false
+    },
+    {
+     "id": "reed-crab",
+     "name": "Reed crab",
+     "tier": "Minion",
+     "new": false
+    },
+    {
+     "id": "sleeper-s-hand-cultist",
+     "name": "Sleeper's Hand cultist",
+     "tier": "Minion",
+     "new": false
+    },
+    {
+     "id": "soot-jackal",
+     "name": "Soot jackal",
+     "tier": "Minion",
+     "new": false
+    },
+    {
+     "id": "thimble-fox",
+     "name": "Thimble fox",
+     "tier": "Minion",
+     "new": false
+    },
+    {
+     "id": "wolf",
+     "name": "Wolf",
+     "tier": "Minion",
+     "new": false
+    },
+    {
+     "id": "briarback-badger",
+     "name": "Briarback badger",
+     "tier": "Standard",
+     "new": false
+    },
+    {
+     "id": "cinder-snout",
+     "name": "Cinder snout",
+     "tier": "Standard",
+     "new": false
+    },
+    {
+     "id": "roadside-skeleton",
+     "name": "Roadside skeleton",
+     "tier": "Standard",
+     "new": false
+    },
+    {
+     "id": "barrow-warden",
+     "name": "Barrow warden",
+     "tier": "Elite",
+     "new": true
+    },
+    {
+     "id": "charcoal-prowler",
+     "name": "Charcoal prowler",
+     "tier": "Elite",
+     "new": false
+    },
+    {
+     "id": "rusk",
+     "name": "Rusk",
+     "tier": "Elite",
+     "new": false
+    }
+   ],
+   "places": [
+    "highmere",
+    "ashen-road",
+    "ashen-crossroads",
+    "emberfall",
+    "bellwater-ford",
+    "tumblehill",
+    "kingsmile-barrows"
+   ],
+   "quests": [
+    "founding-charter",
+    "ribbons-on-the-rooftops",
+    "the-pantry-thief",
+    "the-missing-caravan",
+    "ash-on-the-campsites",
+    "the-red-gold-ledger",
+    "the-false-priest",
+    "clash-at-the-ashen-crossroads",
+    "the-lantern-company",
+    "the-harvest-that-walked",
+    "the-terrible-ale",
+    "the-bell-that-rings-dry",
+    "the-mapmakers-mistake",
+    "the-wardens-oath"
+   ]
+  },
+  {
+   "id": "glimmering-marsh",
+   "name": "The Glimmering Marsh",
+   "act": 1,
+   "levels": "1-4",
+   "ranks": "F-C",
+   "color": "#46BDD6",
+   "climate": "Reed fens, crystal pools and slow channels that glow on moonless nights",
+   "peoples": [
+    "Marshfoot halflings",
+    "Marsh orcs",
+    "Riverkin tidekin",
+    "Moth and Dragonfly sylphs"
+   ],
+   "summary": "A wide fen west of Highmere where crystals hum beneath the water. Stilt villages, ferry beasts and lantern-lit causeways.",
+   "tension": "The Silverfen crystals answer to the Wyrm's heartbeat. The Sunken Abbey's bells ring again.",
+   "landmarks": "Silverfen, the Glasswater Pools, the drowned Abbey of the Tide",
+   "status": "known",
+   "creatures": [
+    {
+     "id": "giant-rabbit",
+     "name": "Giant Rabbit",
+     "tier": "Critter",
+     "new": false
+    },
+    {
+     "id": "lantern-newt",
+     "name": "Lantern newt",
+     "tier": "Critter",
+     "new": false
+    },
+    {
+     "id": "silverfen-slime",
+     "name": "Silverfen Slime",
+     "tier": "Critter",
+     "new": false
+    },
+    {
+     "id": "fenwisp",
+     "name": "Fenwisp",
+     "tier": "Minion",
+     "new": true
+    },
+    {
+     "id": "reed-crab",
+     "name": "Reed crab",
+     "tier": "Minion",
+     "new": false
+    },
+    {
+     "id": "abbey-bellshade",
+     "name": "Abbey bellshade",
+     "tier": "Standard",
+     "new": false
+    },
+    {
+     "id": "mirrorfin-eel",
+     "name": "Mirrorfin eel",
+     "tier": "Standard",
+     "new": false
+    },
+    {
+     "id": "mire-lurker",
+     "name": "Mire lurker",
+     "tier": "Elite",
+     "new": true
+    },
+    {
+     "id": "mossback-ferry-beast",
+     "name": "Mossback ferry beast",
+     "tier": "Boss",
+     "new": false
+    },
+    {
+     "id": "drowned-abbot",
+     "name": "The Drowned Abbot",
+     "tier": "Boss",
+     "new": true
+    }
+   ],
+   "places": [
+    "silverfen",
+    "glasswater-pools",
+    "reedholm",
+    "mossback-channels",
+    "sunken-abbey"
+   ],
+   "quests": [
+    "herbs-for-the-apothecary",
+    "the-humming-shard",
+    "the-sleepwalkers",
+    "the-punting-race",
+    "the-ferry-beasts-chain",
+    "the-bells-at-low-tide",
+    "the-drowned-abbot"
+   ]
+  },
+  {
+   "id": "greyridge",
+   "name": "The Greyridge",
+   "act": 1,
+   "levels": "2-5",
+   "ranks": "E-C",
+   "color": "#9AA3B5",
+   "climate": "Grey granite ridges, spoil heaps, mine heads and foundry smoke",
+   "peoples": [
+    "Mountain and Hill dwarves",
+    "Cavefoot halflings",
+    "Mountain orcs",
+    "Stoneforged, Ironforged and Bronzeforged forgeborn",
+    "Crystal dwarves"
+   ],
+   "summary": "The iron spine of the east. Dwarven holds and Forgeborn foundries, and the abandoned Whisperstone Mines.",
+   "tension": "Voices in the deep galleries. The dwarves sealed a door at the bottom of Whisperstone and won't say why.",
+   "landmarks": "Hammerdeep Hold, the Forgeworks, the Whisperstone Mines, the Deepgate",
+   "status": "known",
+   "creatures": [
+    {
+     "id": "cave-beetle",
+     "name": "Cave beetle",
+     "tier": "Critter",
+     "new": false
+    },
+    {
+     "id": "orelick-gecko",
+     "name": "Orelick gecko",
+     "tier": "Critter",
+     "new": false
+    },
+    {
+     "id": "bellwing-bat",
+     "name": "Bellwing bat",
+     "tier": "Minion",
+     "new": false
+    },
+    {
+     "id": "gloomcap-sporeling",
+     "name": "Gloomcap sporeling",
+     "tier": "Minion",
+     "new": true
+    },
+    {
+     "id": "knocker",
+     "name": "Knocker",
+     "tier": "Minion",
+     "new": true
+    },
+    {
+     "id": "rustbound-sentry",
+     "name": "Rustbound sentry",
+     "tier": "Standard",
+     "new": true
+    },
+    {
+     "id": "threadglass-spider",
+     "name": "Threadglass spider",
+     "tier": "Standard",
+     "new": false
+    },
+    {
+     "id": "whisperstone-echo-wraith",
+     "name": "Whisperstone echo-wraith",
+     "tier": "Standard",
+     "new": false
+    },
+    {
+     "id": "rubblemaw-mole",
+     "name": "Rubblemaw mole",
+     "tier": "Elite",
+     "new": false
+    },
+    {
+     "id": "gallery-gatekeeper-construct",
+     "name": "Gallery gatekeeper (construct)",
+     "tier": "Boss",
+     "new": false
+    }
+   ],
+   "places": [
+    "whisperstone-mines",
+    "hammerdeep-hold",
+    "the-forgeworks",
+    "greyridge-spoil-heaps",
+    "deepgate"
+   ],
+   "quests": [
+    "whispers-beneath-stone",
+    "the-sealed-hall",
+    "the-thanes-due",
+    "the-rustbound-patrol",
+    "push-the-forge",
+    "the-drain-is-blocked",
+    "knocking-from-below"
+   ]
+  },
+  {
+   "id": "thornwood",
+   "name": "The Thornwood",
+   "act": 2,
+   "levels": "2-5",
+   "ranks": "E-C",
+   "color": "#4ADE80",
+   "climate": "Old-growth forest, bramble walls and glades lit by moths",
+   "peoples": [
+    "Wood elves",
+    "Woodfoot halflings",
+    "Wolfkin, Foxkin, Catkin and Bearkin beastkin",
+    "Butterfly, Lacewing and Cicada sylphs",
+    "Moon elves"
+   ],
+   "summary": "A great forest north-west of the Heartlands. Its court once kept the Thorn Sigil and lost it.",
+   "tension": "The Thornwood court is split over the theft. Brambles are closing the old roads, and something rules the barrow under the Hollow Oak.",
+   "landmarks": "Briarwatch, the Mothlight Glades, Packstone Moot",
+   "status": "rumored",
+   "creatures": [
+    {
+     "id": "orchard-sprig",
+     "name": "Orchard sprig",
+     "tier": "Critter",
+     "new": false
+    },
+    {
+     "id": "thimble-fox",
+     "name": "Thimble fox",
+     "tier": "Minion",
+     "new": false
+    },
+    {
+     "id": "thornling",
+     "name": "Thornling",
+     "tier": "Minion",
+     "new": true
+    },
+    {
+     "id": "wolf",
+     "name": "Wolf",
+     "tier": "Minion",
+     "new": false
+    },
+    {
+     "id": "briarback-badger",
+     "name": "Briarback badger",
+     "tier": "Standard",
+     "new": false
+    },
+    {
+     "id": "mothlight-swarm",
+     "name": "Mothlight swarm",
+     "tier": "Standard",
+     "new": true
+    },
+    {
+     "id": "old-mossjaw",
+     "name": "Old Mossjaw",
+     "tier": "Elite",
+     "new": true
+    },
+    {
+     "id": "briar-queen",
+     "name": "The Briar Queen",
+     "tier": "Boss",
+     "new": true
+    }
+   ],
+   "places": [
+    "briarwatch",
+    "mothlight-glades",
+    "packstone-moot",
+    "rootdeep-barrow"
+   ],
+   "quests": [
+    "the-cut-reliquary",
+    "two-voices-at-court",
+    "dreams-of-fire",
+    "the-moon-sets-on-packstone",
+    "old-mossjaw",
+    "beneath-the-hollow-oak"
+   ]
+  },
+  {
+   "id": "frostmarch",
+   "name": "The Frostmarch",
+   "act": 2,
+   "levels": "3-6",
+   "ranks": "E-B",
+   "color": "#BFE3F2",
+   "climate": "Pine stands, snowfields, frozen fords and roadside cairns",
+   "peoples": [
+    "Frostlander humans",
+    "Frost elves",
+    "Frost orcs",
+    "Highlander humans"
+   ],
+   "summary": "The cold north along the Old King's Road, once held by the Northern Watch.",
+   "tension": "The Watchtower has fallen and its garrison went through the gate. The dead walk the road at night.",
+   "landmarks": "The Old King's Road, the Northern Watchtower, Rimeford, the Cairnfields",
+   "status": "known",
+   "creatures": [
+    {
+     "id": "rime-wolf",
+     "name": "Rime wolf",
+     "tier": "Minion",
+     "new": true
+    },
+    {
+     "id": "snowveil-hare",
+     "name": "Snowveil hare",
+     "tier": "Minion",
+     "new": false
+    },
+    {
+     "id": "wolf",
+     "name": "Wolf",
+     "tier": "Minion",
+     "new": false
+    },
+    {
+     "id": "cairn-guardian",
+     "name": "Cairn guardian",
+     "tier": "Standard",
+     "new": false
+    },
+    {
+     "id": "frost-touched-ghoul",
+     "name": "Frost-touched ghoul",
+     "tier": "Standard",
+     "new": false
+    },
+    {
+     "id": "hoarfrost-owl",
+     "name": "Hoarfrost owl",
+     "tier": "Standard",
+     "new": false
+    },
+    {
+     "id": "roadside-skeleton",
+     "name": "Roadside skeleton",
+     "tier": "Standard",
+     "new": false
+    },
+    {
+     "id": "rimeback-elk",
+     "name": "Rimeback elk",
+     "tier": "Elite",
+     "new": false
+    },
+    {
+     "id": "frostbound-captain",
+     "name": "Captain Ysra Coldwater",
+     "tier": "Boss",
+     "new": true
+    }
+   ],
+   "places": [
+    "old-kings-road",
+    "northern-watchtower",
+    "rimeford",
+    "the-cairnfields",
+    "whitethorn-hall"
+   ],
+   "quests": [
+    "the-road-at-night",
+    "escort-to-rimeford",
+    "the-hollow-ice",
+    "ashes-of-the-watchtower",
+    "the-captains-oath",
+    "the-stolen-marker"
+   ]
+  },
+  {
+   "id": "brinecoast",
+   "name": "The Brinecoast",
+   "act": 2,
+   "levels": "3-6",
+   "ranks": "D-B",
+   "color": "#6FA8DC",
+   "climate": "Salt cliffs, coves, reefs and the warm Saltreach sea",
+   "peoples": [
+    "Coastlander humans",
+    "Reefkin, Sharkkin and Raykin tidekin",
+    "Hawkin, Eaglekin and Falconkin skyborn",
+    "Serpentkin drakari"
+   ],
+   "summary": "Caldreth's southern coast. Port Saltmere ships Heartlands grain, and the Reefward trades pearls and storm-glass.",
+   "tension": "Wreckers lure ships onto the rocks, and the Hand pays them in red gold. Something huge feeds off the Reefward.",
+   "landmarks": "Port Saltmere, the Reefward, Gullcry Aerie",
+   "status": "rumored",
+   "creatures": [
+    {
+     "id": "gullwing-raider",
+     "name": "Gullwing raider",
+     "tier": "Minion",
+     "new": true
+    },
+    {
+     "id": "reed-crab",
+     "name": "Reed crab",
+     "tier": "Minion",
+     "new": false
+    },
+    {
+     "id": "sleeper-s-hand-cultist",
+     "name": "Sleeper's Hand cultist",
+     "tier": "Minion",
+     "new": false
+    },
+    {
+     "id": "hoarfrost-owl",
+     "name": "Hoarfrost owl",
+     "tier": "Standard",
+     "new": false
+    },
+    {
+     "id": "reefstalker",
+     "name": "Reefstalker",
+     "tier": "Standard",
+     "new": true
+    },
+    {
+     "id": "tide-witch",
+     "name": "The Tide-witch",
+     "tier": "Elite",
+     "new": true
+    },
+    {
+     "id": "brinemaw",
+     "name": "The Brinemaw",
+     "tier": "Boss",
+     "new": true
+    }
+   ],
+   "places": [
+    "port-saltmere",
+    "the-reefward",
+    "gullcry-aerie",
+    "wreckers-cove",
+    "saltreach-isles"
+   ],
+   "quests": [
+    "the-false-lights",
+    "a-contract-for-the-gulls",
+    "the-reef-that-sang-back"
+   ]
+  },
+  {
+   "id": "cinderlands",
+   "name": "The Cinderlands",
+   "act": 3,
+   "levels": "4-7",
+   "ranks": "C-A",
+   "color": "#E0533D",
+   "climate": "Ash plains, obsidian flats and a smoking volcano",
+   "peoples": [
+    "Ember dwarves",
+    "Ash orcs",
+    "Cinderborn, Smokeborn and Paleash ashborn",
+    "Drakekin and Wyrmkin drakari"
+   ],
+   "summary": "Volcanic country south-east of the Greyridge, where the Wyrm's heat comes closest to the surface.",
+   "tension": "Mount Kharrow's drakes are breeding. The Ashborn say the Wyrm is dreaming through the mountain.",
+   "landmarks": "Cinderhold, Smokeveil, the Glass Flats, Mount Kharrow",
+   "status": "unknown",
+   "creatures": [
+    {
+     "id": "ash-moth",
+     "name": "Ash moth",
+     "tier": "Critter",
+     "new": false
+    },
+    {
+     "id": "emberling",
+     "name": "Emberling",
+     "tier": "Minion",
+     "new": true
+    },
+    {
+     "id": "cinder-snout",
+     "name": "Cinder snout",
+     "tier": "Standard",
+     "new": false
+    },
+    {
+     "id": "glassback-lizard",
+     "name": "Glassback lizard",
+     "tier": "Standard",
+     "new": true
+    },
+    {
+     "id": "ashfang-drake",
+     "name": "Ashfang drake",
+     "tier": "Elite",
+     "new": true
+    },
+    {
+     "id": "charcoal-prowler",
+     "name": "Charcoal prowler",
+     "tier": "Elite",
+     "new": false
+    },
+    {
+     "id": "brood-mother",
+     "name": "Kharrow's Brood-mother",
+     "tier": "Boss",
+     "new": true
+    }
+   ],
+   "places": [
+    "cinderhold",
+    "smokeveil",
+    "glass-flats",
+    "mount-kharrow"
+   ],
+   "quests": [
+    "the-forges-run-hot",
+    "drake-season",
+    "he-is-dreaming-of-us",
+    "across-the-glass",
+    "the-brood-mother"
+   ]
+  },
+  {
+   "id": "northern-ruins",
+   "name": "The Northern Ruins",
+   "act": 3,
+   "levels": "5-8",
+   "ranks": "C-S",
+   "color": "#A78BFA",
+   "climate": "Burned forests, broken walls and the red stone of the old north",
+   "peoples": [
+    "Few live here. Ravenkin and Owlkin skyborn keep watch posts. Thornhorn and Duskhorn ashborn wander the ruins"
+   ],
+   "summary": "What is left of the old kingdom's heart: Kingsfall, the Black Hollow, and the road to the Sealgate.",
+   "tension": "The Sleeper's Hand holds the Black Hollow and the Thorn Sigil. Green lights rise every night.",
+   "landmarks": "Kingsfall, the Black Hollow, the Thornbriar Courts, the Sealgate",
+   "status": "known",
+   "creatures": [
+    {
+     "id": "hollow-lantern",
+     "name": "Hollow lantern",
+     "tier": "Minion",
+     "new": false
+    },
+    {
+     "id": "sleeper-s-hand-cultist",
+     "name": "Sleeper's Hand cultist",
+     "tier": "Minion",
+     "new": false
+    },
+    {
+     "id": "kingsfall-shade",
+     "name": "Kingsfall shade",
+     "tier": "Standard",
+     "new": true
+    },
+    {
+     "id": "roadside-skeleton",
+     "name": "Roadside skeleton",
+     "tier": "Standard",
+     "new": false
+    },
+    {
+     "id": "wyrmspawn",
+     "name": "Wyrmspawn",
+     "tier": "Standard",
+     "new": true
+    },
+    {
+     "id": "hand-ashpriest",
+     "name": "Ashpriest of the Hand",
+     "tier": "Elite",
+     "new": true
+    },
+    {
+     "id": "thorncrown-stag",
+     "name": "Thorncrown stag",
+     "tier": "Elite",
+     "new": false
+    },
+    {
+     "id": "hollow-prophet",
+     "name": "The Hollow Prophet",
+     "tier": "Boss",
+     "new": true
+    }
+   ],
+   "places": [
+    "black-hollow",
+    "kingsfall",
+    "thornbriar-courts"
+   ],
+   "quests": [
+    "the-black-hollow-stirs",
+    "the-empty-throne",
+    "the-thorn-sigil"
+   ]
+  },
+  {
+   "id": "underdeep",
+   "name": "The Underdeep",
+   "act": 3,
+   "levels": "6-9",
+   "ranks": "B-S",
+   "color": "#7DD3FC",
+   "climate": "Lightless caverns, fungus forests and crystal lattices beneath the Greyridge",
+   "peoples": [
+    "Deep elves",
+    "Deep dwarves",
+    "Cavefoot halflings",
+    "Deepkin tidekin",
+    "Crystalforged forgeborn",
+    "Crystaldrake drakari"
+   ],
+   "summary": "A second world under the Greyridge, reached through the Deepgate. The Wyrm's roots run through it.",
+   "tension": "A crystal mind is waking in the lattice and singing the Wyrm's song. The deep cities are choosing sides.",
+   "landmarks": "Lanternfall, the Gloomcap Warrens, the Pale Lattice",
+   "status": "unknown",
+   "creatures": [
+    {
+     "id": "cave-beetle",
+     "name": "Cave beetle",
+     "tier": "Critter",
+     "new": false
+    },
+    {
+     "id": "gloomcap-sporeling",
+     "name": "Gloomcap sporeling",
+     "tier": "Minion",
+     "new": true
+    },
+    {
+     "id": "deep-stalker",
+     "name": "Deep stalker",
+     "tier": "Standard",
+     "new": true
+    },
+    {
+     "id": "lanternless",
+     "name": "The Lanternless",
+     "tier": "Elite",
+     "new": true
+    },
+    {
+     "id": "pale-lattice",
+     "name": "The Pale Lattice",
+     "tier": "Boss",
+     "new": true
+    }
+   ],
+   "places": [
+    "lanternfall",
+    "gloomcap-warrens",
+    "pale-lattice"
+   ],
+   "quests": [
+    "the-council-of-lanterns",
+    "the-dreaming-fungus",
+    "the-singing-lattice"
+   ]
+  },
+  {
+   "id": "crimson-peaks",
+   "name": "The Crimson Peaks",
+   "act": 4,
+   "levels": "8-10",
+   "ranks": "B-SS",
+   "color": "#FF7A5C",
+   "climate": "Red stone mountains, ash snow and the sealed gate",
+   "peoples": [
+    "None who will speak of it"
+   ],
+   "summary": "The edge of the known world, and the Wyrm's prison. The season's finale raid.",
+   "tension": "Dust shakes from the Sealgate. Every sigil recovered weakens the Wyrm, and so does every sigil the Hand loses.",
+   "landmarks": "The Sealgate, the Wyrm's Hollow",
+   "status": "unknown",
+   "creatures": [
+    {
+     "id": "sleeper-s-hand-cultist",
+     "name": "Sleeper's Hand cultist",
+     "tier": "Minion",
+     "new": false
+    },
+    {
+     "id": "wyrmspawn",
+     "name": "Wyrmspawn",
+     "tier": "Standard",
+     "new": true
+    },
+    {
+     "id": "crimson-wyrm",
+     "name": "Crimson Wyrm",
+     "tier": "Legendary",
+     "new": false
+    }
+   ],
+   "places": [
+    "sealgate",
+    "crimson-peaks"
+   ],
+   "quests": [
+    "the-crimson-wyrm"
+   ]
+  },
+  {
+   "id": "sunscour",
+   "name": "The Sunscour Expanse",
+   "act": 5,
+   "levels": "later season",
+   "ranks": "-",
+   "color": "#F0D79A",
+   "climate": "Dunes, salt pans and steppe beyond the Glass Flats",
+   "peoples": [
+    "Dune Dweller humans",
+    "Steppe orcs",
+    "Thornscale and Serpentkin drakari"
+   ],
+   "summary": "Uncharted desert to the south-east. Reserved for a later season.",
+   "tension": "Caravans from the Sunscour have stopped coming.",
+   "landmarks": "-",
+   "status": "frontier",
+   "creatures": [],
+   "places": [
+    "sunscour-expanse"
+   ],
+   "quests": []
+  },
+  {
+   "id": "galeward",
+   "name": "The Galeward Spires",
+   "act": 5,
+   "levels": "later season",
+   "ranks": "-",
+   "color": "#E5E7EB",
+   "climate": "Sea stacks and wind-carved spires off the far north-west",
+   "peoples": [
+    "Hawkin, Eaglekin, Falconkin, Owlkin and Ravenkin skyborn",
+    "High elves"
+   ],
+   "summary": "The skyborn homeland, beyond the Thornwood and the northern sea. Reserved for a later season.",
+   "tension": "Skyborn messengers have started arriving in Highmere with sealed letters for the High Warden.",
+   "landmarks": "-",
+   "status": "frontier",
+   "creatures": [],
+   "places": [
+    "galeward-spires"
+   ],
+   "quests": []
+  }
+ ],
+ "places": [
+  {
+   "slug": "highmere",
+   "name": "Highmere",
+   "region": "heartlands",
+   "kind": "city",
+   "existing": true,
+   "discovered": true,
+   "status": "peaceful",
+   "x": 50,
+   "y": 55,
+   "summary": "Walled city and home of the Adventurers Guild Hall.",
+   "lore": "Highmere grew around the Guild Hall, a tower of pale stone whose great bell rings whenever a contract is fulfilled.",
+   "threat": null,
+   "creatures": [
+    "bell-swift",
+    "thimble-fox"
+   ],
+   "npcs": [
+    "Quartermaster Bram",
+    "Bryn Tallow",
+    "High Warden Aldric Venn",
+    "Brother Calloway (secretly the Hand)"
+   ],
+   "hooks": [
+    "founding-charter",
+    "ribbons-on-the-rooftops",
+    "the-pantry-thief",
+    "the-false-priest"
+   ]
+  },
+  {
+   "slug": "ashen-road",
+   "name": "The Ashen Road",
+   "region": "heartlands",
+   "kind": "road",
+   "existing": true,
+   "discovered": true,
+   "status": "threatened",
+   "x": 62,
+   "y": 48,
+   "summary": "Trade road scarred by an old wildfire. Caravans have been vanishing.",
+   "lore": "Charred oaks line the road for twenty miles. Merchants say the smoke never fully cleared.",
+   "threat": "Bandit activity · missing caravans",
+   "creatures": [
+    "bandit",
+    "bandit-archer",
+    "rusk",
+    "soot-jackal",
+    "cinder-snout",
+    "ash-moth",
+    "charcoal-prowler",
+    "sleeper-s-hand-cultist"
+   ],
+   "npcs": [
+    "Rusk",
+    "Oswin"
+   ],
+   "hooks": [
+    "the-missing-caravan",
+    "ash-on-the-campsites",
+    "the-red-gold-ledger"
+   ]
+  },
+  {
+   "slug": "ashen-crossroads",
+   "name": "The Ashen Crossroads",
+   "region": "heartlands",
+   "kind": "landmark",
+   "existing": false,
+   "discovered": true,
+   "status": "threatened",
+   "x": 67,
+   "y": 39,
+   "summary": "Where the Ashen Road forks: east to the Greyridge, north to the ruins. A coaching inn, a gallows and the Lantern Company's camp.",
+   "lore": "Every road in Caldreth was once measured from the crossroads milestone. The Free Companies hire here.",
+   "threat": "Rival parties · fog",
+   "creatures": [
+    "bandit",
+    "soot-jackal",
+    "wolf"
+   ],
+   "npcs": [
+    "Old Teodric of the Lantern Company",
+    "The wounded courier"
+   ],
+   "hooks": [
+    "clash-at-the-ashen-crossroads",
+    "the-lantern-company"
+   ]
+  },
+  {
+   "slug": "emberfall",
+   "name": "Emberfall Village",
+   "region": "heartlands",
+   "kind": "village",
+   "existing": true,
+   "discovered": true,
+   "status": "peaceful",
+   "x": 40,
+   "y": 78,
+   "summary": "Farming village famous for its harvest festival and its terrible ale.",
+   "lore": "Emberfall's orchards were planted on old battle ash and grow the sweetest apples in Caldreth.",
+   "threat": null,
+   "creatures": [
+    "orchard-sprig",
+    "briarback-badger",
+    "giant-rabbit"
+   ],
+   "npcs": [
+    "Alewife Gerta Hobb"
+   ],
+   "hooks": [
+    "the-harvest-that-walked",
+    "the-terrible-ale"
+   ]
+  },
+  {
+   "slug": "bellwater-ford",
+   "name": "Bellwater Ford",
+   "region": "heartlands",
+   "kind": "village",
+   "existing": false,
+   "discovered": true,
+   "status": "peaceful",
+   "x": 45,
+   "y": 64,
+   "summary": "Riverfoot halfling ferry village where the Aldwen runs wide and shallow.",
+   "lore": "A bell on a post rings when the river rises. Lately it rings at night with no flood.",
+   "threat": null,
+   "creatures": [
+    "thimble-fox",
+    "reed-crab",
+    "briarback-badger"
+   ],
+   "npcs": [
+    "Ferrywarden Pipkin Rush"
+   ],
+   "hooks": [
+    "the-bell-that-rings-dry"
+   ]
+  },
+  {
+   "slug": "tumblehill",
+   "name": "Tumblehill",
+   "region": "heartlands",
+   "kind": "village",
+   "existing": false,
+   "discovered": true,
+   "status": "peaceful",
+   "x": 41,
+   "y": 46,
+   "summary": "Hillfoot halfling burrows and Rabbitkin warrens under green downs north-west of Highmere.",
+   "lore": "Tumblehill keeps the best maps in the Heartlands, drawn by halflings who never go anywhere.",
+   "threat": null,
+   "creatures": [
+    "giant-rabbit",
+    "thimble-fox",
+    "wolf"
+   ],
+   "npcs": [
+    "Map-keeper Doss Underbank"
+   ],
+   "hooks": [
+    "the-mapmakers-mistake"
+   ]
+  },
+  {
+   "slug": "kingsmile-barrows",
+   "name": "The Kingsmile Barrows",
+   "region": "heartlands",
+   "kind": "dungeon",
+   "existing": false,
+   "discovered": false,
+   "status": "unknown",
+   "x": 57,
+   "y": 67,
+   "summary": "Grass mounds where the old kings' road-wardens were buried, one barrow for every mile to Kingsfall.",
+   "lore": "Someone has been opening the barrows from the inside.",
+   "threat": "Restless dead",
+   "creatures": [
+    "roadside-skeleton",
+    "barrow-warden",
+    "cave-beetle"
+   ],
+   "npcs": [],
+   "hooks": [
+    "the-wardens-oath"
+   ]
+  },
+  {
+   "slug": "silverfen",
+   "name": "Silverfen",
+   "region": "glimmering-marsh",
+   "kind": "village",
+   "existing": true,
+   "discovered": true,
+   "status": "peaceful",
+   "x": 30,
+   "y": 66,
+   "summary": "A marsh village where strange crystals were recently unearthed.",
+   "lore": "Fisherfolk of Silverfen speak of lights beneath the water on moonless nights.",
+   "threat": null,
+   "creatures": [
+    "silverfen-slime",
+    "reed-crab",
+    "lantern-newt",
+    "giant-rabbit"
+   ],
+   "npcs": [
+    "Mother Wren"
+   ],
+   "hooks": [
+    "herbs-for-the-apothecary",
+    "the-humming-shard"
+   ]
+  },
+  {
+   "slug": "glasswater-pools",
+   "name": "The Glasswater Pools",
+   "region": "glimmering-marsh",
+   "kind": "wild",
+   "existing": false,
+   "discovered": true,
+   "status": "threatened",
+   "x": 25,
+   "y": 59,
+   "summary": "Clear crystal pools north of Silverfen where reflections move a heartbeat late.",
+   "lore": "Scholars from Highmere have pitched tents here. Two have walked into the water at night.",
+   "threat": "Mirrorfin eels · sleepwalkers",
+   "creatures": [
+    "mirrorfin-eel",
+    "lantern-newt",
+    "fenwisp"
+   ],
+   "npcs": [
+    "Scholar Ines Varo"
+   ],
+   "hooks": [
+    "the-humming-shard",
+    "the-sleepwalkers"
+   ]
+  },
+  {
+   "slug": "reedholm",
+   "name": "Reedholm",
+   "region": "glimmering-marsh",
+   "kind": "town",
+   "existing": false,
+   "discovered": false,
+   "status": "peaceful",
+   "x": 21,
+   "y": 74,
+   "summary": "A stilt town of Marshfoot halflings and Marsh orcs, built over the widest channel.",
+   "lore": "Reedholm settles every quarrel with a punting race. The town hasn't lost a race to outsiders in forty years.",
+   "threat": null,
+   "creatures": [
+    "reed-crab",
+    "mossback-ferry-beast",
+    "lantern-newt"
+   ],
+   "npcs": [
+    "Reeve Grusha Mudfoot (marsh orc)",
+    "Old Fennick Weedwhistle (marshfoot)"
+   ],
+   "hooks": [
+    "the-punting-race",
+    "the-ferry-beasts-chain"
+   ]
+  },
+  {
+   "slug": "mossback-channels",
+   "name": "The Mossback Channels",
+   "region": "glimmering-marsh",
+   "kind": "wild",
+   "existing": false,
+   "discovered": false,
+   "status": "unknown",
+   "x": 12,
+   "y": 64,
+   "summary": "Wide channels west of Silverfen where moss islands turn out to be alive.",
+   "lore": "The ferry beasts here are older than Reedholm. One is older than the Abbey.",
+   "threat": "Ferry beasts",
+   "creatures": [
+    "mossback-ferry-beast",
+    "mirrorfin-eel",
+    "fenwisp"
+   ],
+   "npcs": [],
+   "hooks": [
+    "the-ferry-beasts-chain"
+   ]
+  },
+  {
+   "slug": "sunken-abbey",
+   "name": "The Sunken Abbey",
+   "region": "glimmering-marsh",
+   "kind": "dungeon",
+   "existing": true,
+   "discovered": false,
+   "status": "unknown",
+   "x": 18,
+   "y": 50,
+   "summary": "A drowned monastery whose bells still ring at low tide.",
+   "lore": "The Abbey of the Tide kept the Tide Sigil. Its last abbot gave the sigil away and then refused to leave as the water rose.",
+   "threat": "The Drowned Abbot",
+   "creatures": [
+    "abbey-bellshade",
+    "fenwisp",
+    "drowned-abbot"
+   ],
+   "npcs": [],
+   "hooks": [
+    "the-bells-at-low-tide",
+    "the-drowned-abbot"
+   ]
+  },
+  {
+   "slug": "whisperstone-mines",
+   "name": "Whisperstone Mines",
+   "region": "greyridge",
+   "kind": "dungeon",
+   "existing": true,
+   "discovered": true,
+   "status": "threatened",
+   "x": 78,
+   "y": 60,
+   "summary": "Abandoned dwarven mines. Miners report voices in the deep tunnels.",
+   "lore": "Whisperstone kept the Deep Sigil in a hall at its lowest level. The dwarves gave the sigil away and sealed the hall.",
+   "threat": "Something stirs in the lower galleries",
+   "creatures": [
+    "orelick-gecko",
+    "cave-beetle",
+    "bellwing-bat",
+    "threadglass-spider",
+    "whisperstone-echo-wraith",
+    "gallery-gatekeeper-construct",
+    "knocker"
+   ],
+   "npcs": [
+    "Foreman Dagna"
+   ],
+   "hooks": [
+    "whispers-beneath-stone",
+    "the-sealed-hall"
+   ]
+  },
+  {
+   "slug": "hammerdeep-hold",
+   "name": "Hammerdeep Hold",
+   "region": "greyridge",
+   "kind": "city",
+   "existing": false,
+   "discovered": true,
+   "status": "peaceful",
+   "x": 85,
+   "y": 49,
+   "summary": "The great dwarven hold of the Greyridge, cut into a mountain's face behind nine gates.",
+   "lore": "Hammerdeep traded the Deep Sigil to the Guild for an oath of aid. The Thane means to collect.",
+   "threat": null,
+   "creatures": [
+    "rubblemaw-mole",
+    "orelick-gecko"
+   ],
+   "npcs": [
+    "Thane Borga Ironsworn",
+    "Runesmith Kell Ashgrip (ember dwarf exile)"
+   ],
+   "hooks": [
+    "the-thanes-due",
+    "the-sealed-hall"
+   ]
+  },
+  {
+   "slug": "the-forgeworks",
+   "name": "The Forgeworks",
+   "region": "greyridge",
+   "kind": "town",
+   "existing": false,
+   "discovered": true,
+   "status": "peaceful",
+   "x": 72,
+   "y": 71,
+   "summary": "A Forgeborn foundry town of chimneys and slag rivers on the Greyridge's southern slope.",
+   "lore": "The Forgeborn here were made, or woke, in these furnaces. They keep the oldest working forge in Caldreth.",
+   "threat": "Rogue constructs in the old slag pits",
+   "creatures": [
+    "rustbound-sentry",
+    "rubblemaw-mole",
+    "knocker"
+   ],
+   "npcs": [
+    "Mother-Forge Unit Seven (ironforged)",
+    "Tinker Brassjaw (bronzeforged)"
+   ],
+   "hooks": [
+    "the-rustbound-patrol",
+    "push-the-forge"
+   ]
+  },
+  {
+   "slug": "greyridge-spoil-heaps",
+   "name": "The Spoil Heaps",
+   "region": "greyridge",
+   "kind": "wild",
+   "existing": false,
+   "discovered": true,
+   "status": "peaceful",
+   "x": 81,
+   "y": 67,
+   "summary": "Hills of mine waste below Whisperstone where giant moles nest.",
+   "lore": "Children from the Forgeworks dare each other to climb the heaps at night.",
+   "threat": null,
+   "creatures": [
+    "rubblemaw-mole",
+    "orelick-gecko",
+    "cave-beetle"
+   ],
+   "npcs": [],
+   "hooks": [
+    "the-drain-is-blocked"
+   ]
+  },
+  {
+   "slug": "deepgate",
+   "name": "The Deepgate",
+   "region": "greyridge",
+   "kind": "landmark",
+   "existing": false,
+   "discovered": false,
+   "status": "unknown",
+   "x": 89,
+   "y": 60,
+   "summary": "A dwarf-cut door at the bottom of the Greyridge that leads down into the Underdeep.",
+   "lore": "The Compact keeps the Deepgate shut and guarded. Lately, someone has been knocking from below.",
+   "threat": "Whatever knocks",
+   "creatures": [
+    "knocker",
+    "gloomcap-sporeling"
+   ],
+   "npcs": [
+    "Gate-sergeant Hulda Brake"
+   ],
+   "hooks": [
+    "knocking-from-below"
+   ]
+  },
+  {
+   "slug": "briarwatch",
+   "name": "Briarwatch",
+   "region": "thornwood",
+   "kind": "town",
+   "existing": false,
+   "discovered": false,
+   "status": "threatened",
+   "x": 22,
+   "y": 32,
+   "summary": "A town in the canopy of the Thornwood, seat of the Thornwood Court.",
+   "lore": "The court kept the Thorn Sigil in a living reliquary of thorns. The thorns were cut from the inside.",
+   "threat": "A court divided",
+   "creatures": [
+    "thornling",
+    "wolf",
+    "thimble-fox"
+   ],
+   "npcs": [
+    "Warden Ilsevel (wood elf)",
+    "Packmother Hrenna (wolfkin)"
+   ],
+   "hooks": [
+    "the-cut-reliquary",
+    "two-voices-at-court"
+   ]
+  },
+  {
+   "slug": "mothlight-glades",
+   "name": "The Mothlight Glades",
+   "region": "thornwood",
+   "kind": "wild",
+   "existing": false,
+   "discovered": false,
+   "status": "peaceful",
+   "x": 12,
+   "y": 23,
+   "summary": "Clearings lit by moths the size of hands, where the Sylphs hold their seasonal moots.",
+   "lore": "Sylphs say the moths carry dreams. Lately they carry nightmares of fire.",
+   "threat": null,
+   "creatures": [
+    "mothlight-swarm",
+    "orchard-sprig",
+    "thornling"
+   ],
+   "npcs": [
+    "Moot-caller Fenn Lacewing (sylph)"
+   ],
+   "hooks": [
+    "dreams-of-fire"
+   ]
+  },
+  {
+   "slug": "packstone-moot",
+   "name": "Packstone Moot",
+   "region": "thornwood",
+   "kind": "village",
+   "existing": false,
+   "discovered": false,
+   "status": "peaceful",
+   "x": 31,
+   "y": 39,
+   "summary": "A ring of standing stones where the beastkin clans meet on the Thornwood's southern edge.",
+   "lore": "Any quarrel brought to Packstone must be settled before the moon sets.",
+   "threat": null,
+   "creatures": [
+    "wolf",
+    "briarback-badger",
+    "old-mossjaw"
+   ],
+   "npcs": [
+    "Packmother Hrenna (wolfkin)",
+    "Elder Thistledown (rabbitkin)"
+   ],
+   "hooks": [
+    "the-moon-sets-on-packstone",
+    "old-mossjaw"
+   ]
+  },
+  {
+   "slug": "rootdeep-barrow",
+   "name": "The Hollow Oak",
+   "region": "thornwood",
+   "kind": "dungeon",
+   "existing": false,
+   "discovered": false,
+   "status": "unknown",
+   "x": 15,
+   "y": 38,
+   "summary": "A dead oak wide as a house, with a barrow beneath its roots.",
+   "lore": "The Briar Queen was a Thornwood warden who took the forest's side against everyone. She was buried alive, and she still rules down there.",
+   "threat": "The Briar Queen",
+   "creatures": [
+    "thornling",
+    "mothlight-swarm",
+    "briar-queen"
+   ],
+   "npcs": [],
+   "hooks": [
+    "beneath-the-hollow-oak"
+   ]
+  },
+  {
+   "slug": "old-kings-road",
+   "name": "Old King's Road",
+   "region": "frostmarch",
+   "kind": "road",
+   "existing": true,
+   "discovered": true,
+   "status": "threatened",
+   "x": 44,
+   "y": 32,
+   "summary": "The northern highway. Merchants refuse to travel it since the Watchtower fell.",
+   "lore": "Milestones along the road still count the miles to Kingsfall, a city nobody has seen in two hundred years.",
+   "threat": "Unpatrolled since the Watchtower fell",
+   "creatures": [
+    "roadside-skeleton",
+    "hoarfrost-owl",
+    "rimeback-elk",
+    "wolf",
+    "rime-wolf"
+   ],
+   "npcs": [],
+   "hooks": [
+    "the-road-at-night",
+    "escort-to-rimeford"
+   ]
+  },
+  {
+   "slug": "northern-watchtower",
+   "name": "Northern Watchtower",
+   "region": "frostmarch",
+   "kind": "ruin",
+   "existing": true,
+   "discovered": true,
+   "status": "destroyed",
+   "x": 52,
+   "y": 18,
+   "summary": "Guild outpost that stopped responding three weeks ago.",
+   "lore": "The last message from the Watchtower was a single word: \"Gate\".",
+   "threat": "Unknown attackers",
+   "creatures": [
+    "frost-touched-ghoul",
+    "frostbound-captain",
+    "roadside-skeleton"
+   ],
+   "npcs": [
+    "Sergeant Hale"
+   ],
+   "hooks": [
+    "ashes-of-the-watchtower",
+    "the-captains-oath"
+   ]
+  },
+  {
+   "slug": "rimeford",
+   "name": "Rimeford",
+   "region": "frostmarch",
+   "kind": "town",
+   "existing": false,
+   "discovered": false,
+   "status": "threatened",
+   "x": 36,
+   "y": 21,
+   "summary": "A log-walled town of Frostlanders and Frost orcs at the last ford before the Old King's Road climbs north.",
+   "lore": "Rimeford pays no taxes to anyone and has never needed to. Since the Watchtower fell, it has needed help.",
+   "threat": "Night raids from the road",
+   "creatures": [
+    "rime-wolf",
+    "rimeback-elk",
+    "snowveil-hare"
+   ],
+   "npcs": [
+    "Jarl Sigrun Halde (frostlander)",
+    "Ice-speaker Gorrak (frost orc)"
+   ],
+   "hooks": [
+    "escort-to-rimeford",
+    "the-hollow-ice"
+   ]
+  },
+  {
+   "slug": "the-cairnfields",
+   "name": "The Cairnfields",
+   "region": "frostmarch",
+   "kind": "wild",
+   "existing": false,
+   "discovered": false,
+   "status": "peaceful",
+   "x": 57,
+   "y": 25,
+   "summary": "A snowfield of roadside cairns, each marking a soldier of the old Northern Watch.",
+   "lore": "The cairns walk when someone takes a stone. The Watch's dead keep their own count.",
+   "threat": null,
+   "creatures": [
+    "cairn-guardian",
+    "snowveil-hare",
+    "hoarfrost-owl"
+   ],
+   "npcs": [],
+   "hooks": [
+    "the-stolen-marker"
+   ]
+  },
+  {
+   "slug": "whitethorn-hall",
+   "name": "Whitethorn Hall",
+   "region": "frostmarch",
+   "kind": "town",
+   "existing": false,
+   "discovered": false,
+   "status": "peaceful",
+   "x": 27,
+   "y": 11,
+   "summary": "A Frost elf hall of ice and white thornwood on the northern sea cliffs.",
+   "lore": "The Frost elves kept the Northern Watch's records. They remember who the Watch's last captain was, and what she swore.",
+   "threat": null,
+   "creatures": [
+    "hoarfrost-owl",
+    "snowveil-hare"
+   ],
+   "npcs": [
+    "Lorekeeper Aelith Snowmere (frost elf)"
+   ],
+   "hooks": [
+    "the-captains-oath"
+   ]
+  },
+  {
+   "slug": "port-saltmere",
+   "name": "Port Saltmere",
+   "region": "brinecoast",
+   "kind": "city",
+   "existing": false,
+   "discovered": true,
+   "status": "peaceful",
+   "x": 33,
+   "y": 90,
+   "summary": "Caldreth's busiest port, where Heartlands grain goes out and Saltreach silk comes in.",
+   "lore": "Saltmere's harbor chain was forged in the Greyridge. When it rises at dusk, the city is shut.",
+   "threat": "Wreckers on the outer rocks",
+   "creatures": [
+    "reed-crab",
+    "gullwing-raider"
+   ],
+   "npcs": [
+    "Harbormistress Ysolde Brine",
+    "Captain Mara Quell (Gull Company)"
+   ],
+   "hooks": [
+    "the-false-lights",
+    "a-contract-for-the-gulls"
+   ]
+  },
+  {
+   "slug": "the-reefward",
+   "name": "The Reefward",
+   "region": "brinecoast",
+   "kind": "town",
+   "existing": false,
+   "discovered": false,
+   "status": "threatened",
+   "x": 21,
+   "y": 93,
+   "summary": "A Tidekin town built into a living reef, half above the water and half below.",
+   "lore": "The reef sings at the turn of the tide. This season, something sang back.",
+   "threat": "The Brinemaw",
+   "creatures": [
+    "reefstalker",
+    "reed-crab",
+    "brinemaw"
+   ],
+   "npcs": [
+    "Pearl-speaker Ommu (reefkin)"
+   ],
+   "hooks": [
+    "the-reef-that-sang-back"
+   ]
+  },
+  {
+   "slug": "gullcry-aerie",
+   "name": "Gullcry Aerie",
+   "region": "brinecoast",
+   "kind": "village",
+   "existing": false,
+   "discovered": false,
+   "status": "peaceful",
+   "x": 46,
+   "y": 95,
+   "summary": "A Skyborn aerie in the sea cliffs, reached by rope ladders or wings.",
+   "lore": "The Skyborn of Gullcry watch the whole coast. They saw the wreckers' false lights and told no one. They were paid.",
+   "threat": null,
+   "creatures": [
+    "gullwing-raider",
+    "hoarfrost-owl"
+   ],
+   "npcs": [
+    "Eyrie-mother Kesska (eaglekin)"
+   ],
+   "hooks": [
+    "the-false-lights"
+   ]
+  },
+  {
+   "slug": "wreckers-cove",
+   "name": "Wreckers' Cove",
+   "region": "brinecoast",
+   "kind": "dungeon",
+   "existing": false,
+   "discovered": false,
+   "status": "unknown",
+   "x": 10,
+   "y": 84,
+   "summary": "A smugglers' cove under the western cliffs, full of salvaged hulls.",
+   "lore": "The wreckers' captain pays in red gold, and red gold comes from the Sleeper's Hand.",
+   "threat": "Wreckers · the Hand",
+   "creatures": [
+    "gullwing-raider",
+    "sleeper-s-hand-cultist",
+    "tide-witch"
+   ],
+   "npcs": [
+    "Captain Sallow Jack (wrecker)"
+   ],
+   "hooks": [
+    "the-false-lights",
+    "the-red-gold-ledger"
+   ]
+  },
+  {
+   "slug": "saltreach-isles",
+   "name": "The Saltreach Isles",
+   "region": "brinecoast",
+   "kind": "wild",
+   "existing": false,
+   "discovered": false,
+   "status": "unknown",
+   "x": 4,
+   "y": 95,
+   "summary": "Islands at the edge of the charts.",
+   "lore": "Reserved for a later season.",
+   "threat": "Unknown",
+   "creatures": [],
+   "npcs": [],
+   "hooks": []
+  },
+  {
+   "slug": "cinderhold",
+   "name": "Cinderhold",
+   "region": "cinderlands",
+   "kind": "city",
+   "existing": false,
+   "discovered": false,
+   "status": "threatened",
+   "x": 88,
+   "y": 80,
+   "summary": "An Ember dwarf and Ash orc citadel built into a cooled lava flow.",
+   "lore": "Cinderhold's forges run on volcanic heat. When Kharrow rumbles, the forges burn hotter, and the smiths are frightened of what they make.",
+   "threat": "Drake raids",
+   "creatures": [
+    "emberling",
+    "ashfang-drake",
+    "cinder-snout"
+   ],
+   "npcs": [
+    "Forge-thane Ruuk Embermantle (ember dwarf)",
+    "War-chief Askra (ash orc)"
+   ],
+   "hooks": [
+    "the-forges-run-hot",
+    "drake-season"
+   ]
+  },
+  {
+   "slug": "smokeveil",
+   "name": "Smokeveil",
+   "region": "cinderlands",
+   "kind": "town",
+   "existing": false,
+   "discovered": false,
+   "status": "peaceful",
+   "x": 79,
+   "y": 84,
+   "summary": "An Ashborn town hidden in a valley of steam vents.",
+   "lore": "The Ashborn of Smokeveil read the smoke for omens. Every reading this year says the same thing: he is dreaming of us.",
+   "threat": null,
+   "creatures": [
+    "ash-moth",
+    "emberling",
+    "glassback-lizard"
+   ],
+   "npcs": [
+    "Smoke-reader Vesh (smokeborn)"
+   ],
+   "hooks": [
+    "he-is-dreaming-of-us"
+   ]
+  },
+  {
+   "slug": "glass-flats",
+   "name": "The Glass Flats",
+   "region": "cinderlands",
+   "kind": "wild",
+   "existing": false,
+   "discovered": false,
+   "status": "unknown",
+   "x": 86,
+   "y": 91,
+   "summary": "A plain of black volcanic glass that reflects the sky like a mirror.",
+   "lore": "Travelers cross the Flats at night. By day the glass is hot enough to cook on.",
+   "threat": "Glassback lizards",
+   "creatures": [
+    "glassback-lizard",
+    "emberling",
+    "charcoal-prowler"
+   ],
+   "npcs": [],
+   "hooks": [
+    "across-the-glass"
+   ]
+  },
+  {
+   "slug": "mount-kharrow",
+   "name": "Mount Kharrow",
+   "region": "cinderlands",
+   "kind": "dungeon",
+   "existing": false,
+   "discovered": false,
+   "status": "unknown",
+   "x": 95,
+   "y": 71,
+   "summary": "A smoking volcano where drakes nest in the old lava tubes.",
+   "lore": "The drakes are the Wyrm's distant children. Their brood-mother is the closest thing to the Wyrm that walks free.",
+   "threat": "Kharrow's Brood-mother",
+   "creatures": [
+    "ashfang-drake",
+    "emberling",
+    "brood-mother"
+   ],
+   "npcs": [],
+   "hooks": [
+    "the-brood-mother"
+   ]
+  },
+  {
+   "slug": "black-hollow",
+   "name": "The Black Hollow",
+   "region": "northern-ruins",
+   "kind": "dungeon",
+   "existing": true,
+   "discovered": true,
+   "status": "unknown",
+   "x": 70,
+   "y": 22,
+   "summary": "A ravine beyond the northern ruins where strange lights have appeared.",
+   "lore": "Guild scouts sent to the Hollow have not returned.",
+   "threat": "Unknown",
+   "creatures": [
+    "hollow-lantern",
+    "sleeper-s-hand-cultist",
+    "hand-ashpriest",
+    "hollow-prophet"
+   ],
+   "npcs": [
+    "The Hollow Prophet"
+   ],
+   "hooks": [
+    "the-black-hollow-stirs",
+    "the-thorn-sigil"
+   ]
+  },
+  {
+   "slug": "kingsfall",
+   "name": "Kingsfall",
+   "region": "northern-ruins",
+   "kind": "ruin",
+   "existing": false,
+   "discovered": false,
+   "status": "unknown",
+   "x": 63,
+   "y": 12,
+   "summary": "The burned capital of the old kingdom, empty for two hundred years.",
+   "lore": "The throne room is still standing. Something sits on the throne at night.",
+   "threat": "The Ash King's shade",
+   "creatures": [
+    "kingsfall-shade",
+    "roadside-skeleton",
+    "thorncrown-stag"
+   ],
+   "npcs": [],
+   "hooks": [
+    "the-empty-throne"
+   ]
+  },
+  {
+   "slug": "thornbriar-courts",
+   "name": "The Thornbriar Courts",
+   "region": "northern-ruins",
+   "kind": "ruin",
+   "existing": false,
+   "discovered": true,
+   "status": "unknown",
+   "x": 66,
+   "y": 31,
+   "summary": "Overgrown courtyards of a royal hunting lodge, south of the Black Hollow.",
+   "lore": "The last Guild scouts camped here. Their bedrolls are still laid out.",
+   "threat": "Unknown",
+   "creatures": [
+    "thorncrown-stag",
+    "hollow-lantern",
+    "kingsfall-shade"
+   ],
+   "npcs": [],
+   "hooks": [
+    "the-black-hollow-stirs"
+   ]
+  },
+  {
+   "slug": "sealgate",
+   "name": "The Sealgate",
+   "region": "crimson-peaks",
+   "kind": "landmark",
+   "existing": false,
+   "discovered": false,
+   "status": "unknown",
+   "x": 76,
+   "y": 6,
+   "summary": "A gate of red stone carved with five empty sockets.",
+   "lore": "The last king of Caldreth died here. The Watch's garrison walked through it three weeks ago.",
+   "threat": "Legendary",
+   "creatures": [
+    "wyrmspawn"
+   ],
+   "npcs": [],
+   "hooks": [
+    "the-crimson-wyrm"
+   ]
+  },
+  {
+   "slug": "crimson-peaks",
+   "name": "The Crimson Peaks",
+   "region": "crimson-peaks",
+   "kind": "dungeon",
+   "existing": true,
+   "discovered": false,
+   "status": "unknown",
+   "x": 82,
+   "y": 12,
+   "summary": "Red-stoned mountains at the edge of the known world.",
+   "lore": "Old songs say a wyrm sleeps beneath the peaks, sealed by five sigils.",
+   "threat": "Legendary",
+   "creatures": [
+    "crimson-wyrm",
+    "wyrmspawn",
+    "sleeper-s-hand-cultist"
+   ],
+   "npcs": [],
+   "hooks": [
+    "the-crimson-wyrm"
+   ]
+  },
+  {
+   "slug": "lanternfall",
+   "name": "Lanternfall",
+   "region": "underdeep",
+   "kind": "city",
+   "existing": false,
+   "discovered": false,
+   "status": "threatened",
+   "x": 88.2,
+   "y": 32,
+   "summary": "A Deep elf and Deep dwarf city lit by lanterns of living fungus, around an underground lake.",
+   "lore": "Lanternfall has never seen the sun and doesn't trust anyone who has. Its council is split on the singing in the lattice.",
+   "threat": "Civil strife",
+   "creatures": [
+    "gloomcap-sporeling",
+    "deep-stalker"
+   ],
+   "npcs": [
+    "Speaker Nyx Veyl (deep elf)",
+    "Deepwarden Holt Gravelbeard (deep dwarf)"
+   ],
+   "hooks": [
+    "the-council-of-lanterns"
+   ]
+  },
+  {
+   "slug": "gloomcap-warrens",
+   "name": "The Gloomcap Warrens",
+   "region": "underdeep",
+   "kind": "wild",
+   "existing": false,
+   "discovered": false,
+   "status": "unknown",
+   "x": 88.2,
+   "y": 37.5,
+   "summary": "A fungus forest taller than a cathedral, home to Cavefoot halfling foragers.",
+   "lore": "The gloomcaps share one mind across their roots. They have started to dream the Wyrm's dreams too.",
+   "threat": "Sporelings · lanternless hunters",
+   "creatures": [
+    "gloomcap-sporeling",
+    "lanternless",
+    "cave-beetle"
+   ],
+   "npcs": [
+    "Forager-chief Mabbet Dimwhistle (cavefoot)"
+   ],
+   "hooks": [
+    "the-dreaming-fungus"
+   ]
+  },
+  {
+   "slug": "pale-lattice",
+   "name": "The Pale Lattice",
+   "region": "underdeep",
+   "kind": "dungeon",
+   "existing": false,
+   "discovered": false,
+   "status": "unknown",
+   "x": 88.2,
+   "y": 43,
+   "summary": "A cavern of white crystal that hums the same note as the Silverfen shards.",
+   "lore": "The Wyrm's roots run through the lattice. Something there has learned to think with the Wyrm's heartbeat.",
+   "threat": "The Pale Lattice",
+   "creatures": [
+    "deep-stalker",
+    "lanternless",
+    "pale-lattice"
+   ],
+   "npcs": [],
+   "hooks": [
+    "the-singing-lattice"
+   ]
+  },
+  {
+   "slug": "sunscour-expanse",
+   "name": "The Sunscour Expanse",
+   "region": "sunscour",
+   "kind": "wild",
+   "existing": false,
+   "discovered": false,
+   "status": "unknown",
+   "x": 74,
+   "y": 97,
+   "summary": "Uncharted desert beyond the Glass Flats.",
+   "lore": "Reserved for a later season.",
+   "threat": "Unknown",
+   "creatures": [],
+   "npcs": [],
+   "hooks": []
+  },
+  {
+   "slug": "galeward-spires",
+   "name": "The Galeward Spires",
+   "region": "galeward",
+   "kind": "wild",
+   "existing": false,
+   "discovered": false,
+   "status": "unknown",
+   "x": 5,
+   "y": 7,
+   "summary": "Wind-carved spires beyond the northern sea.",
+   "lore": "Reserved for a later season.",
+   "threat": "Unknown",
+   "creatures": [],
+   "npcs": [],
+   "hooks": []
+  }
+ ],
+ "quests": [
+  {
+   "slug": "founding-charter",
+   "title": "The Founding Charter",
+   "region": "heartlands",
+   "place": "highmere",
+   "act": 1,
+   "type": "story",
+   "level": 1,
+   "difficulty": "gentle",
+   "pitch": "The Guild's charter is open. Sign it, take your Guild Card and your first contract.",
+   "truth": "A session-zero adventure that teaches the table and plants Bryn Tallow and Brother Calloway.",
+   "beats": [
+    "Sign the charter at the Guild Hall bell.",
+    "A first small job in Highmere.",
+    "Bryn Tallow arrives with news of her father's missing caravan."
+   ],
+   "foes": [],
+   "flags": {},
+   "unlocks": [
+    "the-missing-caravan"
+   ],
+   "status": "scripted",
+   "spine": true,
+   "pvp": false,
+   "sessions": 1
+  },
+  {
+   "slug": "ribbons-on-the-rooftops",
+   "title": "Ribbons on the Rooftops",
+   "region": "heartlands",
+   "place": "highmere",
+   "act": 1,
+   "type": "contract",
+   "level": 1,
+   "difficulty": "gentle",
+   "pitch": "Bell swifts are stealing guild satchel ribbons. Get them back without hurting the birds.",
+   "truth": "A gentle rooftop chase. The satchel holds a letter addressed to Brother Calloway in red ink.",
+   "beats": [
+    "Rooftop chase.",
+    "The nest under the bridge arch.",
+    "The baker's ladder and the letter."
+   ],
+   "foes": [
+    [
+     "bell-swift",
+     4
+    ]
+   ],
+   "flags": {
+    "hand_influence": -1
+   },
+   "unlocks": [],
+   "status": "scripted",
+   "spine": false,
+   "pvp": false,
+   "sessions": 1
+  },
+  {
+   "slug": "the-pantry-thief",
+   "title": "The Pantry Thief",
+   "region": "heartlands",
+   "place": "highmere",
+   "act": 1,
+   "type": "contract",
+   "level": 1,
+   "difficulty": "gentle",
+   "pitch": "Something is emptying the Copper Kettle's pantry every night.",
+   "truth": "A thimble fox with a hoard. Kindness is rewarded with a sealed letter from its den.",
+   "beats": [
+    "Stake out the pantry.",
+    "Follow the fox through the drains.",
+    "Trade for the hoard."
+   ],
+   "foes": [
+    [
+     "thimble-fox",
+     2
+    ]
+   ],
+   "flags": {},
+   "unlocks": [],
+   "status": "scripted",
+   "spine": false,
+   "pvp": false,
+   "sessions": 1
+  },
+  {
+   "slug": "the-missing-caravan",
+   "title": "The Missing Caravan",
+   "region": "heartlands",
+   "place": "ashen-road",
+   "act": 1,
+   "type": "standard",
+   "level": 1,
+   "difficulty": "moderate",
+   "pitch": "Bryn Tallow's father Oswin vanished with his caravan on the Ashen Road. Find him.",
+   "truth": "Rusk's bandits hold Oswin at the toll house. Rusk's ledger shows payments in red gold.",
+   "beats": [
+    "The burned bridge ambush.",
+    "Tracks to the toll house.",
+    "Rusk, Oswin and the ledger."
+   ],
+   "foes": [
+    [
+     "rusk",
+     1
+    ],
+    [
+     "bandit",
+     2
+    ],
+    [
+     "bandit-archer",
+     1
+    ]
+   ],
+   "flags": {
+    "bandit_threat": -1,
+    "merchant_route_open": 1,
+    "watchtower_clues": 1
+   },
+   "unlocks": [
+    "the-red-gold-ledger",
+    "ash-on-the-campsites"
+   ],
+   "status": "scripted",
+   "spine": true,
+   "pvp": false,
+   "sessions": 1
+  },
+  {
+   "slug": "ash-on-the-campsites",
+   "title": "Ash on the Campsites",
+   "region": "heartlands",
+   "place": "ashen-road",
+   "act": 1,
+   "type": "contract",
+   "level": 2,
+   "difficulty": "moderate",
+   "pitch": "Soot jackals and something bigger are raiding the Ashen Road campsites.",
+   "truth": "A cinder snout leads the pack. A Hand cultist has been leaving offerings that draw them.",
+   "beats": [
+    "Defend a camp at dusk.",
+    "Track the pack to the charred ridge.",
+    "Find the cultist's offering stone."
+   ],
+   "foes": [
+    [
+     "cinder-snout",
+     1
+    ],
+    [
+     "soot-jackal",
+     3
+    ]
+   ],
+   "flags": {
+    "bandit_threat": -1
+   },
+   "unlocks": [],
+   "status": "scripted",
+   "spine": false,
+   "pvp": false,
+   "sessions": 1
+  },
+  {
+   "slug": "the-red-gold-ledger",
+   "title": "The Red Gold Ledger",
+   "region": "heartlands",
+   "place": "ashen-road",
+   "act": 1,
+   "type": "story",
+   "level": 2,
+   "difficulty": "moderate",
+   "pitch": "Rusk's ledger names a buyer in Highmere. Follow the red gold.",
+   "truth": "The gold is minted from melted Kingsfall relics. It leads to a Highmere warehouse rented by Brother Calloway, and to Wreckers' Cove on the coast.",
+   "beats": [
+    "Read the ledger with Bryn's help.",
+    "A night raid on a Highmere warehouse.",
+    "Cultists, a burning crate, and a map with the Watchtower circled."
+   ],
+   "foes": [
+    [
+     "sleeper-s-hand-cultist",
+     4
+    ],
+    [
+     "bandit",
+     2
+    ]
+   ],
+   "flags": {
+    "hand_influence": -1,
+    "watchtower_clues": 1
+   },
+   "unlocks": [
+    "the-false-priest",
+    "the-false-lights"
+   ],
+   "status": "seed",
+   "spine": true,
+   "pvp": false,
+   "sessions": 1
+  },
+  {
+   "slug": "the-false-priest",
+   "title": "The False Priest",
+   "region": "heartlands",
+   "place": "highmere",
+   "act": 1,
+   "type": "story",
+   "level": 3,
+   "difficulty": "moderate",
+   "pitch": "Brother Calloway of the Tide preaches in Highmere's market. The ledger says he buys red gold.",
+   "truth": "Calloway is the Hand's recruiter (and, by default, the Hollow Prophet). He escapes north whatever happens, but the party saves his converts.",
+   "beats": [
+    "Social: expose him without starting a riot.",
+    "Chase through the Chapel of the Bell's crypt.",
+    "He escapes; his converts can be saved."
+   ],
+   "foes": [
+    [
+     "sleeper-s-hand-cultist",
+     4
+    ],
+    [
+     "hand-ashpriest",
+     1
+    ]
+   ],
+   "flags": {
+    "hand_influence": -2
+   },
+   "unlocks": [
+    "the-black-hollow-stirs"
+   ],
+   "status": "seed",
+   "spine": true,
+   "pvp": false,
+   "sessions": 1
+  },
+  {
+   "slug": "clash-at-the-ashen-crossroads",
+   "title": "Clash at the Ashen Crossroads",
+   "region": "heartlands",
+   "place": "ashen-crossroads",
+   "act": 1,
+   "type": "party",
+   "level": 3,
+   "difficulty": "hard",
+   "pitch": "Two rival parties race to claim a lost sigil fragment on the Ashen Road.",
+   "truth": "A contested quest (EB-07). The fragment is a fake planted by the Hand, but whoever holds it at sundown moves their side's counters.",
+   "beats": [
+    "Each side starts with a clue.",
+    "Fog at the halfway mark.",
+    "The wounded courier and the overturned cart."
+   ],
+   "foes": [],
+   "flags": {
+    "seal_pressure": -1
+   },
+   "unlocks": [],
+   "status": "scripted",
+   "spine": false,
+   "pvp": true,
+   "sessions": 1
+  },
+  {
+   "slug": "the-lantern-company",
+   "title": "The Lantern Company",
+   "region": "heartlands",
+   "place": "ashen-crossroads",
+   "act": 1,
+   "type": "contract",
+   "level": 2,
+   "difficulty": "moderate",
+   "pitch": "Old Teodric's mercenaries need extra blades to guard a convoy north.",
+   "truth": "The Free Companies' introduction. Teodric will offer the party a contract from the Hand next session; they can refuse, accept or inform.",
+   "beats": [
+    "Escort the convoy.",
+    "Wolves at the ford.",
+    "Teodric's offer."
+   ],
+   "foes": [
+    [
+     "wolf",
+     4
+    ]
+   ],
+   "flags": {},
+   "unlocks": [],
+   "status": "seed",
+   "spine": false,
+   "pvp": false,
+   "sessions": 1
+  },
+  {
+   "slug": "the-harvest-that-walked",
+   "title": "The Harvest That Walked",
+   "region": "heartlands",
+   "place": "emberfall",
+   "act": 1,
+   "type": "contract",
+   "level": 1,
+   "difficulty": "gentle",
+   "pitch": "Emberfall's orchard saplings are walking off in the night.",
+   "truth": "Orchard sprigs replanting saplings toward a buried warm stone, an old Wyrm-fire scar under the orchard.",
+   "beats": [
+    "Follow the sprigs.",
+    "Dig up the warm stone.",
+    "Help the festival go on."
+   ],
+   "foes": [
+    [
+     "orchard-sprig",
+     4
+    ],
+    [
+     "briarback-badger",
+     1
+    ]
+   ],
+   "flags": {
+    "crystal_research": 1
+   },
+   "unlocks": [],
+   "status": "seed",
+   "spine": false,
+   "pvp": false,
+   "sessions": 1
+  },
+  {
+   "slug": "the-terrible-ale",
+   "title": "The Terrible Ale",
+   "region": "heartlands",
+   "place": "emberfall",
+   "act": 1,
+   "type": "contract",
+   "level": 1,
+   "difficulty": "gentle",
+   "pitch": "Gerta Hobb's ale has gone from terrible to dangerous. Find out why before the festival.",
+   "truth": "A comedy session. A Hand cultist has been dosing the barrels to make farmers 'dream of the Sleeper'.",
+   "beats": [
+    "Taste test.",
+    "Find the hidden cellar door.",
+    "Catch the cultist at the festival."
+   ],
+   "foes": [
+    [
+     "sleeper-s-hand-cultist",
+     2
+    ],
+    [
+     "giant-rabbit",
+     3
+    ]
+   ],
+   "flags": {
+    "hand_influence": -1
+   },
+   "unlocks": [],
+   "status": "seed",
+   "spine": false,
+   "pvp": false,
+   "sessions": 1
+  },
+  {
+   "slug": "the-bell-that-rings-dry",
+   "title": "The Bell That Rings Dry",
+   "region": "heartlands",
+   "place": "bellwater-ford",
+   "act": 1,
+   "type": "contract",
+   "level": 2,
+   "difficulty": "moderate",
+   "pitch": "Bellwater's flood bell rings at night with no flood.",
+   "truth": "Smugglers use the bell as a signal to move red gold downriver to Port Saltmere.",
+   "beats": [
+    "Night watch at the bell.",
+    "A boat chase on the Aldwen.",
+    "The smugglers' cache."
+   ],
+   "foes": [
+    [
+     "bandit",
+     3
+    ],
+    [
+     "bandit-archer",
+     2
+    ]
+   ],
+   "flags": {
+    "bandit_threat": -1,
+    "coast_safety": 1
+   },
+   "unlocks": [],
+   "status": "seed",
+   "spine": false,
+   "pvp": false,
+   "sessions": 1
+  },
+  {
+   "slug": "the-mapmakers-mistake",
+   "title": "The Mapmaker's Mistake",
+   "region": "heartlands",
+   "place": "tumblehill",
+   "act": 1,
+   "type": "contract",
+   "level": 2,
+   "difficulty": "gentle",
+   "pitch": "Doss Underbank's newest map shows a barrow field that isn't there. Or wasn't, last year.",
+   "truth": "The map is right: the Kingsmile Barrows are opening. The party discovers them.",
+   "beats": [
+    "Check the map against the downs.",
+    "Find the opened barrow.",
+    "Bring back a road-warden's token."
+   ],
+   "foes": [
+    [
+     "roadside-skeleton",
+     2
+    ]
+   ],
+   "flags": {},
+   "unlocks": [
+    "kingsmile-barrows",
+    "the-wardens-oath"
+   ],
+   "status": "seed",
+   "spine": false,
+   "pvp": false,
+   "sessions": 1
+  },
+  {
+   "slug": "the-wardens-oath",
+   "title": "The Warden's Oath",
+   "region": "heartlands",
+   "place": "kingsmile-barrows",
+   "act": 1,
+   "type": "standard",
+   "level": 3,
+   "difficulty": "hard",
+   "pitch": "The dead road-wardens of the Kingsmile Barrows are walking the road again.",
+   "truth": "Their oath was to keep the road to Kingsfall. Someone stole their grave goods; returning them lays them to rest.",
+   "beats": [
+    "Into the barrows.",
+    "The grave-robbers' camp (Hand-paid bandits).",
+    "The warden's last mile."
+   ],
+   "foes": [
+    [
+     "barrow-warden",
+     1
+    ],
+    [
+     "roadside-skeleton",
+     3
+    ]
+   ],
+   "flags": {
+    "seal_pressure": -1
+   },
+   "unlocks": [],
+   "status": "seed",
+   "spine": false,
+   "pvp": false,
+   "sessions": 1
+  },
+  {
+   "slug": "herbs-for-the-apothecary",
+   "title": "Herbs for the Apothecary",
+   "region": "glimmering-marsh",
+   "place": "silverfen",
+   "act": 1,
+   "type": "contract",
+   "level": 1,
+   "difficulty": "gentle",
+   "pitch": "Mother Wren needs moonpetal from the edge of Silverfen before the frost.",
+   "truth": "An easy gather. A bog light glides toward the Sunken Abbey, a lure for the curious.",
+   "beats": [
+    "The moonpetal beds.",
+    "Giant rabbits.",
+    "The bog light leads west."
+   ],
+   "foes": [
+    [
+     "giant-rabbit",
+     4
+    ]
+   ],
+   "flags": {},
+   "unlocks": [
+    "sunken-abbey"
+   ],
+   "status": "scripted",
+   "spine": false,
+   "pvp": false,
+   "sessions": 1
+  },
+  {
+   "slug": "the-humming-shard",
+   "title": "The Humming Shard",
+   "region": "glimmering-marsh",
+   "place": "glasswater-pools",
+   "act": 1,
+   "type": "contract",
+   "level": 2,
+   "difficulty": "moderate",
+   "pitch": "The Guild scholars want more Silverfen crystal. Bring back three shards.",
+   "truth": "The shards hum in time with something under the Crimson Peaks. Each one recovered advances research.",
+   "beats": [
+    "The Glasswater Pools.",
+    "Mirrorfin eels guard the shards.",
+    "A scholar sleepwalks into the water."
+   ],
+   "foes": [
+    [
+     "mirrorfin-eel",
+     2
+    ],
+    [
+     "fenwisp",
+     3
+    ]
+   ],
+   "flags": {
+    "crystal_research": 1
+   },
+   "unlocks": [
+    "the-sleepwalkers"
+   ],
+   "status": "seed",
+   "spine": false,
+   "pvp": false,
+   "sessions": 1
+  },
+  {
+   "slug": "the-sleepwalkers",
+   "title": "The Sleepwalkers",
+   "region": "glimmering-marsh",
+   "place": "glasswater-pools",
+   "act": 1,
+   "type": "standard",
+   "level": 3,
+   "difficulty": "moderate",
+   "pitch": "Scholars are walking into the pools at night and won't say why.",
+   "truth": "The crystals carry the Wyrm's dreams. Fenwisps feed on dreamers. Learning the truth gives the scholars the idea for a crystal ward.",
+   "beats": [
+    "Watch the camp at night.",
+    "Pull the dreamers out.",
+    "Destroy the wisps' nest at the deepest pool."
+   ],
+   "foes": [
+    [
+     "fenwisp",
+     4
+    ],
+    [
+     "mire-lurker",
+     1
+    ]
+   ],
+   "flags": {
+    "crystal_research": 1
+   },
+   "unlocks": [],
+   "status": "seed",
+   "spine": false,
+   "pvp": false,
+   "sessions": 1
+  },
+  {
+   "slug": "the-punting-race",
+   "title": "The Punting Race",
+   "region": "glimmering-marsh",
+   "place": "reedholm",
+   "act": 1,
+   "type": "contract",
+   "level": 2,
+   "difficulty": "gentle",
+   "pitch": "Reedholm will only talk to the Guild if the Guild wins a punting race.",
+   "truth": "A skill challenge. Winning or losing well earns Reedholm's trust and reveals the town on the map.",
+   "beats": [
+    "Pick a team and a punt.",
+    "Race through the channels (Athletics, Survival, a reed crab).",
+    "The feast."
+   ],
+   "foes": [
+    [
+     "reed-crab",
+     3
+    ]
+   ],
+   "flags": {},
+   "unlocks": [
+    "reedholm",
+    "the-ferry-beasts-chain"
+   ],
+   "status": "seed",
+   "spine": false,
+   "pvp": false,
+   "sessions": 1
+  },
+  {
+   "slug": "the-ferry-beasts-chain",
+   "title": "The Ferry Beast's Chain",
+   "region": "glimmering-marsh",
+   "place": "mossback-channels",
+   "act": 1,
+   "type": "standard",
+   "level": 3,
+   "difficulty": "hard",
+   "pitch": "Reedholm's oldest ferry beast is tangled in an anchor chain and wild with pain.",
+   "truth": "The chain is from the Abbey of the Tide. Freeing the beast avoids the fight; fighting it is a boss fight.",
+   "beats": [
+    "Into the channels.",
+    "Calm, free or fight the mossback.",
+    "The chain's abbey seal."
+   ],
+   "foes": [
+    [
+     "mossback-ferry-beast",
+     1
+    ]
+   ],
+   "flags": {},
+   "unlocks": [
+    "sunken-abbey"
+   ],
+   "status": "seed",
+   "spine": false,
+   "pvp": false,
+   "sessions": 1
+  },
+  {
+   "slug": "the-bells-at-low-tide",
+   "title": "The Bells at Low Tide",
+   "region": "glimmering-marsh",
+   "place": "sunken-abbey",
+   "act": 1,
+   "type": "standard",
+   "level": 3,
+   "difficulty": "moderate",
+   "pitch": "The Sunken Abbey's bells ring at low tide. Go in while the water's down.",
+   "truth": "The bellshades are the Abbey's attendants, still at work. The abbot's records explain the Tide Sigil.",
+   "beats": [
+    "The drowned stair.",
+    "Bellshades and the displaced handbell.",
+    "The abbot's records, before the tide turns."
+   ],
+   "foes": [
+    [
+     "abbey-bellshade",
+     2
+    ],
+    [
+     "fenwisp",
+     2
+    ]
+   ],
+   "flags": {
+    "watchtower_clues": 1
+   },
+   "unlocks": [
+    "the-drowned-abbot"
+   ],
+   "status": "seed",
+   "spine": false,
+   "pvp": false,
+   "sessions": 1
+  },
+  {
+   "slug": "the-drowned-abbot",
+   "title": "The Drowned Abbot",
+   "region": "glimmering-marsh",
+   "place": "sunken-abbey",
+   "act": 1,
+   "type": "elite",
+   "level": 4,
+   "difficulty": "hard",
+   "pitch": "The abbot still guards an empty reliquary at the bottom of the Abbey.",
+   "truth": "He doesn't know the Tide Sigil is safe in Highmere. Proof ends the fight; otherwise it's a boss fight with a flood.",
+   "beats": [
+    "Down the flooded nave.",
+    "The abbot.",
+    "A gift in the dry niche behind the altar."
+   ],
+   "foes": [
+    [
+     "drowned-abbot",
+     1
+    ],
+    [
+     "abbey-bellshade",
+     1
+    ]
+   ],
+   "flags": {
+    "seal_pressure": -1
+   },
+   "unlocks": [],
+   "status": "seed",
+   "spine": false,
+   "pvp": false,
+   "sessions": 1
+  },
+  {
+   "slug": "whispers-beneath-stone",
+   "title": "Whispers Beneath Stone",
+   "region": "greyridge",
+   "place": "whisperstone-mines",
+   "act": 1,
+   "type": "party",
+   "level": 2,
+   "difficulty": "hard",
+   "pitch": "Descend into the Whisperstone Mines and discover what speaks in the dark.",
+   "truth": "Crystal resonance carries voices from the deep hall. The Hand searched the hall for the Deep Sigil and found it gone.",
+   "beats": [
+    "The upper galleries.",
+    "The echo-wraiths and the collapsing gallery.",
+    "The gatekeeper (optional finale)."
+   ],
+   "foes": [
+    [
+     "whisperstone-echo-wraith",
+     2
+    ]
+   ],
+   "flags": {
+    "watchtower_clues": 1,
+    "compact_favor": 1
+   },
+   "unlocks": [
+    "the-sealed-hall"
+   ],
+   "status": "scripted",
+   "spine": true,
+   "pvp": false,
+   "sessions": 1
+  },
+  {
+   "slug": "the-sealed-hall",
+   "title": "The Sealed Hall",
+   "region": "greyridge",
+   "place": "whisperstone-mines",
+   "act": 1,
+   "type": "standard",
+   "level": 4,
+   "difficulty": "hard",
+   "pitch": "Foreman Dagna wants to know what the dwarves sealed at the bottom of Whisperstone.",
+   "truth": "The Deep Sigil's old hall, and a crack in its floor that leads to the Underdeep. Knockers have been coming up.",
+   "beats": [
+    "Thane Borga's permission.",
+    "Knockers in the dark.",
+    "The cracked floor and the singing below."
+   ],
+   "foes": [
+    [
+     "knocker",
+     4
+    ],
+    [
+     "threadglass-spider",
+     1
+    ],
+    [
+     "whisperstone-echo-wraith",
+     1
+    ]
+   ],
+   "flags": {
+    "compact_favor": 1
+   },
+   "unlocks": [
+    "deepgate",
+    "knocking-from-below"
+   ],
+   "status": "seed",
+   "spine": false,
+   "pvp": false,
+   "sessions": 1
+  },
+  {
+   "slug": "the-thanes-due",
+   "title": "The Thane's Due",
+   "region": "greyridge",
+   "place": "hammerdeep-hold",
+   "act": 1,
+   "type": "contract",
+   "level": 3,
+   "difficulty": "moderate",
+   "pitch": "Thane Borga calls in the Guild's oath: a Hammerdeep caravan needs escort through the Greyridge.",
+   "truth": "A debt paid builds the Compact's favor. Rubblemaw moles and a rival Ironforged faction complicate the road.",
+   "beats": [
+    "The nine gates.",
+    "The mountain road.",
+    "A mole under the road."
+   ],
+   "foes": [
+    [
+     "rubblemaw-mole",
+     1
+    ],
+    [
+     "knocker",
+     3
+    ]
+   ],
+   "flags": {
+    "compact_favor": 1
+   },
+   "unlocks": [],
+   "status": "seed",
+   "spine": false,
+   "pvp": false,
+   "sessions": 1
+  },
+  {
+   "slug": "the-rustbound-patrol",
+   "title": "The Rustbound Patrol",
+   "region": "greyridge",
+   "place": "the-forgeworks",
+   "act": 1,
+   "type": "contract",
+   "level": 2,
+   "difficulty": "moderate",
+   "pitch": "Old foundry guards are patrolling the Forgeworks' slag pits again, and attacking workers.",
+   "truth": "Someone gave them new orders: 'Guard the Deep road.' The pass-sigil in their boiler is new.",
+   "beats": [
+    "The slag pits.",
+    "Stop or re-order the sentries.",
+    "Find who forged the new pass-sigil."
+   ],
+   "foes": [
+    [
+     "rustbound-sentry",
+     2
+    ],
+    [
+     "knocker",
+     2
+    ]
+   ],
+   "flags": {
+    "compact_favor": 1
+   },
+   "unlocks": [],
+   "status": "seed",
+   "spine": false,
+   "pvp": false,
+   "sessions": 1
+  },
+  {
+   "slug": "push-the-forge",
+   "title": "Push the Forge",
+   "region": "greyridge",
+   "place": "the-forgeworks",
+   "act": 1,
+   "type": "contract",
+   "level": 2,
+   "difficulty": "gentle",
+   "pitch": "Mother-Forge Unit Seven will let one adventurer work the oldest forge, if the party brings the fuel.",
+   "truth": "A crafting session (Gear and Crafting v0.2: push the forge). Fetch Ember Root and Iron Ore, then craft.",
+   "beats": [
+    "Gather fuel on the spoil heaps.",
+    "A crafting showcase at the old forge."
+   ],
+   "foes": [
+    [
+     "orelick-gecko",
+     3
+    ]
+   ],
+   "flags": {},
+   "unlocks": [],
+   "status": "seed",
+   "spine": false,
+   "pvp": false,
+   "sessions": 1
+  },
+  {
+   "slug": "the-drain-is-blocked",
+   "title": "The Drain Is Blocked",
+   "region": "greyridge",
+   "place": "greyridge-spoil-heaps",
+   "act": 1,
+   "type": "contract",
+   "level": 1,
+   "difficulty": "gentle",
+   "pitch": "A giant mole has blocked the Forgeworks' drainage tunnel.",
+   "truth": "Relocating it is better than fighting it, and it leads the party to a miner's shield.",
+   "beats": [
+    "Find the nest.",
+    "Clear a quieter mound.",
+    "Move the mole (or fight it)."
+   ],
+   "foes": [
+    [
+     "rubblemaw-mole",
+     1
+    ]
+   ],
+   "flags": {
+    "compact_favor": 1
+   },
+   "unlocks": [],
+   "status": "seed",
+   "spine": false,
+   "pvp": false,
+   "sessions": 1
+  },
+  {
+   "slug": "knocking-from-below",
+   "title": "Knocking From Below",
+   "region": "greyridge",
+   "place": "deepgate",
+   "act": 3,
+   "type": "story",
+   "level": 5,
+   "difficulty": "hard",
+   "pitch": "Something knocks on the Deepgate from the other side. The Compact will open it for the Guild.",
+   "truth": "The Underdeep's first contact. Deep elves of Lanternfall are fleeing the lattice and want help.",
+   "beats": [
+    "Open the Deepgate.",
+    "Knockers and sporelings in the first cavern.",
+    "A deep elf envoy."
+   ],
+   "foes": [
+    [
+     "knocker",
+     3
+    ],
+    [
+     "gloomcap-sporeling",
+     3
+    ],
+    [
+     "deep-stalker",
+     1
+    ]
+   ],
+   "flags": {},
+   "unlocks": [
+    "lanternfall",
+    "the-council-of-lanterns"
+   ],
+   "status": "seed",
+   "spine": false,
+   "pvp": false,
+   "sessions": 1
+  },
+  {
+   "slug": "the-road-at-night",
+   "title": "The Road at Night",
+   "region": "frostmarch",
+   "place": "old-kings-road",
+   "act": 2,
+   "type": "standard",
+   "level": 3,
+   "difficulty": "moderate",
+   "pitch": "Clear the Old King's Road from Highmere to the first Watch fort before the snows.",
+   "truth": "Skeletons rise from the roadside because the Watch is gone. Clearing the road reopens the route north.",
+   "beats": [
+    "The pine stands and the hoarfrost owl.",
+    "Skeletons at the milestone.",
+    "Rime wolves at the fort."
+   ],
+   "foes": [
+    [
+     "roadside-skeleton",
+     2
+    ],
+    [
+     "rime-wolf",
+     3
+    ]
+   ],
+   "flags": {
+    "watchtower_clues": 1
+   },
+   "unlocks": [
+    "rimeford",
+    "escort-to-rimeford"
+   ],
+   "status": "seed",
+   "spine": true,
+   "pvp": false,
+   "sessions": 1
+  },
+  {
+   "slug": "escort-to-rimeford",
+   "title": "Escort to Rimeford",
+   "region": "frostmarch",
+   "place": "rimeford",
+   "act": 2,
+   "type": "contract",
+   "level": 3,
+   "difficulty": "moderate",
+   "pitch": "Rimeford needs grain from the Heartlands before winter. Bring the wagons through.",
+   "truth": "The Jarl will help the Guild retake the Watchtower if the grain arrives.",
+   "beats": [
+    "The frozen ford and the rimeback elk.",
+    "A night raid on the wagons.",
+    "Rimeford's welcome."
+   ],
+   "foes": [
+    [
+     "rime-wolf",
+     4
+    ],
+    [
+     "rimeback-elk",
+     1
+    ]
+   ],
+   "flags": {},
+   "unlocks": [
+    "the-hollow-ice"
+   ],
+   "status": "seed",
+   "spine": false,
+   "pvp": false,
+   "sessions": 1
+  },
+  {
+   "slug": "the-hollow-ice",
+   "title": "The Hollow Ice",
+   "region": "frostmarch",
+   "place": "rimeford",
+   "act": 2,
+   "type": "contract",
+   "level": 4,
+   "difficulty": "moderate",
+   "pitch": "Rimeford's fishing holes have frozen over from below.",
+   "truth": "Cold from the Sealgate is pushing south along the rivers. The fix is a ritual at a frozen spring.",
+   "beats": [
+    "Break the ice.",
+    "Frost-touched ghouls in the ice caves.",
+    "The spring."
+   ],
+   "foes": [
+    [
+     "frost-touched-ghoul",
+     3
+    ]
+   ],
+   "flags": {
+    "seal_pressure": -1
+   },
+   "unlocks": [],
+   "status": "seed",
+   "spine": false,
+   "pvp": false,
+   "sessions": 1
+  },
+  {
+   "slug": "ashes-of-the-watchtower",
+   "title": "Ashes of the Watchtower",
+   "region": "frostmarch",
+   "place": "northern-watchtower",
+   "act": 2,
+   "type": "story",
+   "level": 3,
+   "difficulty": "hard",
+   "pitch": "Investigate the fall of the Northern Watchtower.",
+   "truth": "The garrison went through the Sealgate under the Hand's spell. Ghouls hold the barracks; Sergeant Hale is alive behind a shutter.",
+   "beats": [
+    "Approach in the snow.",
+    "The barracks ghouls and Sergeant Hale.",
+    "The captain's door is frozen shut from inside."
+   ],
+   "foes": [
+    [
+     "frost-touched-ghoul",
+     3
+    ]
+   ],
+   "flags": {
+    "watchtower_clues": 1
+   },
+   "unlocks": [
+    "the-captains-oath"
+   ],
+   "status": "seed",
+   "spine": true,
+   "pvp": false,
+   "sessions": 1
+  },
+  {
+   "slug": "the-captains-oath",
+   "title": "The Captain's Oath",
+   "region": "frostmarch",
+   "place": "northern-watchtower",
+   "act": 2,
+   "type": "elite",
+   "level": 4,
+   "difficulty": "hard",
+   "pitch": "Open the captain's quarters and recover the Watch Sigil.",
+   "truth": "Captain Ysra Coldwater is still at her post, dead and bound by her oath. Whitethorn Hall's records hold the words that release her.",
+   "beats": [
+    "Learn her oath at Whitethorn Hall.",
+    "The captain's quarters.",
+    "The Watch Sigil."
+   ],
+   "foes": [
+    [
+     "frostbound-captain",
+     1
+    ]
+   ],
+   "flags": {
+    "ancient_sigils": 1,
+    "seal_pressure": -1
+   },
+   "unlocks": [
+    "the-black-hollow-stirs"
+   ],
+   "status": "seed",
+   "spine": true,
+   "pvp": false,
+   "sessions": 1
+  },
+  {
+   "slug": "the-stolen-marker",
+   "title": "The Stolen Marker",
+   "region": "frostmarch",
+   "place": "the-cairnfields",
+   "act": 2,
+   "type": "contract",
+   "level": 3,
+   "difficulty": "gentle",
+   "pitch": "A cairn guardian is following a wagon toward Rimeford.",
+   "truth": "The driver took a grave marker as a wheel chock. Returning it earns the Cairnfields' blessing (Edge on the next Survival check in the Frostmarch).",
+   "beats": [
+    "Stop the wagon.",
+    "Return the marker.",
+    "The Cairnfields at dusk."
+   ],
+   "foes": [
+    [
+     "cairn-guardian",
+     1
+    ],
+    [
+     "snowveil-hare",
+     2
+    ]
+   ],
+   "flags": {},
+   "unlocks": [],
+   "status": "seed",
+   "spine": false,
+   "pvp": false,
+   "sessions": 1
+  },
+  {
+   "slug": "the-cut-reliquary",
+   "title": "The Cut Reliquary",
+   "region": "thornwood",
+   "place": "briarwatch",
+   "act": 2,
+   "type": "story",
+   "level": 4,
+   "difficulty": "hard",
+   "pitch": "The Thornwood Court asks the Guild to find who cut the Thorn Sigil out of its living reliquary.",
+   "truth": "A Court insider let the Hand in. The trail leads to the Hollow Oak, then north to the Black Hollow.",
+   "beats": [
+    "Briarwatch's divided court.",
+    "Investigate the reliquary.",
+    "Thornlings on the trail."
+   ],
+   "foes": [
+    [
+     "thornling",
+     4
+    ],
+    [
+     "mothlight-swarm",
+     1
+    ]
+   ],
+   "flags": {
+    "thornwood_trust": 1
+   },
+   "unlocks": [
+    "beneath-the-hollow-oak",
+    "the-black-hollow-stirs"
+   ],
+   "status": "seed",
+   "spine": true,
+   "pvp": false,
+   "sessions": 1
+  },
+  {
+   "slug": "two-voices-at-court",
+   "title": "Two Voices at Court",
+   "region": "thornwood",
+   "place": "briarwatch",
+   "act": 2,
+   "type": "contract",
+   "level": 3,
+   "difficulty": "moderate",
+   "pitch": "Warden Ilsevel and Packmother Hrenna both want the Guild on their side.",
+   "truth": "A social session. Whoever the party backs shapes how the Thornwood fights in the raid.",
+   "beats": [
+    "Hear both sides.",
+    "A trial by moonlight.",
+    "Choose, or broker peace."
+   ],
+   "foes": [
+    [
+     "wolf",
+     3
+    ]
+   ],
+   "flags": {
+    "thornwood_trust": 1
+   },
+   "unlocks": [],
+   "status": "seed",
+   "spine": false,
+   "pvp": false,
+   "sessions": 1
+  },
+  {
+   "slug": "dreams-of-fire",
+   "title": "Dreams of Fire",
+   "region": "thornwood",
+   "place": "mothlight-glades",
+   "act": 2,
+   "type": "contract",
+   "level": 3,
+   "difficulty": "moderate",
+   "pitch": "The Sylph moot can't sleep: the moths are carrying nightmares of fire.",
+   "truth": "The swarm carries the Wyrm's dreams. A sylph who reads the swarm learns where the Thorn Sigil is.",
+   "beats": [
+    "The moot.",
+    "Calm or scatter the swarm.",
+    "Read the dream."
+   ],
+   "foes": [
+    [
+     "mothlight-swarm",
+     1
+    ],
+    [
+     "thornling",
+     3
+    ]
+   ],
+   "flags": {
+    "thornwood_trust": 1,
+    "seal_pressure": -1
+   },
+   "unlocks": [],
+   "status": "seed",
+   "spine": false,
+   "pvp": false,
+   "sessions": 1
+  },
+  {
+   "slug": "the-moon-sets-on-packstone",
+   "title": "The Moon Sets on Packstone",
+   "region": "thornwood",
+   "place": "packstone-moot",
+   "act": 2,
+   "type": "contract",
+   "level": 2,
+   "difficulty": "gentle",
+   "pitch": "A quarrel between the beastkin clans must be settled before the moon sets.",
+   "truth": "A judgment session. Fairness earns the clans' help; a wrong call earns a grudge.",
+   "beats": [
+    "Hear the clans.",
+    "Find the truth (a stolen hunting ground).",
+    "Judgment before moonset."
+   ],
+   "foes": [],
+   "flags": {
+    "thornwood_trust": 1
+   },
+   "unlocks": [],
+   "status": "seed",
+   "spine": false,
+   "pvp": false,
+   "sessions": 1
+  },
+  {
+   "slug": "old-mossjaw",
+   "title": "Old Mossjaw",
+   "region": "thornwood",
+   "place": "packstone-moot",
+   "act": 2,
+   "type": "standard",
+   "level": 3,
+   "difficulty": "hard",
+   "pitch": "A great bear is tearing up the Thornwood's southern trails.",
+   "truth": "Old Mossjaw has three spears in its back from Hand poachers. Healing it is the better win.",
+   "beats": [
+    "Track the bear.",
+    "Old Mossjaw.",
+    "The poachers' camp."
+   ],
+   "foes": [
+    [
+     "old-mossjaw",
+     1
+    ],
+    [
+     "thornling",
+     2
+    ]
+   ],
+   "flags": {
+    "thornwood_trust": 1
+   },
+   "unlocks": [],
+   "status": "seed",
+   "spine": false,
+   "pvp": false,
+   "sessions": 1
+  },
+  {
+   "slug": "beneath-the-hollow-oak",
+   "title": "Beneath the Hollow Oak",
+   "region": "thornwood",
+   "place": "rootdeep-barrow",
+   "act": 2,
+   "type": "elite",
+   "level": 5,
+   "difficulty": "hard",
+   "pitch": "The trail of the Thorn Sigil leads into the barrow beneath the Hollow Oak.",
+   "truth": "The Briar Queen knows who took the sigil and offers the name for a terrible price.",
+   "beats": [
+    "Into the roots.",
+    "The Queen's court.",
+    "Her bargain, or her fight."
+   ],
+   "foes": [
+    [
+     "briar-queen",
+     1
+    ],
+    [
+     "thornling",
+     2
+    ]
+   ],
+   "flags": {
+    "thornwood_trust": 1
+   },
+   "unlocks": [
+    "the-black-hollow-stirs"
+   ],
+   "status": "seed",
+   "spine": false,
+   "pvp": false,
+   "sessions": 1
+  },
+  {
+   "slug": "the-false-lights",
+   "title": "The False Lights",
+   "region": "brinecoast",
+   "place": "port-saltmere",
+   "act": 2,
+   "type": "standard",
+   "level": 3,
+   "difficulty": "hard",
+   "pitch": "Ships are breaking on the outer rocks under false lights. The Harbormistress wants it stopped.",
+   "truth": "Wreckers paid in red gold by the Hand. Gullcry's Skyborn took a bribe to look away.",
+   "beats": [
+    "Port Saltmere's docks.",
+    "Gullcry Aerie's guilty secret.",
+    "Wreckers' Cove and the Tide-witch."
+   ],
+   "foes": [
+    [
+     "tide-witch",
+     1
+    ],
+    [
+     "gullwing-raider",
+     4
+    ]
+   ],
+   "flags": {
+    "coast_safety": 1,
+    "hand_influence": -1
+   },
+   "unlocks": [
+    "wreckers-cove",
+    "the-red-gold-ledger"
+   ],
+   "status": "seed",
+   "spine": false,
+   "pvp": false,
+   "sessions": 1
+  },
+  {
+   "slug": "a-contract-for-the-gulls",
+   "title": "A Contract for the Gulls",
+   "region": "brinecoast",
+   "place": "port-saltmere",
+   "act": 2,
+   "type": "contract",
+   "level": 3,
+   "difficulty": "moderate",
+   "pitch": "Captain Mara Quell's Gull Company is short of hands for a salvage dive.",
+   "truth": "A Free Companies contract. The wreck holds a Saltreach map and a reefstalker.",
+   "beats": [
+    "Sign with the Gulls.",
+    "The dive.",
+    "Who gets the map?"
+   ],
+   "foes": [
+    [
+     "reefstalker",
+     2
+    ],
+    [
+     "reed-crab",
+     2
+    ]
+   ],
+   "flags": {
+    "coast_safety": 1
+   },
+   "unlocks": [],
+   "status": "seed",
+   "spine": false,
+   "pvp": false,
+   "sessions": 1
+  },
+  {
+   "slug": "the-reef-that-sang-back",
+   "title": "The Reef That Sang Back",
+   "region": "brinecoast",
+   "place": "the-reefward",
+   "act": 2,
+   "type": "elite",
+   "level": 5,
+   "difficulty": "hard",
+   "pitch": "Something huge is feeding off the Reefward.",
+   "truth": "A Silverfen crystal in the reef woke the Brinemaw. Silence the crystal or fight the beast.",
+   "beats": [
+    "The Reefward's plea.",
+    "Reefstalkers in the shallows.",
+    "The Brinemaw."
+   ],
+   "foes": [
+    [
+     "brinemaw",
+     1
+    ],
+    [
+     "reefstalker",
+     1
+    ]
+   ],
+   "flags": {
+    "coast_safety": 1,
+    "crystal_research": 1
+   },
+   "unlocks": [],
+   "status": "seed",
+   "spine": false,
+   "pvp": false,
+   "sessions": 1
+  },
+  {
+   "slug": "the-forges-run-hot",
+   "title": "The Forges Run Hot",
+   "region": "cinderlands",
+   "place": "cinderhold",
+   "act": 3,
+   "type": "contract",
+   "level": 5,
+   "difficulty": "moderate",
+   "pitch": "Cinderhold's forges burn too hot to control when Kharrow rumbles.",
+   "truth": "The Wyrm's heat rises through the mountain. Emberlings crawl out of the forges.",
+   "beats": [
+    "Into the forge-halls.",
+    "Emberlings in the bellows.",
+    "Vent the heat."
+   ],
+   "foes": [
+    [
+     "emberling",
+     5
+    ],
+    [
+     "glassback-lizard",
+     1
+    ]
+   ],
+   "flags": {
+    "drake_brood": -1
+   },
+   "unlocks": [
+    "drake-season"
+   ],
+   "status": "seed",
+   "spine": false,
+   "pvp": false,
+   "sessions": 1
+  },
+  {
+   "slug": "drake-season",
+   "title": "Drake Season",
+   "region": "cinderlands",
+   "place": "cinderhold",
+   "act": 3,
+   "type": "standard",
+   "level": 6,
+   "difficulty": "hard",
+   "pitch": "Ashfang drakes are raiding Cinderhold's herds.",
+   "truth": "The brood is growing. Every drake killed now is one fewer at the raid.",
+   "beats": [
+    "Defend the herds.",
+    "Track the drakes to the lava tubes.",
+    "An ashfang drake and its pack."
+   ],
+   "foes": [
+    [
+     "ashfang-drake",
+     1
+    ],
+    [
+     "emberling",
+     4
+    ]
+   ],
+   "flags": {
+    "drake_brood": -1
+   },
+   "unlocks": [
+    "the-brood-mother"
+   ],
+   "status": "seed",
+   "spine": false,
+   "pvp": false,
+   "sessions": 1
+  },
+  {
+   "slug": "he-is-dreaming-of-us",
+   "title": "He Is Dreaming of Us",
+   "region": "cinderlands",
+   "place": "smokeveil",
+   "act": 3,
+   "type": "contract",
+   "level": 5,
+   "difficulty": "moderate",
+   "pitch": "Smoke-reader Vesh's omens all say the same thing. She wants the Guild to hear it.",
+   "truth": "Lore and a warning: the Wyrm can see through fire. Ashborn learn a ward against it.",
+   "beats": [
+    "Smokeveil's vents.",
+    "The reading.",
+    "Glassback lizards on the way out."
+   ],
+   "foes": [
+    [
+     "glassback-lizard",
+     2
+    ],
+    [
+     "emberling",
+     2
+    ]
+   ],
+   "flags": {
+    "seal_pressure": -1
+   },
+   "unlocks": [],
+   "status": "seed",
+   "spine": false,
+   "pvp": false,
+   "sessions": 1
+  },
+  {
+   "slug": "across-the-glass",
+   "title": "Across the Glass",
+   "region": "cinderlands",
+   "place": "glass-flats",
+   "act": 3,
+   "type": "contract",
+   "level": 5,
+   "difficulty": "moderate",
+   "pitch": "Cross the Glass Flats at night to reach a lost Ember dwarf outpost.",
+   "truth": "Travel and survival. The outpost holds a map of the Sunscour (a season-2 tease).",
+   "beats": [
+    "The night crossing.",
+    "Glassbacks and a charcoal prowler.",
+    "The outpost."
+   ],
+   "foes": [
+    [
+     "glassback-lizard",
+     2
+    ],
+    [
+     "charcoal-prowler",
+     1
+    ]
+   ],
+   "flags": {},
+   "unlocks": [],
+   "status": "seed",
+   "spine": false,
+   "pvp": false,
+   "sessions": 1
+  },
+  {
+   "slug": "the-brood-mother",
+   "title": "Kharrow's Brood-mother",
+   "region": "cinderlands",
+   "place": "mount-kharrow",
+   "act": 3,
+   "type": "elite",
+   "level": 7,
+   "difficulty": "deadly",
+   "pitch": "Climb Mount Kharrow and end the brood before the raid.",
+   "truth": "A rehearsal for the Wyrm. Taking the eggs instead of killing the mother is possible.",
+   "beats": [
+    "The lava tubes.",
+    "Drakes at the nests.",
+    "The Brood-mother."
+   ],
+   "foes": [
+    [
+     "brood-mother",
+     1
+    ],
+    [
+     "emberling",
+     2
+    ]
+   ],
+   "flags": {
+    "drake_brood": -3,
+    "seal_pressure": -1
+   },
+   "unlocks": [],
+   "status": "seed",
+   "spine": false,
+   "pvp": false,
+   "sessions": 1
+  },
+  {
+   "slug": "the-black-hollow-stirs",
+   "title": "The Black Hollow Stirs",
+   "region": "northern-ruins",
+   "place": "thornbriar-courts",
+   "act": 3,
+   "type": "story",
+   "level": 5,
+   "difficulty": "hard",
+   "pitch": "Find the missing Guild scouts and learn what's in the Black Hollow.",
+   "truth": "The scouts' camp at the Thornbriar Courts; one scout survives as the Hand's prisoner at the Hollow's edge.",
+   "beats": [
+    "The Thornbriar Courts.",
+    "Kingsfall shades and a thorncrown stag.",
+    "The Hollow's edge and the prisoner."
+   ],
+   "foes": [
+    [
+     "kingsfall-shade",
+     2
+    ],
+    [
+     "hollow-lantern",
+     3
+    ]
+   ],
+   "flags": {},
+   "unlocks": [
+    "kingsfall",
+    "the-thorn-sigil"
+   ],
+   "status": "seed",
+   "spine": true,
+   "pvp": false,
+   "sessions": 1
+  },
+  {
+   "slug": "the-empty-throne",
+   "title": "The Empty Throne",
+   "region": "northern-ruins",
+   "place": "kingsfall",
+   "act": 3,
+   "type": "elite",
+   "level": 6,
+   "difficulty": "hard",
+   "pitch": "Something sits on the throne of Kingsfall at night.",
+   "truth": "The last king's shade guards his brand, the blade that wounded the Wyrm. Answering his question wins the brand for the raid.",
+   "beats": [
+    "The burned capital.",
+    "Courtiers of smoke.",
+    "The king's question."
+   ],
+   "foes": [
+    [
+     "kingsfall-shade",
+     3
+    ],
+    [
+     "thorncrown-stag",
+     1
+    ]
+   ],
+   "flags": {
+    "seal_pressure": -1
+   },
+   "unlocks": [],
+   "status": "seed",
+   "spine": true,
+   "pvp": false,
+   "sessions": 1
+  },
+  {
+   "slug": "the-thorn-sigil",
+   "title": "The Thorn Sigil",
+   "region": "northern-ruins",
+   "place": "black-hollow",
+   "act": 3,
+   "type": "elite",
+   "level": 7,
+   "difficulty": "deadly",
+   "pitch": "Storm the Black Hollow and take back the fifth sigil from the Hollow Prophet.",
+   "truth": "Act III finale. Success sets ancient_sigils to 5 and unlocks the Crimson Wyrm raid.",
+   "beats": [
+    "Into the Hollow.",
+    "The Ashpriest's congregation.",
+    "The Hollow Prophet unmasked."
+   ],
+   "foes": [
+    [
+     "hollow-prophet",
+     1
+    ],
+    [
+     "sleeper-s-hand-cultist",
+     2
+    ]
+   ],
+   "flags": {
+    "ancient_sigils": 1,
+    "hand_influence": -2,
+    "seal_pressure": -1
+   },
+   "unlocks": [
+    "sealgate",
+    "crimson-peaks"
+   ],
+   "status": "seed",
+   "spine": true,
+   "pvp": false,
+   "sessions": 2
+  },
+  {
+   "slug": "the-council-of-lanterns",
+   "title": "The Council of Lanterns",
+   "region": "underdeep",
+   "place": "lanternfall",
+   "act": 3,
+   "type": "contract",
+   "level": 6,
+   "difficulty": "moderate",
+   "pitch": "Lanternfall's council is split on the singing lattice. Help them choose.",
+   "truth": "A political session in the dark. Win the council and Lanternfall fights beside the Guild.",
+   "beats": [
+    "Lanternfall's lake.",
+    "Speaker Nyx and Deepwarden Holt.",
+    "A deep stalker in the council chamber."
+   ],
+   "foes": [
+    [
+     "deep-stalker",
+     2
+    ],
+    [
+     "gloomcap-sporeling",
+     2
+    ]
+   ],
+   "flags": {
+    "seal_pressure": -1
+   },
+   "unlocks": [
+    "the-dreaming-fungus"
+   ],
+   "status": "seed",
+   "spine": false,
+   "pvp": false,
+   "sessions": 1
+  },
+  {
+   "slug": "the-dreaming-fungus",
+   "title": "The Dreaming Fungus",
+   "region": "underdeep",
+   "place": "gloomcap-warrens",
+   "act": 3,
+   "type": "standard",
+   "level": 6,
+   "difficulty": "hard",
+   "pitch": "The Cavefoot foragers' fungus forest has started dreaming the Wyrm's dreams.",
+   "truth": "The lattice is spreading through the gloomcap roots. The Lanternless hunt here.",
+   "beats": [
+    "Into the warrens.",
+    "Sporelings and the Lanternless.",
+    "Burn the infected roots."
+   ],
+   "foes": [
+    [
+     "lanternless",
+     1
+    ],
+    [
+     "gloomcap-sporeling",
+     4
+    ]
+   ],
+   "flags": {
+    "seal_pressure": -1
+   },
+   "unlocks": [
+    "the-singing-lattice"
+   ],
+   "status": "seed",
+   "spine": false,
+   "pvp": false,
+   "sessions": 1
+  },
+  {
+   "slug": "the-singing-lattice",
+   "title": "The Singing Lattice",
+   "region": "underdeep",
+   "place": "pale-lattice",
+   "act": 3,
+   "type": "elite",
+   "level": 8,
+   "difficulty": "deadly",
+   "pitch": "Break the Pale Lattice before it finishes waking the Wyrm.",
+   "truth": "The crystal mind learned the Wyrm's heartbeat. Breaking it lowers Seal pressure by 2.",
+   "beats": [
+    "The way down.",
+    "The anchor crystals.",
+    "The Pale Lattice."
+   ],
+   "foes": [
+    [
+     "pale-lattice",
+     1
+    ],
+    [
+     "deep-stalker",
+     1
+    ]
+   ],
+   "flags": {
+    "seal_pressure": -2,
+    "crystal_research": 1
+   },
+   "unlocks": [],
+   "status": "seed",
+   "spine": false,
+   "pvp": false,
+   "sessions": 1
+  },
+  {
+   "slug": "the-crimson-wyrm",
+   "title": "The Crimson Wyrm",
+   "region": "crimson-peaks",
+   "place": "crimson-peaks",
+   "act": 4,
+   "type": "world",
+   "level": 8,
+   "difficulty": "deadly",
+   "pitch": "A legendary threat sealed beneath the Crimson Peaks.",
+   "truth": "The two-sided raid (EB-07, EB-09). Opens when ancient_sigils reaches 5. Seal pressure, drake brood and allies won in Acts I-III set the battlefield.",
+   "beats": [
+    "Registration and sides.",
+    "The Sealgate opens.",
+    "The Wyrm."
+   ],
+   "foes": [
+    [
+     "crimson-wyrm",
+     1
+    ]
+   ],
+   "flags": {},
+   "unlocks": [],
+   "status": "seed",
+   "spine": true,
+   "pvp": true,
+   "sessions": 1
+  }
+ ],
+ "creatures": [
+  {
+   "id": "barrow-warden",
+   "kind": "creature",
+   "name": "Barrow warden",
+   "region": "heartlands",
+   "draft": true,
+   "player": {
+    "art": "art/barrow-warden.jpg",
+    "subtitle": "",
+    "description": "A road-warden of the old kingdom in rusted scale, still walking the mile it swore to keep.",
+    "danger": 4,
+    "where": "The Kingsmile Barrows",
+    "tell": "It stops at every milestone and taps it twice with its spear."
+   },
+   "gm": {
+    "tier": "Elite",
+    "level": 1,
+    "hp": "44",
+    "guard": 15,
+    "move": "5",
+    "init": "+1",
+    "resists": [
+     "+3",
+     "+1",
+     "+3",
+     "0",
+     "+2",
+     "+2"
+    ],
+    "actions": [
+     "Spear +6, 1d8+8, reach 2."
+    ],
+    "traits": [
+     "Warden's challenge (once per fight, quick action): one creature within 6 squares Resists Presence vs 14 or can't move away from the warden on its next turn.",
+     "Anyone who speaks the warden's oath aloud ('the mile is kept') gets Edge on Persuasion with it. It will stop fighting for one who carries a road-warden's token."
+    ],
+    "morale": "Fearless (bound by oath)",
+    "weak": "Fire",
+    "resistant": "",
+    "loot": [
+     "Iron Ore",
+     "a road-warden's spear from its barrow"
+    ],
+    "notes": "Can be laid to rest instead of destroyed: return its stolen grave goods."
+   }
+  },
+  {
+   "id": "fenwisp",
+   "kind": "creature",
+   "name": "Fenwisp",
+   "region": "glimmering-marsh",
+   "draft": true,
+   "player": {
+    "art": "art/fenwisp.jpg",
+    "subtitle": "",
+    "description": "A pale light over dark water, swinging like a lantern in an invisible hand.",
+    "danger": 2,
+    "where": "Deep pools of the Glimmering Marsh",
+    "tell": "It always stops above the deepest water."
+   },
+   "gm": {
+    "tier": "Minion",
+    "level": 1,
+    "hp": "10",
+    "guard": 14,
+    "move": "6 flying",
+    "init": "+3",
+    "resists": [
+     "-2",
+     "+3",
+     "0",
+     "+1",
+     "+2",
+     "0"
+    ],
+    "actions": [
+     "Cold touch +4, 1d6+3 frost."
+    ],
+    "traits": [
+     "Lure: a creature that starts its turn within 3 squares and can see the wisp Resists Insight vs 12 or moves 2 squares toward it, even into water.",
+     "Covering every light source nearby makes it lose interest."
+    ],
+    "morale": "Skittish",
+    "weak": "",
+    "resistant": "Frost",
+    "loot": [
+     "Marsh Water",
+     "Glimmer Dust"
+    ],
+    "notes": ""
+   }
+  },
+  {
+   "id": "mire-lurker",
+   "kind": "creature",
+   "name": "Mire lurker",
+   "region": "glimmering-marsh",
+   "draft": true,
+   "player": {
+    "art": "art/mire-lurker.jpg",
+    "subtitle": "",
+    "description": "A heap of weed and black mud that rises from the causeway, ribs of old boats sticking out of its back.",
+    "danger": 4,
+    "where": "Sunken causeways of the Glimmering Marsh",
+    "tell": "Bubbles rise in a straight line toward you before it surfaces."
+   },
+   "gm": {
+    "tier": "Elite",
+    "level": 1,
+    "hp": "45",
+    "guard": 14,
+    "move": "4, swim 6",
+    "init": "0",
+    "resists": [
+     "+4",
+     "0",
+     "+4",
+     "-2",
+     "+1",
+     "0"
+    ],
+    "actions": [
+     "Mud fist +6, 1d8+8."
+    ],
+    "traits": [
+     "Drag under (once per fight, action): a creature it hit this turn Resists Might vs 14 or is Pinned and pulled 2 squares into deep water, taking 1d6 at the start of each of its turns until it escapes (Athletics vs 14).",
+     "Fire makes it pull back into the water for a turn."
+    ],
+    "morale": "Elite",
+    "weak": "Fire",
+    "resistant": "Lightning",
+    "loot": [
+     "Marsh Water",
+     "a lost punt-pole focus tangled in its weed"
+    ],
+    "notes": ""
+   }
+  },
+  {
+   "id": "drowned-abbot",
+   "kind": "creature",
+   "name": "The Drowned Abbot",
+   "region": "glimmering-marsh",
+   "draft": true,
+   "player": {
+    "art": "art/drowned-abbot.jpg",
+    "subtitle": "",
+    "description": "The last abbot of the Tide in waterlogged vestments, a bell in one hand and the drowned stair at his back.",
+    "danger": 5,
+    "where": "The Sunken Abbey",
+    "tell": "Every bell in the Abbey rings once before he moves."
+   },
+   "gm": {
+    "tier": "Boss",
+    "level": 1,
+    "hp": "20 x players",
+    "guard": 15,
+    "move": "4, swim 6",
+    "init": "+1",
+    "resists": [
+     "+2",
+     "0",
+     "+4",
+     "+2",
+     "+4",
+     "+3"
+    ],
+    "actions": [
+     "Bell staff +7, 1d10+5. Attacks once per two adventurers each turn (3: one, 4-5: two, 6: three)."
+    ],
+    "traits": [
+     "Low tide, high tide: at half HP, the Abbey floods. Mark the lowest third of the map. At the start of his next turn everyone there Resists Vigor vs 14 or takes 2d6 frost and has their move halved until the end of their next turn (half damage and full move on a success). This happens once.",
+     "He will stop fighting if someone shows him the Tide Sigil is safe in Highmere (a Guild letter or a sketch of the vault will do)."
+    ],
+    "morale": "Fearless",
+    "weak": "Lightning",
+    "resistant": "Frost",
+    "loot": [
+     "a ceremonial focus in the flooded vestry",
+     "Glimmer Dust"
+    ],
+    "notes": "A sad boss. Players who learn his story (Abbey records, Mother Wren) can end the fight with words."
+   }
+  },
+  {
+   "id": "knocker",
+   "kind": "creature",
+   "name": "Knocker",
+   "region": "greyridge",
+   "draft": true,
+   "player": {
+    "art": "art/knocker.jpg",
+    "subtitle": "",
+    "description": "A grey, knob-knuckled little creature with a miner's hammer and a grin full of gravel.",
+    "danger": 2,
+    "where": "Whisperstone and the Deepgate",
+    "tell": "Three knocks on the wall, then silence. Then three more, closer."
+   },
+   "gm": {
+    "tier": "Minion",
+    "level": 1,
+    "hp": "11",
+    "guard": 13,
+    "move": "5, climb 4",
+    "init": "+3",
+    "resists": [
+     "+1",
+     "+2",
+     "+1",
+     "0",
+     "+1",
+     "-1"
+    ],
+    "actions": [
+     "Hammer +4, 1d6+3."
+    ],
+    "traits": [
+     "Tunnel rap: once per fight, every knocker within earshot knocks; the party Resists Insight vs 12 or can't tell which tunnel the knocks come from (no surprise round for them, Edge for the knockers' first attack).",
+     "A gift of food left on a rail cart buys safe passage for an hour."
+    ],
+    "morale": "Checks",
+    "weak": "",
+    "resistant": "",
+    "loot": [
+     "Iron Ore"
+    ],
+    "notes": ""
+   }
+  },
+  {
+   "id": "rustbound-sentry",
+   "kind": "creature",
+   "name": "Rustbound sentry",
+   "region": "greyridge",
+   "draft": true,
+   "player": {
+    "art": "art/rustbound-sentry.jpg",
+    "subtitle": "",
+    "description": "A foundry guard construct with a cracked boiler for a chest, still patrolling a gate that was moved a century ago.",
+    "danger": 3,
+    "where": "The Forgeworks slag pits",
+    "tell": "Steam whistles from its joints as it turns."
+   },
+   "gm": {
+    "tier": "Standard",
+    "level": 1,
+    "hp": "28",
+    "guard": 15,
+    "move": "4",
+    "init": "0",
+    "resists": [
+     "+3",
+     "-1",
+     "+3",
+     "-1",
+     "0",
+     "-2"
+    ],
+    "actions": [
+     "Piston fist +5, 1d8+4."
+    ],
+    "traits": [
+     "Scald vent (once per fight, quick action): creatures adjacent to it Resist Grace vs 13 or take 1d6 fire.",
+     "Shows the Forgeworks' old pass-sigil and it stands aside. A Forgeborn can try Persuasion vs 13 to give it new orders."
+    ],
+    "morale": "Fearless (construct)",
+    "weak": "Lightning",
+    "resistant": "Fire",
+    "loot": [
+     "Iron Ore",
+     "a foundry shield from its patrol cart"
+    ],
+    "notes": ""
+   }
+  },
+  {
+   "id": "thornling",
+   "kind": "creature",
+   "name": "Thornling",
+   "region": "thornwood",
+   "draft": true,
+   "player": {
+    "art": "art/thornling.jpg",
+    "subtitle": "",
+    "description": "A child-sized bundle of thorns and bark with seed-pod eyes, quick and spiteful.",
+    "danger": 2,
+    "where": "Thornwood bramble walls",
+    "tell": "Brambles lean toward you a moment before they attack."
+   },
+   "gm": {
+    "tier": "Minion",
+    "level": 1,
+    "hp": "11",
+    "guard": 14,
+    "move": "6",
+    "init": "+2",
+    "resists": [
+     "0",
+     "+2",
+     "+1",
+     "-1",
+     "+1",
+     "-1"
+    ],
+    "actions": [
+     "Thorn rake +4, 1d6+3."
+    ],
+    "traits": [
+     "When it drops, it leaves a 1-square patch of difficult brambles.",
+     "Thornlings obey the Thornwood Court's horn; Warden Ilsevel's people can call them off."
+    ],
+    "morale": "Checks",
+    "weak": "Fire",
+    "resistant": "",
+    "loot": [
+     "Ashwood Timber"
+    ],
+    "notes": ""
+   }
+  },
+  {
+   "id": "mothlight-swarm",
+   "kind": "creature",
+   "name": "Mothlight swarm",
+   "region": "thornwood",
+   "draft": true,
+   "player": {
+    "art": "art/mothlight-swarm.jpg",
+    "subtitle": "",
+    "description": "A cloud of hand-sized moths whose wings glow like embers, swirling into the shape of a face.",
+    "danger": 3,
+    "where": "The Mothlight Glades",
+    "tell": "The glade goes silent, then every moth turns toward you at once."
+   },
+   "gm": {
+    "tier": "Standard",
+    "level": 1,
+    "hp": "24",
+    "guard": 14,
+    "move": "6 flying",
+    "init": "+3",
+    "resists": [
+     "-2",
+     "+3",
+     "0",
+     "0",
+     "+3",
+     "+1"
+    ],
+    "actions": [
+     "Wing storm +5, 1d6+5, hits up to two adjacent creatures."
+    ],
+    "traits": [
+     "Dream dust (once per fight, action): creatures within 2 squares Resist Insight vs 13 or are Staggered, seeing visions of fire.",
+     "Takes half damage from weapons that target one creature; area effects deal full damage."
+    ],
+    "morale": "Skittish (scatters at half HP)",
+    "weak": "Fire",
+    "resistant": "",
+    "loot": [
+     "Glimmer Dust",
+     "Moonpetal"
+    ],
+    "notes": "A sylph can try to read the swarm's dream (Insight vs 13) and learn where the Thorn Sigil was taken."
+   }
+  },
+  {
+   "id": "old-mossjaw",
+   "kind": "creature",
+   "name": "Old Mossjaw",
+   "region": "thornwood",
+   "draft": true,
+   "player": {
+    "art": "art/old-mossjaw.jpg",
+    "subtitle": "",
+    "description": "A bear the size of a cart, moss growing in its fur and three broken spears in its back.",
+    "danger": 4,
+    "where": "Packstone Moot and the deep Thornwood",
+    "tell": "Saplings near its den are clawed bare to the height of a rider."
+   },
+   "gm": {
+    "tier": "Elite",
+    "level": 1,
+    "hp": "46",
+    "guard": 14,
+    "move": "6",
+    "init": "+1",
+    "resists": [
+     "+4",
+     "+1",
+     "+4",
+     "-1",
+     "+2",
+     "+1"
+    ],
+    "actions": [
+     "Maul +6, 1d8+8."
+    ],
+    "traits": [
+     "Rearing roar (once per fight, quick action): creatures within 3 squares Resist Presence vs 14 or are Frightened of it until the end of their next turn.",
+     "It is in pain, not hungry. A healer who pulls one spear (Medicine vs 14, adjacent, action) makes it check morale."
+    ],
+    "morale": "Elite",
+    "weak": "",
+    "resistant": "Frost",
+    "loot": [
+     "Rough Hide",
+     "a hunter's spear with a Thornwood mark"
+    ],
+    "notes": "The beastkin clans revere it. Killing it angers Packstone; healing it earns their trust."
+   }
+  },
+  {
+   "id": "briar-queen",
+   "kind": "creature",
+   "name": "The Briar Queen",
+   "region": "thornwood",
+   "draft": true,
+   "player": {
+    "art": "art/briar-queen.jpg",
+    "subtitle": "",
+    "description": "A tall figure of living root and black thorn on a throne of coffin wood, crowned with dead flowers.",
+    "danger": 5,
+    "where": "Beneath the Hollow Oak",
+    "tell": "Roots in the walls tighten whenever someone speaks her name."
+   },
+   "gm": {
+    "tier": "Boss",
+    "level": 1,
+    "hp": "20 x players",
+    "guard": 15,
+    "move": "4",
+    "init": "+2",
+    "resists": [
+     "+2",
+     "+2",
+     "+3",
+     "+2",
+     "+4",
+     "+4"
+    ],
+    "actions": [
+     "Thorn lash +7, 1d10+5, reach 2. Attacks once per two adventurers each turn (3: one, 4-5: two, 6: three)."
+    ],
+    "traits": [
+     "Grasping court: at half HP, roots erupt in a 3-by-3 area of her choice. At the start of her next turn creatures there Resist Might vs 14 or take 2d6 and are Pinned until the end of their next turn (half and not Pinned on a success). This happens once.",
+     "She knows who stole the Thorn Sigil and will trade the name for a promise to burn the Thornwood's roads."
+    ],
+    "morale": "Fearless",
+    "weak": "Fire",
+    "resistant": "",
+    "loot": [
+     "Ashwood Timber",
+     "a crown of black thorns (focus)"
+    ],
+    "notes": "Her bargain is a real choice: the name is true, and the price is a world counter (Thornwood roads)."
+   }
+  },
+  {
+   "id": "rime-wolf",
+   "kind": "creature",
+   "name": "Rime wolf",
+   "region": "frostmarch",
+   "draft": true,
+   "player": {
+    "art": "art/rime-wolf.jpg",
+    "subtitle": "",
+    "description": "A grey wolf with frost on its muzzle that doesn't melt, breath freezing in the air in front of it.",
+    "danger": 2,
+    "where": "The Old King's Road at night",
+    "tell": "Howls answer each other from both sides of the road."
+   },
+   "gm": {
+    "tier": "Minion",
+    "level": 1,
+    "hp": "12",
+    "guard": 13,
+    "move": "7",
+    "init": "+3",
+    "resists": [
+     "+1",
+     "+2",
+     "+2",
+     "-2",
+     "+2",
+     "-1"
+    ],
+    "actions": [
+     "Bite +4, 1d6+3 frost."
+    ],
+    "traits": [
+     "Pack tactics: gets Edge on an attack against a creature that another rime wolf hit this round.",
+     "Fire held high makes it check morale."
+    ],
+    "morale": "Checks",
+    "weak": "Fire",
+    "resistant": "Frost",
+    "loot": [
+     "Rough Hide",
+     "Frost Lichen"
+    ],
+    "notes": ""
+   }
+  },
+  {
+   "id": "frostbound-captain",
+   "kind": "creature",
+   "name": "Captain Ysra Coldwater",
+   "region": "frostmarch",
+   "draft": true,
+   "player": {
+    "art": "art/frostbound-captain.jpg",
+    "subtitle": "The Frostbound Captain",
+    "description": "The Watch's last captain, ice in her armor's seams and the Watch Sigil's empty case on her belt.",
+    "danger": 5,
+    "where": "The Northern Watchtower",
+    "tell": "Her breath frosts the air, but she speaks as if she's still alive."
+   },
+   "gm": {
+    "tier": "Boss",
+    "level": 1,
+    "hp": "20 x players",
+    "guard": 15,
+    "move": "5",
+    "init": "+2",
+    "resists": [
+     "+3",
+     "+2",
+     "+3",
+     "+1",
+     "+2",
+     "+3"
+    ],
+    "actions": [
+     "Longsword +7, 1d10+5 frost. Attacks once per two adventurers each turn (3: one, 4-5: two, 6: three)."
+    ],
+    "traits": [
+     "Hold the line: at half HP, she calls the Watch. Two frost-touched ghouls rise from the barracks floor at the start of her next turn.",
+     "She swore to give the Watch Sigil only to 'the one who holds the road'. Proof that the party reopened the Old King's Road ends the fight."
+    ],
+    "morale": "Fearless",
+    "weak": "Fire",
+    "resistant": "Frost",
+    "loot": [
+     "a Watch officer's longsword",
+     "Frost Lichen"
+    ],
+    "notes": "Run her in the captain's quarters in Ashes of the Watchtower (part 2). The Watch Sigil is in her quarters."
+   }
+  },
+  {
+   "id": "gullwing-raider",
+   "kind": "creature",
+   "name": "Gullwing raider",
+   "region": "brinecoast",
+   "draft": true,
+   "player": {
+    "art": "art/gullwing-raider.jpg",
+    "subtitle": "",
+    "description": "A wrecker in a gull-feather cloak, cutlass in hand, a lantern on a pole at their back.",
+    "danger": 2,
+    "where": "Wreckers' Cove and the outer rocks",
+    "tell": "A second light appears on the cliffs, just where a lighthouse should be."
+   },
+   "gm": {
+    "tier": "Minion",
+    "level": 1,
+    "hp": "11",
+    "guard": 13,
+    "move": "6, swim 4",
+    "init": "+2",
+    "resists": [
+     "+1",
+     "+2",
+     "+1",
+     "0",
+     "0",
+     "0"
+    ],
+    "actions": [
+     "Cutlass +4, 1d6+3."
+    ],
+    "traits": [
+     "Wreckers fight dirty: Edge against a creature that is Prone or in water.",
+     "They surrender quickly once their captain falls or flees."
+    ],
+    "morale": "Checks",
+    "weak": "",
+    "resistant": "",
+    "loot": [
+     "Light weapon",
+     "a few coins of red gold"
+    ],
+    "notes": ""
+   }
+  },
+  {
+   "id": "reefstalker",
+   "kind": "creature",
+   "name": "Reefstalker",
+   "region": "brinecoast",
+   "draft": true,
+   "player": {
+    "art": "art/reefstalker.jpg",
+    "subtitle": "",
+    "description": "A blue-grey shark with a reef of coral grown along its spine, gliding through water no deeper than your waist.",
+    "danger": 3,
+    "where": "The Reefward shallows",
+    "tell": "The fish around you scatter in one silver flash."
+   },
+   "gm": {
+    "tier": "Standard",
+    "level": 1,
+    "hp": "27",
+    "guard": 14,
+    "move": "2, swim 8",
+    "init": "+3",
+    "resists": [
+     "+3",
+     "+2",
+     "+2",
+     "-2",
+     "+2",
+     "-1"
+    ],
+    "actions": [
+     "Bite +5, 1d8+4."
+    ],
+    "traits": [
+     "Blood in the water: Edge on attacks against a creature below half HP.",
+     "On land or in very shallow water it has Strain on attacks."
+    ],
+    "morale": "Checks",
+    "weak": "",
+    "resistant": "Frost",
+    "loot": [
+     "Rough Hide",
+     "a pearl from its coral spine"
+    ],
+    "notes": ""
+   }
+  },
+  {
+   "id": "tide-witch",
+   "kind": "creature",
+   "name": "The Tide-witch",
+   "region": "brinecoast",
+   "draft": true,
+   "player": {
+    "art": "art/tide-witch.jpg",
+    "subtitle": "",
+    "description": "A woman in a coat of fishing nets, her hair full of shells, singing to the lanterns.",
+    "danger": 4,
+    "where": "Wreckers' Cove",
+    "tell": "Every lantern in the cove dims when she breathes in."
+   },
+   "gm": {
+    "tier": "Elite",
+    "level": 1,
+    "hp": "43",
+    "guard": 14,
+    "move": "5, swim 6",
+    "init": "+2",
+    "resists": [
+     "+1",
+     "+2",
+     "+2",
+     "+2",
+     "+3",
+     "+3"
+    ],
+    "actions": [
+     "Brine bolt +6, 1d8+8 frost, range 8."
+    ],
+    "traits": [
+     "False light (once per fight, action): one creature within 8 squares Resists Insight vs 14 or uses its next move walking toward the nearest water.",
+     "She is the wreckers' captain's paymaster and carries the Hand's red gold ledger."
+    ],
+    "morale": "Elite",
+    "weak": "Lightning",
+    "resistant": "",
+    "loot": [
+     "a net-and-shell focus",
+     "the Red Gold Ledger (story item)"
+    ],
+    "notes": ""
+   }
+  },
+  {
+   "id": "brinemaw",
+   "kind": "creature",
+   "name": "The Brinemaw",
+   "region": "brinecoast",
+   "draft": true,
+   "player": {
+    "art": "art/brinemaw.jpg",
+    "subtitle": "",
+    "description": "A crab the size of a house, its shell grown into the reef, a mouth full of broken masts.",
+    "danger": 5,
+    "where": "Beneath the Reefward",
+    "tell": "The tide goes out much too fast."
+   },
+   "gm": {
+    "tier": "Boss",
+    "level": 1,
+    "hp": "20 x players",
+    "guard": 15,
+    "move": "4, swim 6",
+    "init": "0",
+    "resists": [
+     "+4",
+     "0",
+     "+4",
+     "-2",
+     "+1",
+     "-1"
+    ],
+    "actions": [
+     "Claw +7, 1d10+5, reach 2. Attacks once per two adventurers each turn (3: one, 4-5: two, 6: three)."
+    ],
+    "traits": [
+     "The tide returns: at half HP it pulls back and a wave crashes over a 3-by-3 area. At the start of its next turn creatures there Resist Might vs 14 or take 2d6 and are knocked Prone (half and not Prone on a success). This happens once.",
+     "Lightning across its shell leaves it Staggered, once per fight."
+    ],
+    "morale": "Fearless",
+    "weak": "Lightning",
+    "resistant": "",
+    "loot": [
+     "a ship's shield from its shell",
+     "Marsh Water"
+    ],
+    "notes": "The reef's song woke it. Silencing the singing crystal (a Silverfen shard) can end the fight in the Reefward's favor."
+   }
+  },
+  {
+   "id": "emberling",
+   "kind": "creature",
+   "name": "Emberling",
+   "region": "cinderlands",
+   "draft": true,
+   "player": {
+    "art": "art/emberling.jpg",
+    "subtitle": "",
+    "description": "A flicker of living flame the size of a cat, with coal-black eyes.",
+    "danger": 2,
+    "where": "Lava tubes and steam vents of the Cinderlands",
+    "tell": "Ash on the ground smokes where it's about to step."
+   },
+   "gm": {
+    "tier": "Minion",
+    "level": 1,
+    "hp": "10",
+    "guard": 14,
+    "move": "6",
+    "init": "+3",
+    "resists": [
+     "-1",
+     "+3",
+     "0",
+     "0",
+     "+1",
+     "0"
+    ],
+    "actions": [
+     "Burn +4, 1d6+3 fire."
+    ],
+    "traits": [
+     "When it drops, its square burns: anyone ending a turn there takes 1 fire.",
+     "Water poured on it (an action) deals 1d6."
+    ],
+    "morale": "Skittish",
+    "weak": "Frost",
+    "resistant": "Fire",
+    "loot": [
+     "Ember Root"
+    ],
+    "notes": ""
+   }
+  },
+  {
+   "id": "glassback-lizard",
+   "kind": "creature",
+   "name": "Glassback lizard",
+   "region": "cinderlands",
+   "draft": true,
+   "player": {
+    "art": "art/glassback-lizard.jpg",
+    "subtitle": "",
+    "description": "A lizard as long as a horse, its back plated in black glass that throws the sun into your eyes.",
+    "danger": 3,
+    "where": "The Glass Flats",
+    "tell": "A blinding glint from the flats where there was nothing a moment ago."
+   },
+   "gm": {
+    "tier": "Standard",
+    "level": 1,
+    "hp": "26",
+    "guard": 15,
+    "move": "6",
+    "init": "+1",
+    "resists": [
+     "+3",
+     "+1",
+     "+3",
+     "-2",
+     "+1",
+     "-1"
+    ],
+    "actions": [
+     "Bite +5, 1d8+4."
+    ],
+    "traits": [
+     "Sun-flash (once per fight, quick action, daylight only): one creature within 6 squares Resists Grace vs 13 or has Strain on its attacks until the end of its next turn.",
+     "Its glass plates crack under heavy blows: once it drops below half HP, its Guard falls by 2."
+    ],
+    "morale": "Checks",
+    "weak": "Frost",
+    "resistant": "Fire",
+    "loot": [
+     "Iron Ore",
+     "volcanic glass (Glimmer Dust)"
+    ],
+    "notes": ""
+   }
+  },
+  {
+   "id": "ashfang-drake",
+   "kind": "creature",
+   "name": "Ashfang drake",
+   "region": "cinderlands",
+   "draft": true,
+   "player": {
+    "art": "art/ashfang-drake.jpg",
+    "subtitle": "",
+    "description": "A red-black drake with ash-grey wings, the size of a warhorse, smoke curling from its jaws.",
+    "danger": 4,
+    "where": "Mount Kharrow and the Cinderhold skies",
+    "tell": "A shadow passes, then the smell of struck flint."
+   },
+   "gm": {
+    "tier": "Elite",
+    "level": 1,
+    "hp": "44",
+    "guard": 15,
+    "move": "5, fly 8",
+    "init": "+3",
+    "resists": [
+     "+3",
+     "+3",
+     "+3",
+     "0",
+     "+2",
+     "+2"
+    ],
+    "actions": [
+     "Bite +6, 1d8+8 fire."
+    ],
+    "traits": [
+     "Cinder breath (once per fight, action): a 4-square line. Creatures in it Resist Grace vs 14 for half of 2d6 fire.",
+     "Wyrm-blooded: Sleeper's Hand cultists won't attack it, and it won't attack them."
+    ],
+    "morale": "Elite",
+    "weak": "Frost",
+    "resistant": "Fire",
+    "loot": [
+     "Ember Root",
+     "a drake scale (crafting, Rare)"
+    ],
+    "notes": ""
+   }
+  },
+  {
+   "id": "brood-mother",
+   "kind": "creature",
+   "name": "Kharrow's Brood-mother",
+   "region": "cinderlands",
+   "draft": true,
+   "player": {
+    "art": "art/brood-mother.jpg",
+    "subtitle": "",
+    "description": "A great drake curled around a clutch of glowing eggs, older and redder than the mountain.",
+    "danger": 5,
+    "where": "The heart of Mount Kharrow",
+    "tell": "The cave floor is warm as an oven, and the eggs pulse in time with your heartbeat."
+   },
+   "gm": {
+    "tier": "Boss",
+    "level": 1,
+    "hp": "20 x players",
+    "guard": 15,
+    "move": "5, fly 8",
+    "init": "+2",
+    "resists": [
+     "+4",
+     "+2",
+     "+4",
+     "+1",
+     "+3",
+     "+3"
+    ],
+    "actions": [
+     "Bite +7, 1d10+5 fire. Attacks once per two adventurers each turn (3: one, 4-5: two, 6: three)."
+    ],
+    "traits": [
+     "Firestorm: at half HP she rises and beats her wings. Mark a 3-by-3 area. At the start of her next turn creatures there Resist Grace vs 14 or take 2d6 fire (half on a success). This happens once.",
+     "Threaten the clutch and she spends her next turn shielding it instead of attacking."
+    ],
+    "morale": "Fearless",
+    "weak": "Frost",
+    "resistant": "Fire",
+    "loot": [
+     "a drake-heart focus",
+     "Wyrm Scale (15% per adventurer, as raid loot)"
+    ],
+    "notes": "A rehearsal for the Crimson Wyrm. Smoke-reader Vesh knows what the eggs mean."
+   }
+  },
+  {
+   "id": "kingsfall-shade",
+   "kind": "creature",
+   "name": "Kingsfall shade",
+   "region": "northern-ruins",
+   "draft": true,
+   "player": {
+    "art": "art/kingsfall-shade.jpg",
+    "subtitle": "",
+    "description": "A courtier of the burned capital, grey as smoke, still wearing the fashions of two hundred years ago.",
+    "danger": 3,
+    "where": "Kingsfall and the Thornbriar Courts",
+    "tell": "Cold drafts carry snatches of a dance tune."
+   },
+   "gm": {
+    "tier": "Standard",
+    "level": 1,
+    "hp": "25",
+    "guard": 14,
+    "move": "6, through walls",
+    "init": "+2",
+    "resists": [
+     "-2",
+     "+2",
+     "0",
+     "+2",
+     "+3",
+     "+3"
+    ],
+    "actions": [
+     "Grave touch +5, 1d6+5 frost."
+    ],
+    "traits": [
+     "Incorporeal: Resistant to nonmagical weapons (-2 damage, minimum 1).",
+     "Answer its question ('Where is the king?') truthfully, and it fades for the night."
+    ],
+    "morale": "Fearless (undead)",
+    "weak": "Fire",
+    "resistant": "",
+    "loot": [
+     "Glimmer Dust",
+     "a courtier's ring (story item)"
+    ],
+    "notes": ""
+   }
+  },
+  {
+   "id": "wyrmspawn",
+   "kind": "creature",
+   "name": "Wyrmspawn",
+   "region": "northern-ruins",
+   "draft": true,
+   "player": {
+    "art": "art/wyrmspawn.jpg",
+    "subtitle": "",
+    "description": "A red, wingless thing of scales and claws that crawled out of a crack in the Sealgate.",
+    "danger": 4,
+    "where": "The Sealgate and the Crimson Peaks",
+    "tell": "The ground near it is warm and cracked like a dry riverbed."
+   },
+   "gm": {
+    "tier": "Standard",
+    "level": 1,
+    "hp": "29",
+    "guard": 15,
+    "move": "6, climb 4",
+    "init": "+2",
+    "resists": [
+     "+3",
+     "+2",
+     "+3",
+     "-1",
+     "+1",
+     "0"
+    ],
+    "actions": [
+     "Claw +5, 1d8+4 fire."
+    ],
+    "traits": [
+     "When it drops, it bursts: adjacent creatures Resist Grace vs 13 or take 1d6 fire.",
+     "Each wyrmspawn seen at the Sealgate raises the Seal pressure counter by 1 (GM's call)."
+    ],
+    "morale": "Fearless",
+    "weak": "Frost",
+    "resistant": "Fire",
+    "loot": [
+     "Ember Root",
+     "Wyrm Scale fragment (story item)"
+    ],
+    "notes": ""
+   }
+  },
+  {
+   "id": "hand-ashpriest",
+   "kind": "creature",
+   "name": "Ashpriest of the Hand",
+   "region": "northern-ruins",
+   "draft": true,
+   "player": {
+    "art": "art/hand-ashpriest.jpg",
+    "subtitle": "",
+    "description": "A Sleeper's Hand cultist in a red mask of fired clay, holding a censer full of glowing ash.",
+    "danger": 4,
+    "where": "The Black Hollow",
+    "tell": "The censer's smoke flows toward the north no matter how the wind blows."
+   },
+   "gm": {
+    "tier": "Elite",
+    "level": 1,
+    "hp": "43",
+    "guard": 14,
+    "move": "5",
+    "init": "+2",
+    "resists": [
+     "+1",
+     "+2",
+     "+2",
+     "+2",
+     "+3",
+     "+3"
+    ],
+    "actions": [
+     "Ash censer +6, 1d8+8 fire, reach 2.",
+     "Command the faithful (quick action, once per round): one cultist within 6 squares moves 3 and attacks."
+    ],
+    "traits": [
+     "The Sleeper's blessing (once per fight, action): every Sleeper's Hand ally within 6 squares gains 2d6 temporary HP.",
+     "Carries orders from the Hollow Prophet (story item) naming the next sigil target."
+    ],
+    "morale": "Elite",
+    "weak": "Frost",
+    "resistant": "",
+    "loot": [
+     "a clay-mask focus",
+     "a pouch of red gold"
+    ],
+    "notes": ""
+   }
+  },
+  {
+   "id": "hollow-prophet",
+   "kind": "creature",
+   "name": "The Hollow Prophet",
+   "region": "northern-ruins",
+   "draft": true,
+   "player": {
+    "art": "art/hollow-prophet.jpg",
+    "subtitle": "",
+    "description": "The masked leader of the Sleeper's Hand, standing in a ring of green fire with the Thorn Sigil burning in one hand.",
+    "danger": 5,
+    "where": "The heart of the Black Hollow",
+    "tell": "Every cultist in the Hollow speaks the same word at the same moment."
+   },
+   "gm": {
+    "tier": "Boss",
+    "level": 1,
+    "hp": "20 x players",
+    "guard": 15,
+    "move": "5",
+    "init": "+3",
+    "resists": [
+     "+2",
+     "+2",
+     "+3",
+     "+3",
+     "+4",
+     "+4"
+    ],
+    "actions": [
+     "Wyrmfire +7, 1d10+5 fire, range 6. Attacks once per two adventurers each turn (3: one, 4-5: two, 6: three)."
+    ],
+    "traits": [
+     "The Sleeper stirs: at half HP the green fire flares. Mark a 3-by-3 area around the Prophet. At the start of the Prophet's next turn creatures there Resist Insight vs 14 or take 2d6 fire and are Frightened until the end of their next turn (half and not Frightened on a success). This happens once.",
+     "Unmasked, the Prophet is someone the players have met (GM's choice: Brother Calloway is the default)."
+    ],
+    "morale": "Fearless",
+    "weak": "Frost",
+    "resistant": "",
+    "loot": [
+     "The Thorn Sigil (fifth sigil, story item)",
+     "a red-gold focus"
+    ],
+    "notes": "Act III finale. Recovering the Thorn Sigil takes the sigil counter to 5 and unlocks the raid."
+   }
+  },
+  {
+   "id": "gloomcap-sporeling",
+   "kind": "creature",
+   "name": "Gloomcap sporeling",
+   "region": "underdeep",
+   "draft": true,
+   "player": {
+    "art": "art/gloomcap-sporeling.jpg",
+    "subtitle": "",
+    "description": "A waddling mushroom on root legs, cap glowing a faint violet.",
+    "danger": 2,
+    "where": "The Gloomcap Warrens",
+    "tell": "A puff of violet spores drifts by against the draft."
+   },
+   "gm": {
+    "tier": "Minion",
+    "level": 1,
+    "hp": "12",
+    "guard": 13,
+    "move": "4",
+    "init": "+1",
+    "resists": [
+     "+1",
+     "0",
+     "+3",
+     "-3",
+     "+1",
+     "-2"
+    ],
+    "actions": [
+     "Spore slam +3, 1d6+3."
+    ],
+    "traits": [
+     "When it drops, spores burst: adjacent creatures Resist Vigor vs 12 or have Strain on their next attack.",
+     "Light from the surface (sunstone, daylight) makes it freeze in place."
+    ],
+    "morale": "Fearless (mindless)",
+    "weak": "Fire",
+    "resistant": "",
+    "loot": [
+     "Glimmer Dust",
+     "Moonpetal"
+    ],
+    "notes": ""
+   }
+  },
+  {
+   "id": "deep-stalker",
+   "kind": "creature",
+   "name": "Deep stalker",
+   "region": "underdeep",
+   "draft": true,
+   "player": {
+    "art": "art/deep-stalker.jpg",
+    "subtitle": "",
+    "description": "A long, eyeless hunter with skin like wet slate, moving on six legs along the ceiling.",
+    "danger": 3,
+    "where": "Lightless tunnels of the Underdeep",
+    "tell": "Pebbles fall from above, one at a time."
+   },
+   "gm": {
+    "tier": "Standard",
+    "level": 1,
+    "hp": "26",
+    "guard": 15,
+    "move": "6, climb 6",
+    "init": "+3",
+    "resists": [
+     "+2",
+     "+3",
+     "+2",
+     "-1",
+     "+3",
+     "-1"
+    ],
+    "actions": [
+     "Barbed tongue +5, 1d6+5, reach 3; a hit pulls the target 2 squares closer."
+    ],
+    "traits": [
+     "Ambusher: Edge on attacks against a creature that hasn't acted yet this fight.",
+     "Blind: it hunts by sound. A silenced creature it can't hear can't be targeted by its tongue."
+    ],
+    "morale": "Checks",
+    "weak": "",
+    "resistant": "",
+    "loot": [
+     "Rough Hide",
+     "Iron Ore"
+    ],
+    "notes": ""
+   }
+  },
+  {
+   "id": "lanternless",
+   "kind": "creature",
+   "name": "The Lanternless",
+   "region": "underdeep",
+   "draft": true,
+   "player": {
+    "art": "art/lanternless.jpg",
+    "subtitle": "",
+    "description": "A deep elf hunter who put out their own eyes to hear the lattice better, moving in total silence.",
+    "danger": 4,
+    "where": "The Gloomcap Warrens and the Pale Lattice",
+    "tell": "Every lantern within 10 squares gutters and goes out."
+   },
+   "gm": {
+    "tier": "Elite",
+    "level": 1,
+    "hp": "44",
+    "guard": 15,
+    "move": "6",
+    "init": "+4",
+    "resists": [
+     "+2",
+     "+4",
+     "+2",
+     "+2",
+     "+3",
+     "+1"
+    ],
+    "actions": [
+     "Twin blades +6, 1d8+8."
+    ],
+    "traits": [
+     "Darkness walks with it: magical and mundane light within 3 squares of it goes out. Creatures without darkvision have Strain on attacks against it.",
+     "It serves the lattice willingly. Speaker Nyx Veyl will pay well for it brought back alive."
+    ],
+    "morale": "Elite",
+    "weak": "",
+    "resistant": "",
+    "loot": [
+     "paired light blades",
+     "a deep-elf lattice shard focus"
+    ],
+    "notes": ""
+   }
+  },
+  {
+   "id": "pale-lattice",
+   "kind": "creature",
+   "name": "The Pale Lattice",
+   "region": "underdeep",
+   "draft": true,
+   "player": {
+    "art": "art/pale-lattice.jpg",
+    "subtitle": "",
+    "description": "A cavern-sized web of white crystal pulsing with red light, humming the same note as the Silverfen shards.",
+    "danger": 5,
+    "where": "The Pale Lattice",
+    "tell": "The hum gets inside your teeth, and for a moment you hear a heartbeat that isn't yours."
+   },
+   "gm": {
+    "tier": "Boss",
+    "level": 1,
+    "hp": "20 x players",
+    "guard": 15,
+    "move": "0 (fixed)",
+    "init": "+2",
+    "resists": [
+     "+4",
+     "-2",
+     "+4",
+     "+3",
+     "+4",
+     "+4"
+    ],
+    "actions": [
+     "Crystal lance +7, 1d10+5 lightning, range 8. Attacks once per two adventurers each turn (3: one, 4-5: two, 6: three)."
+    ],
+    "traits": [
+     "Resonance: at half HP the lattice sings. Every creature in the cavern Resists Insight vs 14 or takes 2d6 lightning and is Staggered (half and not Staggered on a success). This happens once.",
+     "Its three anchor crystals (Guard 13, 10 HP each, no actions) feed it; each one broken removes 1 attack from its next turn."
+    ],
+    "morale": "Fearless",
+    "weak": "Fire",
+    "resistant": "Lightning",
+    "loot": [
+     "Glimmer Dust",
+     "a lattice-heart crystal (Epic crafting catalyst)"
+    ],
+    "notes": "Breaking the lattice weakens the Wyrm: lower Seal pressure by 2."
+   }
+  }
+ ]
+}
