@@ -1412,3 +1412,24 @@ Don't edit the migration, `characterTypes.ts`, `characterActions.ts`, or anythin
   4. The GM Table Gather & Craft panel.
   5. Pass `crafting` into `GuildRecord` so page 3 fills in.
 - **Next project (owner):** printable books that compile the rules, like the race and lineage book.
+
+### 2026-11-30 13:50 CT — Claude (cloud session, via desktop app)
+**Task:** Owner (13:46) asked for a page dedicated to recipes, since page 3 had only 3 lines for them. After that comes the site update, then compiling the rules into books for a rough-draft demo for serious beta testing. Quests won't go in a book, because they change with the outcomes of other quests.
+**Done:**
+- **Character sheet page 4, "Recipe book"** (`sheet.js`):
+  - **Recipes I know:** 26 rows with recipe, craft, skill, source, materials and what it does, plus a legend for the sources (Guild, Scroll, Signature, Invented, Licence, Rediscovered).
+  - **My inventions:** 4 rows with recipe, craft, shared as (private, free or licence), licence price and licences sold.
+  - It fills from `opts.crafting.recipes`, `licences` and `inventions`.
+- **Page 3:** the invented-recipe and licence boxes moved to page 4. Masters' marks now has 6 rows, and Materials and notes is larger.
+- **Checks:** 1100px and 390px with no overflow; the print PDF is exactly 4 Letter pages.
+  - Fixed a class clash: the skill column had used `.sk`, which page 1's skills use.
+- **Paper sheet:** `build_sheet.py` gives the same page 4. The blank sheet was rebuilt and prints as 4 pages.
+- **Wording:** "three" changed to "four" pages in the builder print hint and dialog, the sheet preview, How it works, the Quick Start and the design brief. The "On your character sheet" section of Choosing Your Crafts now covers pages 3 and 4.
+- **EB-12:** two new rows:
+  - "Character sheet crafting pages".
+  - "Beta rule books": site update first, then books; quests aren't in a book.
+- tsc, lint and the site build all pass.
+**Changed (pushed to `main`):** `presentation/builder/sheet.js`, `presentation/builder/app.js`, `presentation/builder/sheet-preview.html`, `presentation/builder/design/SHEET_DESIGN_BRIEF.md`, `presentation/tools/sheets/build_sheet.py`, `presentation/sheets/Everbound_Character_Sheet.html`, `presentation/docs/Everbound_Choosing_Your_Crafts_v0.1_draft.md`, `presentation/docs/Everbound_Test_Pilot_Quick_Start_v0.1_draft.md`, `presentation/pdf_src/EB-12_Decisions_Log.md`, `src/app/(site)/how-it-works/page.tsx`, `LOG.md`.
+**Next / open:**
+- **Next, the site update for crafting:** the Workshop, How it works §7, and passing `crafting` into `GuildRecord`.
+- **Then the beta rule books:** compile everything except quests into printable books.

@@ -160,11 +160,17 @@ Quick crafts are always Common and don't raise your skill. Real crafting happens
 
 ## On your character sheet
 
-Page 3 of your character sheet tracks your crafts:
+Two pages of your character sheet track your crafts.
 
+**Page 3: Crafts, gathering and masters**
 - your two specializations and your skill in every profession;
 - your five gathering skills;
 - the masters' marks you hold, with their signature recipes;
-- recipes you invented and licences you own.
+- the materials you're carrying to craft with.
+
+**Page 4: Recipe book**
+- every recipe you know beyond the Novice ones, with its craft, skill, materials and what it does;
+- where each recipe came from: Guild, Scroll, Signature, Invented, Licence or Rediscovered;
+- your inventions: whether each one is private, free or sold as a licence, its price and how many you've sold.
 
 The site fills it in for you as these features go live. On paper, write it in.

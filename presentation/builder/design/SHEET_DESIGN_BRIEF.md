@@ -19,7 +19,8 @@ Claude keeps building the character builder (steps, rules checks, portrait gener
   - Skills and the Ability Bar;
   - Last Breath (bells), Conditions and Recovery.
 - **Page 2:** Attacks, Equipment with durability boxes, Belt, Pack, the class tree and lineage tree with the bought skills lit, and the backstory.
-- **Page 3:** Crafts, gathering and masters: the seven professions with two specialization ticks and 10-box skill tracks (Journeyman and Master seals before skill 4 and 7), the five gathering skills with the tie bonus, masters' marks with signature recipes, invented recipes, licences held, and materials.
+- **Page 3:** Crafts, gathering and masters: the seven professions with two specialization ticks and 10-box skill tracks (Journeyman and Master seals before skill 4 and 7), the five gathering skills with the tie bonus, masters' marks with signature recipes, and materials.
+- **Page 4:** Recipe book: 26 rows of recipes known (craft, skill, source, materials, effect), with a source legend (Guild, Scroll, Signature, Invented, Licence, Rediscovered), and My inventions (shared as, licence price, licences sold).
 
 ## What the owner wants
 **More visual richness.** Right now every element is drawn with flat CSS and simple SVG shapes. Make it feel like a crafted, illustrated artifact from this world, in the painterly JRPG style of the card and lineage art.

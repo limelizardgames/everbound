@@ -1,4 +1,4 @@
-/* Everbound character sheet: the Guild Record. Renders the same three pages on screen and for print (page 3: crafts, gathering and masters; pass opts.crafting to fill it).
+/* Everbound character sheet: the Guild Record. Renders the same four pages on screen and for print (page 3: crafts, gathering and masters; page 4: recipe book; pass opts.crafting to fill them).
    render(d, play, opts) -> HTML string. d = rules-engine derive() result; play = the player's at-the-table marks. */
 (function (root) {
   'use strict';
@@ -117,7 +117,8 @@
   <footer class="rf">Between sessions: your GM raises your level as you earn XP. Level up to spend new Skill and Racial Points; attributes rise at levels 4 and 8. HP, Recovery Dice and once-per-fight uses reset at check-in.</footer>
 </section>`;
     const page3 = craftPage(b, opts.crafting || {});
-    return `<div class="record">${page1}${page2}${page3}</div>`;
+    const page4 = recipePage(b, opts.crafting || {});
+    return `<div class="record">${page1}${page2}${page3}${page4}</div>`;
   }
 
   const CRAFTS = [
@@ -165,25 +166,33 @@
       const tied = ties.filter((t) => specs.includes(t));
       return `<tr><td><b>${n}</b></td><td class="mut wh">${what}</td><td>${track(skill, false)}</td><td class="tie"><span class="chk ${tied.length ? 'on' : ''}"></span>${tied.length ? esc(tied.map((t) => CRAFT_NAME[t]).join(', ')) : ''}</td></tr>`;
     }).join('');
-    const marks = blankRows(c.marks || [], 4, [(m) => CRAFT_NAME[m.craft] || m.craft, (m) => m.tier, (m) => m.master, (m) => m.signature]);
-    const inv = blankRows(c.inventions || [], 3, [(r) => r.name, (r) => CRAFT_NAME[r.craft] || r.craft, (r) => r.sharing]);
-    const lic = blankRows(c.licences || [], 3, [(r) => r.name, (r) => r.inventor]);
+    const marks = blankRows(c.marks || [], 6, [(m) => CRAFT_NAME[m.craft] || m.craft, (m) => m.tier, (m) => m.master, (m) => m.signature]);
     return `<section class="page p3">${corners}
   <header class="rh">${crest()}<div class="rt">${esc(b.name || 'Adventurer')} · Crafts, gathering and masters</div><div class="gcard">Specializations <b class="gold">${known ? specs.length : '__'} / 2</b></div></header>
   <div class="box"><h3>Professions <small>tick your two specializations · everyone can reach skill 3 in every craft</small></h3>
     <table class="crafts"><thead><tr><th class="ck">Spec</th><th>Profession</th><th class="mk">Makes</th><th>Skill <span class="lg"><i class="gate">J</i> Journeyman mark · <i class="gate">M</i> Master mark</span></th><th class="gt">Gathering tie</th></tr></thead><tbody>${rows}</tbody></table></div>
   <div class="box"><h3>Gathering <small>everyone starts at 1 · skill 1–3 takes Common materials, 4–6 Uncommon, 7–10 Rare</small></h3>
     <table class="gath"><thead><tr><th>Role</th><th class="wh">Gathers</th><th>Skill</th><th>Tied to a specialization <span class="lg">+2 on checks, +1 of every haul</span></th></tr></thead><tbody>${gath}</tbody></table></div>
-  <div class="box"><h3>Masters' marks <small>and the signature recipe each one taught you</small></h3>
+  <div class="box"><h3>Masters' marks <small>and the signature recipe each one taught you · write signatures in your recipe book too</small></h3>
     <table class="wr"><thead><tr><th>Craft</th><th>Mark</th><th>Master, place</th><th>Signature recipe</th></tr></thead><tbody>${marks}</tbody></table></div>
-  <div class="two">
-    <div class="box"><h3>Recipes I invented <small>from skill 4</small></h3>
-      <table class="wr"><thead><tr><th>Recipe</th><th>Craft</th><th>Shared as</th></tr></thead><tbody>${inv}</tbody></table></div>
-    <div class="box"><h3>Licences held <small>recipes bought or given</small></h3>
-      <table class="wr"><thead><tr><th>Recipe</th><th>Inventor</th></tr></thead><tbody>${lic}</tbody></table></div>
-  </div>
   <div class="box mats"><h3>Materials and notes <small>what's in your pack to craft with</small></h3><p>${esc(c.notes || '')}</p></div>
   <footer class="rf">Quick craft: during a Breather, make one small thing from your pack (specialists +2); the GM marks the materials used. Bigger work is timed and done on the website. Swap a specialization through a master, at most once per act; the old one sleeps at skill 3.</footer>
+</section>`;
+  }
+
+  // Page 4: the recipe book. Novice Guild recipes are open to everyone; this is for everything else you learn.
+  function recipePage(b, c) {
+    const known = (c.recipes || []).concat((c.licences || []).map((l) => ({ name: l.name, craft: l.craft, source: 'Licence: ' + (l.inventor || '') })));
+    const rec = blankRows(known, 26, [(r) => r.name, (r) => CRAFT_NAME[r.craft] || r.craft, (r) => r.skill, (r) => r.source, (r) => r.materials, (r) => r.effect]);
+    const inv = blankRows(c.inventions || [], 4, [(r) => r.name, (r) => CRAFT_NAME[r.craft] || r.craft, (r) => r.sharing, (r) => r.price, (r) => r.sold]);
+    return `<section class="page p4">${corners}
+  <header class="rh">${crest()}<div class="rt">${esc(b.name || 'Adventurer')} · Recipe book</div><div class="gcard">Recipes <b class="gold">${c.recipes || c.licences ? known.length : '__'}</b></div></header>
+  <div class="box book"><h3>Recipes I know <small>Novice Guild recipes are open to everyone, so list the rest here</small></h3>
+    <div class="mut sm src">Source: <b>Guild</b> (learned at a skill) · <b>Scroll</b> · <b>Signature</b> (name the master) · <b>Invented</b> · <b>Licence</b> (name the inventor) · <b>Rediscovered</b> (name the inventor)</div>
+    <table class="wr rb"><thead><tr><th class="rn">Recipe</th><th>Craft</th><th class="lv">Skill</th><th>Source</th><th class="ma">Materials</th><th class="ef">What it makes or does</th></tr></thead><tbody>${rec}</tbody></table></div>
+  <div class="box"><h3>My inventions <small>the recipe stays secret; the item shows "Recipe by" you</small></h3>
+    <table class="wr"><thead><tr><th>Recipe</th><th>Craft</th><th>Shared as <span class="lg">private · free · licence</span></th><th>Licence price</th><th>Licences sold</th></tr></thead><tbody>${inv}</tbody></table></div>
+  <footer class="rf">Invent from skill 4 in the Recipe Workshop, and make your inventions only while you specialize in that craft. Licences can't be resold. Signature and invented recipes can't be put on a recipe scroll.</footer>
 </section>`;
   }
 
@@ -290,6 +299,14 @@
 .record .story .notes p{min-height:57px}
 .record .p2>.story{margin-top:5px}
 .record .p3 .two{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.record .p4 .book{flex:1;display:flex;flex-direction:column;gap:3px}
+.record .p4 .src{margin-bottom:2px}
+.record .p4 th{white-space:nowrap;overflow-wrap:normal}
+.record .p4 .rb td:nth-child(3){text-align:center}
+.record .p4 .wr td{height:23px;border-bottom:1px solid var(--line);font-size:9pt;overflow-wrap:normal}
+.record .p4 .rb td+td{border-left:1px solid #e3d2b2}
+.record .p4 .rb .rn{width:23%} .record .p4 .rb .lv{width:7%} .record .p4 .rb .ma{width:21%} .record .p4 .rb .ef{width:26%}
+.record .p4 th .lg{font:italic 400 7.5pt "Crimson Pro",Georgia,serif;color:#5f4937;letter-spacing:0;margin-left:4px}
 .record .p3 td{vertical-align:middle}
 .record .p3 .mut.sm,.record .p3 .sm{font-size:8pt;line-height:1.15}
 .record .p3 .crafts td{padding-top:4px;padding-bottom:4px}
@@ -320,7 +337,10 @@
   .record .page::before{inset:6px}.record .folio-corners{display:none}
   .record .two,.record .p2 .two,.record .p3 .two{grid-template-columns:1fr}
   .record .p3 .crafts .mk,.record .p3 .crafts .gt,.record .p3 .wh,.record .p3 th .lg{display:none}
-  .record .p3 th{white-space:normal}
+  .record .p3 th,.record .p4 th{white-space:normal}
+  .record .p4 .rb .ma,.record .p4 .rb td:nth-child(5),.record .p4 th .lg{display:none}
+  .record .p4 .wr td{font-size:8.5pt}
+  .record .p4 th.lv{white-space:nowrap;width:auto}
   .record .p3 th.ck,.record .p3 td b{white-space:nowrap;overflow-wrap:normal}
   .record .p3 .trk{gap:1px}
   .record .p3 .trk b{width:9px;height:9px}
@@ -349,7 +369,7 @@
   body{margin:0;padding:0;background:#fff!important}
   .record{display:block;print-color-adjust:exact;-webkit-print-color-adjust:exact}
   .record .page{width:8.5in;min-height:10.99in;height:10.99in;box-shadow:none;margin:0;break-inside:avoid-page;padding-top:.31in;padding-bottom:.28in;gap:6px}
-  .record .p1,.record .p2{break-after:page}
+  .record .p1,.record .p2,.record .p3{break-after:page}
   .record button{cursor:default}
   .record .hpbtns{display:none}
   .record .box{padding-top:4px;padding-bottom:4px}

@@ -1,10 +1,10 @@
-"""Build the Everbound character sheet (3 pages, US Letter).
+"""Build the Everbound character sheet (4 pages, US Letter).
 
 Usage:  python3 presentation/tools/sheets/build_sheet.py            -> blank sheet
         python3 presentation/tools/sheets/build_sheet.py pregens    -> one filled sheet per character in sheets/pregens.json
 Writes: presentation/sheets/Everbound_Character_Sheet.html (blank)
         presentation/sheets/Everbound_Pregens.html (filled, if pregens.json exists)
-Print at 100% scale, double-sided (flip on long edge): pages 1-2 on one sheet, page 3 (crafts) on a second.
+Print at 100% scale, double-sided (flip on long edge): pages 1-2 on one sheet, pages 3-4 (crafts and recipe book) on a second.
 """
 import html, json, os, sys
 
@@ -126,7 +126,7 @@ def sheet(c=None):
   </div>
   <div class="row"><div class="box w6 notes"><div class="v">{e(c.get("notes"))}</div><div class="l">Notes, backstory, allies, rivals, quests</div></div></div>
   <footer>Between sessions: level up (SP, RP, attributes at 4 and 8) · run errands · craft · trade on the Auction Hall · book Guild Trials. HP, Recovery Dice and uses reset at check-in.</footer>
-</section>''' + crafts_page(c)
+</section>''' + crafts_page(c) + recipes_page(c)
 
 CRAFTS = [('Blacksmithing', 'Metal weapons, medium/heavy armor, shields', 'Mining, Salvaging'),
           ('Leatherworking', 'Light armor, packs, snare and climbing kits', 'Skinning'),
@@ -163,17 +163,24 @@ def crafts_page(c):
     </div>
     <div class="half">
       <h4>Masters' marks <span class="mut">(and the signature recipe each taught)</span></h4>
-      <table class="wr"><tr><th>Craft</th><th>Mark</th><th>Master, place</th><th>Signature recipe</th></tr>{blank(4, 5)}</table>
+      <table class="wr"><tr><th>Craft</th><th>Mark</th><th>Master, place</th><th>Signature recipe</th></tr>{blank(4, 6)}</table>
     </div>
-  </div>
-  <div class="cols">
-    <div class="half"><h4>Recipes I invented <span class="mut">(from skill 4)</span></h4>
-      <table class="wr"><tr><th>Recipe</th><th>Craft</th><th>Shared as</th></tr>{blank(3, 4)}</table></div>
-    <div class="half"><h4>Licences held <span class="mut">(recipes bought or given)</span></h4>
-      <table class="wr"><tr><th>Recipe</th><th>Inventor</th></tr>{blank(2, 4)}</table></div>
   </div>
   <div class="row"><div class="box w6 notes"><div class="v">{e(c.get("materials"))}</div><div class="l">Materials and notes</div></div></div>
   <footer>Quick craft: during a Breather, make one small thing from your pack (specialists +2); the GM marks the materials used. Bigger work is timed and done on the website. Swap a specialization through a master, at most once per act; the old one sleeps at skill 3.</footer>
+</section>'''
+
+def recipes_page(c):
+    blank = lambda cols, n: ''.join('<tr>' + '<td></td>' * cols + '</tr>' for _ in range(n))
+    return f'''
+<section class="page">
+  <header><div class="logo">EVERBOUND</div><div class="ttl">{e(c.get("name")) or "Recipe book"}</div><div class="card">Recipes known: ___</div></header>
+  <h4>Recipes I know <span class="mut">(Novice Guild recipes are open to everyone, so list the rest here)</span></h4>
+  <div class="mut small">Source: <b>Guild</b> (learned at a skill) · <b>Scroll</b> · <b>Signature</b> (name the master) · <b>Invented</b> · <b>Licence</b> (name the inventor) · <b>Rediscovered</b> (name the inventor)</div>
+  <table class="wr book"><tr><th style="width:22%">Recipe</th><th>Craft</th><th>Skill</th><th>Source</th><th style="width:22%">Materials</th><th style="width:26%">What it makes or does</th></tr>{blank(6, 27)}</table>
+  <h4>My inventions <span class="mut">(the recipe stays secret; the item shows "Recipe by" you)</span></h4>
+  <table class="wr"><tr><th>Recipe</th><th>Craft</th><th>Shared as (private · free · licence)</th><th>Licence price</th><th>Licences sold</th></tr>{blank(5, 4)}</table>
+  <footer>Invent from skill 4 in the Recipe Workshop, and make your inventions only while you specialize in that craft. Licences can't be resold. Signature and invented recipes can't be put on a recipe scroll.</footer>
 </section>'''
 
 CSS = '''
@@ -214,7 +221,7 @@ td { border-bottom: 1px solid #e3dcd2; padding: 1.6pt 3pt; vertical-align: top; 
 .half { flex: 1; min-width: 0; }
 .crafts td { height: 0.27in; vertical-align: middle; font-size: 7.5pt; } .crafts .ck { text-align: center; font-size: 10pt; }
 .trk { font-size: 10pt; letter-spacing: 1pt; white-space: nowrap; } .gate { font-style: normal; font-size: 6pt; font-weight: 700; color: #fff; background: #8c2f2a; border-radius: 50%; padding: 0 2.5pt; margin: 0 1pt; vertical-align: 2pt; letter-spacing: 0; }
-.wr td { height: 0.27in; }
+.wr td { height: 0.27in; } .book td + td { border-left: 1px solid #e3dcd2; }
 footer { margin-top: auto; font-size: 7pt; color: #4a1d3f; border-top: 1px solid #b8ad9e; padding-top: 3pt; }
 '''
 
