@@ -44,3 +44,6 @@ next-env.d.ts
 # character builder copies (scripts/copy-builder.mjs)
 /public/builder/
 /supabase/functions/_shared/builder/
+
+__pycache__/
+*.pyc
