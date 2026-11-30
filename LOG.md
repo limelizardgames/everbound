@@ -1517,3 +1517,15 @@ The Recipe Workshop and the GM Gather & Craft panel come next.
   - Tested both twice on a simulated live database. The full test suite still passes.
 **Changed (on branch `claude/character-builder`, not on `main`):** `supabase/migrations/20261130000001_crafting_v1.sql`, `supabase/setup.sql`, `LOG.md`.
 **Next / open:** the owner runs part 1, then part 2, and says "push".
+
+### 2026-11-30 14:33 CT — Claude (cloud session, via desktop app)
+**Task:** Owner ran the crafting update in the Supabase SQL Editor and said "Push." (14:33).
+**Done:**
+- **What happened:** Run "with RLS", the update failed, because the editor then runs as a player, who can't create tables. Run "without RLS" (as the database owner), it succeeded.
+- **Told the owner:** run database updates without RLS. The update enables RLS and adds policies on every new table itself.
+- **Pushed** `claude/character-builder` to `main` (fast-forward), which deploys crafting v1 to the live site.
+**Changed (pushed to `main`):** `LOG.md`. The crafting v1 commits from 14:23 and 14:28 are now on `main`.
+**Next / open:**
+- **Owner:** check the Workshop, Inventory and Auction Hall on the live site.
+  - The check query from 14:30 should show 24 masters, 124 recipes, 5 gathering roles and RLS on.
+- **Then:** the Recipe Workshop and the GM Gather & Craft panel, then the beta rule books.
