@@ -76,6 +76,12 @@ const TONES: Record<string, string> = {
   legendary: "text-rarity-legendary border-rarity-legendary/60 bg-rarity-legendary/10",
 };
 
+/** A session pill. A session stays "in progress" after the GM ends it until a Senior GM approves results, so show that plainly. */
+export function SessionPill({ status, endedAt }: { status: string; endedAt?: string | null }) {
+  if (status === "in_progress" && endedAt) return <StatusPill status="submitted" label="played · results due" />;
+  return <StatusPill status={status === "scheduled" ? "open" : status} />;
+}
+
 export function StatusPill({ status, label }: { status: string; label?: string }) {
   return (
     <span className={`inline-flex items-center gap-1 rounded-sm border px-2 py-0.5 font-ui text-[12px] font-bold uppercase tracking-[0.14em] ${TONES[status] ?? TONES.draft}`}>

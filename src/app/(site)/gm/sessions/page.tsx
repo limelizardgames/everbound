@@ -7,13 +7,13 @@ import { useViewer } from "@/lib/viewer";
 import { useData } from "@/lib/useData";
 import { useAct } from "@/lib/toast";
 import { scheduleSession } from "@/lib/actions";
-import { PageHeader, StatusPill } from "@/components/ui";
+import { PageHeader, SessionPill } from "@/components/ui";
 import { SubmitButton } from "@/components/SubmitButton";
 import { Loading, useTitle } from "@/components/Guard";
 import { dateTime, money } from "@/lib/format";
 import { TIMEZONE } from "@/lib/env";
 
-type S = { id: string; starts_at: string; venue: string; table_label: string | null; capacity: number; price_cents: number; status: string; gm_id: string | null; template: { title: string } };
+type S = { id: string; starts_at: string; venue: string; table_label: string | null; capacity: number; price_cents: number; status: string; live_ended_at: string | null; gm_id: string | null; template: { title: string } };
 
 export default function Page() {
   return <Suspense fallback={<Loading />}><Sessions /></Suspense>;
@@ -26,7 +26,7 @@ function Sessions() {
   const act = useAct();
   const { data } = useData(async () => {
     const now = new Date().toISOString();
-    let q = sb().from("quest_sessions").select("id, starts_at, venue, table_label, capacity, price_cents, status, gm_id, template:quest_templates(title)").limit(60);
+    let q = sb().from("quest_sessions").select("id, starts_at, venue, table_label, capacity, price_cents, status, live_ended_at, gm_id, template:quest_templates(title)").limit(60);
     q = show === "past" ? q.lt("starts_at", now).order("starts_at", { ascending: false }) : q.gte("starts_at", now).order("starts_at");
     const [sessions, templates, staff, venue] = await Promise.all([
       must(q),
@@ -69,7 +69,7 @@ function Sessions() {
               <tr key={s.id}>
                 <td className="whitespace-nowrap"><Link className="link" href={`/gm/session/?id=${s.id}`}>{dateTime(s.starts_at)}</Link><Link className="link block text-xs" href={`/gm/table/?id=${s.id}`}>GM Table →</Link></td>
                 <td>{s.template.title}</td><td>{s.table_label ?? "—"} · {s.capacity} seats</td><td>{s.gm_id ? staffName.get(s.gm_id) ?? "—" : "Unassigned"}</td>
-                <td>{money(s.price_cents)}</td><td><StatusPill status={s.status === "scheduled" ? "open" : s.status} /></td>
+                <td>{money(s.price_cents)}</td><td><SessionPill status={s.status} endedAt={s.live_ended_at} /></td>
               </tr>
             ))}
           </tbody>

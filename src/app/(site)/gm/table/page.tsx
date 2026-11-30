@@ -14,7 +14,7 @@ import { useToast } from "@/lib/toast";
 import { roleAtLeast } from "@/lib/types";
 import { dateTime } from "@/lib/format";
 import { ATTRS, FIGHT_CONDITIONS, type Sheet } from "@/lib/characterTypes";
-import { Empty, PageHeader, StatusPill } from "@/components/ui";
+import { Empty, PageHeader, SessionPill, StatusPill } from "@/components/ui";
 import { Loading, useTitle } from "@/components/Guard";
 import { LiveCharacterPanel } from "@/components/LiveCharacterPanel";
 import { GatherCraftTab } from "@/components/GatherCraftTab";
@@ -64,9 +64,9 @@ function PickSession() {
   useTitle("GM Table");
   const { data, loading } = useData(async () => {
     const since = new Date(Date.now() - 18 * 3600 * 1000).toISOString();
-    return (await must(sb().from("quest_sessions").select("id, starts_at, venue, table_label, status, template:quest_templates(title)")
+    return (await must(sb().from("quest_sessions").select("id, starts_at, venue, table_label, status, live_ended_at, template:quest_templates(title)")
       .gte("starts_at", since).not("status", "in", "(canceled,archived)").order("starts_at").limit(20))) as unknown as
-      { id: string; starts_at: string; venue: string | null; table_label: string | null; status: string; template: { title: string } }[];
+      { id: string; starts_at: string; venue: string | null; table_label: string | null; status: string; live_ended_at: string | null; template: { title: string } }[];
   }, []);
   if (loading) return <Loading />;
   return (
@@ -78,7 +78,7 @@ function PickSession() {
             <li key={s.id}>
               <Link href={`/gm/table/?id=${s.id}`} className="panel flex items-center justify-between gap-3 hover:border-gold/60">
                 <span><span className="heading block text-lg">{s.template.title}</span><span className="muted text-sm">{dateTime(s.starts_at)}{s.venue ? ` · ${s.venue}` : ""}{s.table_label ? ` · ${s.table_label}` : ""}</span></span>
-                <StatusPill status={s.status === "scheduled" ? "open" : s.status} />
+                <SessionPill status={s.status} endedAt={s.live_ended_at} />
               </Link>
             </li>
           ))}
@@ -147,7 +147,7 @@ function TableContent({ id }: { id: string }) {
     <div className="pb-20">
       <Link href={`/gm/session/?id=${id}`} className="link text-sm no-print">← Run Session (results &amp; rewards)</Link>
       <PageHeader eyebrow={`${dateTime(session.starts_at)}${session.venue ? ` · ${session.venue}` : ""}${session.table_label ? ` · ${session.table_label}` : ""}`} title={session.template.title}
-        action={<span className="flex flex-wrap gap-2"><StatusPill status={session.status === "scheduled" ? "open" : session.status} />{session.live_started_at && !session.live_ended_at && <StatusPill status="live" label={`live · fight ${session.fight_no || 1}`} />}</span>}>
+        action={<span className="flex flex-wrap gap-2"><SessionPill status={session.status} endedAt={session.live_ended_at} />{session.live_started_at && !session.live_ended_at && <StatusPill status="live" label={`live · fight ${session.fight_no || 1}`} />}</span>}>
         {roster.filter((r) => r.checked_in_at && r.status !== "canceled").length} checked in · {roster.filter((r) => ["confirmed", "pending_payment", "attended"].includes(r.status)).length}/{session.capacity} booked
       </PageHeader>
       {!canRun && <p className="panel mb-4 text-sm">You can look, but only this session&apos;s GM or a Senior GM can change the table.</p>}

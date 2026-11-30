@@ -4,7 +4,7 @@ import { useRef, useState, type FormEvent } from "react";
 import { GuildRecord, hasAbilityToken, pipCount } from "@/components/GuildRecord";
 import { SubmitButton } from "@/components/SubmitButton";
 import {
-  liveEnd, liveEndFight, liveMark, liveSetPlayerMarking, liveSheets, liveStart,
+  liveEnd, liveEndFight, liveReopen, liveMark, liveSetPlayerMarking, liveSheets, liveStart,
 } from "@/lib/characterActions";
 import { ALL_CONDITIONS, playFromLive, type LivePatch, type LiveSheet, type Sheet } from "@/lib/characterTypes";
 import { must, sb } from "@/lib/supabase";
@@ -63,6 +63,12 @@ export function LiveCharacterPanel({ session, roster, canRun, locked, onSessionC
         <h2 id="live-heading" className="heading text-xl">Live character sheets</h2>
         <p className="muted text-sm">{ended ? "Session closed" : active ? `Fight ${state.fight_no ?? 1}` : "Session ready to start"}</p>
       </div>
+      {ended && canRun && !locked && !["canceled", "completed", "archived"].includes(state.status) && (
+        <form action={sessionAction(() => liveReopen(id))} className="flex flex-wrap items-center gap-2">
+          <SubmitButton className="btn-ghost btn-sm" confirm="Reopen this session? Live sheets come back as they were. If results were submitted, they go back to draft.">Reopen session</SubmitButton>
+          <span className="muted text-xs">Ended by mistake? You can reopen until a Senior GM approves the results.</span>
+        </form>
+      )}
       {enabled && (
         <fieldset disabled={working} className="flex flex-wrap items-center gap-2">
           {(!active || readyToAdd) && (

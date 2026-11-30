@@ -44,4 +44,23 @@ set role authenticated;
 select npc_memory_retire((select v from cg where k='m2'));
 select t_assert((select count(*) from npc_memories_for((select v from cg where k='now'))) = 1, 'a retired memory is gone from the briefing');
 reset role;
+-- Reopening a session ended by mistake
+select set_config('request.jwt.claim.sub', '00000000-0000-0000-0000-0000000000a1', false);
+set role authenticated;
+select live_end((select v from cg where k='now'));
+select t_assert((select live_ended_at is not null from quest_sessions where id = (select v from cg where k='now')), 'session ended');
+select live_reopen((select v from cg where k='now'));
+select t_assert((select live_ended_at is null from quest_sessions where id = (select v from cg where k='now')), 'the GM reopens it');
+select t_expect_error($$select live_reopen((select v from cg where k='now'))$$, 'still open');
+reset role;
+select set_config('request.jwt.claim.sub', '00000000-0000-0000-0000-0000000000b7', false);
+set role authenticated;
+select t_expect_error($$select live_reopen((select v from cg where k='now'))$$, 'Game Master');
+reset role;
+insert into session_results (session_id, status) values ((select v from cg where k='now'), 'approved');
+select set_config('request.jwt.claim.sub', '00000000-0000-0000-0000-0000000000a1', false);
+set role authenticated;
+select live_end((select v from cg where k='now'));
+select t_expect_error($$select live_reopen((select v from cg where k='now'))$$, 'already approved');
+reset role;
 \echo 'CO-GM TESTS PASSED'

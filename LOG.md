@@ -1630,3 +1630,42 @@ The Recipe Workshop and the GM Gather & Craft panel come next.
 - **Owner:** check the OpenAI account can use gpt-6-luna and gpt-6.1-sol. If not, change `cogm_model` and `cogm_deep_model` in Settings.
 - **Owner:** add a line to the privacy policy: GMs use an AI assistant that receives character names, sheet numbers and session notes, but no player names, emails or ages.
 - **Later:** printable rule books for the beta demo.
+
+### 2026-11-30 15:37 CT — Claude (cloud session, via desktop app)
+**Task:** Owner (15:30): "Can you give me a couple of test 'quests' to try this out and a way to reopen a session if accidentally closed. I tried doing a test on a quest and it still shows in progress on the main side but it was closed. After this I think we just need updated work from ChatGPT on the cards and then we can beta test this. So work on that and write what ChatGPT needs to do."
+**Done:**
+- **Why it said "in progress":** ending a live session closes the sheets, but the session stays `in_progress` until a Senior GM approves the results. GM pages now show **played · results due** for an ended session that is waiting for results (Sessions list, Command Center, Run Session, GM Table), through a new `SessionPill`.
+- **Reopen a session:** new `live_reopen` (session GM or Senior GM).
+  - It clears `live_ended_at` and reopens the live sheets as they were.
+  - Submitted results go back to draft.
+  - It is refused once results are approved (rewards are already paid), and for canceled, completed or archived sessions.
+  - It is written to the live events and the audit log.
+  - The GM Table shows a **Reopen session** button, with a confirm, once a session is closed.
+- **Test quests:** `docs/TEST_QUESTS_COGM.md` has three short runs on existing quests, plus setup and clean-up:
+  1. "The Long Way Round": off the script in The Missing Caravan.
+  2. "Sticky Fingers": NPC memory with Quartermaster Bram, carried into a second session.
+  3. "Moonpetal and Mud": gather, harvest, quick craft, end, then reopen.
+- **ChatGPT brief:** `docs/CHATGPT_CARDS_BRIEF.md` covers the card work for the beta:
+  - make loot lines harvestable (draft cards edited; approved-card swaps proposed for the owner);
+  - art for 87 world creatures;
+  - cards for 132 people, with masters' "Teaches" lines;
+  - two crafting quick-reference cards;
+  - region decks.
+- **New checker:** `presentation/tools/cards/check_loot.py` lists loot lines that don't name a crafting material, gear roll, coins or story item. It finds 127 lines on 103 cards today.
+- **Checks:**
+  - The full suite passes; new reopen tests are in `cogm_test.sql`.
+  - The owner's file `Everbound_Session_Reopen_Database.txt` ran twice on a simulated live database.
+  - tsc, lint and the build pass.
+  - A mocked browser check at 1280 and 390 px shows the button and the label, with no overflow or errors.
+**Changed (on `claude/character-builder`, not on `main`):**
+- Added: `supabase/migrations/20261130000004_session_reopen.sql`, `supabase/undo/20261130000004_session_reopen_undo.sql`, `docs/TEST_QUESTS_COGM.md`, `docs/CHATGPT_CARDS_BRIEF.md`, `presentation/tools/cards/check_loot.py`.
+- Changed: `src/lib/characterActions.ts`, `src/components/LiveCharacterPanel.tsx`, `src/components/ui.tsx`, `src/app/(site)/gm/page.tsx`, `src/app/(site)/gm/sessions/page.tsx`, `src/app/(site)/gm/session/page.tsx`, `src/app/(site)/gm/table/page.tsx`, `supabase/tests/cogm_test.sql`, `supabase/setup.sql`, `LOG.md`.
+**Next / open:**
+- **Owner:** run (all "without RLS"), then say "push":
+  1. `Everbound_Crafting2_Part1_Database.txt`, then `Part2_Content`.
+  2. `Everbound_CoGM_Database.txt`.
+  3. `Everbound_Session_Reopen_Database.txt`.
+- **Owner:** run the three test quests in `docs/TEST_QUESTS_COGM.md` and report back. Cancel the test sessions afterwards; don't approve their results.
+- **ChatGPT:** do the work in `docs/CHATGPT_CARDS_BRIEF.md` on a local branch `codex/beta-cards`. Don't push.
+- **Owner, after ChatGPT:** approve or reject the proposed loot swaps for the 43 approved cards.
+- **Later:** printable rule books for the beta demo.

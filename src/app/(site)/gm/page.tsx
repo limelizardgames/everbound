@@ -3,12 +3,12 @@ import Link from "next/link";
 import { sb, must } from "@/lib/supabase";
 import { useViewer } from "@/lib/viewer";
 import { useData } from "@/lib/useData";
-import { PageHeader, Stat, StatusPill } from "@/components/ui";
+import { PageHeader, SessionPill, Stat } from "@/components/ui";
 import { Loading, useTitle } from "@/components/Guard";
 import { dateTime } from "@/lib/format";
 import { ROLE_LABEL } from "@/lib/types";
 
-type S = { id: string; starts_at: string; table_label: string | null; capacity: number; status: string; gm_id: string | null; template: { title: string } };
+type S = { id: string; starts_at: string; table_label: string | null; capacity: number; status: string; live_ended_at: string | null; gm_id: string | null; template: { title: string } };
 type P = { session_id: string; session: { starts_at: string; template: { title: string } } };
 
 export default function CommandCenter() {
@@ -18,7 +18,7 @@ export default function CommandCenter() {
     const soon = new Date(Date.now() + 14 * 86400000).toISOString();
     const c = sb();
     const [sessions, pending, reports, conflicts, stats, unclaimed] = await Promise.all([
-      must(c.from("quest_sessions").select("id, starts_at, table_label, capacity, status, gm_id, template:quest_templates(title)").in("status", ["scheduled", "in_progress"]).lte("starts_at", soon).order("starts_at").limit(12)),
+      must(c.from("quest_sessions").select("id, starts_at, table_label, capacity, status, live_ended_at, gm_id, template:quest_templates(title)").in("status", ["scheduled", "in_progress"]).lte("starts_at", soon).order("starts_at").limit(12)),
       must(c.from("session_results").select("session_id, session:quest_sessions(starts_at, template:quest_templates(title))").eq("status", "submitted")),
       c.from("message_reports").select("id", { count: "exact", head: true }).eq("status", "open"),
       c.from("world_events").select("id", { count: "exact", head: true }).eq("status", "conflict"),
@@ -63,7 +63,7 @@ export default function CommandCenter() {
                   <span className="font-display text-lg text-gold-light">{s.template.title}</span>
                   <span className="muted block text-sm">{dateTime(s.starts_at)}{s.table_label ? ` · ${s.table_label}` : ""}{s.gm_id === viewer.userId ? " · You are GM" : ""}</span>
                 </span>
-                <span className="flex items-center gap-2 text-sm"><span>{data.seats.get(s.id) ?? 0}/{s.capacity} seated</span><StatusPill status={s.status === "scheduled" ? "open" : s.status} /></span>
+                <span className="flex items-center gap-2 text-sm"><span>{data.seats.get(s.id) ?? 0}/{s.capacity} seated</span><SessionPill status={s.status} endedAt={s.live_ended_at} /></span>
               </Link>
             </li>
           ))}

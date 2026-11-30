@@ -9,7 +9,7 @@ import { useAct } from "@/lib/toast";
 import {
   approveResults, cancelReservation, gmUseItem, rejectResults, saveResults, saveSessionNotes, setPaymentStatus, updateLiveState, updateSession,
 } from "@/lib/actions";
-import { Empty, PageHeader, StatusPill } from "@/components/ui";
+import { Empty, PageHeader, SessionPill, StatusPill } from "@/components/ui";
 import { LiveCharacterPanel } from "@/components/LiveCharacterPanel";
 import type { Sheet } from "@/lib/characterTypes";
 import { SubmitButton } from "@/components/SubmitButton";
@@ -83,7 +83,7 @@ function SessionContent({ id }: { id: string }) {
     <div>
       <Link href="/gm/sessions/" className="link text-sm">← Session Manager</Link>
       <PageHeader eyebrow={dateTime(session.starts_at)} title={session.template.title}
-        action={<span className="flex gap-2"><StatusPill status={session.status === "scheduled" ? "open" : session.status} />{results && <StatusPill status={results.status} label={`results ${results.status}`} />}</span>}>
+        action={<span className="flex gap-2"><SessionPill status={session.status} endedAt={session.live_ended_at} />{results && <StatusPill status={results.status} label={`results ${results.status}`} />}</span>}>
         {session.venue}{session.table_label ? ` · ${session.table_label}` : ""} · {money(session.price_cents)} · {seated.length}/{session.capacity} seated{waitlist.length ? ` · ${waitlist.length} waitlisted` : ""}
       </PageHeader>
       <p className="no-print mb-4"><Link className="btn-gold" href={`/gm/table/?id=${id}`}>Open the GM Table</Link><span className="muted ml-3 text-sm">Check-in and walk-ins, the quest script, foes and initiative, and quick search, on one screen.</span></p>

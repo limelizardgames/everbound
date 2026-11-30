@@ -103,6 +103,11 @@ export async function liveEnd(sessionId: string): Promise<ActionResult> {
   await rpc("live_end", { p_session: sessionId });
   return "Session ended. Everyone is back to full for next time; record rewards below.";
 }
+
+export async function liveReopen(sessionId: string): Promise<ActionResult> {
+  const n = await rpc<number>("live_reopen", { p_session: sessionId });
+  return `Session reopened. ${n} live sheet${n === 1 ? "" : "s"} back in play.`;
+}
 export async function liveSheets(sessionId: string): Promise<LiveSheet[]> {
   return (await must(sb().from("live_sheets").select("*").eq("session_id", sessionId))) as LiveSheet[];
 }
