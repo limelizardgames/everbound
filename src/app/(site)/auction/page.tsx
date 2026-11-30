@@ -7,7 +7,7 @@ import { isSupabaseConfigured } from "@/lib/env";
 import { useData } from "@/lib/useData";
 import { useViewer, isStaff } from "@/lib/viewer";
 import { useAct } from "@/lib/toast";
-import { cancelAuction, createAuction, placeBid } from "@/lib/actions";
+import { cancelAuction, createAuction, createInstanceAuction, placeBid } from "@/lib/actions";
 import { Empty, PageHeader, RankBadge, StatusPill, SystemWindow } from "@/components/ui";
 import { SubmitButton } from "@/components/SubmitButton";
 import { SetupNotice } from "@/components/SetupNotice";
@@ -17,8 +17,11 @@ type Auction = {
   id: string; item_id: string; item_name: string; item_description: string | null; item_type: string; rarity: string; quantity: number;
   start_price: number; buy_now_price: number | null; current_bid: number | null; min_next_bid: number; bid_count: number; status: string;
   final_price: number | null; ends_at: string; seller_name: string; is_mine: boolean; i_am_top: boolean;
+  instance_id: string | null; durability: number | null; max_durability: number | null; properties: string[] | null; built_in: string | null; maker_name: string | null;
 };
-type Owned = { quantity: number; item: { id: string; name: string; rarity: string; is_tradeable: boolean } };
+type Owned = { quantity: number; item: { id: string; name: string; rarity: string; is_tradeable: boolean; item_type: string; gear_slot: string | null } };
+type Piece = { id: string; rarity: string; bound: boolean; properties: string[]; item: { name: string; is_tradeable: boolean; built_in: string | null } };
+const GEAR = ["weapon", "focus", "armor", "shield", "trinket"];
 const RANKS = ["F", "E", "D", "C", "B", "A", "S", "SS"];
 
 export default function Page() {
@@ -45,13 +48,15 @@ function AuctionHall() {
   const now = useNow();
   const charId = viewer?.character?.id;
   const { data, reload } = useData(async () => {
-    const [auctions, settings, owned] = await Promise.all([
+    const [auctions, settings, owned, pieces] = await Promise.all([
       must(sb().rpc("get_auctions", { p_tab: tab })),
       must(sb().from("admin_settings").select("key, value").in("key", ["auction_min_rank", "auction_listing_fee", "auction_fee_percent"])),
-      charId ? must(sb().from("inventory_balances").select("quantity, item:items(id, name, rarity, is_tradeable)").eq("character_id", charId)) : Promise.resolve([]),
+      charId ? must(sb().from("inventory_balances").select("quantity, item:items(id, name, rarity, is_tradeable, item_type, gear_slot)").eq("character_id", charId)) : Promise.resolve([]),
+      charId ? must(sb().from("item_instances").select("id, rarity, bound, properties, item:items(name, is_tradeable, built_in)").eq("character_id", charId).eq("status", "held")) : Promise.resolve([]),
     ]);
     const set = Object.fromEntries((settings as { key: string; value: unknown }[]).map((s) => [s.key, s.value]));
-    return { auctions: auctions as Auction[], minRank: String(set.auction_min_rank ?? "E"), listFee: Number(set.auction_listing_fee ?? 2), cut: Number(set.auction_fee_percent ?? 5), owned: (owned as unknown as Owned[]).filter((o) => o.item.is_tradeable) };
+    return { auctions: auctions as Auction[], minRank: String(set.auction_min_rank ?? "E"), listFee: Number(set.auction_listing_fee ?? 2), cut: Number(set.auction_fee_percent ?? 5), owned: (owned as unknown as Owned[]).filter((o) => o.item.is_tradeable && !(o.item.item_type === "gear" && o.item.gear_slot && GEAR.includes(o.item.gear_slot))),
+      pieces: (pieces as unknown as Piece[]).filter((p) => p.item.is_tradeable && !p.bound) };
   }, [tab, charId]);
   // Refresh when an auction on screen runs out, so settlement shows up.
   const soonest = data?.auctions.filter((a) => a.status === "active").map((a) => new Date(a.ends_at).getTime()).sort()[0];
@@ -92,7 +97,9 @@ function AuctionHall() {
                         <StatusPill status={a.rarity} />
                       </div>
                       <h2 className={`mt-1 font-display text-xl rarity-${a.rarity}`}>{a.item_name}{a.quantity > 1 && <span className="hud-num text-parchment/60"> ×{a.quantity}</span>}</h2>
+                      {a.instance_id && ((a.built_in || a.properties?.length) ? <p className="text-sm text-gold-light">{[a.built_in, ...(a.properties ?? [])].filter(Boolean).join(" · ")}</p> : null)}
                       <p className="muted mt-1 line-clamp-2 flex-1 text-sm">{a.item_description}</p>
+                      {a.instance_id && <p className="muted text-xs">Durability {a.durability}/{a.max_durability}{a.maker_name ? ` · Made by ${a.maker_name}` : ""}</p>}
                       <dl className="mt-3 grid grid-cols-2 gap-x-4 gap-y-1 font-ui text-[13px] font-semibold uppercase tracking-[0.1em]">
                         <dt className="text-parchment/55">{active ? (a.current_bid ? "Current bid" : "Starting bid") : "Result"}</dt>
                         <dd className="hud-num text-right text-lg text-gold-light">{active ? `${a.current_bid ?? a.start_price} G` : a.status === "sold" ? `${a.final_price} G` : a.status}</dd>
@@ -153,12 +160,20 @@ function AuctionHall() {
               </SystemWindow>
             ) : (
               <SystemWindow title="Sell an Item">
-                {data.owned.length === 0 ? <p className="muted text-sm">You have no tradeable items. Quest loot and Exchange purchases can be auctioned; story items and keys are bound to you.</p> : (
-                  <form action={act((fd) => createAuction(fd, charId), after)} className="grid gap-3">
-                    <div><label className="label" htmlFor="item_id">Item</label>
-                      <select id="item_id" name="item_id" className="input" required>{data.owned.map((o) => <option key={o.item.id} value={o.item.id}>{o.item.name} (×{o.quantity})</option>)}</select></div>
+                {data.owned.length + data.pieces.length === 0 ? <p className="muted text-sm">You have no tradeable items. Quest loot, crafted gear and Exchange purchases can be auctioned; story items and keys are bound to you.</p> : (
+                  <form action={act((fd) => {
+                    const [kind, id] = String(fd.get("pick")).split(":");
+                    if (kind === "inst") { fd.set("instance_id", id); return createInstanceAuction(fd, charId); }
+                    fd.set("item_id", id);
+                    return createAuction(fd, charId);
+                  }, after)} className="grid gap-3">
+                    <div><label className="label" htmlFor="pick">Item</label>
+                      <select id="pick" name="pick" className="input" required>
+                        {data.pieces.length > 0 && <optgroup label="Gear (one piece)">{data.pieces.map((p) => <option key={p.id} value={`inst:${p.id}`}>{p.rarity[0].toUpperCase() + p.rarity.slice(1)} {p.item.name}{p.properties.length ? ` (${p.properties.join(", ")})` : ""}</option>)}</optgroup>}
+                        {data.owned.length > 0 && <optgroup label="Goods and materials">{data.owned.map((o) => <option key={o.item.id} value={`item:${o.item.id}`}>{o.item.name} (×{o.quantity})</option>)}</optgroup>}
+                      </select></div>
                     <div className="grid grid-cols-2 gap-2">
-                      <div><label className="label" htmlFor="quantity">Quantity</label><input id="quantity" name="quantity" type="number" min={1} defaultValue={1} className="input" /></div>
+                      <div><label className="label" htmlFor="quantity">Quantity <span className="muted normal-case">(goods only)</span></label><input id="quantity" name="quantity" type="number" min={1} defaultValue={1} className="input" /></div>
                       <div><label className="label" htmlFor="hours">Duration</label><select id="hours" name="hours" className="input"><option value="24">24 hours</option><option value="48">48 hours</option><option value="72">72 hours</option></select></div>
                       <div><label className="label" htmlFor="start_price">Starting bid</label><input id="start_price" name="start_price" type="number" min={1} required className="input" placeholder="G" /></div>
                       <div><label className="label" htmlFor="buy_now">Buy now (optional)</label><input id="buy_now" name="buy_now" type="number" min={1} className="input" placeholder="G" /></div>

@@ -36,18 +36,34 @@ export default function HowItWorks() {
         <Section n="6" title="Change the world">
           Quest outcomes update the shared world: roads reopen, villages fall, merchants restock, and sealed raids awaken. The Everbound Chronicle reports it all.
         </Section>
-        <Section n="7" title="Between sessions: errands and professions">
-          Send your adventurer on timed expeditions and solve the Guild&apos;s lore riddles from home to gather materials and a little gold. Learn up to two
-          professions (Blacksmithing, Alchemy, Leatherworking, Cooking or Artificing) and craft gear and potions to bring to the table or sell in the
+        <Section n="7" title="Between sessions: errands and crafting">
+          Send your adventurer on timed expeditions and solve the Guild&apos;s lore riddles from home to gather materials and a little gold. Every adventurer can
+          dabble in all seven crafts; specialize in two and travel to the masters to go further. Craft gear and potions to bring to the table or sell in the
           Auction Hall. Errands never grant XP or renown, so rank is always earned at the table.
         </Section>
       </div>
+
+      <section id="crafting" className="panel mt-6 scroll-mt-24">
+        <p className="eyebrow">Crafting and gathering</p>
+        <h2 className="heading mt-1 text-xl">How crafting works</h2>
+        <ul className="muted mt-3 grid gap-2 text-sm leading-relaxed md:grid-cols-2">
+          <li>◆ <strong className="text-parchment">Seven professions:</strong> Blacksmithing, Leatherworking, Tailoring, Alchemy, Cooking, Artificing and Runescribing. Anyone can craft Novice recipes and reach skill 3 in all of them.</li>
+          <li>◆ <strong className="text-parchment">Two specializations:</strong> only these go past skill 3, up to 10. XP you earn at the cap is banked, so nothing is wasted.</li>
+          <li>◆ <strong className="text-parchment">Masters across Caldreth:</strong> skill 4 needs a Journeyman master&apos;s mark and skill 7 a master of the craft. Earn a mark at the table or by a journey on the website; each master teaches a signature recipe.</li>
+          <li>◆ <strong className="text-parchment">Changing your mind:</strong> swap a specialization through a Journeyman master of the new craft, once free each season and then once per 90 days. The old one sleeps at skill 3 and keeps its progress.</li>
+          <li>◆ <strong className="text-parchment">Gathering for everyone:</strong> Mining, Herbalism, Skinning, Fishing and Salvaging rise with every expedition. Skill 1–3 takes Common materials, 4–6 Uncommon, 7–10 Rare. A role tied to a specialization gives +1 of every material.</li>
+          <li>◆ <strong className="text-parchment">Every piece of gear is its own:</strong> forging rolls d100 + your skill bonus + any essence, and the total sets its rarity, durability and properties. Novice recipes reach Rare, Journeyman and Master reach Epic, and only a Legendary catalyst makes a Legendary.</li>
+          <li>◆ <strong className="text-parchment">Time:</strong> potions, food, parts and Novice gear are instant. Journeyman gear takes 2 hours and Master gear 8; one timed craft per profession at a time.</li>
+          <li>◆ <strong className="text-parchment">Push the forge, salvage, repair:</strong> reroll a fresh piece at +10 (it can be ruined on a 1–15), break Uncommon to Epic gear into essences, and repair at the Guild Hall or at your own bench.</li>
+        </ul>
+        <p className="mt-4"><Link className="btn-ghost btn-sm" href="/portal/workshop/">Open the Workshop ▸</Link></p>
+      </section>
 
       <section id="character-sheets" className="panel mt-6">
         <h2 className="heading text-2xl">Build, print and play</h2>
         <ol className="muted mt-3 list-decimal space-y-3 pl-5 text-sm leading-relaxed">
           <li>Once the builder is open to players, anyone can build a character and print a draft. Sign in to save across devices, request a portrait or submit your sheet for review.</li>
-          <li>Check <Link className="link" href="/portal/character/">My character</Link> for your request status and any message from your GM. You can withdraw a pending request there. After approval, use <strong>Print official sheet</strong> for a four-page Letter copy (pages 3 and 4 track your crafts and recipes).</li>
+          <li>Check <Link className="link" href="/portal/character/">My character</Link> for your request status and any message from your GM. You can withdraw a pending request there. After approval, use <strong>Print official sheet</strong> for a four-page Letter copy (pages 3 and 4 track your crafts and recipes, and fill in from the Workshop).</li>
           <li>Use <strong>Request a change</strong>, <strong>Request a level-up</strong> or <strong>Request a backstory amendment</strong> to propose an update to your official sheet. You can save your personal notes any time. If you see <strong>Rebuild needed</strong>, open the builder to bring your older character up to the current rules.</li>
           <li>At the table, open <strong>Live session</strong> in My character. You can see the GM&apos;s marks as they happen. Your GM can let you mark your own sheet for that session. Your next session starts with fresh HP, ability uses and Recovery Dice.</li>
           <li>You can generate up to three portraits per day by default while building. After approval, ask your GM about earned cosmetic repaints. If you receive a grant, open <strong>Use a portrait grant</strong> to paint and choose a replacement.</li>

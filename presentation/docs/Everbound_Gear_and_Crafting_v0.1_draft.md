@@ -189,7 +189,7 @@ Consumables also roll rarity when crafted:
 *These are a starting set, not the full list: new recipes can be added any time in Command Center → Errands & Crafting.*
 
 ## 10. Crafting
-**What stays the same (already built):** five professions, learn up to two, profession skill 1–10, recipes with a required skill, materials and a gold cost. Crafting happens on the website between sessions.
+**Professions (updated 2026-11-30):** seven professions; everyone dabbles to skill 3 and specializes in two, with masters' marks for skill 4 and 7. See [Crafting and Gathering v0.1](Everbound_Crafting_and_Gathering_v0.1.md). Recipes have a required skill, materials and a gold cost. Crafting happens on the website between sessions, and is built (2026-11-30).
 
 **What's new: the quality roll.** Every craft rolls **d100 + bonuses**, and the total sets the rarity.
 | Total | Result |

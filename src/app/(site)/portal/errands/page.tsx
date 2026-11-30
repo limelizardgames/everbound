@@ -11,9 +11,11 @@ import { Empty, PageHeader, RankBadge, StatusPill, SystemWindow } from "@/compon
 import { SubmitButton } from "@/components/SubmitButton";
 import { Loading, useTitle } from "@/components/Guard";
 
-type Errand = { id: string; slug: string; title: string; kind: "expedition" | "riddle"; description: string; min_rank: string; duration_minutes: number | null; gold_reward: number; location: { name: string; slug: string } | null; rewards: { qty_min: number; qty_max: number; chance: number; item: { name: string; rarity: string } }[] };
+type Errand = { id: string; slug: string; title: string; kind: "expedition" | "riddle"; description: string; min_rank: string; duration_minutes: number | null; gold_reward: number; gathering_role: string | null; requires_discovery: boolean; bonus: { name: string; rarity: string } | null; location: { name: string; slug: string; is_discovered: boolean } | null; rewards: { qty_min: number; qty_max: number; chance: number; item: { name: string; rarity: string } }[] };
 type Run = { id: string; errand_id: string; status: string; started_at: string; ready_at: string; claimed_at: string | null };
+type Gather = { key: string; name: string; level: number; tier: string; tied: boolean };
 const RANKS = ["F", "E", "D", "C", "B", "A", "S", "SS"];
+const TIER_RANK: Record<string, number> = { common: 1, uncommon: 2, rare: 3, epic: 4, legendary: 5 };
 
 export default function Page() {
   return <Suspense fallback={<Loading />}><Errands /></Suspense>;
@@ -38,13 +40,15 @@ function Errands() {
   const now = useNow();
   const c = viewer?.character;
   const { data, reload } = useData(async () => {
-    const [errands, runs, settings] = await Promise.all([
-      must(sb().from("errands").select("id, slug, title, kind, description, min_rank, duration_minutes, gold_reward, location:locations(name, slug), rewards:errand_rewards(qty_min, qty_max, chance, item:items(name, rarity))").eq("is_active", true).order("sort")),
+    const [errands, runs, settings, craft] = await Promise.all([
+      must(sb().from("errands").select("id, slug, title, kind, description, min_rank, duration_minutes, gold_reward, gathering_role, requires_discovery, bonus:items!errands_bonus_item_id_fkey(name, rarity), location:locations(name, slug, is_discovered), rewards:errand_rewards(qty_min, qty_max, chance, item:items(name, rarity))").eq("is_active", true).order("sort")),
       must(sb().from("errand_runs").select("id, errand_id, status, started_at, ready_at, claimed_at").eq("character_id", c!.id).order("started_at", { ascending: false }).limit(200)),
       must(sb().from("admin_settings").select("key, value").in("key", ["expedition_slots", "errand_daily_cap"])),
+      must(sb().rpc("crafting_state", { p_character: c!.id })),
     ]);
     const set = Object.fromEntries((settings as { key: string; value: unknown }[]).map((s) => [s.key, Number(s.value)]));
-    return { errands: errands as unknown as Errand[], runs: runs as Run[], slots: set.expedition_slots || 2, cap: set.errand_daily_cap || 8 };
+    const gather = new Map(((craft as { gathering: Gather[] }).gathering ?? []).map((g) => [g.key, g]));
+    return { errands: (errands as unknown as Errand[]).filter((e) => !e.requires_discovery || !e.location || e.location.is_discovered), runs: runs as Run[], slots: set.expedition_slots || 2, cap: set.errand_daily_cap || 8, gather };
   }, [c?.id], !!c);
   if (!viewer) return null;
   if (!c) return <Empty title="Register an adventurer first" action={<Link className="btn-gold" href="/portal/character/new/">Create adventurer</Link>} />;
@@ -60,7 +64,7 @@ function Errands() {
   return (
     <div>
       <PageHeader eyebrow="Mini-quests · play from home" title="Guild Errands" action={<span className="hud-num rounded-sm border border-arcane/40 bg-arcane/10 px-3 py-1.5 text-arcane-light">{today} / {data.cap} today</span>}>
-        Send your adventurer on expeditions and solve the Guild&apos;s riddles between sessions. Errands pay materials and a little gold — rank and experience are still earned at the table.
+        Send your adventurer on expeditions and solve the Guild&apos;s riddles between sessions. Each expedition raises a gathering skill; new ones open as the Guild discovers new places. Errands pay materials and a little gold — rank and experience are still earned at the table.
       </PageHeader>
 
       <SystemWindow title="Active Expeditions" right={<span className="hud-num text-[13px] uppercase tracking-[0.2em] text-parchment/60">{running.length} / {data.slots} slots</span>} className="mb-8">
@@ -111,6 +115,18 @@ function Errands() {
                 <h2 className="mt-1 font-display text-xl text-gold-light">{e.title}</h2>
                 {e.location && <Link href={`/place/?s=${e.location.slug}`} className="font-ui text-[12px] font-semibold uppercase tracking-[0.14em] text-parchment/55 hover:text-gold-light">◆ {e.location.name}</Link>}
                 <p className={`mt-2 flex-1 text-sm ${e.kind === "riddle" ? "font-display italic text-parchment" : "muted"}`}>{e.description}</p>
+                {e.gathering_role && (() => {
+                  const g = data.gather.get(e.gathering_role);
+                  if (!g) return null;
+                  const reach = e.bonus ? TIER_RANK[e.bonus.rarity] <= TIER_RANK[g.tier] : false;
+                  return (
+                    <p className="mt-2 text-xs text-parchment/80">
+                      <span className="font-ui font-bold uppercase tracking-wider text-arcane-light">{g.name} {g.level}</span>
+                      {g.tied && <span className="text-rarity-uncommon"> · tied: +1 each</span>}
+                      {e.bonus && <span className={reach ? "" : "text-parchment/50"}> · bonus {e.bonus.name}: {reach ? `${Math.min(100, g.level * 10)}%` : `needs ${g.name} ${TIER_RANK[e.bonus.rarity] >= 3 ? 7 : 4}`}</span>}
+                    </p>
+                  );
+                })()}
                 <div className="mt-3 flex flex-wrap gap-1.5">
                   {e.rewards.map((r, i) => (
                     <span key={i} className={`rounded-sm border border-white/10 bg-white/[0.04] px-2 py-0.5 font-ui text-[12px] font-bold uppercase tracking-wider rarity-${r.item.rarity}`}>

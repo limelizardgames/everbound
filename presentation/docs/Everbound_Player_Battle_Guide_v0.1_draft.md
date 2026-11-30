@@ -180,7 +180,7 @@ At wrap-up, the GM records **XP, gold, renown, loot and any changes to the world
 *(More detail in the Player's Guide.)*
 - **Level up:** spend new **Skill Points** on your class tree (the back of your Ability Bar card) and **Racial Points** on your lineage tree. Write each new skill into an empty slot on your Ability Bar card.
 - **Errands:** send your adventurer on a timed expedition for materials, or answer a lore riddle from the Chronicle.
-- **Crafting:** learn up to two professions. Each craft rolls for rarity, and you can **push the forge** for a better result, at the risk of ruining it.
+- **Crafting:** dabble in all seven professions up to skill 3, specialize in two, and visit the masters to go further ([Choosing Your Crafts](Everbound_Choosing_Your_Crafts_v0.1_draft.md)). Each piece of gear rolls for rarity, and you can **push the forge** for a better result, at the risk of ruining it.
 - **Auction Hall** (from guild rank E): trade items for gold.
 - **Repairs:** fix worn gear at the Guild Hall, or ask a crafter friend.
 - **Guild Trials:** at level 4, earn your specialization.

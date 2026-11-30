@@ -1433,3 +1433,74 @@ Don't edit the migration, `characterTypes.ts`, `characterActions.ts`, or anythin
 **Next / open:**
 - **Next, the site update for crafting:** the Workshop, How it works §7, and passing `crafting` into `GuildRecord`.
 - **Then the beta rule books:** compile everything except quests into printable books.
+
+### 2026-11-30 14:23 CT — Claude (cloud session, via desktop app)
+**Task:** Owner (13:54) asked to update the site for crafting. Asked about scope, the owner chose **build steps 1–2 now**:
+- each piece of gear gets its own rarity;
+- professions, gathering and masters.
+
+The Recipe Workshop and the GM Gather & Craft panel come next.
+**Done:**
+- **Database migration `20261130000001_crafting_v1.sql`:**
+  - **Gear pieces:** every weapon, armor, shield, focus and trinket is its own `item_instances` row, with rarity, durability, properties, maker and status.
+    - The inventory ledger still decides how many of an item someone holds. A trigger keeps the pieces in step with it, so the shop, loot, GM grants and table use all work unchanged.
+    - Existing gear gets its pieces when the content runs.
+  - **Professions:**
+    - 7 professions; everyone dabbles to skill 3; 2 specializations.
+    - XP is banked at the cap. Skill 4 needs a Journeyman mark and skill 7 a Master mark.
+    - Players who had learned professions keep them as specializations, and keep any skill above 3 (`cap_override`).
+  - **Masters:**
+    - Marks come from website journeys (fee + materials, 24 or 48 hours) or from a GM (`gm_record_mark`). Each master teaches a signature recipe.
+    - A swap needs a Journeyman mark in the new craft. It's free once per season, then 25 gold per tier and once per 90 days ✎. The old specialization sleeps at skill 3.
+  - **Crafting:**
+    - Gear gets the quality roll: +5 per skill level above the recipe (max 25), plus essences or the Wyrm Scale catalyst. Ceilings are set by recipe tier.
+    - Timed crafts: Journeyman gear 2h, Master 8h, Legendary catalyst 24h. One running timed craft per profession. Cancelling returns the materials but not the gold.
+    - Push the forge, salvage to essences, Guild or own-bench repairs, runes into empty property slots, and `gm_wear_item`.
+  - **Gathering:** 5 skills, raised by expeditions (5/10/20 XP per haul ✎). Tied specialists get +1 per material and ×1.5 XP. Each expedition has a bonus material at 10% per level, within your tier. New expeditions need their place discovered.
+  - **Auction Hall:** gear is listed one piece at a time (`create_instance_auction`); the buyer gets that exact piece.
+  - **`crafting_state()`:** one read for the Workshop and the sheet.
+  - The old `learn_profession` and `forget_profession` calls are removed.
+- **Content:**
+  - `presentation/tools/crafting/crafting_data.py` + `build_crafting.py` write `supabase/content_crafting_v1.sql`, checking every reference.
+  - Contents: 213 items (materials, parts, gear, goods, runes, essences, drop-only trophies), 124 recipes (100 Guild + 24 signature), 24 masters, and 27 new expeditions across the regions. The 6 existing expeditions get gathering skills.
+  - I wrote the signature recipe numbers, master fees (15/40 gold) and asks to the recipe budget ✎.
+  - 15 regional materials aren't used by any recipe yet (for inventions later).
+- **Site:**
+  - **Workshop:** rewritten with Crafting, Masters & specializations, and Gathering tabs, plus a bench for timed crafts and push-the-forge.
+  - **Inventory:** gear pieces with durability, repair, salvage and runes.
+  - **Auction Hall:** lists single pieces.
+  - **Errands:** shows the gathering skill, the tie and the bonus odds; undiscovered expeditions are hidden.
+  - **GM errand form:** gathering skill, bonus material and a discovery checkbox.
+  - **How it works:** §7 and a new "How crafting works" section.
+  - **Character sheet:** pages 3 and 4 now fill in from the Workshop on My character (`src/lib/craftingSheet.ts`).
+  - Profession icons added for Tailoring and Runescribing.
+- **Docs:** updated the stale crafting lines in Gear & Crafting §10 and the Player Battle Guide.
+- **Tests:**
+  - New `supabase/tests/crafting_test.sql` (38 checks). `flow_test.sql` updated for specializations and single-piece auctions.
+  - The full suite passes 4 runs in a row.
+  - The owner's update file was applied twice on a simulated live database (with `world_season1.sql` and an existing player); the second run is a no-op.
+  - Tested undo, then redo. `setup.sql` rebuilt and tested on a fresh database.
+  - tsc, lint and the build pass. A mocked-Supabase browser smoke test of the Workshop (3 tabs), Inventory and Auction Hall at 1280px and 390px showed no console errors and no overflow.
+- **EB-12:** "Crafting build scope" row.
+**Changed (on branch `claude/character-builder`, NOT pushed to `main` yet):**
+- Added:
+  - `supabase/migrations/20261130000001_crafting_v1.sql`
+  - `supabase/content_crafting_v1.sql`
+  - `supabase/undo/20261130000001_crafting_v1_undo.sql`
+  - `supabase/tests/crafting_test.sql`
+  - `presentation/tools/crafting/crafting_data.py`
+  - `presentation/tools/crafting/build_crafting.py`
+  - `src/lib/craftingSheet.ts`
+- Changed:
+  - `supabase/tests/flow_test.sql`, `supabase/tests/run.sh`, `supabase/setup.sql`, `scripts/bundle-sql.mjs`
+  - `src/lib/actions.ts`, `src/components/GuildRecord.tsx`, `src/components/ProfessionIcon.tsx`
+  - `src/app/(site)/portal/workshop/page.tsx`, `src/app/(site)/portal/inventory/page.tsx`, `src/app/(site)/portal/errands/page.tsx`, `src/app/(site)/portal/character/page.tsx`, `src/app/(site)/auction/page.tsx`, `src/app/(site)/gm/errands/page.tsx`, `src/app/(site)/how-it-works/page.tsx`
+  - `presentation/docs/Everbound_Gear_and_Crafting_v0.1_draft.md`, `presentation/docs/Everbound_Player_Battle_Guide_v0.1_draft.md`
+  - `presentation/pdf_src/EB-12_Decisions_Log.md`, `LOG.md`
+**Next / open:**
+- **Owner:** run `Everbound_Crafting_Database_Update.txt` (the migration plus content in one transaction) in the Supabase SQL Editor, then say "push". Claude then merges to `main`, which deploys the site.
+  - Until then the live site is unchanged.
+  - Don't push first: the new Workshop, Inventory and Auction pages need the new tables.
+- **Next batch:** the Recipe Workshop (inventions, budget check, Senior GM review, licences on the Auction Hall, rediscovery, "Recipe by") and the GM Table Gather & Craft panel (gathering spots, harvests, quick crafts, recording marks and wear at the table).
+- **Not built yet:** Guild Map and Survey Map bonuses (manual for now) and recipe scrolls teaching recipes (Guild recipes are already learned by skill).
+- **Then:** the printable rule books for the beta demo (no quest book).

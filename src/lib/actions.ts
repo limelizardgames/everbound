@@ -561,19 +561,83 @@ export async function solveRiddle(characterId: string, errandId: string, answer:
   return `Correct! You earned ${lootText(r.rewards ?? [])}.`;
 }
 
-export async function learnProfession(characterId: string, key: string): Promise<ActionResult> {
-  await rpc("learn_profession", { p_character: characterId, p_profession: key });
-  return "Profession learned. Visit its recipes to start crafting.";
+// ------------------------------------------------------------------ Professions, masters and crafting
+type CraftResult = { item: string; quantity: number; xp_gained?: number; skill?: number; leveled_up?: boolean; rarity?: string; properties?: string[]; timed?: boolean; ready_at?: string; job?: string };
+const rarityWord = (r?: string) => (r ? r[0].toUpperCase() + r.slice(1) : "");
+const craftText = (r: CraftResult) =>
+  r.timed ? `${r.item} is on your bench. Come back at ${new Date(r.ready_at!).toLocaleTimeString([], { hour: "numeric", minute: "2-digit" })} to see how it turned out.`
+  : `Crafted ${r.quantity > 1 ? `${r.quantity}× ` : ""}${r.rarity ? `a ${rarityWord(r.rarity)} ` : ""}${r.item}${r.properties?.length ? ` (${r.properties.join(", ")})` : ""} (+${r.xp_gained ?? 0} skill).${r.leveled_up ? ` Skill up! You are now at skill ${r.skill}.` : ""}`;
+
+export async function chooseSpecialization(characterId: string, key: string): Promise<ActionResult> {
+  await rpc("choose_specialization", { p_character: characterId, p_profession: key });
+  return "Specialization chosen. Find a Journeyman master to go past skill 3.";
 }
 
-export async function forgetProfession(characterId: string, key: string): Promise<ActionResult> {
-  await rpc("forget_profession", { p_character: characterId, p_profession: key });
-  return "Profession forgotten.";
+export async function swapSpecialization(characterId: string, next: string, old: string): Promise<ActionResult> {
+  const r = await rpc<{ fee: number; free: boolean }>("swap_specialization", { p_character: characterId, p_new: next, p_old: old });
+  return r.free ? "Specialization swapped. That was your free swap this season." : `Specialization swapped for ${r.fee} gold.`;
 }
 
-export async function craftRecipe(characterId: string, recipeId: string, times: number): Promise<ActionResult> {
-  const r = await rpc<{ item: string; quantity: number; xp_gained: number; level: number; leveled_up: boolean }>("craft", { p_character: characterId, p_recipe: recipeId, p_times: times });
-  return `Crafted ${r.quantity}× ${r.item} (+${r.xp_gained} skill).${r.leveled_up ? ` Skill up! You are now level ${r.level}.` : ""}`;
+export async function craftRecipe(characterId: string, recipeId: string, times: number, output?: string | null, catalyst?: string | null): Promise<ActionResult> {
+  const r = await rpc<CraftResult>("craft", { p_character: characterId, p_recipe: recipeId, p_times: times, p_output: output || null, p_catalyst: catalyst || null });
+  return craftText(r);
+}
+
+export async function collectCraft(jobId: string): Promise<ActionResult> {
+  return craftText(await rpc<CraftResult>("collect_craft", { p_job: jobId }));
+}
+
+export async function cancelCraft(jobId: string): Promise<ActionResult> {
+  await rpc("cancel_craft", { p_job: jobId });
+  return "Craft canceled. Your materials are back in your satchel; the workshop fee is not refunded.";
+}
+
+export async function pushTheForge(jobId: string): Promise<ActionResult> {
+  const r = await rpc<{ ruined: boolean; rarity?: string; was?: string; properties?: string[] }>("push_the_forge", { p_job: jobId });
+  if (r.ruined) return "The forge flared and the piece was ruined. That's the risk of pushing.";
+  return r.rarity === r.was ? `You pushed the forge: still ${rarityWord(r.rarity)}.` : `You pushed the forge: now ${rarityWord(r.rarity)}${r.properties?.length ? ` (${r.properties.join(", ")})` : ""}!`;
+}
+
+export async function startJourney(characterId: string, masterId: string): Promise<ActionResult> {
+  await rpc("start_journey", { p_character: characterId, p_master: masterId });
+  return "Your adventurer is on the road to the master. Come back when they arrive.";
+}
+
+export async function finishJourney(journeyId: string): Promise<ActionResult> {
+  const r = await rpc<{ master: string; tier: string; signature: string | null }>("finish_journey", { p_journey: journeyId });
+  return `${r.master} gave you their ${r.tier === "master" ? "Master" : "Journeyman"} mark${r.signature ? ` and taught you ${r.signature}` : ""}.`;
+}
+
+export async function cancelJourney(journeyId: string): Promise<ActionResult> {
+  await rpc("cancel_journey", { p_journey: journeyId });
+  return "Journey called off. The materials are back; the fee is not refunded.";
+}
+
+export async function gmRecordMark(characterId: string, masterId: string): Promise<ActionResult> {
+  await rpc("gm_record_mark", { p_character: characterId, p_master: masterId });
+  return "Mark recorded.";
+}
+
+export async function salvageItem(characterId: string, instanceId: string): Promise<ActionResult> {
+  const essence = await rpc<string>("salvage_item", { p_character: characterId, p_instance: instanceId });
+  return `Salvaged into 1 ${essence}.`;
+}
+
+export async function repairItem(characterId: string, instanceId: string, method: "guild" | "craft"): Promise<ActionResult> {
+  return `${await rpc<string>("repair_item", { p_character: characterId, p_instance: instanceId, p_method: method })}.`;
+}
+
+export async function applyRune(characterId: string, instanceId: string, runeId: string): Promise<ActionResult> {
+  return `Carved in: ${await rpc<string>("apply_rune", { p_character: characterId, p_instance: instanceId, p_rune: runeId })}.`;
+}
+
+export async function createInstanceAuction(fd: FormData, characterId: string): Promise<ActionResult> {
+  const buyNow = num(fd, "buy_now");
+  await rpc("create_instance_auction", {
+    p_character: characterId, p_instance: str(fd, "instance_id"), p_start_price: num(fd, "start_price"),
+    p_buy_now: buyNow > 0 ? buyNow : null, p_hours: num(fd, "hours") || 24,
+  });
+  return "Listed in the Auction Hall. The piece is held in escrow until it sells or the auction ends.";
 }
 
 export async function gmUseItem(reservationId: string, itemId: string): Promise<ActionResult> {
@@ -591,6 +655,9 @@ export async function saveErrand(fd: FormData): Promise<ActionResult> {
     location_id: str(fd, "location_id") || null, min_rank: str(fd, "min_rank") || "F",
     duration_minutes: kind === "expedition" ? Math.round(Number(fd.get("hours") || 2) * 60) : null,
     gold_reward: Math.min(num(fd, "gold"), 50), created_by: me,
+    gathering_role: kind === "expedition" ? str(fd, "gathering_role") || null : null,
+    bonus_item_id: kind === "expedition" ? str(fd, "bonus_item_id") || null : null,
+    requires_discovery: fd.get("requires_discovery") === "on",
   }).select("id").single());
   const rewards = [0, 1, 2].map((i) => ({ item_id: str(fd, `item_${i}`), qty_min: num(fd, `min_${i}`) || 1, qty_max: num(fd, `max_${i}`) || num(fd, `min_${i}`) || 1, chance: Math.min(Math.max(Number(fd.get(`chance_${i}`) || 100), 1), 100) / 100 }))
     .filter((r) => r.item_id).map((r) => ({ ...r, errand_id: row!.id, qty_max: Math.max(r.qty_max, r.qty_min) }));

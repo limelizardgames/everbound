@@ -38,7 +38,7 @@ export default function GmErrands() {
   return (
     <div>
       <PageHeader eyebrow="At-home play" title="Errands & Crafting">
-        Post expeditions and riddles players complete between sessions, and manage profession recipes. Errands pay materials and up to 50 gold, never XP or renown. {data.week} errands were run in the last 7 days.
+        Post expeditions and riddles players complete between sessions, and manage profession recipes. Errands pay materials and up to 50 gold, never XP or renown. An expedition with a gathering skill raises it, and pays its bonus material (10% per skill level) when that material is within the adventurer&apos;s tier. {data.week} errands were run in the last 7 days.
       </PageHeader>
 
       <div className="grid gap-6 xl:grid-cols-2">
@@ -70,6 +70,9 @@ export default function GmErrands() {
                   <div><label className="label" htmlFor="erank">Min rank</label><select id="erank" name="min_rank" className="input">{data.ranks.map((r) => <option key={r}>{r}</option>)}</select></div>
                   <div><label className="label" htmlFor="ehours">Hours (exped.)</label><input id="ehours" name="hours" type="number" min={0.25} max={72} step={0.25} defaultValue={2} className="input" /></div>
                   <div><label className="label" htmlFor="egold">Gold (max 50)</label><input id="egold" name="gold" type="number" min={0} max={50} defaultValue={3} className="input" /></div>
+                  <div><label className="label" htmlFor="erole">Gathering skill (exped.)</label><select id="erole" name="gathering_role" className="input"><option value="">—</option>{["mining", "herbalism", "skinning", "fishing", "salvaging"].map((r) => <option key={r} value={r}>{r[0].toUpperCase() + r.slice(1)}</option>)}</select></div>
+                  <div><label className="label" htmlFor="ebonus">Bonus material</label><select id="ebonus" name="bonus_item_id" className="input"><option value="">—</option>{data.items.map((i) => <option key={i.id} value={i.id}>{i.name}</option>)}</select></div>
+                  <label className="flex items-center gap-2 text-sm sm:col-span-2"><input type="checkbox" name="requires_discovery" /> Only once the Guild has discovered the location</label>
                 </div>
                 <div><label className="label" htmlFor="eans">Riddle answers (comma-separated; case and punctuation ignored)</label><input id="eans" name="answers" className="input" placeholder="Gate" /></div>
                 <p className="label">Material rewards</p>

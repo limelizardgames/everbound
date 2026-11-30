@@ -82,7 +82,7 @@ function MyCharacter({ viewer, refresh }: { viewer: Viewer; refresh: () => Promi
               )}
               {pending && <p className="muted text-sm">You can prepare a draft while a request is pending. Withdraw that request or wait for a decision before submitting another.</p>}
             </div>
-            <GuildRecord sheet={record} printable portrait={character.portrait_url} play={officialPlay(viewer, character)} />
+            <GuildRecord sheet={record} printable portrait={character.portrait_url} play={officialPlay(viewer, character)} characterId={character.id} />
           </section>
         ) : (
           <section className="panel-arcane grid gap-4">
@@ -194,7 +194,7 @@ function PlayerLiveRecord({ character, sheet, viewer, refreshCharacter }: {
       <summary className="heading cursor-pointer text-xl">Live session</summary>
       <p className="muted mb-4 mt-2 text-sm">{data.canMark ? "You can mark your sheet during this session." : "Your GM is tracking this sheet for the table."}</p>
       <GuildRecord sheet={sheet} play={{ ...officialPlay(viewer, character), ...playFromLive(data.row) }} portrait={character.portrait_url}
-        onMark={data.canMark ? mark : undefined} busy={busy} />
+        onMark={data.canMark ? mark : undefined} busy={busy} characterId={character.id} />
     </details>
   );
 }

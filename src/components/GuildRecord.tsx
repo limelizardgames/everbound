@@ -4,12 +4,13 @@ import Script from "next/script";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { BASE_PATH } from "@/lib/env";
 import { ALL_CONDITIONS, type LivePatch, type Play, type Sheet } from "@/lib/characterTypes";
+import { useCraftingSheet, type CraftingSheet } from "@/lib/craftingSheet";
 
 const BASE = `${BASE_PATH}/builder/app/`;
 type Renderer = {
   CSS: string;
   setBase: (path: string) => void;
-  render: (sheet: Sheet, play: Play, options: { portrait?: string | null; questions: string[]; interactive: boolean }) => string;
+  render: (sheet: Sheet, play: Play, options: { portrait?: string | null; questions: string[]; interactive: boolean; crafting?: CraftingSheet }) => string;
 };
 
 let questionsPromise: Promise<string[]> | undefined;
@@ -74,18 +75,21 @@ function printRecord(css: string, markup: string) {
   document.body.append(frame);
 }
 
-export function GuildRecord({ sheet, play, portrait, printable = false, onMark, busy = false }: {
+export function GuildRecord({ sheet, play, portrait, printable = false, onMark, busy = false, characterId }: {
   sheet: Sheet;
   play: Play;
   portrait?: string | null;
   printable?: boolean;
   onMark?: (patch: LivePatch) => void;
   busy?: boolean;
+  /** When set, pages 3 and 4 (crafts and recipes) fill in from the Workshop. */
+  characterId?: string | null;
 }) {
   const [renderer, setRenderer] = useState<Renderer>();
   const [questions, setQuestions] = useState<string[]>();
   const [assetError, setAssetError] = useState(false);
   const body = useRef<HTMLDivElement>(null);
+  const crafting = useCraftingSheet(characterId);
 
   useEffect(() => {
     let active = true;
@@ -96,11 +100,11 @@ export function GuildRecord({ sheet, play, portrait, printable = false, onMark, 
   const markup = useMemo(() => {
     if (!renderer || !questions) return null;
     try {
-      return { html: renderer.render(sheet, play, { portrait, questions, interactive: !!onMark }) };
+      return { html: renderer.render(sheet, play, { portrait, questions, interactive: !!onMark, crafting }) };
     } catch {
       return { html: null };
     }
-  }, [renderer, questions, sheet, play, portrait, onMark]);
+  }, [renderer, questions, sheet, play, portrait, onMark, crafting]);
 
   useEffect(() => {
     for (const button of body.current?.querySelectorAll("button") ?? []) {

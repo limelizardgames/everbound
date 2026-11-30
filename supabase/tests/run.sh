@@ -7,9 +7,10 @@ PGURL="${PGURL:-postgres://postgres@localhost:5432}"
 psql "$PGURL/postgres" -q -c "drop database if exists everbound_test" -c "create database everbound_test"
 DB="$PGURL/everbound_test"
 psql "$DB" -q -v ON_ERROR_STOP=1 -f supabase/tests/local_supabase_shim.sql
-for f in supabase/migrations/*.sql supabase/seed.sql supabase/content_professions.sql supabase/content_pvp.sql; do psql "$DB" -q -v ON_ERROR_STOP=1 -f "$f"; done
+for f in supabase/migrations/*.sql supabase/seed.sql supabase/content_professions.sql supabase/content_crafting_v1.sql supabase/content_pvp.sql; do psql "$DB" -q -v ON_ERROR_STOP=1 -f "$f"; done
 psql "$DB" -v ON_ERROR_STOP=1 -f supabase/tests/flow_test.sql | grep -E '^(---|ALL TESTS)'
 # The v0.2 rule set replaces the placeholder one; the flow tests above still use the placeholder.
 psql "$DB" -q -v ON_ERROR_STOP=1 -f supabase/content_rules_v02.sql
 psql "$DB" -v ON_ERROR_STOP=1 -f supabase/tests/builder_test.sql | grep -E '^(---|BUILDER TESTS)'
 psql "$DB" -v ON_ERROR_STOP=1 -f supabase/tests/gm_table_test.sql | grep -E '^(---|GM TABLE TESTS)'
+psql "$DB" -v ON_ERROR_STOP=1 -f supabase/tests/crafting_test.sql | grep -E '^(---|CRAFTING TESTS)'
