@@ -1286,6 +1286,286 @@
     ],
     "notes": "Breaking the lattice weakens the Wyrm: lower Seal pressure by 2."
    }
+  },
+  {
+   "id": "hand-zealot",
+   "kind": "creature",
+   "name": "Hand zealot",
+   "region": "crimson-peaks",
+   "draft": true,
+   "player": {
+    "art": "art/hand-zealot.jpg",
+    "subtitle": "",
+    "description": "A cultist in soot-grey with a red hand painted over the mouth, carrying a hooked spear and no fear at all.",
+    "danger": 2,
+    "where": "The Sleeper's Hand war host",
+    "tell": "They chant the same three words, and the chant gets faster as they close in."
+   },
+   "gm": {
+    "tier": "Minion",
+    "level": 1,
+    "hp": "11",
+    "guard": 14,
+    "move": "6",
+    "init": "+2",
+    "resists": [
+     "+1",
+     "+2",
+     "+1",
+     "0",
+     "+1",
+     "+1"
+    ],
+    "actions": [
+     "Hooked spear +4, 1d6+3, reach 2."
+    ],
+    "traits": [
+     "Swarm: +1 to hit for each other zealot adjacent to the same target (maximum +2).",
+     "Zealots don't flee while a warcaller can see them."
+    ],
+    "morale": "Fearless near a warcaller, otherwise Checks",
+    "weak": "",
+    "resistant": "",
+    "loot": [
+     "Rough Cloth",
+     "a red-hand charm"
+    ],
+    "notes": ""
+   }
+  },
+  {
+   "id": "ashbound-knight",
+   "kind": "creature",
+   "name": "Ashbound knight",
+   "region": "crimson-peaks",
+   "draft": true,
+   "player": {
+    "art": "art/ashbound-knight.jpg",
+    "subtitle": "",
+    "description": "A knight in blackened plate filled with ash, visor glowing faintly, who fights without a word.",
+    "danger": 3,
+    "where": "The Sleeper's Hand war host",
+    "tell": "Ash trickles from the joints of its armor when it raises its shield."
+   },
+   "gm": {
+    "tier": "Standard",
+    "level": 1,
+    "hp": "27",
+    "guard": 16,
+    "move": "5",
+    "init": "0",
+    "resists": [
+     "+3",
+     "0",
+     "+3",
+     "0",
+     "+2",
+     "+1"
+    ],
+    "actions": [
+     "Greatsword +5, 1d10+4.",
+     "Shield wall (quick action): until its next turn, adjacent allies get +1 Guard."
+    ],
+    "traits": [
+     "Ash-filled: the first time it would drop, it stays standing at 1 HP and its next attack has Strain.",
+     "Cold water poured through the visor (an action next to it) puts it down for good."
+    ],
+    "morale": "Fearless (bound)",
+    "weak": "Frost",
+    "resistant": "Fire",
+    "loot": [
+     "Iron Ore",
+     "blackened plate (salvage)"
+    ],
+    "notes": ""
+   }
+  },
+  {
+   "id": "hand-warcaller",
+   "kind": "creature",
+   "name": "Hand warcaller",
+   "region": "crimson-peaks",
+   "draft": true,
+   "player": {
+    "art": "art/hand-warcaller.jpg",
+    "subtitle": "",
+    "description": "A broad cultist captain with a war horn made from a drake's horn and a voice that carries across a valley.",
+    "danger": 4,
+    "where": "The Sleeper's Hand war host",
+    "tell": "Before every charge it blows two short notes and one long."
+   },
+   "gm": {
+    "tier": "Elite",
+    "level": 1,
+    "hp": "44",
+    "guard": 15,
+    "move": "5",
+    "init": "+1",
+    "resists": [
+     "+3",
+     "+1",
+     "+2",
+     "+1",
+     "+2",
+     "+4"
+    ],
+    "actions": [
+     "Drake-horn mace +6, 1d8+8."
+    ],
+    "traits": [
+     "War horn (once per round, quick action): every Hand ally that can hear it moves 2 squares and gets +1 to hit until the end of its next turn.",
+     "Take the horn (Sleight of Hand vs 15, or drop it to half HP and grab it) and the zealots lose heart: they check morale at once."
+    ],
+    "morale": "Elite",
+    "weak": "",
+    "resistant": "",
+    "loot": [
+     "a drake-horn war horn",
+     "Red Gold",
+     "battle orders for the Hand's host"
+    ],
+    "notes": ""
+   }
+  },
+  {
+   "id": "wyrmblood-hulk",
+   "kind": "creature",
+   "name": "Wyrmblood hulk",
+   "region": "cinderlands",
+   "draft": true,
+   "player": {
+    "art": "art/wyrmblood-hulk.jpg",
+    "subtitle": "",
+    "description": "Once a miner, now twice a man's size, skin cracked like cooling lava where the Wyrm's blood runs under it.",
+    "danger": 4,
+    "where": "Kharrow and the war fronts",
+    "tell": "The cracks in its skin flare before it swings, bright enough to read by."
+   },
+   "gm": {
+    "tier": "Elite",
+    "level": 1,
+    "hp": "48",
+    "guard": 14,
+    "move": "5",
+    "init": "-1",
+    "resists": [
+     "+5",
+     "-1",
+     "+4",
+     "-2",
+     "+1",
+     "0"
+    ],
+    "actions": [
+     "Slag fists +6, 1d10+7.",
+     "Burst (recharge 5-6, action): every creature within 2 squares Resists Vigor vs 14 or takes 2d6 fire (half on a success)."
+    ],
+    "traits": [
+     "Molten blood: a creature that hits it with a melee attack takes 2 fire.",
+     "Anyone who knew the miner (Forge-thane Ruuk, War-chief Askra) can call his name: once per fight he loses his next turn."
+    ],
+    "morale": "Fearless (maddened)",
+    "weak": "Frost",
+    "resistant": "Fire",
+    "loot": [
+     "Ember Shard",
+     "a wyrmblood vial (Epic alchemy reagent)"
+    ],
+    "notes": "A tragedy as much as a monster. Cinderhold will hold a funeral if his body is brought home."
+   }
+  },
+  {
+   "id": "ember-wraith",
+   "kind": "creature",
+   "name": "Ember wraith",
+   "region": "crimson-peaks",
+   "draft": true,
+   "player": {
+    "art": "art/ember-wraith.jpg",
+    "subtitle": "",
+    "description": "A shape of drifting sparks in the outline of someone the watcher once lost.",
+    "danger": 3,
+    "where": "The Antechamber and the roads to the Sealgate",
+    "tell": "It wears the face of someone you remember, and says your name in their voice."
+   },
+   "gm": {
+    "tier": "Standard",
+    "level": 1,
+    "hp": "25",
+    "guard": 15,
+    "move": "6 flying",
+    "init": "+3",
+    "resists": [
+     "-2",
+     "+3",
+     "+1",
+     "+1",
+     "+3",
+     "+2"
+    ],
+    "actions": [
+     "Searing touch +5, 1d8+4 fire."
+    ],
+    "traits": [
+     "Dream-shape: the first creature it attacks each fight Resists Insight vs 13 or has Strain on attacks against it until the end of its next turn.",
+     "Wind or water scatters it: a blast or a bucket of water makes it lose its next move."
+    ],
+    "morale": "Fearless (a dream)",
+    "weak": "Frost",
+    "resistant": "Fire",
+    "loot": [
+     "Glimmer Dust",
+     "Ember Shard"
+    ],
+    "notes": ""
+   }
+  },
+  {
+   "id": "sealgate-warden",
+   "kind": "creature",
+   "name": "The Sealgate Warden",
+   "region": "crimson-peaks",
+   "draft": true,
+   "player": {
+    "art": "art/sealgate-warden.jpg",
+    "subtitle": "",
+    "description": "A titan of red stone and bronze set into the gate itself, carved by the old kingdom to keep everyone out, forever.",
+    "danger": 5,
+    "where": "The Sealgate",
+    "tell": "The five sigil-sockets on its chest light one by one as it wakes."
+   },
+   "gm": {
+    "tier": "Boss",
+    "level": 1,
+    "hp": "20 x players",
+    "guard": 16,
+    "move": "4",
+    "init": "0",
+    "resists": [
+     "+5",
+     "-1",
+     "+5",
+     "+1",
+     "+3",
+     "+2"
+    ],
+    "actions": [
+     "Gate fist +7, 1d10+5, reach 2. Attacks once per two adventurers each turn (3: one, 4-5: two, 6: three)."
+    ],
+    "traits": [
+     "Old orders: it attacks the nearest creature that carries a sigil-touched item first.",
+     "At half HP, the gate behind it cracks: every creature within 3 squares Resists Grace vs 14 or is knocked Prone and takes 2d6. This happens once.",
+     "Its five sockets (Guard 14, 8 HP each) can be broken from beside it. Each one broken gives every attacker +1 damage against it."
+    ],
+    "morale": "Fearless (construct)",
+    "weak": "Lightning",
+    "resistant": "",
+    "loot": [
+     "Bronze plating (Rare crafting)",
+     "a socket stone"
+    ],
+    "notes": "Not evil: built to keep the Wyrm in and everyone else out. A Lorekeeper's command phrase (Whitethorn's records) makes it kneel for one round."
+   }
   }
  ]
 }

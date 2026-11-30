@@ -11,19 +11,23 @@ ACTS = [
     {"n": 1, "name": "The Roads Go Quiet", "levels": "1-3", "regions": ["heartlands", "glimmering-marsh", "greyridge"],
      "summary": "Caravans vanish and the Guild opens its charter. The party learns the bandits are paid in red gold, the Sleeper's Hand is real, and the Watchtower fell because the Hand wanted the Watch Sigil.",
      "ends_when": "Clues about the Watchtower's fall reach 2 (for example, The Red Gold Ledger plus Whispers Beneath Stone).",
+     "weeks": {"opens": 1, "earliest_end": 10, "target_end": 12},
      "spine": ["founding-charter", "the-missing-caravan", "the-red-gold-ledger", "whispers-beneath-stone", "the-false-priest"]},
     {"n": 2, "name": "The Watch Has Fallen", "levels": "3-6", "regions": ["frostmarch", "thornwood", "brinecoast"],
      "summary": "The Guild retakes the north road and the Watchtower and recovers the fourth sigil. Thornwood and the coast reveal where the fifth went: the Black Hollow.",
      "ends_when": "Ancient sigils reach 4 (The Captain's Oath) and the Thorn Sigil's trail is known (The Cut Reliquary or Beneath the Hollow Oak).",
-     "spine": ["the-road-at-night", "ashes-of-the-watchtower", "the-captains-oath", "the-cut-reliquary"]},
+     "weeks": {"opens": 11, "earliest_end": 22, "target_end": 25},
+     "spine": ["the-road-at-night", "ashes-of-the-watchtower", "the-wreckers-bargain", "the-captains-oath", "the-long-night", "the-cut-reliquary"]},
     {"n": 3, "name": "Beneath and Beyond", "levels": "5-8", "regions": ["northern-ruins", "cinderlands", "underdeep"],
      "summary": "The Guild strikes at the Black Hollow for the last sigil while the Wyrm's influence rises in the Cinderlands and the Underdeep. Side arcs lower the Seal pressure before the finale.",
      "ends_when": "Ancient sigils reach 5 (The Thorn Sigil). The Crimson Wyrm raid opens on its own.",
-     "spine": ["the-black-hollow-stirs", "the-empty-throne", "the-thorn-sigil"]},
-    {"n": 4, "name": "The Sealgate", "levels": "8-10, rehearsed at 5-8", "regions": ["crimson-peaks"],
-     "summary": "The two-sided raid. Guild raiders open the Sealgate; Sleeper's Hand players defend; Free Companies pick a side. Seal pressure sets how awake the Wyrm is.",
+     "weeks": {"opens": 23, "earliest_end": 38, "target_end": 40},
+     "spine": ["the-black-hollow-stirs", "the-compacts-price", "the-prophet-unmasked", "the-empty-throne", "the-thorn-sigil"]},
+    {"n": 4, "name": "The War for the Sealgate", "levels": "7-10", "regions": ["crimson-peaks", "heartlands", "frostmarch", "cinderlands", "brinecoast"],
+     "summary": "The fifth sigil comes home and the site unlocks the raid. Then the Sleeper's Hand marches openly: ten weeks of war-front quests across Caldreth build the Guild's war readiness, while the Breach and the Antechamber open the way. The admin sets the raid nights for weeks 50-52: Guild raiders open the Sealgate, Sleeper's Hand players defend, Free Companies pick a side. Seal pressure sets how awake the Wyrm is.",
      "ends_when": "The raid resolves. The result carries into Season 2.",
-     "spine": ["the-crimson-wyrm"]},
+     "weeks": {"opens": 39, "earliest_end": 50, "target_end": 52},
+     "spine": ["the-muster", "the-hand-marches", "the-sealgate-breach", "the-antechamber", "the-crimson-wyrm"]},
 ]
 
 WORLD_FLAGS = [
@@ -43,10 +47,10 @@ WORLD_FLAGS = [
 ]
 
 def Q(slug, title, region, place, act, qtype, level, difficulty, pitch, truth, beats, foes, flags=None, unlocks=None,
-      status="seed", spine=False, pvp=False, sessions=1):
+      status="seed", spine=False, pvp=False, sessions=1, week=None):
     return dict(slug=slug, title=title, region=region, place=place, act=act, type=qtype, level=level, difficulty=difficulty,
                 pitch=pitch, truth=truth, beats=beats, foes=foes, flags=flags or {}, unlocks=unlocks or [],
-                status=status, spine=spine, pvp=pvp, sessions=sessions)
+                status=status, spine=spine, pvp=pvp, sessions=sessions, week=week)
 
 QUESTS = [
     # ================================================================ ACT I · The Heartlands
@@ -319,7 +323,7 @@ QUESTS = [
       "Storm the Black Hollow and take back the fifth sigil from the Hollow Prophet.",
       "Act III finale. Success sets ancient_sigils to 5 and unlocks the Crimson Wyrm raid.",
       ["Into the Hollow.", "The Ashpriest's congregation.", "The Hollow Prophet unmasked."],
-      [("hollow-prophet", 1), ("sleeper-s-hand-cultist", 2)], {"ancient_sigils": 1, "hand_influence": -2, "seal_pressure": -1}, ["sealgate", "crimson-peaks"], spine=True, sessions=2),
+      [("hollow-prophet", 1), ("sleeper-s-hand-cultist", 2)], {"ancient_sigils": 1, "hand_influence": -2, "seal_pressure": -1}, ["sealgate", "crimson-peaks"], spine=True, sessions=2, week=36),
 
     # ================================================================ ACT III · The Underdeep
     Q("the-council-of-lanterns", "The Council of Lanterns", "underdeep", "lanternfall", 3, "contract", 6, "moderate",

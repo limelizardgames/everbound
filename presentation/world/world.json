@@ -128,6 +128,11 @@
    ],
    "summary": "Caravans vanish and the Guild opens its charter. The party learns the bandits are paid in red gold, the Sleeper's Hand is real, and the Watchtower fell because the Hand wanted the Watch Sigil.",
    "ends_when": "Clues about the Watchtower's fall reach 2 (for example, The Red Gold Ledger plus Whispers Beneath Stone).",
+   "weeks": {
+    "opens": 1,
+    "earliest_end": 10,
+    "target_end": 12
+   },
    "spine": [
     "founding-charter",
     "the-missing-caravan",
@@ -147,10 +152,17 @@
    ],
    "summary": "The Guild retakes the north road and the Watchtower and recovers the fourth sigil. Thornwood and the coast reveal where the fifth went: the Black Hollow.",
    "ends_when": "Ancient sigils reach 4 (The Captain's Oath) and the Thorn Sigil's trail is known (The Cut Reliquary or Beneath the Hollow Oak).",
+   "weeks": {
+    "opens": 11,
+    "earliest_end": 22,
+    "target_end": 25
+   },
    "spine": [
     "the-road-at-night",
     "ashes-of-the-watchtower",
+    "the-wreckers-bargain",
     "the-captains-oath",
+    "the-long-night",
     "the-cut-reliquary"
    ]
   },
@@ -165,22 +177,42 @@
    ],
    "summary": "The Guild strikes at the Black Hollow for the last sigil while the Wyrm's influence rises in the Cinderlands and the Underdeep. Side arcs lower the Seal pressure before the finale.",
    "ends_when": "Ancient sigils reach 5 (The Thorn Sigil). The Crimson Wyrm raid opens on its own.",
+   "weeks": {
+    "opens": 23,
+    "earliest_end": 38,
+    "target_end": 40
+   },
    "spine": [
     "the-black-hollow-stirs",
+    "the-compacts-price",
+    "the-prophet-unmasked",
     "the-empty-throne",
     "the-thorn-sigil"
    ]
   },
   {
    "n": 4,
-   "name": "The Sealgate",
-   "levels": "8-10, rehearsed at 5-8",
+   "name": "The War for the Sealgate",
+   "levels": "7-10",
    "regions": [
-    "crimson-peaks"
+    "crimson-peaks",
+    "heartlands",
+    "frostmarch",
+    "cinderlands",
+    "brinecoast"
    ],
-   "summary": "The two-sided raid. Guild raiders open the Sealgate; Sleeper's Hand players defend; Free Companies pick a side. Seal pressure sets how awake the Wyrm is.",
+   "summary": "The fifth sigil comes home and the site unlocks the raid. Then the Sleeper's Hand marches openly: ten weeks of war-front quests across Caldreth build the Guild's war readiness, while the Breach and the Antechamber open the way. The admin sets the raid nights for weeks 50-52: Guild raiders open the Sealgate, Sleeper's Hand players defend, Free Companies pick a side. Seal pressure sets how awake the Wyrm is.",
    "ends_when": "The raid resolves. The result carries into Season 2.",
+   "weeks": {
+    "opens": 39,
+    "earliest_end": 50,
+    "target_end": 52
+   },
    "spine": [
+    "the-muster",
+    "the-hand-marches",
+    "the-sealgate-breach",
+    "the-antechamber",
     "the-crimson-wyrm"
    ]
   }
@@ -273,6 +305,14 @@
    "public": false,
    "existing": false,
    "meaning": "Each point adds an ashfang drake to the raid's defenders. Lowered by Cinderlands quests."
+  },
+  {
+   "key": "war_readiness",
+   "label": "Guild war readiness",
+   "start": 0,
+   "public": true,
+   "existing": false,
+   "meaning": "0-8, Act 4. Each point is one prepared advantage on raid night, chosen by the Senior GM from the list in the season plan (a ballista crew, a healers' tent, a ward stone, scouts on the ridge...)."
   }
  ],
  "regions": [
@@ -427,7 +467,13 @@
     "the-terrible-ale",
     "the-bell-that-rings-dry",
     "the-mapmakers-mistake",
-    "the-wardens-oath"
+    "the-wardens-oath",
+    "the-prophet-unmasked",
+    "the-burning-road",
+    "the-muster",
+    "the-hand-marches",
+    "the-free-companies-choose",
+    "ash-and-remembrance"
    ]
   },
   {
@@ -524,7 +570,10 @@
     "the-punting-race",
     "the-ferry-beasts-chain",
     "the-bells-at-low-tide",
-    "the-drowned-abbot"
+    "the-drowned-abbot",
+    "echoes-in-the-crystal",
+    "the-crystal-ward",
+    "the-ward-stones"
    ]
   },
   {
@@ -622,7 +671,9 @@
     "the-rustbound-patrol",
     "push-the-forge",
     "the-drain-is-blocked",
-    "knocking-from-below"
+    "knocking-from-below",
+    "the-compacts-price",
+    "the-compacts-hammer"
    ]
   },
   {
@@ -706,7 +757,12 @@
     "dreams-of-fire",
     "the-moon-sets-on-packstone",
     "old-mossjaw",
-    "beneath-the-hollow-oak"
+    "beneath-the-hollow-oak",
+    "the-packstone-wager",
+    "thornlings-in-the-orchard",
+    "the-moth-queens-price",
+    "the-sleeping-court",
+    "oaths-of-the-court"
    ]
   },
   {
@@ -796,7 +852,15 @@
     "the-hollow-ice",
     "ashes-of-the-watchtower",
     "the-captains-oath",
-    "the-stolen-marker"
+    "the-stolen-marker",
+    "the-wolves-of-rimeford",
+    "cairns-in-the-snow",
+    "whitethorns-debt",
+    "the-elk-king",
+    "hales-last-patrol",
+    "the-long-night",
+    "siege-of-rimeford",
+    "the-watch-sigils-song"
    ]
   },
   {
@@ -871,7 +935,13 @@
    "quests": [
     "the-false-lights",
     "a-contract-for-the-gulls",
-    "the-reef-that-sang-back"
+    "the-reef-that-sang-back",
+    "the-wreckers-bargain",
+    "the-gullcry-eggs",
+    "the-saltreach-charts",
+    "the-drowned-bell",
+    "the-saltmere-blockade",
+    "sails-to-the-west"
    ]
   },
   {
@@ -930,6 +1000,12 @@
      "new": false
     },
     {
+     "id": "wyrmblood-hulk",
+     "name": "Wyrmblood hulk",
+     "tier": "Elite",
+     "new": true
+    },
+    {
      "id": "brood-mother",
      "name": "Kharrow's Brood-mother",
      "tier": "Boss",
@@ -947,7 +1023,13 @@
     "drake-season",
     "he-is-dreaming-of-us",
     "across-the-glass",
-    "the-brood-mother"
+    "the-brood-mother",
+    "smokeveils-missing",
+    "the-glassblowers-guild",
+    "eggs-of-the-brood",
+    "cinderhold-under-ash",
+    "fire-on-cinderhold",
+    "the-last-drakes"
    ]
   },
   {
@@ -1023,7 +1105,12 @@
    "quests": [
     "the-black-hollow-stirs",
     "the-empty-throne",
-    "the-thorn-sigil"
+    "the-thorn-sigil",
+    "kingsfalls-last-herald",
+    "the-thornbriar-duel",
+    "lanterns-in-the-hollow",
+    "the-stag-of-thorns",
+    "kill-the-warcaller"
    ]
   },
   {
@@ -1086,7 +1173,9 @@
    "quests": [
     "the-council-of-lanterns",
     "the-dreaming-fungus",
-    "the-singing-lattice"
+    "the-singing-lattice",
+    "spores-in-the-water",
+    "the-silent-hunt"
    ]
   },
   {
@@ -1106,15 +1195,45 @@
    "status": "unknown",
    "creatures": [
     {
+     "id": "hand-zealot",
+     "name": "Hand zealot",
+     "tier": "Minion",
+     "new": true
+    },
+    {
      "id": "sleeper-s-hand-cultist",
      "name": "Sleeper's Hand cultist",
      "tier": "Minion",
      "new": false
     },
     {
+     "id": "ashbound-knight",
+     "name": "Ashbound knight",
+     "tier": "Standard",
+     "new": true
+    },
+    {
+     "id": "ember-wraith",
+     "name": "Ember wraith",
+     "tier": "Standard",
+     "new": true
+    },
+    {
      "id": "wyrmspawn",
      "name": "Wyrmspawn",
      "tier": "Standard",
+     "new": true
+    },
+    {
+     "id": "hand-warcaller",
+     "name": "Hand warcaller",
+     "tier": "Elite",
+     "new": true
+    },
+    {
+     "id": "sealgate-warden",
+     "name": "The Sealgate Warden",
+     "tier": "Boss",
      "new": true
     },
     {
@@ -1129,7 +1248,10 @@
     "crimson-peaks"
    ],
    "quests": [
-    "the-crimson-wyrm"
+    "the-crimson-wyrm",
+    "scouts-on-the-peaks",
+    "the-sealgate-breach",
+    "the-antechamber"
    ]
   },
   {
@@ -1206,7 +1328,10 @@
     "founding-charter",
     "ribbons-on-the-rooftops",
     "the-pantry-thief",
-    "the-false-priest"
+    "the-false-priest",
+    "the-prophet-unmasked",
+    "the-muster",
+    "ash-and-remembrance"
    ]
   },
   {
@@ -1239,7 +1364,8 @@
    "hooks": [
     "the-missing-caravan",
     "ash-on-the-campsites",
-    "the-red-gold-ledger"
+    "the-red-gold-ledger",
+    "the-burning-road"
    ]
   },
   {
@@ -1266,7 +1392,9 @@
    ],
    "hooks": [
     "clash-at-the-ashen-crossroads",
-    "the-lantern-company"
+    "the-lantern-company",
+    "the-hand-marches",
+    "the-free-companies-choose"
    ]
   },
   {
@@ -1392,7 +1520,9 @@
    ],
    "hooks": [
     "herbs-for-the-apothecary",
-    "the-humming-shard"
+    "the-humming-shard",
+    "echoes-in-the-crystal",
+    "the-ward-stones"
    ]
   },
   {
@@ -1418,7 +1548,8 @@
    ],
    "hooks": [
     "the-humming-shard",
-    "the-sleepwalkers"
+    "the-sleepwalkers",
+    "the-crystal-ward"
    ]
   },
   {
@@ -1548,7 +1679,8 @@
    ],
    "hooks": [
     "the-thanes-due",
-    "the-sealed-hall"
+    "the-sealed-hall",
+    "the-compacts-hammer"
    ]
   },
   {
@@ -1622,7 +1754,8 @@
     "Gate-sergeant Hulda Brake"
    ],
    "hooks": [
-    "knocking-from-below"
+    "knocking-from-below",
+    "the-compacts-price"
    ]
   },
   {
@@ -1649,7 +1782,8 @@
    ],
    "hooks": [
     "the-cut-reliquary",
-    "two-voices-at-court"
+    "two-voices-at-court",
+    "thornlings-in-the-orchard"
    ]
   },
   {
@@ -1674,7 +1808,8 @@
     "Moot-caller Fenn Lacewing (sylph)"
    ],
    "hooks": [
-    "dreams-of-fire"
+    "dreams-of-fire",
+    "the-moth-queens-price"
    ]
   },
   {
@@ -1701,7 +1836,9 @@
    ],
    "hooks": [
     "the-moon-sets-on-packstone",
-    "old-mossjaw"
+    "old-mossjaw",
+    "the-packstone-wager",
+    "oaths-of-the-court"
    ]
   },
   {
@@ -1724,7 +1861,8 @@
    ],
    "npcs": [],
    "hooks": [
-    "beneath-the-hollow-oak"
+    "beneath-the-hollow-oak",
+    "the-sleeping-court"
    ]
   },
   {
@@ -1750,7 +1888,8 @@
    "npcs": [],
    "hooks": [
     "the-road-at-night",
-    "escort-to-rimeford"
+    "escort-to-rimeford",
+    "hales-last-patrol"
    ]
   },
   {
@@ -1776,7 +1915,9 @@
    ],
    "hooks": [
     "ashes-of-the-watchtower",
-    "the-captains-oath"
+    "the-captains-oath",
+    "the-long-night",
+    "the-watch-sigils-song"
    ]
   },
   {
@@ -1803,7 +1944,9 @@
    ],
    "hooks": [
     "escort-to-rimeford",
-    "the-hollow-ice"
+    "the-hollow-ice",
+    "the-wolves-of-rimeford",
+    "siege-of-rimeford"
    ]
   },
   {
@@ -1826,7 +1969,9 @@
    ],
    "npcs": [],
    "hooks": [
-    "the-stolen-marker"
+    "the-stolen-marker",
+    "cairns-in-the-snow",
+    "the-elk-king"
    ]
   },
   {
@@ -1850,7 +1995,8 @@
     "Lorekeeper Aelith Snowmere (frost elf)"
    ],
    "hooks": [
-    "the-captains-oath"
+    "the-captains-oath",
+    "whitethorns-debt"
    ]
   },
   {
@@ -1876,7 +2022,10 @@
    ],
    "hooks": [
     "the-false-lights",
-    "a-contract-for-the-gulls"
+    "a-contract-for-the-gulls",
+    "the-drowned-bell",
+    "the-saltmere-blockade",
+    "sails-to-the-west"
    ]
   },
   {
@@ -1925,7 +2074,8 @@
     "Eyrie-mother Kesska (eaglekin)"
    ],
    "hooks": [
-    "the-false-lights"
+    "the-false-lights",
+    "the-gullcry-eggs"
    ]
   },
   {
@@ -1951,7 +2101,8 @@
    ],
    "hooks": [
     "the-false-lights",
-    "the-red-gold-ledger"
+    "the-red-gold-ledger",
+    "the-wreckers-bargain"
    ]
   },
   {
@@ -1969,7 +2120,9 @@
    "threat": "Unknown",
    "creatures": [],
    "npcs": [],
-   "hooks": []
+   "hooks": [
+    "the-saltreach-charts"
+   ]
   },
   {
    "slug": "cinderhold",
@@ -1995,7 +2148,10 @@
    ],
    "hooks": [
     "the-forges-run-hot",
-    "drake-season"
+    "drake-season",
+    "the-glassblowers-guild",
+    "cinderhold-under-ash",
+    "fire-on-cinderhold"
    ]
   },
   {
@@ -2020,7 +2176,8 @@
     "Smoke-reader Vesh (smokeborn)"
    ],
    "hooks": [
-    "he-is-dreaming-of-us"
+    "he-is-dreaming-of-us",
+    "smokeveils-missing"
    ]
   },
   {
@@ -2066,7 +2223,9 @@
    ],
    "npcs": [],
    "hooks": [
-    "the-brood-mother"
+    "the-brood-mother",
+    "eggs-of-the-brood",
+    "the-last-drakes"
    ]
   },
   {
@@ -2093,7 +2252,9 @@
    ],
    "hooks": [
     "the-black-hollow-stirs",
-    "the-thorn-sigil"
+    "the-thorn-sigil",
+    "lanterns-in-the-hollow",
+    "kill-the-warcaller"
    ]
   },
   {
@@ -2116,7 +2277,8 @@
    ],
    "npcs": [],
    "hooks": [
-    "the-empty-throne"
+    "the-empty-throne",
+    "kingsfalls-last-herald"
    ]
   },
   {
@@ -2139,7 +2301,9 @@
    ],
    "npcs": [],
    "hooks": [
-    "the-black-hollow-stirs"
+    "the-black-hollow-stirs",
+    "the-thornbriar-duel",
+    "the-stag-of-thorns"
    ]
   },
   {
@@ -2160,7 +2324,9 @@
    ],
    "npcs": [],
    "hooks": [
-    "the-crimson-wyrm"
+    "the-crimson-wyrm",
+    "the-sealgate-breach",
+    "the-antechamber"
    ]
   },
   {
@@ -2183,7 +2349,8 @@
    ],
    "npcs": [],
    "hooks": [
-    "the-crimson-wyrm"
+    "the-crimson-wyrm",
+    "scouts-on-the-peaks"
    ]
   },
   {
@@ -2233,7 +2400,9 @@
     "Forager-chief Mabbet Dimwhistle (cavefoot)"
    ],
    "hooks": [
-    "the-dreaming-fungus"
+    "the-dreaming-fungus",
+    "spores-in-the-water",
+    "the-silent-hunt"
    ]
   },
   {
@@ -2319,7 +2488,8 @@
    "status": "scripted",
    "spine": true,
    "pvp": false,
-   "sessions": 1
+   "sessions": 1,
+   "week": null
   },
   {
    "slug": "ribbons-on-the-rooftops",
@@ -2350,7 +2520,8 @@
    "status": "scripted",
    "spine": false,
    "pvp": false,
-   "sessions": 1
+   "sessions": 1,
+   "week": null
   },
   {
    "slug": "the-pantry-thief",
@@ -2379,7 +2550,8 @@
    "status": "scripted",
    "spine": false,
    "pvp": false,
-   "sessions": 1
+   "sessions": 1,
+   "week": null
   },
   {
    "slug": "the-missing-caravan",
@@ -2423,7 +2595,8 @@
    "status": "scripted",
    "spine": true,
    "pvp": false,
-   "sessions": 1
+   "sessions": 1,
+   "week": null
   },
   {
    "slug": "ash-on-the-campsites",
@@ -2458,7 +2631,8 @@
    "status": "scripted",
    "spine": false,
    "pvp": false,
-   "sessions": 1
+   "sessions": 1,
+   "week": null
   },
   {
    "slug": "the-red-gold-ledger",
@@ -2497,7 +2671,8 @@
    "status": "seed",
    "spine": true,
    "pvp": false,
-   "sessions": 1
+   "sessions": 1,
+   "week": null
   },
   {
    "slug": "the-false-priest",
@@ -2534,7 +2709,8 @@
    "status": "seed",
    "spine": true,
    "pvp": false,
-   "sessions": 1
+   "sessions": 1,
+   "week": null
   },
   {
    "slug": "clash-at-the-ashen-crossroads",
@@ -2560,7 +2736,8 @@
    "status": "scripted",
    "spine": false,
    "pvp": true,
-   "sessions": 1
+   "sessions": 1,
+   "week": null
   },
   {
    "slug": "the-lantern-company",
@@ -2589,7 +2766,8 @@
    "status": "seed",
    "spine": false,
    "pvp": false,
-   "sessions": 1
+   "sessions": 1,
+   "week": null
   },
   {
    "slug": "the-harvest-that-walked",
@@ -2624,7 +2802,8 @@
    "status": "seed",
    "spine": false,
    "pvp": false,
-   "sessions": 1
+   "sessions": 1,
+   "week": null
   },
   {
    "slug": "the-terrible-ale",
@@ -2659,7 +2838,8 @@
    "status": "seed",
    "spine": false,
    "pvp": false,
-   "sessions": 1
+   "sessions": 1,
+   "week": null
   },
   {
    "slug": "the-bell-that-rings-dry",
@@ -2695,7 +2875,8 @@
    "status": "seed",
    "spine": false,
    "pvp": false,
-   "sessions": 1
+   "sessions": 1,
+   "week": null
   },
   {
    "slug": "the-mapmakers-mistake",
@@ -2727,7 +2908,8 @@
    "status": "seed",
    "spine": false,
    "pvp": false,
-   "sessions": 1
+   "sessions": 1,
+   "week": null
   },
   {
    "slug": "the-wardens-oath",
@@ -2762,7 +2944,8 @@
    "status": "seed",
    "spine": false,
    "pvp": false,
-   "sessions": 1
+   "sessions": 1,
+   "week": null
   },
   {
    "slug": "herbs-for-the-apothecary",
@@ -2793,7 +2976,8 @@
    "status": "scripted",
    "spine": false,
    "pvp": false,
-   "sessions": 1
+   "sessions": 1,
+   "week": null
   },
   {
    "slug": "the-humming-shard",
@@ -2830,7 +3014,8 @@
    "status": "seed",
    "spine": false,
    "pvp": false,
-   "sessions": 1
+   "sessions": 1,
+   "week": null
   },
   {
    "slug": "the-sleepwalkers",
@@ -2865,7 +3050,8 @@
    "status": "seed",
    "spine": false,
    "pvp": false,
-   "sessions": 1
+   "sessions": 1,
+   "week": null
   },
   {
    "slug": "the-punting-race",
@@ -2897,7 +3083,8 @@
    "status": "seed",
    "spine": false,
    "pvp": false,
-   "sessions": 1
+   "sessions": 1,
+   "week": null
   },
   {
    "slug": "the-ferry-beasts-chain",
@@ -2928,7 +3115,8 @@
    "status": "seed",
    "spine": false,
    "pvp": false,
-   "sessions": 1
+   "sessions": 1,
+   "week": null
   },
   {
    "slug": "the-bells-at-low-tide",
@@ -2965,7 +3153,8 @@
    "status": "seed",
    "spine": false,
    "pvp": false,
-   "sessions": 1
+   "sessions": 1,
+   "week": null
   },
   {
    "slug": "the-drowned-abbot",
@@ -3000,7 +3189,8 @@
    "status": "seed",
    "spine": false,
    "pvp": false,
-   "sessions": 1
+   "sessions": 1,
+   "week": null
   },
   {
    "slug": "whispers-beneath-stone",
@@ -3034,7 +3224,8 @@
    "status": "scripted",
    "spine": true,
    "pvp": false,
-   "sessions": 1
+   "sessions": 1,
+   "week": null
   },
   {
    "slug": "the-sealed-hall",
@@ -3076,7 +3267,8 @@
    "status": "seed",
    "spine": false,
    "pvp": false,
-   "sessions": 1
+   "sessions": 1,
+   "week": null
   },
   {
    "slug": "the-thanes-due",
@@ -3111,7 +3303,8 @@
    "status": "seed",
    "spine": false,
    "pvp": false,
-   "sessions": 1
+   "sessions": 1,
+   "week": null
   },
   {
    "slug": "the-rustbound-patrol",
@@ -3146,7 +3339,8 @@
    "status": "seed",
    "spine": false,
    "pvp": false,
-   "sessions": 1
+   "sessions": 1,
+   "week": null
   },
   {
    "slug": "push-the-forge",
@@ -3174,7 +3368,8 @@
    "status": "seed",
    "spine": false,
    "pvp": false,
-   "sessions": 1
+   "sessions": 1,
+   "week": null
   },
   {
    "slug": "the-drain-is-blocked",
@@ -3205,7 +3400,8 @@
    "status": "seed",
    "spine": false,
    "pvp": false,
-   "sessions": 1
+   "sessions": 1,
+   "week": null
   },
   {
    "slug": "knocking-from-below",
@@ -3245,7 +3441,8 @@
    "status": "seed",
    "spine": false,
    "pvp": false,
-   "sessions": 1
+   "sessions": 1,
+   "week": null
   },
   {
    "slug": "the-road-at-night",
@@ -3283,7 +3480,8 @@
    "status": "seed",
    "spine": true,
    "pvp": false,
-   "sessions": 1
+   "sessions": 1,
+   "week": null
   },
   {
    "slug": "escort-to-rimeford",
@@ -3318,7 +3516,8 @@
    "status": "seed",
    "spine": false,
    "pvp": false,
-   "sessions": 1
+   "sessions": 1,
+   "week": null
   },
   {
    "slug": "the-hollow-ice",
@@ -3349,7 +3548,8 @@
    "status": "seed",
    "spine": false,
    "pvp": false,
-   "sessions": 1
+   "sessions": 1,
+   "week": null
   },
   {
    "slug": "ashes-of-the-watchtower",
@@ -3382,7 +3582,8 @@
    "status": "seed",
    "spine": true,
    "pvp": false,
-   "sessions": 1
+   "sessions": 1,
+   "week": null
   },
   {
    "slug": "the-captains-oath",
@@ -3416,7 +3617,8 @@
    "status": "seed",
    "spine": true,
    "pvp": false,
-   "sessions": 1
+   "sessions": 1,
+   "week": null
   },
   {
    "slug": "the-stolen-marker",
@@ -3449,7 +3651,8 @@
    "status": "seed",
    "spine": false,
    "pvp": false,
-   "sessions": 1
+   "sessions": 1,
+   "week": null
   },
   {
    "slug": "the-cut-reliquary",
@@ -3487,7 +3690,8 @@
    "status": "seed",
    "spine": true,
    "pvp": false,
-   "sessions": 1
+   "sessions": 1,
+   "week": null
   },
   {
    "slug": "two-voices-at-court",
@@ -3518,7 +3722,8 @@
    "status": "seed",
    "spine": false,
    "pvp": false,
-   "sessions": 1
+   "sessions": 1,
+   "week": null
   },
   {
    "slug": "dreams-of-fire",
@@ -3554,7 +3759,8 @@
    "status": "seed",
    "spine": false,
    "pvp": false,
-   "sessions": 1
+   "sessions": 1,
+   "week": null
   },
   {
    "slug": "the-moon-sets-on-packstone",
@@ -3580,7 +3786,8 @@
    "status": "seed",
    "spine": false,
    "pvp": false,
-   "sessions": 1
+   "sessions": 1,
+   "week": null
   },
   {
    "slug": "old-mossjaw",
@@ -3615,7 +3822,8 @@
    "status": "seed",
    "spine": false,
    "pvp": false,
-   "sessions": 1
+   "sessions": 1,
+   "week": null
   },
   {
    "slug": "beneath-the-hollow-oak",
@@ -3652,7 +3860,8 @@
    "status": "seed",
    "spine": false,
    "pvp": false,
-   "sessions": 1
+   "sessions": 1,
+   "week": null
   },
   {
    "slug": "the-false-lights",
@@ -3691,7 +3900,8 @@
    "status": "seed",
    "spine": false,
    "pvp": false,
-   "sessions": 1
+   "sessions": 1,
+   "week": null
   },
   {
    "slug": "a-contract-for-the-gulls",
@@ -3726,7 +3936,8 @@
    "status": "seed",
    "spine": false,
    "pvp": false,
-   "sessions": 1
+   "sessions": 1,
+   "week": null
   },
   {
    "slug": "the-reef-that-sang-back",
@@ -3762,7 +3973,8 @@
    "status": "seed",
    "spine": false,
    "pvp": false,
-   "sessions": 1
+   "sessions": 1,
+   "week": null
   },
   {
    "slug": "the-forges-run-hot",
@@ -3799,7 +4011,8 @@
    "status": "seed",
    "spine": false,
    "pvp": false,
-   "sessions": 1
+   "sessions": 1,
+   "week": null
   },
   {
    "slug": "drake-season",
@@ -3836,7 +4049,8 @@
    "status": "seed",
    "spine": false,
    "pvp": false,
-   "sessions": 1
+   "sessions": 1,
+   "week": null
   },
   {
    "slug": "he-is-dreaming-of-us",
@@ -3871,7 +4085,8 @@
    "status": "seed",
    "spine": false,
    "pvp": false,
-   "sessions": 1
+   "sessions": 1,
+   "week": null
   },
   {
    "slug": "across-the-glass",
@@ -3904,7 +4119,8 @@
    "status": "seed",
    "spine": false,
    "pvp": false,
-   "sessions": 1
+   "sessions": 1,
+   "week": null
   },
   {
    "slug": "the-brood-mother",
@@ -3940,7 +4156,8 @@
    "status": "seed",
    "spine": false,
    "pvp": false,
-   "sessions": 1
+   "sessions": 1,
+   "week": null
   },
   {
    "slug": "the-black-hollow-stirs",
@@ -3976,7 +4193,8 @@
    "status": "seed",
    "spine": true,
    "pvp": false,
-   "sessions": 1
+   "sessions": 1,
+   "week": null
   },
   {
    "slug": "the-empty-throne",
@@ -4011,7 +4229,8 @@
    "status": "seed",
    "spine": true,
    "pvp": false,
-   "sessions": 1
+   "sessions": 1,
+   "week": null
   },
   {
    "slug": "the-thorn-sigil",
@@ -4051,7 +4270,8 @@
    "status": "seed",
    "spine": true,
    "pvp": false,
-   "sessions": 2
+   "sessions": 2,
+   "week": 36
   },
   {
    "slug": "the-council-of-lanterns",
@@ -4088,7 +4308,8 @@
    "status": "seed",
    "spine": false,
    "pvp": false,
-   "sessions": 1
+   "sessions": 1,
+   "week": null
   },
   {
    "slug": "the-dreaming-fungus",
@@ -4125,7 +4346,8 @@
    "status": "seed",
    "spine": false,
    "pvp": false,
-   "sessions": 1
+   "sessions": 1,
+   "week": null
   },
   {
    "slug": "the-singing-lattice",
@@ -4161,7 +4383,8 @@
    "status": "seed",
    "spine": false,
    "pvp": false,
-   "sessions": 1
+   "sessions": 1,
+   "week": null
   },
   {
    "slug": "the-crimson-wyrm",
@@ -4190,7 +4413,1613 @@
    "status": "seed",
    "spine": true,
    "pvp": true,
-   "sessions": 1
+   "sessions": 1,
+   "week": null
+  },
+  {
+   "slug": "the-wolves-of-rimeford",
+   "title": "The Wolves of Rimeford",
+   "region": "frostmarch",
+   "place": "rimeford",
+   "act": 2,
+   "type": "contract",
+   "level": 3,
+   "difficulty": "moderate",
+   "pitch": "Jarl Sigrun Halde pays a bounty for every rime wolf pelt. The pack has started taking children's sleds.",
+   "truth": "The pack is starving because the Frostbound captain's dead are eating the elk. Kill the pack or lead it to the Cairnfields' elk instead.",
+   "beats": [
+    "The sled tracks end at a snowbank.",
+    "A night hunt on the frozen lake.",
+    "The pack leader, half-starved, at the ice edge."
+   ],
+   "foes": [
+    [
+     "rime-wolf",
+     4
+    ],
+    [
+     "wolf",
+     2
+    ]
+   ],
+   "flags": {},
+   "unlocks": [],
+   "status": "seed",
+   "spine": false,
+   "pvp": false,
+   "sessions": 1,
+   "week": null
+  },
+  {
+   "slug": "cairns-in-the-snow",
+   "title": "Cairns in the Snow",
+   "region": "frostmarch",
+   "place": "the-cairnfields",
+   "act": 2,
+   "type": "standard",
+   "level": 4,
+   "difficulty": "hard",
+   "pitch": "Someone is pulling down the Cairnfields' markers, and the dead under them are walking toward the Watchtower.",
+   "truth": "Hand cultists are taking a bone from every cairn to feed the Frostbound captain's ranks. Rebuilt cairns put the dead back to rest.",
+   "beats": [
+    "Count the broken cairns and follow the drag marks.",
+    "Two cairn guardians, woken and angry.",
+    "Catch the bone-takers at the last cairn."
+   ],
+   "foes": [
+    [
+     "cairn-guardian",
+     2
+    ],
+    [
+     "roadside-skeleton",
+     1
+    ],
+    [
+     "sleeper-s-hand-cultist",
+     2
+    ]
+   ],
+   "flags": {
+    "seal_pressure": -1
+   },
+   "unlocks": [],
+   "status": "seed",
+   "spine": false,
+   "pvp": false,
+   "sessions": 1,
+   "week": null
+  },
+  {
+   "slug": "whitethorns-debt",
+   "title": "Whitethorn's Debt",
+   "region": "frostmarch",
+   "place": "whitethorn-hall",
+   "act": 2,
+   "type": "standard",
+   "level": 4,
+   "difficulty": "moderate",
+   "pitch": "Lorekeeper Aelith Snowmere invites the Guild to Whitethorn Hall to read the Watch's old records. Her house steward has other plans.",
+   "truth": "The steward sold the Hall's records to the Hand to pay a gambling debt. The Hall's frost-touched servant was his first victim.",
+   "beats": [
+    "A cold welcome and a library with pages missing.",
+    "The steward's ledger and a buyer's mark in red ink.",
+    "Stop the courier on the stair, or turn the steward."
+   ],
+   "foes": [
+    [
+     "sleeper-s-hand-cultist",
+     3
+    ],
+    [
+     "frost-touched-ghoul",
+     1
+    ]
+   ],
+   "flags": {
+    "hand_influence": -1,
+    "watchtower_clues": 1
+   },
+   "unlocks": [],
+   "status": "seed",
+   "spine": false,
+   "pvp": false,
+   "sessions": 1,
+   "week": null
+  },
+  {
+   "slug": "the-elk-king",
+   "title": "The Elk King",
+   "region": "frostmarch",
+   "place": "the-cairnfields",
+   "act": 2,
+   "type": "elite",
+   "level": 5,
+   "difficulty": "hard",
+   "pitch": "The great rimeback elk the frostlanders call the Elk King has turned on the herders who honored it.",
+   "truth": "A Hand ice-charm is lodged in its antlers. Cutting it free ends the fight; killing it angers Rimeford's elders.",
+   "beats": [
+    "Herders' story and the trampled camp.",
+    "Track the herd through a whiteout.",
+    "The Elk King and the wolves that follow it."
+   ],
+   "foes": [
+    [
+     "rimeback-elk",
+     1
+    ],
+    [
+     "rime-wolf",
+     4
+    ]
+   ],
+   "flags": {},
+   "unlocks": [],
+   "status": "seed",
+   "spine": false,
+   "pvp": false,
+   "sessions": 1,
+   "week": null
+  },
+  {
+   "slug": "hales-last-patrol",
+   "title": "Hale's Last Patrol",
+   "region": "frostmarch",
+   "place": "old-kings-road",
+   "act": 2,
+   "type": "standard",
+   "level": 4,
+   "difficulty": "moderate",
+   "pitch": "Sergeant Hale wants to walk the Watch's old patrol one last time and bring home the banner his company lost.",
+   "truth": "The banner hangs in a ghoul nest at the third fort. Hale knows he may not make it back, and he has told no one.",
+   "beats": [
+    "Hale's stories at each milestone.",
+    "The third fort, frozen shut.",
+    "The banner, the nest, and whether Hale walks out."
+   ],
+   "foes": [
+    [
+     "frost-touched-ghoul",
+     2
+    ],
+    [
+     "roadside-skeleton",
+     1
+    ]
+   ],
+   "flags": {
+    "seal_pressure": -1
+   },
+   "unlocks": [],
+   "status": "seed",
+   "spine": false,
+   "pvp": false,
+   "sessions": 1,
+   "week": null
+  },
+  {
+   "slug": "the-long-night",
+   "title": "The Long Night at the Watchtower",
+   "region": "frostmarch",
+   "place": "northern-watchtower",
+   "act": 2,
+   "type": "story",
+   "level": 5,
+   "difficulty": "hard",
+   "pitch": "The Guild holds the Watchtower now. On the longest night, the Frostbound dead come to take it back.",
+   "truth": "The Hand needs the tower empty to move the Thorn Sigil north. Holding until dawn proves the Guild can keep what it takes.",
+   "beats": [
+    "Repair the walls and set the watch.",
+    "Waves at midnight: hold the gate and the stair.",
+    "Dawn, and the Hand's messenger caught leaving."
+   ],
+   "foes": [
+    [
+     "frost-touched-ghoul",
+     3
+    ],
+    [
+     "roadside-skeleton",
+     2
+    ]
+   ],
+   "flags": {
+    "seal_pressure": -1,
+    "watchtower_clues": 1
+   },
+   "unlocks": [],
+   "status": "seed",
+   "spine": true,
+   "pvp": false,
+   "sessions": 2,
+   "week": null
+  },
+  {
+   "slug": "the-packstone-wager",
+   "title": "The Packstone Wager",
+   "region": "thornwood",
+   "place": "packstone-moot",
+   "act": 2,
+   "type": "contract",
+   "level": 3,
+   "difficulty": "gentle",
+   "pitch": "Packmother Hrenna bets the Guild can't win the Moot's three games: the chase, the riddle and the long silence.",
+   "truth": "Winning earns the Moot's respect. Losing well, with a gift and a good joke, earns even more.",
+   "beats": [
+    "The chase through the birches.",
+    "Elder Thistledown's riddles.",
+    "The long silence: sit through the night without speaking."
+   ],
+   "foes": [],
+   "flags": {
+    "thornwood_trust": 1
+   },
+   "unlocks": [],
+   "status": "seed",
+   "spine": false,
+   "pvp": false,
+   "sessions": 1,
+   "week": null
+  },
+  {
+   "slug": "thornlings-in-the-orchard",
+   "title": "Thornlings in the Orchard",
+   "region": "thornwood",
+   "place": "briarwatch",
+   "act": 2,
+   "type": "contract",
+   "level": 3,
+   "difficulty": "moderate",
+   "pitch": "Briarwatch's orchard is being strangled overnight by thornlings, and the harvest is three days away.",
+   "truth": "A badger's sett under the oldest tree is full of thornling seed. Burning it ends the trouble; moving it earns Warden Ilsevel's thanks.",
+   "beats": [
+    "Count the dead trees by lantern light.",
+    "Thornlings wake at moonrise.",
+    "The sett under the oldest tree."
+   ],
+   "foes": [
+    [
+     "thornling",
+     4
+    ],
+    [
+     "briarback-badger",
+     1
+    ]
+   ],
+   "flags": {
+    "thornwood_trust": 1
+   },
+   "unlocks": [],
+   "status": "seed",
+   "spine": false,
+   "pvp": false,
+   "sessions": 1,
+   "week": null
+  },
+  {
+   "slug": "the-moth-queens-price",
+   "title": "The Moth Queen's Price",
+   "region": "thornwood",
+   "place": "mothlight-glades",
+   "act": 2,
+   "type": "standard",
+   "level": 4,
+   "difficulty": "moderate",
+   "pitch": "The Sylphs will tell the Guild where the Thorn Sigil's thief went, for a price: a song nobody in the Glades has heard.",
+   "truth": "The moths remember the thief's voice. A new song wakes them; a stolen one sends them swarming.",
+   "beats": [
+    "Moot-caller Fenn Lacewing's bargain.",
+    "Find or write a song worth hearing.",
+    "The swarm, or the memory, in the high glade."
+   ],
+   "foes": [
+    [
+     "mothlight-swarm",
+     2
+    ],
+    [
+     "thornling",
+     2
+    ]
+   ],
+   "flags": {
+    "thornwood_trust": 1
+   },
+   "unlocks": [],
+   "status": "seed",
+   "spine": false,
+   "pvp": false,
+   "sessions": 1,
+   "week": null
+  },
+  {
+   "slug": "the-sleeping-court",
+   "title": "The Sleeping Court",
+   "region": "thornwood",
+   "place": "rootdeep-barrow",
+   "act": 2,
+   "type": "elite",
+   "level": 5,
+   "difficulty": "hard",
+   "pitch": "Under the Hollow Oak, the old Court's honor guard still sleeps. Someone has been waking them one at a time.",
+   "truth": "The thief who cut the Thorn Sigil hid a second relic here. The guard attacks anyone without leaf-and-thorn on their brow.",
+   "beats": [
+    "The root stair and the sleeping guard.",
+    "Who woke them, and why.",
+    "The second relic, and the guard's last stand."
+   ],
+   "foes": [
+    [
+     "thornling",
+     3
+    ],
+    [
+     "mothlight-swarm",
+     1
+    ],
+    [
+     "briarback-badger",
+     1
+    ]
+   ],
+   "flags": {
+    "thornwood_trust": 1
+   },
+   "unlocks": [],
+   "status": "seed",
+   "spine": false,
+   "pvp": false,
+   "sessions": 1,
+   "week": null
+  },
+  {
+   "slug": "the-wreckers-bargain",
+   "title": "The Wreckers' Bargain",
+   "region": "brinecoast",
+   "place": "wreckers-cove",
+   "act": 2,
+   "type": "story",
+   "level": 4,
+   "difficulty": "hard",
+   "pitch": "The false lights came from Wreckers' Cove. Captain Sallow Jack is ready to talk, if the Guild can get him out alive.",
+   "truth": "The red gold reaches Highmere by sea. The Hand pays the wreckers in it and ships the Watchtower's stolen relics north through the cove.",
+   "beats": [
+    "Slip into the cove at low tide.",
+    "Sallow Jack's price: his crew's freedom.",
+    "The tide witch's ambush on the way out."
+   ],
+   "foes": [
+    [
+     "sleeper-s-hand-cultist",
+     2
+    ],
+    [
+     "gullwing-raider",
+     2
+    ],
+    [
+     "tide-witch",
+     1
+    ]
+   ],
+   "flags": {
+    "coast_safety": 1,
+    "hand_influence": -1
+   },
+   "unlocks": [],
+   "status": "seed",
+   "spine": true,
+   "pvp": false,
+   "sessions": 1,
+   "week": null
+  },
+  {
+   "slug": "the-gullcry-eggs",
+   "title": "The Gullcry Eggs",
+   "region": "brinecoast",
+   "place": "gullcry-aerie",
+   "act": 2,
+   "type": "contract",
+   "level": 3,
+   "difficulty": "gentle",
+   "pitch": "Eyrie-mother Kesska's eggs are being stolen from the cliffs. She will trade the Aerie's sky-watch for their return.",
+   "truth": "Gullwing raiders sell the eggs to a Saltmere chef. Kesska wants the eggs, not blood.",
+   "beats": [
+    "Climb the Aerie's cliffs.",
+    "The raiders' nest in a sea cave.",
+    "Return the eggs before they cool."
+   ],
+   "foes": [
+    [
+     "gullwing-raider",
+     3
+    ]
+   ],
+   "flags": {
+    "coast_safety": 1
+   },
+   "unlocks": [],
+   "status": "seed",
+   "spine": false,
+   "pvp": false,
+   "sessions": 1,
+   "week": null
+  },
+  {
+   "slug": "the-saltreach-charts",
+   "title": "The Saltreach Charts",
+   "region": "brinecoast",
+   "place": "saltreach-isles",
+   "act": 2,
+   "type": "standard",
+   "level": 5,
+   "difficulty": "moderate",
+   "pitch": "The Saltreach Traders will pay well for safe charts through the isles. Nobody who tried has come back.",
+   "truth": "Reefstalkers nest in the channels. The charts the Guild makes are the first in fifty years, and they point toward lands beyond the map.",
+   "beats": [
+    "Sound the channels by longboat.",
+    "Reefstalkers in the kelp.",
+    "A wreck with a map that shows land to the west."
+   ],
+   "foes": [
+    [
+     "reefstalker",
+     2
+    ],
+    [
+     "reed-crab",
+     2
+    ]
+   ],
+   "flags": {
+    "coast_safety": 1
+   },
+   "unlocks": [],
+   "status": "seed",
+   "spine": false,
+   "pvp": false,
+   "sessions": 1,
+   "week": null
+  },
+  {
+   "slug": "the-drowned-bell",
+   "title": "The Drowned Bell of Saltmere",
+   "region": "brinecoast",
+   "place": "port-saltmere",
+   "act": 2,
+   "type": "contract",
+   "level": 4,
+   "difficulty": "moderate",
+   "pitch": "Saltmere's harbor bell fell into the sea in a storm. Ships won't sail without it.",
+   "truth": "Reed crabs have made the bell their shell-house, and a reefstalker hunts the divers. Pearl-speaker Ommu can talk the crabs out.",
+   "beats": [
+    "Harbormistress Ysolde Brine's job.",
+    "The dive.",
+    "Raise the bell before the tide turns."
+   ],
+   "foes": [
+    [
+     "reefstalker",
+     1
+    ],
+    [
+     "reed-crab",
+     3
+    ]
+   ],
+   "flags": {
+    "coast_safety": 1
+   },
+   "unlocks": [],
+   "status": "seed",
+   "spine": false,
+   "pvp": false,
+   "sessions": 1,
+   "week": null
+  },
+  {
+   "slug": "the-prophet-unmasked",
+   "title": "The Prophet Unmasked",
+   "region": "heartlands",
+   "place": "highmere",
+   "act": 3,
+   "type": "story",
+   "level": 6,
+   "difficulty": "hard",
+   "pitch": "The red gold, the stolen records and the false lights all lead back to one house in Highmere.",
+   "truth": "Brother Calloway speaks for the Hollow Prophet in the city. Exposing him in public breaks the Hand's hold on Highmere and sends him running to the Black Hollow.",
+   "beats": [
+    "Gather proof the High Warden can't ignore.",
+    "The chapel cellar and the Hand's ledger.",
+    "Calloway's escape over the rooftops."
+   ],
+   "foes": [
+    [
+     "sleeper-s-hand-cultist",
+     4
+    ],
+    [
+     "hand-ashpriest",
+     1
+    ]
+   ],
+   "flags": {
+    "hand_influence": -2
+   },
+   "unlocks": [],
+   "status": "seed",
+   "spine": true,
+   "pvp": false,
+   "sessions": 2,
+   "week": 26
+  },
+  {
+   "slug": "the-burning-road",
+   "title": "The Burning Road",
+   "region": "heartlands",
+   "place": "ashen-road",
+   "act": 3,
+   "type": "contract",
+   "level": 5,
+   "difficulty": "moderate",
+   "pitch": "Hand raiders are burning waystations on the Ashen Road to frighten the Heartlands.",
+   "truth": "The raiders want the Guild looking south while the Hollow Prophet moves north. Their leader carries orders from the Black Hollow.",
+   "beats": [
+    "A burning waystation.",
+    "Track the raiders to Bellwater Ford.",
+    "The raid leader and his orders."
+   ],
+   "foes": [
+    [
+     "sleeper-s-hand-cultist",
+     3
+    ],
+    [
+     "charcoal-prowler",
+     1
+    ]
+   ],
+   "flags": {
+    "hand_influence": -1
+   },
+   "unlocks": [],
+   "status": "seed",
+   "spine": false,
+   "pvp": false,
+   "sessions": 1,
+   "week": null
+  },
+  {
+   "slug": "echoes-in-the-crystal",
+   "title": "Echoes in the Crystal",
+   "region": "glimmering-marsh",
+   "place": "silverfen",
+   "act": 3,
+   "type": "contract",
+   "level": 6,
+   "difficulty": "gentle",
+   "pitch": "Mother Wren's scholars need crystals from the deep pools. The crystals hum louder every week.",
+   "truth": "The crystals echo the Wyrm's heartbeat. Mapping the echo tells the scholars how close it is to waking.",
+   "beats": [
+    "Cut crystals in the deep pools.",
+    "Silverfen slimes crowd the divers.",
+    "Listen: the heartbeat is faster than last month."
+   ],
+   "foes": [
+    [
+     "silverfen-slime",
+     1
+    ]
+   ],
+   "flags": {
+    "crystal_research": 1
+   },
+   "unlocks": [],
+   "status": "seed",
+   "spine": false,
+   "pvp": false,
+   "sessions": 1,
+   "week": null
+  },
+  {
+   "slug": "the-crystal-ward",
+   "title": "The Crystal Ward",
+   "region": "glimmering-marsh",
+   "place": "glasswater-pools",
+   "act": 3,
+   "type": "standard",
+   "level": 7,
+   "difficulty": "moderate",
+   "pitch": "Scholar Ines Varo has a design for a ward that could dull the Wyrm's fire. She needs it tested where the crystals grow.",
+   "truth": "The ward works, and it draws every hungry thing in the pools while it hums.",
+   "beats": [
+    "Set the ward stones.",
+    "Hold the circle while it charges.",
+    "The ward sings, and the Wyrm hears it."
+   ],
+   "foes": [
+    [
+     "mirrorfin-eel",
+     2
+    ],
+    [
+     "fenwisp",
+     2
+    ]
+   ],
+   "flags": {
+    "crystal_research": 1
+   },
+   "unlocks": [],
+   "status": "seed",
+   "spine": false,
+   "pvp": false,
+   "sessions": 1,
+   "week": null
+  },
+  {
+   "slug": "smokeveils-missing",
+   "title": "Smokeveil's Missing",
+   "region": "cinderlands",
+   "place": "smokeveil",
+   "act": 3,
+   "type": "standard",
+   "level": 5,
+   "difficulty": "moderate",
+   "pitch": "Smokeveil's children have been walking into the smoke at night. Smoke-reader Vesh can't see where they go.",
+   "truth": "Emberlings are luring them to a glassback lizard's warm den. The children dream of fire and want to be near it.",
+   "beats": [
+    "Follow a sleepwalker into the smoke.",
+    "Emberlings in the vents.",
+    "The den, and getting the children home."
+   ],
+   "foes": [
+    [
+     "emberling",
+     4
+    ],
+    [
+     "glassback-lizard",
+     1
+    ]
+   ],
+   "flags": {
+    "seal_pressure": -1
+   },
+   "unlocks": [],
+   "status": "seed",
+   "spine": false,
+   "pvp": false,
+   "sessions": 1,
+   "week": null
+  },
+  {
+   "slug": "the-glassblowers-guild",
+   "title": "The Glassblowers' Guild",
+   "region": "cinderlands",
+   "place": "cinderhold",
+   "act": 3,
+   "type": "contract",
+   "level": 5,
+   "difficulty": "gentle",
+   "pitch": "Forge-thane Ruuk Embermantle will make glass armor for the Guild, if it brings him unbroken glassback scales.",
+   "truth": "Glassbacks shed their scales when calmed with heat. Fighting one shatters the scales.",
+   "beats": [
+    "The Forge-thane's order.",
+    "Find a glassback on the flats.",
+    "Warm it, calm it, collect the scales."
+   ],
+   "foes": [
+    [
+     "glassback-lizard",
+     1
+    ]
+   ],
+   "flags": {
+    "drake_brood": -1
+   },
+   "unlocks": [],
+   "status": "seed",
+   "spine": false,
+   "pvp": false,
+   "sessions": 1,
+   "week": null
+  },
+  {
+   "slug": "eggs-of-the-brood",
+   "title": "Eggs of the Brood",
+   "region": "cinderlands",
+   "place": "mount-kharrow",
+   "act": 3,
+   "type": "standard",
+   "level": 6,
+   "difficulty": "hard",
+   "pitch": "War-chief Askra knows where the drakes lay their eggs. She'll lead the Guild there for a share of the shells.",
+   "truth": "Every clutch broken now is one less drake on raid night. Askra wants one egg alive, to raise.",
+   "beats": [
+    "The climb with Askra.",
+    "The nesting ledge and its guard.",
+    "Askra's egg: does the Guild let her keep it?"
+   ],
+   "foes": [
+    [
+     "ashfang-drake",
+     1
+    ],
+    [
+     "emberling",
+     4
+    ]
+   ],
+   "flags": {
+    "drake_brood": -1
+   },
+   "unlocks": [],
+   "status": "seed",
+   "spine": false,
+   "pvp": false,
+   "sessions": 1,
+   "week": null
+  },
+  {
+   "slug": "cinderhold-under-ash",
+   "title": "Cinderhold Under Ash",
+   "region": "cinderlands",
+   "place": "cinderhold",
+   "act": 3,
+   "type": "party",
+   "level": 6,
+   "difficulty": "hard",
+   "pitch": "Ash orcs and ember dwarves are about to come to blows in Cinderhold's market. Someone wants it to happen.",
+   "truth": "A Hand ashpriest is preaching that the Wyrm will spare those who serve it. Calm the market and catch the preacher.",
+   "beats": [
+    "A market at boiling point.",
+    "Talk down both sides.",
+    "The ashpriest's sermon in the slag pits."
+   ],
+   "foes": [
+    [
+     "sleeper-s-hand-cultist",
+     4
+    ],
+    [
+     "hand-ashpriest",
+     1
+    ]
+   ],
+   "flags": {
+    "hand_influence": -1,
+    "seal_pressure": -1
+   },
+   "unlocks": [],
+   "status": "seed",
+   "spine": false,
+   "pvp": false,
+   "sessions": 1,
+   "week": null
+  },
+  {
+   "slug": "kingsfalls-last-herald",
+   "title": "Kingsfall's Last Herald",
+   "region": "northern-ruins",
+   "place": "kingsfall",
+   "act": 3,
+   "type": "contract",
+   "level": 5,
+   "difficulty": "moderate",
+   "pitch": "A herald's ghost cries the old king's last proclamation from Kingsfall's walls every night.",
+   "truth": "The proclamation names the place the Crown Sigil was forged, and the old king's warning about the Sealgate.",
+   "beats": [
+    "Camp in the ruined square.",
+    "Shades and lanterns gather to listen.",
+    "Hear the proclamation to the end."
+   ],
+   "foes": [
+    [
+     "kingsfall-shade",
+     2
+    ],
+    [
+     "hollow-lantern",
+     2
+    ]
+   ],
+   "flags": {
+    "seal_pressure": -1
+   },
+   "unlocks": [],
+   "status": "seed",
+   "spine": false,
+   "pvp": false,
+   "sessions": 1,
+   "week": null
+  },
+  {
+   "slug": "the-thornbriar-duel",
+   "title": "The Thornbriar Duel",
+   "region": "northern-ruins",
+   "place": "thornbriar-courts",
+   "act": 3,
+   "type": "party",
+   "level": 6,
+   "difficulty": "moderate",
+   "pitch": "A Guild party and a Sleeper's Hand party meet at the Thornbriar Courts under a flag of truce. Only one can leave with the map of the Hollow.",
+   "truth": "Player versus player. The Courts' old duel rules apply: first to three touches wins, cheating wakes the briars.",
+   "beats": [
+    "Parley under the flag.",
+    "The duel in the ring of thorns.",
+    "Who leaves with the map."
+   ],
+   "foes": [],
+   "flags": {
+    "hand_influence": -1
+   },
+   "unlocks": [],
+   "status": "seed",
+   "spine": false,
+   "pvp": true,
+   "sessions": 1,
+   "week": null
+  },
+  {
+   "slug": "lanterns-in-the-hollow",
+   "title": "Lanterns in the Hollow",
+   "region": "northern-ruins",
+   "place": "black-hollow",
+   "act": 3,
+   "type": "standard",
+   "level": 7,
+   "difficulty": "hard",
+   "pitch": "Hollow lanterns now ring the Black Hollow's edge. Scouts say each one is a sentry.",
+   "truth": "Put out enough lanterns and the Hollow goes blind for a night, which the final assault will need.",
+   "beats": [
+    "Scout the ring.",
+    "Put out lanterns quietly.",
+    "The wyrmspawn that come when one screams."
+   ],
+   "foes": [
+    [
+     "hollow-lantern",
+     4
+    ],
+    [
+     "wyrmspawn",
+     2
+    ]
+   ],
+   "flags": {
+    "seal_pressure": -1
+   },
+   "unlocks": [],
+   "status": "seed",
+   "spine": false,
+   "pvp": false,
+   "sessions": 1,
+   "week": 34
+  },
+  {
+   "slug": "the-stag-of-thorns",
+   "title": "The Stag of Thorns",
+   "region": "northern-ruins",
+   "place": "thornbriar-courts",
+   "act": 3,
+   "type": "elite",
+   "level": 7,
+   "difficulty": "hard",
+   "pitch": "The thorncrown stag guards the only safe path into the Black Hollow. It has never let anyone pass.",
+   "truth": "The stag was the old Court's guardian. It lets through anyone who brings it a token of the Thornwood Court.",
+   "beats": [
+    "Find the path's beginning.",
+    "The stag's challenge.",
+    "Fight, or show the Court's token."
+   ],
+   "foes": [
+    [
+     "thorncrown-stag",
+     1
+    ],
+    [
+     "thornling",
+     4
+    ]
+   ],
+   "flags": {
+    "thornwood_trust": 1
+   },
+   "unlocks": [],
+   "status": "seed",
+   "spine": false,
+   "pvp": false,
+   "sessions": 1,
+   "week": null
+  },
+  {
+   "slug": "the-compacts-price",
+   "title": "The Compact's Price",
+   "region": "greyridge",
+   "place": "deepgate",
+   "act": 3,
+   "type": "story",
+   "level": 6,
+   "difficulty": "moderate",
+   "pitch": "Thane Borga Ironsworn will lend the Compact's hammers to the war, if the Guild clears the deep road for her caravans.",
+   "truth": "Deep stalkers have made the deep road a hunting ground. Clearing it ties the Compact to the Guild for the war.",
+   "beats": [
+    "Gate-sergeant Hulda Brake's map.",
+    "The deep road by lantern.",
+    "The stalkers' larder."
+   ],
+   "foes": [
+    [
+     "deep-stalker",
+     2
+    ],
+    [
+     "gloomcap-sporeling",
+     2
+    ]
+   ],
+   "flags": {
+    "compact_favor": 1
+   },
+   "unlocks": [],
+   "status": "seed",
+   "spine": true,
+   "pvp": false,
+   "sessions": 1,
+   "week": null
+  },
+  {
+   "slug": "spores-in-the-water",
+   "title": "Spores in the Water",
+   "region": "underdeep",
+   "place": "gloomcap-warrens",
+   "act": 3,
+   "type": "contract",
+   "level": 6,
+   "difficulty": "moderate",
+   "pitch": "Lanternfall's water tastes of mushrooms, and people are sleeping through the day.",
+   "truth": "Gloomcap sporelings are seeding the cistern. Forager-chief Mabbet Dimwhistle knows a fungus that eats them.",
+   "beats": [
+    "Taste-test the cistern.",
+    "Sporelings in the pipes.",
+    "Plant Mabbet's fungus, or burn the cistern clean."
+   ],
+   "foes": [
+    [
+     "gloomcap-sporeling",
+     6
+    ]
+   ],
+   "flags": {
+    "seal_pressure": -1
+   },
+   "unlocks": [],
+   "status": "seed",
+   "spine": false,
+   "pvp": false,
+   "sessions": 1,
+   "week": null
+  },
+  {
+   "slug": "the-silent-hunt",
+   "title": "The Silent Hunt",
+   "region": "underdeep",
+   "place": "gloomcap-warrens",
+   "act": 3,
+   "type": "standard",
+   "level": 7,
+   "difficulty": "hard",
+   "pitch": "Speaker Nyx Veyl wants the Lanternless brought back alive. It hunts in total darkness.",
+   "truth": "The Lanternless can be made to hear again by breaking its lattice shard. Then it can tell Lanternfall what the lattice wants.",
+   "beats": [
+    "Learn to move without light.",
+    "The stalkers it keeps as hounds.",
+    "Take it alive."
+   ],
+   "foes": [
+    [
+     "lanternless",
+     1
+    ],
+    [
+     "deep-stalker",
+     2
+    ]
+   ],
+   "flags": {
+    "seal_pressure": -1
+   },
+   "unlocks": [],
+   "status": "seed",
+   "spine": false,
+   "pvp": false,
+   "sessions": 1,
+   "week": null
+  },
+  {
+   "slug": "the-muster",
+   "title": "The Muster",
+   "region": "heartlands",
+   "place": "highmere",
+   "act": 4,
+   "type": "story",
+   "level": 7,
+   "difficulty": "gentle",
+   "pitch": "The last sigil is home and the seal is breaking. High Warden Aldric Venn calls every company in Caldreth to Highmere.",
+   "truth": "Every table chooses a war banner (Shield, Lantern, Hammer or Gull) and a task for the coming weeks. Banners decide which war-front quests a table hears about first.",
+   "beats": [
+    "The muster on the Guild Hall steps.",
+    "Choose a banner and a captain.",
+    "The first reports from the north."
+   ],
+   "foes": [],
+   "flags": {
+    "war_readiness": 1
+   },
+   "unlocks": [],
+   "status": "seed",
+   "spine": true,
+   "pvp": false,
+   "sessions": 1,
+   "week": 40
+  },
+  {
+   "slug": "the-hand-marches",
+   "title": "The Hand Marches",
+   "region": "heartlands",
+   "place": "ashen-crossroads",
+   "act": 4,
+   "type": "story",
+   "level": 7,
+   "difficulty": "moderate",
+   "pitch": "The Sleeper's Hand comes out of hiding with banners of its own and marches on the Ashen Crossroads.",
+   "truth": "The march is a feint to pull the Guild south. Its real host is gathering under the Crimson Peaks.",
+   "beats": [
+    "Hold the Crossroads with Old Teodric's Lantern Company.",
+    "Ashbound knights at the bridge.",
+    "Read the orders on a fallen knight."
+   ],
+   "foes": [
+    [
+     "hand-zealot",
+     4
+    ],
+    [
+     "ashbound-knight",
+     2
+    ]
+   ],
+   "flags": {
+    "war_readiness": 1
+   },
+   "unlocks": [],
+   "status": "seed",
+   "spine": true,
+   "pvp": false,
+   "sessions": 1,
+   "week": 41
+  },
+  {
+   "slug": "siege-of-rimeford",
+   "title": "The Siege of Rimeford",
+   "region": "frostmarch",
+   "place": "rimeford",
+   "act": 4,
+   "type": "standard",
+   "level": 7,
+   "difficulty": "hard",
+   "pitch": "The Hand has trapped Rimeford against the frozen lake. Jarl Sigrun Halde asks the Guild to break the siege.",
+   "truth": "A warcaller holds the siege together. Without him the zealots scatter into the snow.",
+   "beats": [
+    "Slip through the siege lines.",
+    "Rally Rimeford's defenders.",
+    "The warcaller on the ice."
+   ],
+   "foes": [
+    [
+     "hand-zealot",
+     4
+    ],
+    [
+     "ashbound-knight",
+     1
+    ],
+    [
+     "hand-warcaller",
+     1
+    ]
+   ],
+   "flags": {
+    "war_readiness": 1
+   },
+   "unlocks": [],
+   "status": "seed",
+   "spine": false,
+   "pvp": false,
+   "sessions": 2,
+   "week": 42
+  },
+  {
+   "slug": "fire-on-cinderhold",
+   "title": "Fire on Cinderhold",
+   "region": "cinderlands",
+   "place": "cinderhold",
+   "act": 4,
+   "type": "standard",
+   "level": 8,
+   "difficulty": "hard",
+   "pitch": "A wyrmblood hulk is smashing Cinderhold's gate, and emberlings pour through the gaps.",
+   "truth": "The hulk was a Cinderhold miner who drank the Wyrm's blood. Forge-thane Ruuk wants him put down quickly.",
+   "beats": [
+    "Hold the gate.",
+    "The hulk breaks through.",
+    "Seal the gate before the drakes arrive."
+   ],
+   "foes": [
+    [
+     "wyrmblood-hulk",
+     1
+    ],
+    [
+     "emberling",
+     4
+    ],
+    [
+     "ashbound-knight",
+     1
+    ]
+   ],
+   "flags": {
+    "drake_brood": -1,
+    "war_readiness": 1
+   },
+   "unlocks": [],
+   "status": "seed",
+   "spine": false,
+   "pvp": false,
+   "sessions": 1,
+   "week": null
+  },
+  {
+   "slug": "the-saltmere-blockade",
+   "title": "The Saltmere Blockade",
+   "region": "brinecoast",
+   "place": "port-saltmere",
+   "act": 4,
+   "type": "standard",
+   "level": 8,
+   "difficulty": "hard",
+   "pitch": "Hand-paid raiders are blockading Port Saltmere. No ship can bring the Saltreach's war supplies in.",
+   "truth": "Captain Mara Quell's Gull Company can break the line if someone deals with the warcaller on the flagship.",
+   "beats": [
+    "Board with the Gull Company.",
+    "Raiders in the rigging.",
+    "The warcaller's last stand on deck."
+   ],
+   "foes": [
+    [
+     "gullwing-raider",
+     4
+    ],
+    [
+     "hand-warcaller",
+     1
+    ]
+   ],
+   "flags": {
+    "coast_safety": 1,
+    "war_readiness": 1
+   },
+   "unlocks": [],
+   "status": "seed",
+   "spine": false,
+   "pvp": false,
+   "sessions": 1,
+   "week": null
+  },
+  {
+   "slug": "oaths-of-the-court",
+   "title": "Oaths of the Court",
+   "region": "thornwood",
+   "place": "packstone-moot",
+   "act": 4,
+   "type": "story",
+   "level": 7,
+   "difficulty": "moderate",
+   "pitch": "The Thornwood Court will only march if every clan swears, and two clans are still feuding.",
+   "truth": "Run only if Trust of the Thornwood Court is 2 or more; otherwise the Court sends no one. A sworn Court brings its archers to the raid.",
+   "beats": [
+    "Call the clans to the Moot.",
+    "Settle the feud.",
+    "The oath under the Hollow Oak."
+   ],
+   "foes": [],
+   "flags": {
+    "thornwood_trust": 1,
+    "war_readiness": 1
+   },
+   "unlocks": [],
+   "status": "seed",
+   "spine": false,
+   "pvp": false,
+   "sessions": 1,
+   "week": null
+  },
+  {
+   "slug": "the-compacts-hammer",
+   "title": "The Compact's Hammer",
+   "region": "greyridge",
+   "place": "hammerdeep-hold",
+   "act": 4,
+   "type": "story",
+   "level": 7,
+   "difficulty": "moderate",
+   "pitch": "Hammerdeep is forging siege engines for the Sealgate, and the Forgeworks' sentries have started attacking the smiths.",
+   "truth": "A Hand rune hidden in the Forgeworks turns the sentries. Runesmith Kell Ashgrip can unwrite it if he's protected.",
+   "beats": [
+    "The forge floor in chaos.",
+    "Guard Kell while he works.",
+    "Roll the engines out."
+   ],
+   "foes": [
+    [
+     "rustbound-sentry",
+     2
+    ],
+    [
+     "knocker",
+     2
+    ]
+   ],
+   "flags": {
+    "compact_favor": 1,
+    "war_readiness": 1
+   },
+   "unlocks": [],
+   "status": "seed",
+   "spine": false,
+   "pvp": false,
+   "sessions": 1,
+   "week": null
+  },
+  {
+   "slug": "the-free-companies-choose",
+   "title": "The Free Companies Choose",
+   "region": "heartlands",
+   "place": "ashen-crossroads",
+   "act": 4,
+   "type": "party",
+   "level": 8,
+   "difficulty": "moderate",
+   "pitch": "The Free Companies will fight for whoever wins their tourney. A Guild party and a Hand party both enter.",
+   "truth": "Player versus player. Three bouts: the joust, the melee and the champion. The winner's side gets the companies on raid night.",
+   "beats": [
+    "The joust.",
+    "The melee.",
+    "The champions."
+   ],
+   "foes": [],
+   "flags": {
+    "war_readiness": 1
+   },
+   "unlocks": [],
+   "status": "seed",
+   "spine": false,
+   "pvp": true,
+   "sessions": 1,
+   "week": null
+  },
+  {
+   "slug": "the-last-drakes",
+   "title": "The Last Drakes",
+   "region": "cinderlands",
+   "place": "mount-kharrow",
+   "act": 4,
+   "type": "elite",
+   "level": 9,
+   "difficulty": "deadly",
+   "pitch": "Two ashfang drakes and a wyrmblood hulk guard the last nest on Kharrow. If they fly on raid night, they fly at the raiders.",
+   "truth": "This is the last chance to lower the drake brood before the raid.",
+   "beats": [
+    "The climb under the smoke.",
+    "Drakes on the wing.",
+    "The hulk at the nest."
+   ],
+   "foes": [
+    [
+     "ashfang-drake",
+     2
+    ],
+    [
+     "wyrmblood-hulk",
+     1
+    ]
+   ],
+   "flags": {
+    "drake_brood": -2
+   },
+   "unlocks": [],
+   "status": "seed",
+   "spine": false,
+   "pvp": false,
+   "sessions": 1,
+   "week": null
+  },
+  {
+   "slug": "kill-the-warcaller",
+   "title": "Kill the Warcaller",
+   "region": "northern-ruins",
+   "place": "black-hollow",
+   "act": 4,
+   "type": "elite",
+   "level": 8,
+   "difficulty": "hard",
+   "pitch": "The Hand's high warcaller is rallying the host in the ruins of the Black Hollow.",
+   "truth": "Without its warcaller the Hand's host arrives at the Sealgate late and leaderless.",
+   "beats": [
+    "Find the war camp.",
+    "Cut through the guard.",
+    "The warcaller and his last knight."
+   ],
+   "foes": [
+    [
+     "hand-warcaller",
+     1
+    ],
+    [
+     "hand-zealot",
+     4
+    ],
+    [
+     "ashbound-knight",
+     1
+    ]
+   ],
+   "flags": {
+    "hand_influence": -1,
+    "seal_pressure": -1
+   },
+   "unlocks": [],
+   "status": "seed",
+   "spine": false,
+   "pvp": false,
+   "sessions": 1,
+   "week": null
+  },
+  {
+   "slug": "the-ward-stones",
+   "title": "The Ward Stones",
+   "region": "glimmering-marsh",
+   "place": "silverfen",
+   "act": 4,
+   "type": "standard",
+   "level": 8,
+   "difficulty": "moderate",
+   "pitch": "The crystal ward is ready, but the stones must be carried to the Sealgate past the Wyrm's dreams.",
+   "truth": "Ember wraiths, the Wyrm's dreams given shape, hunt anything carrying the ward. Every stone delivered counts on raid night.",
+   "beats": [
+    "Load the stones at Silverfen.",
+    "Ember wraiths on the road.",
+    "Set the stones before the gate."
+   ],
+   "foes": [
+    [
+     "ember-wraith",
+     2
+    ],
+    [
+     "hand-zealot",
+     2
+    ]
+   ],
+   "flags": {
+    "crystal_research": 1,
+    "war_readiness": 1
+   },
+   "unlocks": [],
+   "status": "seed",
+   "spine": false,
+   "pvp": false,
+   "sessions": 1,
+   "week": null
+  },
+  {
+   "slug": "scouts-on-the-peaks",
+   "title": "Scouts on the Peaks",
+   "region": "crimson-peaks",
+   "place": "crimson-peaks",
+   "act": 4,
+   "type": "contract",
+   "level": 8,
+   "difficulty": "moderate",
+   "pitch": "The raid needs a map of the Sealgate's approaches. Someone has to climb up and draw it.",
+   "truth": "Wyrmspawn patrol the ridges. A good map is worth a point of war readiness.",
+   "beats": [
+    "Climb the red scree.",
+    "Wyrmspawn on patrol.",
+    "Sketch the gate from the high ridge."
+   ],
+   "foes": [
+    [
+     "wyrmspawn",
+     2
+    ],
+    [
+     "hand-zealot",
+     2
+    ]
+   ],
+   "flags": {
+    "war_readiness": 1
+   },
+   "unlocks": [],
+   "status": "seed",
+   "spine": false,
+   "pvp": false,
+   "sessions": 1,
+   "week": null
+  },
+  {
+   "slug": "the-watch-sigils-song",
+   "title": "The Watch Sigil's Song",
+   "region": "frostmarch",
+   "place": "northern-watchtower",
+   "act": 4,
+   "type": "story",
+   "level": 8,
+   "difficulty": "moderate",
+   "pitch": "Lorekeeper Aelith Snowmere has found the song that wakes the Watch Sigil's full power. It must be sung where the sigil was made.",
+   "truth": "The Watchtower's dead gather to hear it. If the song is finished, the sigil steadies the seal on raid night.",
+   "beats": [
+    "Climb to the old lamp-room.",
+    "The dead come to listen, and some to stop it.",
+    "Finish the song."
+   ],
+   "foes": [
+    [
+     "kingsfall-shade",
+     2
+    ],
+    [
+     "frost-touched-ghoul",
+     2
+    ]
+   ],
+   "flags": {
+    "seal_pressure": -1
+   },
+   "unlocks": [],
+   "status": "seed",
+   "spine": false,
+   "pvp": false,
+   "sessions": 1,
+   "week": null
+  },
+  {
+   "slug": "ash-and-remembrance",
+   "title": "Ash and Remembrance",
+   "region": "heartlands",
+   "place": "highmere",
+   "act": 4,
+   "type": "contract",
+   "level": 7,
+   "difficulty": "gentle",
+   "pitch": "Highmere is full of people fleeing the war. The Guild Hall asks for hands to feed, house and listen to them.",
+   "truth": "A gentle session of small stories. Some refugees saw the Hand's host; one is a deserter who knows the Sealgate's weak stone.",
+   "beats": [
+    "The soup line at the Guild Hall.",
+    "Stories and small kindnesses.",
+    "The deserter's secret."
+   ],
+   "foes": [],
+   "flags": {
+    "war_readiness": 1
+   },
+   "unlocks": [],
+   "status": "seed",
+   "spine": false,
+   "pvp": false,
+   "sessions": 1,
+   "week": null
+  },
+  {
+   "slug": "the-sealgate-breach",
+   "title": "The Sealgate Breach",
+   "region": "crimson-peaks",
+   "place": "sealgate",
+   "act": 4,
+   "type": "world",
+   "level": 9,
+   "difficulty": "deadly",
+   "pitch": "The night before the raid, the Sealgate's ancient warden wakes to keep everyone out.",
+   "truth": "A world quest for every table that can field a party. Each table that breaks the warden opens one more path for the raid.",
+   "beats": [
+    "The march up the red road.",
+    "The warden wakes.",
+    "Hold the breach until dawn."
+   ],
+   "foes": [
+    [
+     "sealgate-warden",
+     1
+    ],
+    [
+     "hand-zealot",
+     4
+    ]
+   ],
+   "flags": {
+    "war_readiness": 1
+   },
+   "unlocks": [],
+   "status": "seed",
+   "spine": true,
+   "pvp": false,
+   "sessions": 1,
+   "week": 48
+  },
+  {
+   "slug": "the-antechamber",
+   "title": "The Antechamber",
+   "region": "crimson-peaks",
+   "place": "sealgate",
+   "act": 4,
+   "type": "world",
+   "level": 9,
+   "difficulty": "deadly",
+   "pitch": "Past the gate lies the Antechamber, where the Wyrm's dreams walk.",
+   "truth": "A world quest: every table that clears the Antechamber lowers the pressure on the seal before raid night.",
+   "beats": [
+    "Into the red hall.",
+    "Ember wraiths and wyrmspawn.",
+    "The Wyrm's breathing, very close."
+   ],
+   "foes": [
+    [
+     "ember-wraith",
+     3
+    ],
+    [
+     "wyrmspawn",
+     3
+    ]
+   ],
+   "flags": {
+    "seal_pressure": -1
+   },
+   "unlocks": [],
+   "status": "seed",
+   "spine": true,
+   "pvp": false,
+   "sessions": 1,
+   "week": 49
+  },
+  {
+   "slug": "sails-to-the-west",
+   "title": "Sails to the West",
+   "region": "brinecoast",
+   "place": "port-saltmere",
+   "act": 4,
+   "type": "contract",
+   "level": 8,
+   "difficulty": "gentle",
+   "pitch": "After the raid, the Saltreach charts point west, past the Galeward Spires. Captain Mara Quell is fitting a ship.",
+   "truth": "An epilogue that opens Season 2. Nothing is found yet; the crew that sails gets its name in the Chronicle.",
+   "beats": [
+    "Fit the ship.",
+    "Choose the crew.",
+    "Sail at dawn."
+   ],
+   "foes": [],
+   "flags": {},
+   "unlocks": [],
+   "status": "seed",
+   "spine": false,
+   "pvp": false,
+   "sessions": 1,
+   "week": 52
   }
  ],
  "creatures": [
@@ -5479,6 +7308,1646 @@
     ],
     "notes": "Breaking the lattice weakens the Wyrm: lower Seal pressure by 2."
    }
+  },
+  {
+   "id": "hand-zealot",
+   "kind": "creature",
+   "name": "Hand zealot",
+   "region": "crimson-peaks",
+   "draft": true,
+   "player": {
+    "art": "art/hand-zealot.jpg",
+    "subtitle": "",
+    "description": "A cultist in soot-grey with a red hand painted over the mouth, carrying a hooked spear and no fear at all.",
+    "danger": 2,
+    "where": "The Sleeper's Hand war host",
+    "tell": "They chant the same three words, and the chant gets faster as they close in."
+   },
+   "gm": {
+    "tier": "Minion",
+    "level": 1,
+    "hp": "11",
+    "guard": 14,
+    "move": "6",
+    "init": "+2",
+    "resists": [
+     "+1",
+     "+2",
+     "+1",
+     "0",
+     "+1",
+     "+1"
+    ],
+    "actions": [
+     "Hooked spear +4, 1d6+3, reach 2."
+    ],
+    "traits": [
+     "Swarm: +1 to hit for each other zealot adjacent to the same target (maximum +2).",
+     "Zealots don't flee while a warcaller can see them."
+    ],
+    "morale": "Fearless near a warcaller, otherwise Checks",
+    "weak": "",
+    "resistant": "",
+    "loot": [
+     "Rough Cloth",
+     "a red-hand charm"
+    ],
+    "notes": ""
+   }
+  },
+  {
+   "id": "ashbound-knight",
+   "kind": "creature",
+   "name": "Ashbound knight",
+   "region": "crimson-peaks",
+   "draft": true,
+   "player": {
+    "art": "art/ashbound-knight.jpg",
+    "subtitle": "",
+    "description": "A knight in blackened plate filled with ash, visor glowing faintly, who fights without a word.",
+    "danger": 3,
+    "where": "The Sleeper's Hand war host",
+    "tell": "Ash trickles from the joints of its armor when it raises its shield."
+   },
+   "gm": {
+    "tier": "Standard",
+    "level": 1,
+    "hp": "27",
+    "guard": 16,
+    "move": "5",
+    "init": "0",
+    "resists": [
+     "+3",
+     "0",
+     "+3",
+     "0",
+     "+2",
+     "+1"
+    ],
+    "actions": [
+     "Greatsword +5, 1d10+4.",
+     "Shield wall (quick action): until its next turn, adjacent allies get +1 Guard."
+    ],
+    "traits": [
+     "Ash-filled: the first time it would drop, it stays standing at 1 HP and its next attack has Strain.",
+     "Cold water poured through the visor (an action next to it) puts it down for good."
+    ],
+    "morale": "Fearless (bound)",
+    "weak": "Frost",
+    "resistant": "Fire",
+    "loot": [
+     "Iron Ore",
+     "blackened plate (salvage)"
+    ],
+    "notes": ""
+   }
+  },
+  {
+   "id": "hand-warcaller",
+   "kind": "creature",
+   "name": "Hand warcaller",
+   "region": "crimson-peaks",
+   "draft": true,
+   "player": {
+    "art": "art/hand-warcaller.jpg",
+    "subtitle": "",
+    "description": "A broad cultist captain with a war horn made from a drake's horn and a voice that carries across a valley.",
+    "danger": 4,
+    "where": "The Sleeper's Hand war host",
+    "tell": "Before every charge it blows two short notes and one long."
+   },
+   "gm": {
+    "tier": "Elite",
+    "level": 1,
+    "hp": "44",
+    "guard": 15,
+    "move": "5",
+    "init": "+1",
+    "resists": [
+     "+3",
+     "+1",
+     "+2",
+     "+1",
+     "+2",
+     "+4"
+    ],
+    "actions": [
+     "Drake-horn mace +6, 1d8+8."
+    ],
+    "traits": [
+     "War horn (once per round, quick action): every Hand ally that can hear it moves 2 squares and gets +1 to hit until the end of its next turn.",
+     "Take the horn (Sleight of Hand vs 15, or drop it to half HP and grab it) and the zealots lose heart: they check morale at once."
+    ],
+    "morale": "Elite",
+    "weak": "",
+    "resistant": "",
+    "loot": [
+     "a drake-horn war horn",
+     "Red Gold",
+     "battle orders for the Hand's host"
+    ],
+    "notes": ""
+   }
+  },
+  {
+   "id": "wyrmblood-hulk",
+   "kind": "creature",
+   "name": "Wyrmblood hulk",
+   "region": "cinderlands",
+   "draft": true,
+   "player": {
+    "art": "art/wyrmblood-hulk.jpg",
+    "subtitle": "",
+    "description": "Once a miner, now twice a man's size, skin cracked like cooling lava where the Wyrm's blood runs under it.",
+    "danger": 4,
+    "where": "Kharrow and the war fronts",
+    "tell": "The cracks in its skin flare before it swings, bright enough to read by."
+   },
+   "gm": {
+    "tier": "Elite",
+    "level": 1,
+    "hp": "48",
+    "guard": 14,
+    "move": "5",
+    "init": "-1",
+    "resists": [
+     "+5",
+     "-1",
+     "+4",
+     "-2",
+     "+1",
+     "0"
+    ],
+    "actions": [
+     "Slag fists +6, 1d10+7.",
+     "Burst (recharge 5-6, action): every creature within 2 squares Resists Vigor vs 14 or takes 2d6 fire (half on a success)."
+    ],
+    "traits": [
+     "Molten blood: a creature that hits it with a melee attack takes 2 fire.",
+     "Anyone who knew the miner (Forge-thane Ruuk, War-chief Askra) can call his name: once per fight he loses his next turn."
+    ],
+    "morale": "Fearless (maddened)",
+    "weak": "Frost",
+    "resistant": "Fire",
+    "loot": [
+     "Ember Shard",
+     "a wyrmblood vial (Epic alchemy reagent)"
+    ],
+    "notes": "A tragedy as much as a monster. Cinderhold will hold a funeral if his body is brought home."
+   }
+  },
+  {
+   "id": "ember-wraith",
+   "kind": "creature",
+   "name": "Ember wraith",
+   "region": "crimson-peaks",
+   "draft": true,
+   "player": {
+    "art": "art/ember-wraith.jpg",
+    "subtitle": "",
+    "description": "A shape of drifting sparks in the outline of someone the watcher once lost.",
+    "danger": 3,
+    "where": "The Antechamber and the roads to the Sealgate",
+    "tell": "It wears the face of someone you remember, and says your name in their voice."
+   },
+   "gm": {
+    "tier": "Standard",
+    "level": 1,
+    "hp": "25",
+    "guard": 15,
+    "move": "6 flying",
+    "init": "+3",
+    "resists": [
+     "-2",
+     "+3",
+     "+1",
+     "+1",
+     "+3",
+     "+2"
+    ],
+    "actions": [
+     "Searing touch +5, 1d8+4 fire."
+    ],
+    "traits": [
+     "Dream-shape: the first creature it attacks each fight Resists Insight vs 13 or has Strain on attacks against it until the end of its next turn.",
+     "Wind or water scatters it: a blast or a bucket of water makes it lose its next move."
+    ],
+    "morale": "Fearless (a dream)",
+    "weak": "Frost",
+    "resistant": "Fire",
+    "loot": [
+     "Glimmer Dust",
+     "Ember Shard"
+    ],
+    "notes": ""
+   }
+  },
+  {
+   "id": "sealgate-warden",
+   "kind": "creature",
+   "name": "The Sealgate Warden",
+   "region": "crimson-peaks",
+   "draft": true,
+   "player": {
+    "art": "art/sealgate-warden.jpg",
+    "subtitle": "",
+    "description": "A titan of red stone and bronze set into the gate itself, carved by the old kingdom to keep everyone out, forever.",
+    "danger": 5,
+    "where": "The Sealgate",
+    "tell": "The five sigil-sockets on its chest light one by one as it wakes."
+   },
+   "gm": {
+    "tier": "Boss",
+    "level": 1,
+    "hp": "20 x players",
+    "guard": 16,
+    "move": "4",
+    "init": "0",
+    "resists": [
+     "+5",
+     "-1",
+     "+5",
+     "+1",
+     "+3",
+     "+2"
+    ],
+    "actions": [
+     "Gate fist +7, 1d10+5, reach 2. Attacks once per two adventurers each turn (3: one, 4-5: two, 6: three)."
+    ],
+    "traits": [
+     "Old orders: it attacks the nearest creature that carries a sigil-touched item first.",
+     "At half HP, the gate behind it cracks: every creature within 3 squares Resists Grace vs 14 or is knocked Prone and takes 2d6. This happens once.",
+     "Its five sockets (Guard 14, 8 HP each) can be broken from beside it. Each one broken gives every attacker +1 damage against it."
+    ],
+    "morale": "Fearless (construct)",
+    "weak": "Lightning",
+    "resistant": "",
+    "loot": [
+     "Bronze plating (Rare crafting)",
+     "a socket stone"
+    ],
+    "notes": "Not evil: built to keep the Wyrm in and everyone else out. A Lorekeeper's command phrase (Whitethorn's records) makes it kneel for one round."
+   }
   }
- ]
+ ],
+ "events": [
+  {
+   "month": 1,
+   "weeks": [
+    3,
+    4
+   ],
+   "name": "The Lantern Fair",
+   "region": "heartlands",
+   "place": "highmere",
+   "kind": "festival",
+   "pitch": "Highmere hangs a lantern for every Guild member. Fairground games, a lantern-boat race on the river and a masked dance at the Guild Hall.",
+   "activities": [
+    "Fairground games: three quick skill contests (strength, aim, wits) against other tables' best scores.",
+    "The lantern-boat race on the Bell river (a chase scene).",
+    "The masked dance, where a Hand agent is passing messages. Spot them without causing a scene."
+   ],
+   "results": "If more than half the tables spot the agent: Hand influence -1.",
+   "reward": "Title: Lantern-bearer. A paper lantern trinket."
+  },
+  {
+   "month": 2,
+   "weeks": [
+    7,
+    8
+   ],
+   "name": "The Frozen Toll",
+   "region": "frostmarch",
+   "place": "old-kings-road",
+   "kind": "hardship",
+   "pitch": "Snow closes the Old King's Road. Rimeford is cut off and running out of firewood.",
+   "activities": [
+    "Dig out a stranded wagon train before nightfall.",
+    "Sled-run firewood across the frozen lake.",
+    "Snowveil hares and rime wolves follow the sleds."
+   ],
+   "results": "Count the loads delivered by all tables. 10 or more: Rimeford welcomes the Guild (Act 2 starts with Rimeford discovered).",
+   "reward": "Title: Snowbreaker. A pair of fur mittens."
+  },
+  {
+   "month": 3,
+   "weeks": [
+    11,
+    12
+   ],
+   "name": "The Founders' Market",
+   "region": "heartlands",
+   "place": "highmere",
+   "kind": "market",
+   "pitch": "Traders from every region come to Highmere for three days. Rare stock, crafting contests and a thieves' guild that wants its cut.",
+   "activities": [
+    "The crafting contest: bring a crafted item and a story about it.",
+    "Rare stock: each table rolls once on a random region's loot to buy at list price.",
+    "Stop the pickpocket ring before the last day."
+   ],
+   "results": "If the ring is caught: Merchant route to Highmere +1. The Auction Hall's fee is waived for the market's week.",
+   "reward": "Title: Market-friend. A brass trade token."
+  },
+  {
+   "month": 4,
+   "weeks": [
+    15,
+    16
+   ],
+   "name": "The Thaw Floods",
+   "region": "glimmering-marsh",
+   "place": "silverfen",
+   "kind": "disaster",
+   "pitch": "Snowmelt floods the Glimmering Marsh. Silverfen's scholars must move their crystals to high ground before the water takes them.",
+   "activities": [
+    "Punt crystals out through the flood.",
+    "Rescue Reedholm families from the rooftops.",
+    "Mirrorfin eels follow the floodwater into the village."
+   ],
+   "results": "Count the crystal crates saved. 8 or more: Silverfen crystal research +1.",
+   "reward": "Title: Flood-runner. A cork float charm."
+  },
+  {
+   "month": 5,
+   "weeks": [
+    19,
+    20
+   ],
+   "name": "The Packstone Moot",
+   "region": "thornwood",
+   "place": "packstone-moot",
+   "kind": "festival",
+   "pitch": "Every beastkin clan in the Thornwood gathers for the spring Moot. Outsiders are welcome for the first time in a generation.",
+   "activities": [
+    "The great chase through the birches.",
+    "Gift-giving: what a table brings says what the Guild thinks of the clans.",
+    "A quarrel between two clans that could end the Moot early."
+   ],
+   "results": "If most tables settle the quarrel: Trust of the Thornwood Court +1.",
+   "reward": "Title: Moot-guest. A clan feather."
+  },
+  {
+   "month": 6,
+   "weeks": [
+    23,
+    24
+   ],
+   "name": "Sail Day",
+   "region": "brinecoast",
+   "place": "port-saltmere",
+   "kind": "festival",
+   "pitch": "Port Saltmere's regatta: every ship that can float races to the Reefward and back.",
+   "activities": [
+    "Crew a boat in the regatta (a chase with sailing checks).",
+    "The reefkin's dive contest.",
+    "Wreckers plan to sink the leading boat."
+   ],
+   "results": "If the wreckers are caught: Safety of the Brinecoast +1.",
+   "reward": "Title: Saltmere Sailor. A knotted cord bracelet."
+  },
+  {
+   "month": 7,
+   "weeks": [
+    27,
+    28
+   ],
+   "name": "The Ashfall",
+   "region": "cinderlands",
+   "place": "cinderhold",
+   "kind": "disaster",
+   "pitch": "Mount Kharrow erupts. Ash falls on the Cinderlands for a week, and the drakes hunt in the dark.",
+   "activities": [
+    "Lead Smokeveil's herds to shelter.",
+    "Hold Cinderhold's water cisterns against ash-maddened emberlings.",
+    "A drake swoops on the evacuation road."
+   ],
+   "results": "If at least half the tables keep the herds safe: Drake brood -1 (the drakes go hungry).",
+   "reward": "Title: Ash-walker. A shard of volcanic glass."
+  },
+  {
+   "month": 8,
+   "weeks": [
+    31,
+    32
+   ],
+   "name": "The Deep Market",
+   "region": "underdeep",
+   "place": "lanternfall",
+   "kind": "market",
+   "pitch": "Once a year Lanternfall opens its market to the surface. Deep-glass, spore-silk and things that don't exist above ground.",
+   "activities": [
+    "Barter with deep elves who only trade secrets.",
+    "The lamplighters' race through the dark.",
+    "Someone is selling lattice shards. Find out who."
+   ],
+   "results": "If the shard-seller is found: Seal pressure -1.",
+   "reward": "Title: Deep-trader. A deep-glass bead."
+  },
+  {
+   "month": 9,
+   "weeks": [
+    35,
+    36
+   ],
+   "name": "Kingsfall Remembrance",
+   "region": "northern-ruins",
+   "place": "kingsfall",
+   "kind": "mystery",
+   "pitch": "On the anniversary of the old kingdom's fall, the ghosts of Kingsfall walk openly for one night.",
+   "activities": [
+    "Listen to the ghosts' stories and learn one true thing about the sigils.",
+    "Lay the restless to rest with their names.",
+    "Hollow lanterns come to snuff the ghosts out."
+   ],
+   "results": "Each table that lays three ghosts to rest: Seal pressure -1, to a total of -2.",
+   "reward": "Title: Rememberer. A pressed grave-flower."
+  },
+  {
+   "month": 10,
+   "weeks": [
+    39,
+    40
+   ],
+   "name": "Hollow Night",
+   "region": "heartlands",
+   "place": "highmere",
+   "kind": "invasion",
+   "pitch": "The Sleeper's Hand's holy night. Fires burn on every hill, and the Hand's agents strike all over Caldreth at once.",
+   "activities": [
+    "Protect a village from a Hand raid (each table picks a region).",
+    "Put out the signal fires before they reach the Peaks.",
+    "Unmask an agent inside the Guild Hall."
+   ],
+   "results": "Count the villages protected. More protected than lost: War readiness +1. More lost: Seal pressure +1.",
+   "reward": "Title: Hollow-watcher. A blackened candle stub."
+  },
+  {
+   "month": 11,
+   "weeks": [
+    43,
+    44
+   ],
+   "name": "The Great Muster",
+   "region": "heartlands",
+   "place": "ashen-crossroads",
+   "kind": "war",
+   "pitch": "Every banner in Caldreth gathers at the Ashen Crossroads for drill, oaths and a roll-call before the march north.",
+   "activities": [
+    "Drill with the Free Companies (a training fight with no Downed penalties).",
+    "Swear the war oath: each adventurer names what they fight for.",
+    "Supply problems: find the missing wagons."
+   ],
+   "results": "Each table that finds its missing wagons: War readiness +1, to a total of +2.",
+   "reward": "Title: Sworn of the Muster. A war-ribbon in the table's banner colors."
+  },
+  {
+   "month": 12,
+   "weeks": [
+    51,
+    52
+   ],
+   "name": "The Night After",
+   "region": "heartlands",
+   "place": "highmere",
+   "kind": "festival",
+   "pitch": "Whatever happened at the Sealgate, Caldreth gathers to remember it: a feast, a vigil, and the Chronicle read aloud.",
+   "activities": [
+    "The feast and the toasts: each adventurer tells one story from the season.",
+    "The vigil for the fallen.",
+    "Captain Mara Quell's ship is loading for the west (Season 2 sign-up)."
+   ],
+   "results": "No world change. The season's story is written into the Chronicle.",
+   "reward": "Title: of the First Season. A Season 1 Guild pin."
+  }
+ ],
+ "board": {
+  "goals": [
+   {
+    "id": "hunt",
+    "titles": [
+     "Hunt the {foe}",
+     "The {foe} Problem",
+     "A Bounty on the {foe}"
+    ],
+    "mix": "beast",
+    "pitch": "{patron} wants the {foe} that has been troubling {site} killed or driven off.",
+    "beats": [
+     "Hear {patron} out and find the first signs at {site}.",
+     "Track it and choose where to meet it.",
+     "The {foe}, on ground you picked or ground it picked."
+    ]
+   },
+   {
+    "id": "clear",
+    "titles": [
+     "Clear {site}",
+     "Nest at {site}",
+     "Trouble at {site}"
+    ],
+    "mix": "pack",
+    "pitch": "{site} is overrun with {foes}. {patron} needs it cleared before the week is out.",
+    "beats": [
+     "Scout {site} and count what's there.",
+     "Clear the outer part without being swarmed.",
+     "The heart of the nest."
+    ]
+   },
+   {
+    "id": "escort",
+    "titles": [
+     "Escort to {site}",
+     "The {cargo} Run",
+     "Safe Passage"
+    ],
+    "mix": "mixed",
+    "pitch": "{patron} needs {cargo} taken safely to {site}. The last escort didn't come back.",
+    "beats": [
+     "Load up and meet the drovers.",
+     "Trouble on the road: an obstacle that slows everyone down.",
+     "The ambush near {site}."
+    ]
+   },
+   {
+    "id": "recover",
+    "titles": [
+     "Recover the {item}",
+     "Lost at {site}",
+     "What Was Left Behind"
+    ],
+    "mix": "guarded",
+    "pitch": "{patron} lost {item} at {site}. It must come back intact.",
+    "beats": [
+     "Learn what happened from {patron}.",
+     "Get into {site}.",
+     "Find {item}, and whatever is sitting on it."
+    ]
+   },
+   {
+    "id": "rescue",
+    "titles": [
+     "Find {person}",
+     "Missing near {site}",
+     "Bring Them Home"
+    ],
+    "mix": "mixed",
+    "pitch": "{person} went to {site} three days ago and hasn't come back. {patron} is paying for news, good or bad.",
+    "beats": [
+     "Last-seen place and a trail.",
+     "{site}, and signs of a struggle.",
+     "{person}, alive, and what has them."
+    ]
+   },
+   {
+    "id": "defend",
+    "titles": [
+     "Hold {site}",
+     "Until Dawn",
+     "The Night Watch"
+    ],
+    "mix": "pack",
+    "pitch": "Something comes to {site} every night. {patron} needs it held until dawn, just once, so the workers can finish.",
+    "beats": [
+     "Prepare the ground before dark.",
+     "The first wave tests the defenses.",
+     "The last wave, and what leads it."
+    ]
+   },
+   {
+    "id": "investigate",
+    "titles": [
+     "What Happened at {site}?",
+     "Quiet at {site}",
+     "The {site} Question"
+    ],
+    "mix": "mixed",
+    "pitch": "{site} has gone quiet and nobody will say why. {patron} wants the truth before rumors spread.",
+    "beats": [
+     "Witnesses who disagree.",
+     "Clues at {site} that point somewhere unexpected.",
+     "The culprit, cornered."
+    ]
+   },
+   {
+    "id": "deliver",
+    "titles": [
+     "A Letter for {person}",
+     "Sealed and Urgent",
+     "The Long Way Round"
+    ],
+    "mix": "none",
+    "pitch": "{patron} needs a sealed letter in the hands of {person} at {site} by tomorrow night. Nobody else may read it.",
+    "beats": [
+     "Take the letter and the warnings that come with it.",
+     "A hazard on the way: weather, terrain or a toll.",
+     "Someone wants that letter; deal with them without a fight if you can."
+    ]
+   },
+   {
+    "id": "survey",
+    "titles": [
+     "Map {site}",
+     "For the Guild Cartographers",
+     "Fill in the Blank Space"
+    ],
+    "mix": "pack",
+    "pitch": "The Guild's map of {site} is fifty years out of date. {patron} will pay map-keeper rates for a new one.",
+    "beats": [
+     "Plan the route and the measurements.",
+     "Hazards: three skill checks the whole party shares.",
+     "What lives there now."
+    ]
+   },
+   {
+    "id": "gather",
+    "titles": [
+     "Gather {material}",
+     "A Crafter's Order",
+     "Fresh {material}"
+    ],
+    "mix": "pack",
+    "pitch": "{patron} pays well for fresh {material}, and the best of it grows or lies at {site}.",
+    "beats": [
+     "Learn how to collect it without spoiling it.",
+     "Collect it at {site} (a skill check per adventurer).",
+     "The things that live there object."
+    ]
+   }
+  ],
+  "twists": [
+   "A rival party from another Guild table is after the same job. Race them, or work together and split the pay.",
+   "The patron lied about one thing. It isn't a crime, but it changes what the job is really about.",
+   "Weather turns: everyone has Strain on Perception until shelter is found.",
+   "The foes are being driven by something bigger that isn't here yet. Leave a clue for a future quest.",
+   "A local child has followed the party and won't go home.",
+   "Halfway through, the patron sends a runner: the pay is doubled if it's done before nightfall.",
+   "One of the foes wants to surrender and has something to say.",
+   "The job site has something valuable nobody mentioned (one roll on the region's loot).",
+   "A Sleeper's Hand agent is watching from a distance and runs when spotted.",
+   "Nothing is what it seems: the 'monsters' were defending their young."
+  ],
+  "boards": {
+   "heartlands": {
+    "code": "HL",
+    "from_act": 1,
+    "patrons": [
+     "Quartermaster Bram",
+     "Alewife Gerta Hobb of Emberfall",
+     "Ferrywarden Pipkin Rush",
+     "Old Teodric of the Lantern Company",
+     "a worried farmer named Corrin",
+     "the Highmere wardens' sergeant"
+    ],
+    "sites": [
+     "the old mill above Emberfall",
+     "the Bellwater weir",
+     "the Tumblehill orchards",
+     "a burned waystation on the Ashen Road",
+     "the Highmere sewers",
+     "the chalk pits south of the Crossroads",
+     "the Kingsmile milestones",
+     "the hedge-maze at the Copper Kettle"
+    ],
+    "items": [
+     "a wagon of salt",
+     "the Emberfall harvest ledger",
+     "a lantern from the Lantern Company",
+     "a wedding ring",
+     "the ferry's iron chain key"
+    ],
+    "people": [
+     "a carter named Wil",
+     "Gerta Hobb's nephew",
+     "a Guild runner",
+     "the miller's daughter",
+     "an old road-warden"
+    ],
+    "cargo": [
+     "grain",
+     "ale casks",
+     "lamp oil",
+     "letters for the Guild"
+    ],
+    "materials": [
+     "Moonpetal",
+     "Rough Hide",
+     "Iron Ore",
+     "honeycomb"
+    ],
+    "twists": [
+     "The bandits left a mark only Rusk's old crew uses.",
+     "The orchard sprites are fond of the party and follow them home.",
+     "A cart has broken down on the only bridge."
+    ]
+   },
+   "glimmering-marsh": {
+    "code": "GM",
+    "from_act": 1,
+    "patrons": [
+     "Mother Wren",
+     "Scholar Ines Varo",
+     "Reeve Grusha Mudfoot",
+     "Old Fennick Weedwhistle",
+     "a Silverfen eel-fisher"
+    ],
+    "sites": [
+     "the Glasswater shallows",
+     "a drowned chapel in the reeds",
+     "the Mossback ferry landing",
+     "the eel traps east of Reedholm",
+     "a crystal bank that hums at night",
+     "the peat cuttings",
+     "the heron rookery",
+     "a sunken causeway"
+    ],
+    "items": [
+     "a crystal-cutting kit",
+     "the abbey's tide-chart",
+     "Mother Wren's lost spectacles",
+     "a punt full of herbs",
+     "a drowned bell clapper"
+    ],
+    "people": [
+     "an apprentice scholar",
+     "Fennick's grandson",
+     "a reed-cutter",
+     "a pilgrim from Highmere",
+     "a marsh orc courier"
+    ],
+    "cargo": [
+     "crystal shards",
+     "dried herbs",
+     "eel barrels",
+     "medicines"
+    ],
+    "materials": [
+     "Glimmer Dust",
+     "Marsh Water",
+     "Moonpetal",
+     "reed-silk"
+    ],
+    "twists": [
+     "The water rises a hand's width every hour.",
+     "A fenwisp is leading the party somewhere on purpose.",
+     "The crystals hum louder when someone lies."
+    ]
+   },
+   "greyridge": {
+    "code": "GR",
+    "from_act": 1,
+    "patrons": [
+     "Foreman Dagna",
+     "Thane Borga Ironsworn",
+     "Tinker Brassjaw",
+     "Runesmith Kell Ashgrip",
+     "Mother-Forge Unit Seven"
+    ],
+    "sites": [
+     "Whisperstone's upper galleries",
+     "a flooded side-shaft",
+     "the Spoil Heaps",
+     "the old ore-cart line",
+     "a collapsed forge",
+     "the Compact's toll bridge",
+     "a bat-choked chimney",
+     "the Deepgate's outer hall"
+    ],
+    "items": [
+     "a dwarven survey rod",
+     "a crate of blasting powder",
+     "the Forgeworks' master key",
+     "a runestone",
+     "a miner's lucky hammer"
+    ],
+    "people": [
+     "a young miner",
+     "a lost knocker-catcher",
+     "a Compact clerk",
+     "an ironforged messenger",
+     "Dagna's cousin"
+    ],
+    "cargo": [
+     "ore",
+     "tools",
+     "powder kegs",
+     "forged parts"
+    ],
+    "materials": [
+     "Iron Ore",
+     "Glimmer Dust",
+     "copper",
+     "cave moss"
+    ],
+    "twists": [
+     "The tunnels echo, and the echo answers.",
+     "A knocker is willing to trade information for shiny things.",
+     "The floor is weaker than it looks: an Athletics check or a fall."
+    ]
+   },
+   "thornwood": {
+    "code": "TW",
+    "from_act": 2,
+    "patrons": [
+     "Warden Ilsevel",
+     "Packmother Hrenna",
+     "Elder Thistledown",
+     "Moot-caller Fenn Lacewing",
+     "a woodfoot charcoal-burner"
+    ],
+    "sites": [
+     "the bramble wall on the south trail",
+     "a moth-lit glade",
+     "the Packstone hunting grounds",
+     "a ring of standing birches",
+     "an old woodcutter's camp",
+     "the badger hills",
+     "a stream that runs backward",
+     "the orchard at Briarwatch"
+    ],
+    "items": [
+     "a carved clan totem",
+     "a bow of living wood",
+     "a jar of moth-light",
+     "a sylph's song-reed",
+     "a Court message-leaf"
+    ],
+    "people": [
+     "a rabbitkin scout",
+     "a wolfkin cub",
+     "a Court messenger",
+     "a lost Highmere hunter",
+     "a sylph who flew too far"
+    ],
+    "cargo": [
+     "honey",
+     "living-wood saplings",
+     "Court gifts",
+     "healing moss"
+    ],
+    "materials": [
+     "Moonpetal",
+     "Rough Hide",
+     "living-wood bark",
+     "moth-silk"
+    ],
+    "twists": [
+     "The trees are listening and will tell the Court everything.",
+     "A beastkin clan claims the job site as theirs.",
+     "Fire is forbidden here, even to fight."
+    ]
+   },
+   "frostmarch": {
+    "code": "FM",
+    "from_act": 2,
+    "patrons": [
+     "Jarl Sigrun Halde",
+     "Ice-speaker Gorrak",
+     "Lorekeeper Aelith Snowmere",
+     "Sergeant Hale",
+     "a Rimeford trapper"
+    ],
+    "sites": [
+     "a Watch fort on the King's Road",
+     "the frozen lake's fishing huts",
+     "a cairn line in the snow",
+     "the Rimeford woodlots",
+     "an ice cave",
+     "the old Watch beacon",
+     "a snowbound pass",
+     "the Whitethorn gardens under ice"
+    ],
+    "items": [
+     "a Watch banner",
+     "a sled of furs",
+     "a frost-elf tuning fork",
+     "Hale's old sword",
+     "a box of Watch records"
+    ],
+    "people": [
+     "a trapper",
+     "a frost orc ice-fisher",
+     "a Whitethorn page",
+     "a Watch deserter",
+     "a herder's child"
+    ],
+    "cargo": [
+     "grain",
+     "firewood",
+     "furs",
+     "lamp oil"
+    ],
+    "materials": [
+     "Rough Hide",
+     "frost-lichen",
+     "Iron Ore",
+     "elk horn"
+    ],
+    "twists": [
+     "A whiteout: the party can't see more than 3 squares.",
+     "The ice cracks under heavy armor.",
+     "The dead here only rise when someone speaks."
+    ]
+   },
+   "brinecoast": {
+    "code": "BC",
+    "from_act": 2,
+    "patrons": [
+     "Harbormistress Ysolde Brine",
+     "Captain Mara Quell",
+     "Pearl-speaker Ommu",
+     "Eyrie-mother Kesska",
+     "a Saltmere fishwife"
+    ],
+    "sites": [
+     "the Saltmere docks at low tide",
+     "a sea cave",
+     "the Reefward shallows",
+     "a wreck on the outer rocks",
+     "the gull cliffs",
+     "a smugglers' stair",
+     "the salt pans",
+     "a lighthouse with no keeper"
+    ],
+    "items": [
+     "a ship's log",
+     "a chest of Saltreach pearls",
+     "a harbor seal",
+     "a captain's compass",
+     "a reefkin song-shell"
+    ],
+    "people": [
+     "a cabin boy",
+     "a reefkin diver",
+     "a Gull Company sailor",
+     "a customs clerk",
+     "an eaglekin fledgling"
+    ],
+    "cargo": [
+     "salt",
+     "pearls",
+     "fish",
+     "ship's timber"
+    ],
+    "materials": [
+     "coral",
+     "Marsh Water",
+     "sea-glass",
+     "Rough Hide"
+    ],
+    "twists": [
+     "The tide turns halfway through: half the map floods.",
+     "The crew who hired the party are secretly wreckers.",
+     "A storm rolls in: lightning strikes the tallest creature each round on a 6."
+    ]
+   },
+   "cinderlands": {
+    "code": "CL",
+    "from_act": 3,
+    "patrons": [
+     "Forge-thane Ruuk Embermantle",
+     "War-chief Askra",
+     "Smoke-reader Vesh",
+     "a Cinderhold glassblower",
+     "a smokeborn herder"
+    ],
+    "sites": [
+     "the slag pits",
+     "a lava tube",
+     "the herd pastures under ash",
+     "a glassworks on the flats",
+     "Kharrow's lower vents",
+     "a sulfur spring",
+     "an abandoned ember-dwarf outpost",
+     "the obsidian fields"
+    ],
+    "items": [
+     "a glass lens",
+     "a drake-shell shield",
+     "an ember-dwarf forge seal",
+     "Vesh's smoke-mirror",
+     "a crate of fire salts"
+    ],
+    "people": [
+     "an ash orc scout",
+     "a glassblower's apprentice",
+     "a smokeborn child",
+     "a herder",
+     "an ember dwarf exile"
+    ],
+    "cargo": [
+     "glass",
+     "fire salts",
+     "obsidian",
+     "water casks"
+    ],
+    "materials": [
+     "Ember Shard",
+     "obsidian",
+     "fire salts",
+     "Rough Hide"
+    ],
+    "twists": [
+     "The ground is hot: anyone who stays still ends their turn taking 1 fire.",
+     "Kharrow rumbles: everyone Resists Grace vs 12 or falls Prone.",
+     "Ash orcs and ember dwarves both claim the reward."
+    ]
+   },
+   "northern-ruins": {
+    "code": "NR",
+    "from_act": 3,
+    "patrons": [
+     "a Guild scout captain",
+     "High Warden Aldric Venn's aide",
+     "a Kingsfall relic-hunter",
+     "Lorekeeper Aelith Snowmere",
+     "a Free Company sergeant"
+    ],
+    "sites": [
+     "a ruined guard tower",
+     "the Kingsfall crypt steps",
+     "a briar-choked courtyard",
+     "a burned Hand camp",
+     "the old royal road",
+     "a collapsed chapel",
+     "the lantern line at the Hollow's edge",
+     "a sunken throne-room"
+    ],
+    "items": [
+     "a royal seal",
+     "a scout's report",
+     "a Hand ritual knife",
+     "a crown fragment",
+     "a herald's horn"
+    ],
+    "people": [
+     "a missing scout",
+     "a relic-hunter",
+     "a Hand defector",
+     "a Free Company runner",
+     "a Kingsfall ghost's last descendant"
+    ],
+    "cargo": [
+     "siege tools",
+     "medicines",
+     "scout supplies",
+     "relics for the vault"
+    ],
+    "materials": [
+     "Glimmer Dust",
+     "Iron Ore",
+     "grave-moss",
+     "ash-glass"
+    ],
+    "twists": [
+     "The dead here remember the old king and obey anyone who wears his colors.",
+     "The Hand is watching: Seal pressure rises by 1 if the party is seen.",
+     "The ruins shift at night: the way back is different."
+    ]
+   },
+   "underdeep": {
+    "code": "UD",
+    "from_act": 3,
+    "patrons": [
+     "Speaker Nyx Veyl",
+     "Deepwarden Holt Gravelbeard",
+     "Forager-chief Mabbet Dimwhistle",
+     "Gate-sergeant Hulda Brake",
+     "a Lanternfall lamplighter"
+    ],
+    "sites": [
+     "a fungus forest",
+     "the deep road",
+     "a crystal grotto",
+     "a flooded cistern",
+     "the lamplighters' tunnels",
+     "a stalker's larder",
+     "a mushroom farm",
+     "the edge of the Pale Lattice"
+    ],
+    "items": [
+     "a lantern of deep-glass",
+     "a spore-sample case",
+     "a Compact toll-token",
+     "a deep-elf map",
+     "a lattice shard in a lead box"
+    ],
+    "people": [
+     "a cavefoot forager",
+     "a lamplighter",
+     "a deep dwarf miner",
+     "a deep elf listener",
+     "a lost surface trader"
+    ],
+    "cargo": [
+     "lamp oil",
+     "mushrooms",
+     "deep-glass",
+     "Compact iron"
+    ],
+    "materials": [
+     "Glimmer Dust",
+     "cave moss",
+     "deep-glass",
+     "spore-silk"
+    ],
+    "twists": [
+     "Total darkness: no light works for the first scene.",
+     "The lattice hums, and everyone hears the Wyrm's heartbeat.",
+     "The foragers want the creatures alive."
+    ]
+   },
+   "crimson-peaks": {
+    "code": "CP",
+    "from_act": 4,
+    "patrons": [
+     "High Warden Aldric Venn",
+     "a Guild war captain",
+     "Old Teodric of the Lantern Company",
+     "Captain Mara Quell",
+     "Thane Borga Ironsworn"
+    ],
+    "sites": [
+     "the red road",
+     "a Hand outpost",
+     "a scree slope",
+     "a supply camp",
+     "the high ridge",
+     "a burned shrine",
+     "a drake roost",
+     "the war camp's outer palisade"
+    ],
+    "items": [
+     "a war banner",
+     "a ballista bolt crate",
+     "a ward stone",
+     "a scout map",
+     "a healer's chest"
+    ],
+    "people": [
+     "a missing war scout",
+     "a captured Guild runner",
+     "a Hand deserter",
+     "a Free Company captain",
+     "a healer"
+    ],
+    "cargo": [
+     "ballista bolts",
+     "ward stones",
+     "rations",
+     "bandages"
+    ],
+    "materials": [
+     "Ember Shard",
+     "Iron Ore",
+     "ash-glass",
+     "Red Gold"
+    ],
+    "twists": [
+     "The Wyrm stirs: every creature takes 2 fire at the end of round 3.",
+     "A Hand war band is close: the fight has a second wave.",
+     "The war camp needs the party back by dawn for a muster."
+    ]
+   }
+  },
+  "groups": {
+   "heartlands": [
+    [
+     "bell-swift",
+     "thimble-fox"
+    ],
+    [
+     "ash-moth",
+     "bandit",
+     "bandit-archer",
+     "charcoal-prowler",
+     "cinder-snout",
+     "rusk",
+     "sleeper-s-hand-cultist",
+     "soot-jackal"
+    ],
+    [
+     "bandit",
+     "soot-jackal",
+     "wolf"
+    ],
+    [
+     "briarback-badger",
+     "giant-rabbit",
+     "orchard-sprig"
+    ],
+    [
+     "briarback-badger",
+     "reed-crab",
+     "thimble-fox"
+    ],
+    [
+     "giant-rabbit",
+     "thimble-fox",
+     "wolf"
+    ],
+    [
+     "barrow-warden",
+     "cave-beetle",
+     "roadside-skeleton"
+    ],
+    [
+     "ash-moth",
+     "bandit",
+     "bandit-archer",
+     "barrow-warden",
+     "bell-swift",
+     "briarback-badger",
+     "cave-beetle",
+     "charcoal-prowler",
+     "cinder-snout",
+     "giant-rabbit",
+     "orchard-sprig",
+     "reed-crab",
+     "roadside-skeleton",
+     "rusk",
+     "sleeper-s-hand-cultist",
+     "soot-jackal",
+     "thimble-fox",
+     "wolf"
+    ]
+   ],
+   "glimmering-marsh": [
+    [
+     "giant-rabbit",
+     "lantern-newt",
+     "reed-crab",
+     "silverfen-slime"
+    ],
+    [
+     "fenwisp",
+     "lantern-newt",
+     "mirrorfin-eel"
+    ],
+    [
+     "lantern-newt",
+     "mossback-ferry-beast",
+     "reed-crab"
+    ],
+    [
+     "fenwisp",
+     "mirrorfin-eel",
+     "mossback-ferry-beast"
+    ],
+    [
+     "abbey-bellshade",
+     "drowned-abbot",
+     "fenwisp"
+    ],
+    [
+     "abbey-bellshade",
+     "drowned-abbot",
+     "fenwisp",
+     "giant-rabbit",
+     "lantern-newt",
+     "mire-lurker",
+     "mirrorfin-eel",
+     "mossback-ferry-beast",
+     "reed-crab",
+     "silverfen-slime"
+    ]
+   ],
+   "greyridge": [
+    [
+     "bellwing-bat",
+     "cave-beetle",
+     "gallery-gatekeeper-construct",
+     "knocker",
+     "orelick-gecko",
+     "threadglass-spider",
+     "whisperstone-echo-wraith"
+    ],
+    [
+     "knocker",
+     "rubblemaw-mole",
+     "rustbound-sentry"
+    ],
+    [
+     "gloomcap-sporeling",
+     "knocker"
+    ],
+    [
+     "bellwing-bat",
+     "cave-beetle",
+     "gallery-gatekeeper-construct",
+     "gloomcap-sporeling",
+     "knocker",
+     "orelick-gecko",
+     "rubblemaw-mole",
+     "rustbound-sentry",
+     "threadglass-spider",
+     "whisperstone-echo-wraith"
+    ]
+   ],
+   "thornwood": [
+    [
+     "thimble-fox",
+     "thornling",
+     "wolf"
+    ],
+    [
+     "mothlight-swarm",
+     "orchard-sprig",
+     "thornling"
+    ],
+    [
+     "briarback-badger",
+     "old-mossjaw",
+     "wolf"
+    ],
+    [
+     "briar-queen",
+     "mothlight-swarm",
+     "thornling"
+    ],
+    [
+     "briar-queen",
+     "briarback-badger",
+     "mothlight-swarm",
+     "old-mossjaw",
+     "orchard-sprig",
+     "thimble-fox",
+     "thornling",
+     "wolf"
+    ]
+   ],
+   "frostmarch": [
+    [
+     "hoarfrost-owl",
+     "rime-wolf",
+     "rimeback-elk",
+     "roadside-skeleton",
+     "wolf"
+    ],
+    [
+     "frost-touched-ghoul",
+     "frostbound-captain",
+     "roadside-skeleton"
+    ],
+    [
+     "rime-wolf",
+     "rimeback-elk",
+     "snowveil-hare"
+    ],
+    [
+     "cairn-guardian",
+     "hoarfrost-owl",
+     "snowveil-hare"
+    ],
+    [
+     "hoarfrost-owl",
+     "snowveil-hare"
+    ],
+    [
+     "cairn-guardian",
+     "frost-touched-ghoul",
+     "frostbound-captain",
+     "hoarfrost-owl",
+     "rime-wolf",
+     "rimeback-elk",
+     "roadside-skeleton",
+     "snowveil-hare",
+     "wolf"
+    ]
+   ],
+   "brinecoast": [
+    [
+     "gullwing-raider",
+     "reed-crab"
+    ],
+    [
+     "brinemaw",
+     "reed-crab",
+     "reefstalker"
+    ],
+    [
+     "gullwing-raider",
+     "hoarfrost-owl"
+    ],
+    [
+     "gullwing-raider",
+     "sleeper-s-hand-cultist",
+     "tide-witch"
+    ],
+    [
+     "brinemaw",
+     "gullwing-raider",
+     "hoarfrost-owl",
+     "reed-crab",
+     "reefstalker",
+     "sleeper-s-hand-cultist",
+     "tide-witch"
+    ]
+   ],
+   "cinderlands": [
+    [
+     "ashfang-drake",
+     "cinder-snout",
+     "emberling"
+    ],
+    [
+     "ash-moth",
+     "emberling",
+     "glassback-lizard"
+    ],
+    [
+     "charcoal-prowler",
+     "emberling",
+     "glassback-lizard"
+    ],
+    [
+     "ashfang-drake",
+     "brood-mother",
+     "emberling"
+    ],
+    [
+     "ash-moth",
+     "ashfang-drake",
+     "brood-mother",
+     "charcoal-prowler",
+     "cinder-snout",
+     "emberling",
+     "glassback-lizard",
+     "wyrmblood-hulk"
+    ]
+   ],
+   "northern-ruins": [
+    [
+     "hand-ashpriest",
+     "hollow-lantern",
+     "hollow-prophet",
+     "sleeper-s-hand-cultist"
+    ],
+    [
+     "kingsfall-shade",
+     "roadside-skeleton",
+     "thorncrown-stag"
+    ],
+    [
+     "hollow-lantern",
+     "kingsfall-shade",
+     "thorncrown-stag"
+    ],
+    [
+     "hand-ashpriest",
+     "hollow-lantern",
+     "hollow-prophet",
+     "kingsfall-shade",
+     "roadside-skeleton",
+     "sleeper-s-hand-cultist",
+     "thorncrown-stag",
+     "wyrmspawn"
+    ]
+   ],
+   "underdeep": [
+    [
+     "deep-stalker",
+     "gloomcap-sporeling"
+    ],
+    [
+     "cave-beetle",
+     "gloomcap-sporeling",
+     "lanternless"
+    ],
+    [
+     "deep-stalker",
+     "lanternless",
+     "pale-lattice"
+    ],
+    [
+     "cave-beetle",
+     "deep-stalker",
+     "gloomcap-sporeling",
+     "lanternless",
+     "pale-lattice"
+    ]
+   ],
+   "crimson-peaks": [
+    [
+     "wyrmspawn"
+    ],
+    [
+     "crimson-wyrm",
+     "sleeper-s-hand-cultist",
+     "wyrmspawn"
+    ],
+    [
+     "ashbound-knight",
+     "crimson-wyrm",
+     "ember-wraith",
+     "hand-warcaller",
+     "hand-zealot",
+     "sealgate-warden",
+     "sleeper-s-hand-cultist",
+     "wyrmspawn"
+    ]
+   ]
+  },
+  "tiers": {
+   "bell-swift": "Critter",
+   "thimble-fox": "Minion",
+   "ash-moth": "Critter",
+   "bandit": "Minion",
+   "bandit-archer": "Minion",
+   "charcoal-prowler": "Elite",
+   "cinder-snout": "Standard",
+   "rusk": "Elite",
+   "sleeper-s-hand-cultist": "Minion",
+   "soot-jackal": "Minion",
+   "wolf": "Minion",
+   "briarback-badger": "Standard",
+   "giant-rabbit": "Critter",
+   "orchard-sprig": "Critter",
+   "reed-crab": "Minion",
+   "barrow-warden": "Elite",
+   "cave-beetle": "Critter",
+   "roadside-skeleton": "Standard",
+   "lantern-newt": "Critter",
+   "silverfen-slime": "Critter",
+   "fenwisp": "Minion",
+   "mirrorfin-eel": "Standard",
+   "mossback-ferry-beast": "Boss",
+   "abbey-bellshade": "Standard",
+   "drowned-abbot": "Boss",
+   "mire-lurker": "Elite",
+   "bellwing-bat": "Minion",
+   "gallery-gatekeeper-construct": "Boss",
+   "knocker": "Minion",
+   "orelick-gecko": "Critter",
+   "threadglass-spider": "Standard",
+   "whisperstone-echo-wraith": "Standard",
+   "rubblemaw-mole": "Elite",
+   "rustbound-sentry": "Standard",
+   "gloomcap-sporeling": "Minion",
+   "thornling": "Minion",
+   "mothlight-swarm": "Standard",
+   "old-mossjaw": "Elite",
+   "briar-queen": "Boss",
+   "hoarfrost-owl": "Standard",
+   "rime-wolf": "Minion",
+   "rimeback-elk": "Elite",
+   "frost-touched-ghoul": "Standard",
+   "frostbound-captain": "Boss",
+   "snowveil-hare": "Minion",
+   "cairn-guardian": "Standard",
+   "gullwing-raider": "Minion",
+   "brinemaw": "Boss",
+   "reefstalker": "Standard",
+   "tide-witch": "Elite",
+   "ashfang-drake": "Elite",
+   "emberling": "Minion",
+   "glassback-lizard": "Standard",
+   "brood-mother": "Boss",
+   "wyrmblood-hulk": "Elite",
+   "hand-ashpriest": "Elite",
+   "hollow-lantern": "Minion",
+   "hollow-prophet": "Boss",
+   "kingsfall-shade": "Standard",
+   "thorncrown-stag": "Elite",
+   "wyrmspawn": "Standard",
+   "deep-stalker": "Standard",
+   "lanternless": "Elite",
+   "pale-lattice": "Boss",
+   "crimson-wyrm": "Legendary",
+   "ashbound-knight": "Standard",
+   "ember-wraith": "Standard",
+   "hand-warcaller": "Elite",
+   "hand-zealot": "Minion",
+   "sealgate-warden": "Boss"
+  },
+  "unique": [
+   "briar-queen",
+   "brinemaw",
+   "brood-mother",
+   "crimson-wyrm",
+   "drowned-abbot",
+   "frostbound-captain",
+   "gallery-gatekeeper-construct",
+   "hand-warcaller",
+   "hollow-prophet",
+   "lanternless",
+   "mossback-ferry-beast",
+   "old-mossjaw",
+   "pale-lattice",
+   "rimeback-elk",
+   "rusk",
+   "sealgate-warden",
+   "thorncrown-stag",
+   "tide-witch"
+  ],
+  "per_player": {
+   "gentle": 1,
+   "moderate": 2,
+   "hard": 2.5
+  },
+  "cost": {
+   "Critter": 1,
+   "Minion": 1,
+   "Standard": 2,
+   "Elite": 4
+  }
+ }
 }

@@ -20,6 +20,7 @@ import { LiveCharacterPanel } from "@/components/LiveCharacterPanel";
 import {
   KIND_LABEL, creature, loadReference, mdToHtml, searchReference, statNum, type QuestScript, type RefEntry, type RefKind, type Reference,
 } from "@/lib/gmReference";
+import { drawContract, parseCode, scaleFor, type Contract, type Difficulty } from "@/lib/contracts";
 import {
   addFoe, checkIn, clearFoes, d20, findAdventurers, liveFoes, markFoe, removeFoe, setCheckIn, setScript, toggleScene,
   type FoundAdventurer, type LiveFoe,
@@ -39,7 +40,7 @@ type Session = {
 type Secrets = { gm_notes: string | null; npcs: string | null; encounter_notes: string | null; consequence_hooks: string | null } | null;
 
 const SEATED = ["confirmed", "pending_payment", "attended", "waitlisted", "no_show"];
-const TABS = [["party", "Party"], ["story", "Story"], ["foes", "Foes"], ["search", "Search"]] as const;
+const TABS = [["party", "Party"], ["story", "Story"], ["foes", "Foes"], ["board", "Contracts"], ["search", "Search"]] as const;
 type Tab = (typeof TABS)[number][0];
 
 export default function Page() {
@@ -162,6 +163,7 @@ function TableContent({ id }: { id: string }) {
       {tab === "party" && <PartyTab session={session} roster={roster} canRun={canRun} locked={locked} reload={reload} run={run} />}
       {tab === "story" && <StoryTab session={session} secrets={secrets} scripts={scripts} script={script} canRun={canRun} reload={reload} run={run} ref_={ref} openEntry={setOpen} foesReload={foes.reload} />}
       {tab === "foes" && <FoesTab session={session} roster={roster} foes={foes.data ?? []} reload={foes.reload} canRun={canRun} run={run} ref_={ref} openEntry={setOpen} />}
+      {tab === "board" && <BoardTab session={session} roster={roster} canRun={canRun} run={run} ref_={ref} openEntry={setOpen} onAdded={async () => { await foes.reload(); setTab("foes"); }} />}
       {tab === "search" && <SearchTab q={q} setQ={setQ} ref_={ref} openEntry={setOpen} />}
 
       {open && <EntryDrawer entry={open} onClose={() => setOpen(null)} canAdd={canRun} onAddFoe={async (n) => {
@@ -534,8 +536,110 @@ function CustomFoe({ sessionId, run, reload }: { sessionId: string; run: Run; re
   );
 }
 
+// ------------------------------------------------------------------ Contracts (repeatable board jobs)
+function BoardTab({ session, roster, canRun, run, ref_, openEntry, onAdded }: {
+  session: Session; roster: Seat[]; canRun: boolean; run: Run; ref_: Reference | null; openEntry: (e: RefEntry) => void; onAdded: () => Promise<void>;
+}) {
+  const anyIn = roster.some((r) => r.checked_in_at && r.status !== "canceled");
+  const party = roster.filter((r) => SEATED.includes(r.status) && (anyIn ? r.checked_in_at : ["confirmed", "attended"].includes(r.status)));
+  const levels = party.map((s) => s.character.level ?? 1).sort((a, b) => a - b);
+  const median = levels.length ? levels[Math.floor((levels.length - 1) / 2)] : 1;
+  const d = ref_?.board ?? null;
+  const regions = d ? Object.keys(d.boards) : [];
+  const [region, setRegion] = useState("heartlands");
+  const [level, setLevel] = useState(median);
+  const [size, setSize] = useState(Math.min(6, Math.max(3, party.length || 4)));
+  const [diff, setDiff] = useState<Difficulty>("moderate");
+  const [num, setNum] = useState<number | null>(null);
+  const [code, setCode] = useState("");
+  const [err, setErr] = useState("");
+  const entries = useMemo(() => new Map((ref_?.entries ?? []).filter((e) => e.kind === "creature").map((e) => [e.id.replace(/^creature:/, ""), e])), [ref_]);
+  const names = useMemo(() => Object.fromEntries([...entries].map(([k, e]) => [k, e.title.replace(/\s*\(.*?\)$/, "")])), [entries]);
+  if (!ref_) return <Loading label="Opening the GM reference…" />;
+  if (!d) return <p className="panel muted text-sm">The contract board isn&apos;t in this reference yet. Rebuild the GM reference.</p>;
+  const c: Contract | null = num == null ? null : drawContract(d, region, num, level, size, diff, names);
+  const regionName = (r: string) => ref_.entries.find((e) => e.kind === "place" && (e.data as { region?: string }).region === r)?.tags[0] ?? r;
+
+  const addOne = async (id: string, n: number) => {
+    const e = entries.get(id); if (!e) return false;
+    const sc = scaleFor(String(e.data.tier ?? "Minion"), level);
+    const hp = Math.max(1, Math.round(statNum(e.data.hp, 1) * sc.hpMult));
+    const guard = e.data.guard != null ? statNum(e.data.guard) + sc.plus : null;
+    const init = d20() + statNum(e.data.init);
+    const r = await run(() => addFoe(session.id, { ref: id, name: names[id] ?? e.title, hp, guard, init, count: n }), `${n} × ${names[id] ?? e.title} added at level ${level}.`);
+    return r !== undefined;
+  };
+
+  return (
+    <div className="grid gap-6 xl:grid-cols-[1fr,1.4fr]">
+      <section className="panel grid content-start gap-3">
+        <h2 className="heading text-xl">Contract board</h2>
+        <p className="muted text-sm">Repeatable jobs for any table. The number fixes the story; the party&apos;s level, size and difficulty fix the fight. Write the code in the session results so the Senior GM can check it.</p>
+        <label className="grid gap-1 text-sm">Region
+          <select className="input" value={region} onChange={(e) => setRegion(e.target.value)}>
+            {regions.map((r) => <option key={r} value={r}>{regionName(r)} (Act {d.boards[r].from_act}+)</option>)}
+          </select>
+        </label>
+        <div className="grid grid-cols-3 gap-2">
+          <label className="grid gap-1 text-sm">Party level<input className="input" type="number" min={1} max={10} value={level} onChange={(e) => setLevel(Math.min(10, Math.max(1, Number(e.target.value) || 1)))} /></label>
+          <label className="grid gap-1 text-sm">Adventurers<input className="input" type="number" min={1} max={8} value={size} onChange={(e) => setSize(Math.min(8, Math.max(1, Number(e.target.value) || 1)))} /></label>
+          <label className="grid gap-1 text-sm">Difficulty
+            <select className="input" value={diff} onChange={(e) => setDiff(e.target.value as Difficulty)}>
+              <option value="gentle">Gentle</option><option value="moderate">Routine</option><option value="hard">Hard</option>
+            </select>
+          </label>
+        </div>
+        <p className="muted text-xs">Level and party size start from tonight&apos;s checked-in party (median level {median}).</p>
+        <button type="button" className="btn-gold" onClick={() => { setErr(""); setNum(1 + Math.floor(Math.random() * 9999)); }}>Draw a contract</button>
+        <form className="flex gap-2" onSubmit={(e) => { e.preventDefault(); const p = parseCode(d, code); if (!p) { setErr("Codes look like HL-0417."); return; } setErr(""); setRegion(p.region); setNum(p.num); }}>
+          <input className="input flex-1" placeholder="Open a code, e.g. HL-0417" value={code} onChange={(e) => setCode(e.target.value)} aria-label="Contract code" />
+          <button className="btn-ghost" type="submit">Open</button>
+        </form>
+        {err && <p className="text-sm text-ember-light">{err}</p>}
+      </section>
+
+      <section className="panel">
+        {!c ? <p className="muted text-sm">Pick a region and draw a contract. Every region has thousands; the board for later regions opens with their act.</p> : (
+          <article className="grid gap-3">
+            <div className="flex flex-wrap items-baseline justify-between gap-2">
+              <h2 className="heading text-2xl">{c.title}</h2>
+              <span className="font-ui text-sm font-bold text-gold-light">{c.code}</span>
+            </div>
+            <p className="muted text-sm">{c.patron} · {c.site} · {c.difficulty === "moderate" ? "routine" : c.difficulty} for {c.size} at level {c.level}</p>
+            <p className="italic">{c.pitch}</p>
+            <ol className="ml-5 list-decimal text-sm">{c.beats.map((b, i) => <li key={i}>{b}</li>)}</ol>
+            <p className="text-sm"><b>Twist:</b> {c.twist}</p>
+            <div>
+              <div className="flex flex-wrap items-center justify-between gap-2">
+                <h3 className="heading text-lg">Foes <span className="muted text-xs">({c.points} of {c.budget} points, scaled to level {c.level})</span></h3>
+                {canRun && c.foes.length > 0 && <button type="button" className="btn-ghost btn-sm" onClick={async () => { let ok = true; for (const [id, n] of c.foes) ok = (await addOne(id, n)) && ok; if (ok) await onAdded(); }}>Add all to the fight</button>}
+              </div>
+              {c.foes.length === 0 ? <p className="muted text-sm">No fight planned. Use the twist, or a single foe from the region, if the table wants one.</p> : (
+                <ul className="mt-2 grid gap-2">
+                  {c.foes.map(([id, n]) => {
+                    const e = entries.get(id); const t = String(e?.data.tier ?? "");
+                    const sc = scaleFor(t, c.level);
+                    return (
+                      <li key={id} className="flex flex-wrap items-center justify-between gap-2 rounded border border-arcane/20 px-3 py-2 text-sm">
+                        <span>{t === "Critter" ? "a pack of" : `${n} ×`} <button type="button" className="link" onClick={() => e && openEntry(e)}>{names[id] ?? id}</button> <span className="muted">{t}</span></span>
+                        <span className="muted text-xs">HP ×{sc.hpMult.toFixed(2)} · Guard, hit and DCs +{sc.plus} · damage +{sc.dmg}</span>
+                        {canRun && <button type="button" className="btn-ghost btn-sm" onClick={async () => { if (await addOne(id, t === "Critter" ? 1 : n)) await onAdded(); }}>Add</button>}
+                      </li>
+                    );
+                  })}
+                </ul>
+              )}
+            </div>
+            <p className="text-sm"><b>Reward per adventurer:</b> {c.reward.xp} XP · {c.reward.gold} gold ✎ · {c.reward.renown} renown ✎ <span className="muted">(✎ = proposed amounts)</span></p>
+          </article>
+        )}
+      </section>
+    </div>
+  );
+}
+
 // ------------------------------------------------------------------ Search
-const KINDS: (RefKind | "all")[] = ["all", "creature", "npc", "place", "quest", "rule", "condition", "item", "ability", "scene", "shop"];
+const KINDS: (RefKind | "all")[] = ["all", "creature", "npc", "place", "quest", "event", "rule", "condition", "item", "ability", "scene", "shop"];
 
 function SearchTab({ q, setQ, ref_, openEntry }: { q: string; setQ: (v: string) => void; ref_: Reference | null; openEntry: (e: RefEntry) => void }) {
   const [kind, setKind] = useState<RefKind | "all">("all");

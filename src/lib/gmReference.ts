@@ -5,8 +5,9 @@
  * presentation/tools/gm/build_gm_reference.py). Cached for the browser session.
  */
 import { sb } from "@/lib/supabase";
+import type { BoardData } from "@/lib/contracts";
 
-export type RefKind = "creature" | "npc" | "place" | "quest" | "rule" | "condition" | "item" | "shop" | "ability" | "scene";
+export type RefKind = "creature" | "npc" | "place" | "quest" | "event" | "rule" | "condition" | "item" | "shop" | "ability" | "scene";
 export type CreatureStats = {
   tier?: string; level?: number; hp?: string; guard?: number; move?: string; init?: string; resists?: string[];
   actions?: string[]; traits?: string[]; morale?: string; weak?: string; resistant?: string; loot?: string[]; notes?: string; where?: string; subtitle?: string;
@@ -14,10 +15,10 @@ export type CreatureStats = {
 export type RefEntry = { id: string; kind: RefKind; title: string; sub: string; tags: string[]; body: string; data: CreatureStats & Record<string, unknown> };
 export type ScriptScene = { key: string; title: string; minutes: string; body: string; foes: { ref: string; count: number }[] };
 export type QuestScript = { slug: string; title: string; source: string; scenes: ScriptScene[] };
-export type Reference = { version: number; generated: string; entries: RefEntry[]; scripts: QuestScript[] };
+export type Reference = { version: number; generated: string; entries: RefEntry[]; scripts: QuestScript[]; board?: BoardData | null };
 
 export const KIND_LABEL: Record<RefKind, string> = {
-  creature: "Creature", npc: "NPC", place: "Place", quest: "Quest", rule: "Rule", condition: "Condition", item: "Item", shop: "Shop", ability: "Ability", scene: "Quest scene",
+  creature: "Creature", npc: "NPC", place: "Place", quest: "Quest", event: "Event", rule: "Rule", condition: "Condition", item: "Item", shop: "Shop", ability: "Ability", scene: "Quest scene",
 };
 
 let cache: Promise<Reference> | null = null;
@@ -25,7 +26,7 @@ export function loadReference(): Promise<Reference> {
   if (cache) return cache;
   cache = (async () => {
     try {
-      const saved = sessionStorage.getItem("eb-gm-reference");
+      const saved = sessionStorage.getItem("eb-gm-reference-2");
       if (saved) return JSON.parse(saved) as Reference;
     } catch { /* storage unavailable */ }
     const { data, error } = await sb().functions.invoke("gm-reference", { body: {} });
@@ -33,7 +34,7 @@ export function loadReference(): Promise<Reference> {
       cache = null;
       throw new Error("Couldn't load the GM reference. Check you're signed in as staff, then reload.");
     }
-    try { sessionStorage.setItem("eb-gm-reference", JSON.stringify(data)); } catch { /* too big or unavailable: fine */ }
+    try { sessionStorage.setItem("eb-gm-reference-2", JSON.stringify(data)); } catch { /* too big or unavailable: fine */ }
     return data as Reference;
   })();
   return cache;

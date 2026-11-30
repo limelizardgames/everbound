@@ -18,6 +18,12 @@ from realm import REALM, REGIONS, FACTIONS          # noqa: E402
 from places import PLACES                            # noqa: E402
 from creatures import CREATURES                      # noqa: E402
 from quests import ACTS, QUESTS, WORLD_FLAGS         # noqa: E402
+from quests_more import MORE_QUESTS, MORE_FLAGS      # noqa: E402
+import contracts                                     # noqa: E402
+from events import EVENTS                            # noqa: E402
+
+QUESTS = QUESTS + MORE_QUESTS
+WORLD_FLAGS = WORLD_FLAGS + MORE_FLAGS
 
 COST = {"Critter": 1, "Minion": 1, "Standard": 2, "Elite": 4, "Boss": 8, "Legendary": 0}   # Boss = 2 x 4 adventurers
 BUDGET = {"gentle": 4, "moderate": 8, "hard": 10, "deadly": 12}
@@ -63,6 +69,25 @@ def main():
         for f in q["flags"]:
             if f not in {w["key"] for w in WORLD_FLAGS}: errors.append(f"{q['slug']}: flag {f} unknown")
 
+    # every quest is hooked to the place it starts at (places.py lists the original hooks; new quests join here)
+    for p in PLACES:
+        for q in QUESTS:
+            if q["place"] == p["slug"] and q["slug"] not in p["hooks"]:
+                p["hooks"].append(q["slug"])
+
+    # pacing: every quest's week sits inside its act; spines exist
+    act_weeks = {a["n"]: a["weeks"] for a in ACTS}
+    for a in ACTS:
+        for sl in a["spine"]:
+            if sl not in quest_ids: errors.append(f"act {a['n']} spine: {sl} unknown")
+    for q in QUESTS:
+        w = q.get("week")
+        if w is not None and not (act_weeks[q["act"]]["opens"] <= w <= 52):
+            errors.append(f"{q['slug']}: week {w} outside act {q['act']}")
+    # events
+    for e in EVENTS:
+        if e["region"] not in region_ids or e["place"] not in place_ids: errors.append(f"event {e['name']}: unknown region/place")
+
     # creatures per region (existing cards placed by where they're used)
     by_region = {r["id"]: set() for r in REGIONS}
     for p in PLACES:
@@ -81,15 +106,40 @@ def main():
                             "places": [p["slug"] for p in PLACES if p["region"] == r["id"]],
                             "quests": [q["slug"] for q in QUESTS if q["region"] == r["id"]]})
 
+    # contract board: every region, goal and difficulty must produce a fight that fits the budget, with no {gaps}
+    tiers_of = {cid: c["gm"]["tier"] for cid, c in allc.items() if c["kind"] == "creature"}
+    names = {cid: c["name"] for cid, c in allc.items()}
+    board_rosters = {}
+    for rid, b in contracts.BOARDS.items():
+        if rid not in region_ids: errors.append(f"board {rid}: unknown region"); continue
+        rc = sorted(by_region[rid])
+        ros = contracts.roster(rc, tiers_of)
+        fg = contracts.groups(rid, PLACES, rc, tiers_of)
+        board_rosters[rid] = fg
+        if not (ros["Minion"] or ros["Standard"]): errors.append(f"board {rid}: no minions or standards")
+        for n in range(1, 401):
+            for size, diff in ((3, "gentle"), (4, "moderate"), (6, "hard")):
+                c = contracts.generate(rid, n, 3, size, diff, fg, tiers_of, names)
+                pts = sum(contracts.COST[tiers_of[f]] * (1 if tiers_of[f] == "Critter" else k) for f, k in c["foes"])
+                if pts > int(contracts.PER_PLAYER[diff] * size): errors.append(f"contract {c['code']}: {pts} points over budget")
+                if c["goal"] != "deliver" and not c["foes"]: errors.append(f"contract {c['code']}: no foes")
+                if "{" in c["title"] + c["pitch"] + "".join(c["beats"]): errors.append(f"contract {c['code']}: unfilled template")
+    board = {"goals": contracts.GOALS, "twists": contracts.GENERIC_TWISTS, "boards": contracts.BOARDS,
+             "groups": board_rosters, "tiers": {c: tiers_of[c] for g in board_rosters.values() for grp in g for c in grp}, "unique": sorted(contracts.UNIQUE), "per_player": contracts.PER_PLAYER, "cost": contracts.COST}
+
     world = {"version": "season-1-draft", "generated": "2026-11-30", "realm": REALM, "factions": FACTIONS,
              "acts": ACTS, "flags": WORLD_FLAGS, "regions": regions_out, "places": PLACES, "quests": QUESTS,
-             "creatures": CREATURES}
+             "creatures": CREATURES, "events": EVENTS, "board": board}
     (HERE / "world.json").write_text(json.dumps(world, indent=1, ensure_ascii=False))
     (HERE / "world_creatures.json").write_text(json.dumps({"_format": "Same card format as presentation/cards/cards.json. Draft, v0.3 level-1 numbers.", "cards": CREATURES}, indent=1, ensure_ascii=False))
     (ROOT / "supabase" / "world_season1.sql").write_text(sql(world))
 
     print(f"{len(REGIONS)} regions · {len(PLACES)} places ({sum(not p['existing'] for p in PLACES)} new) · "
-          f"{len(QUESTS)} quests ({sum(q['status'] == 'scripted' for q in QUESTS)} scripted) · {len(CREATURES)} new creatures · {len(WORLD_FLAGS)} counters")
+          f"{len(QUESTS)} quests ({sum(q['status'] == 'scripted' for q in QUESTS)} scripted, {sum(q['sessions'] for q in QUESTS)} sessions) · "
+          f"{len(CREATURES)} new creatures · {len(WORLD_FLAGS)} counters · {len(EVENTS)} events · {len(contracts.BOARDS)} contract boards")
+    for a in ACTS:
+        qs = [q for q in QUESTS if q["act"] == a["n"]]
+        print(f"  Act {a['n']}: {len(qs)} quests, {sum(q['sessions'] for q in qs)} sessions, weeks {a['weeks']['opens']}-{a['weeks']['target_end']}")
     for w in warnings: print("WARN", w)
     for e in errors: print("ERROR", e)
     return 1 if errors else 0

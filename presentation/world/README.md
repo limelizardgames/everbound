@@ -8,8 +8,11 @@ Missing Caravan script are untouched; the 28 new creatures use the v0.3 balance 
 |---|---|
 | `data/realm.py` | The realm, its history, the five sigils, the 12 regions and the factions |
 | `data/places.py` | 45 places (10 existing, 35 new) with map coordinates, creatures, people and quest hooks |
-| `data/creatures.py` | 28 new creature cards, in the same format as `presentation/cards/cards.json` |
-| `data/quests.py` | The four acts, the world counters and 55 quests (8 already scripted) |
+| `data/creatures.py` | 34 new creature cards, in the same format as `presentation/cards/cards.json` |
+| `data/quests.py` | The four acts (with their pacing in season weeks), the world counters and the first 55 quests (8 scripted) |
+| `data/quests_more.py` | 46 more quests for Acts 2-4, including the War for the Sealgate, and the war readiness counter |
+| `data/contracts.py` | The contract board: repeatable jobs for every region, drawn by number (the GM Table's Contracts tab uses the same rules in `src/lib/contracts.ts`) |
+| `data/events.py` | Twelve monthly world events every table can join |
 | `build_world.py` | Checks everything and writes `world.json`, `world_creatures.json` and `supabase/world_season1.sql` |
 | `draw_map.py` | Draws the atlas (`map/*.svg`), the site's terrain art and `src/lib/worldGeo.ts` |
 
@@ -22,6 +25,14 @@ Missing Caravan script are untouched; the 28 new creatures use the v0.3 balance 
    `rsvg-convert -w 2400 public/world/map-terrain.svg -o /tmp/t.png && convert /tmp/t.png -quality 80 public/world/map-terrain.webp && rm public/world/map-terrain.svg`
 4. `python3 presentation/tools/gm/build_gm_reference.py` so the GM Table's Search finds the new places, quests and creatures.
 5. Run `supabase/world_season1.sql` in the Supabase SQL Editor (safe to run again).
+6. If you change `contracts.py`'s generate(), change `src/lib/contracts.ts` the same way: the same contract code must give
+   the same contract on both. The build checks 4,000 draws per region fit their budget.
+
+## Pacing
+
+Each act has season weeks: when it opens, the earliest week it may end, and the week to aim for. An act ends when its
+counter gate is met **and** its earliest week has passed. Story quests with a `week` can't be run before that week.
+Contracts and monthly events fill the time between story beats.
 
 ## How it shows on the site
 

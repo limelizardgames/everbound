@@ -66,7 +66,8 @@ insert into public.world_flags (key, label, value, is_public) values
   ('compact_favor', 'Favor with the Hammerdeep Compact', 1, false),
   ('thornwood_trust', 'Trust of the Thornwood Court', 0, false),
   ('coast_safety', 'Safety of the Brinecoast', 1, false),
-  ('drake_brood', 'Drake brood on Mount Kharrow', 3, false)
+  ('drake_brood', 'Drake brood on Mount Kharrow', 3, false),
+  ('war_readiness', 'Guild war readiness', 0, true)
 on conflict (key) do nothing;
 
 commit;

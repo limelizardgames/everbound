@@ -109,10 +109,25 @@ if os.path.exists(WORLD):
                                        '**Foes:** ' + ', '.join(f"{n}× {cname(c)}" for c, n in q['foes']) if q.get('foes') else '',
                                        f"**World changes on success:** {fl}" if fl else '',
                                        '**Unlocks:** ' + ', '.join(QT.get(u, u) for u in q['unlocks']) if q.get('unlocks') else '',
+                                       f"**Not before:** season week {q['week']}" if q.get('week') else '',
+                                       f"**Sessions:** {q['sessions']}" if q.get('sessions', 1) > 1 else '',
                                        f"**Script:** {'written (see Story tab)' if q.get('status') == 'scripted' else 'outline only; run from the beats'}"] if x)
         add('quest', q['title'], body, f"Act {q['act']} · {q['type']} · level {q['level']} · {q['difficulty']} · {PN.get(q['place'], RNAME.get(q['region'], ''))}",
             [RNAME.get(q['region'], ''), PN.get(q['place'], ''), q['type'], q['difficulty'], 'spine' if q.get('spine') else '', 'pvp' if q.get('pvp') else ''],
             {'slug': q['slug'], 'act': q['act']}, id_=f"quest:{q['slug']}")
+    for ev in world.get('events', []):
+        body = '\n\n'.join([f"*{ev['pitch']}*", '**What tables do:**\n' + '\n'.join(f"- {a}" for a in ev['activities']),
+                             f"**World result:** {ev['results']}", f"**Reward (proposal):** {ev['reward']}",
+                             '*Every table can run the event once while it is on. The Senior GM tallies the results at the end and approves the change once.*'])
+        add('event', ev['name'], body, f"Month {ev['month']} · weeks {ev['weeks'][0]}-{ev['weeks'][1]} · {PN.get(ev['place'], '')} · {ev['kind']}",
+            [RNAME.get(ev['region'], ''), ev['kind'], 'event', f"month {ev['month']}"], {'month': ev['month']}, id_=f"event:{ev['month']}")
+    for a in world['acts']:
+        wk = a.get('weeks', {})
+        body = '\n\n'.join([a['summary'], f"**Ends when:** {a['ends_when']}",
+                             f"**Pacing:** opens week {wk.get('opens')}; can't end before week {wk.get('earliest_end')}; aim to finish by week {wk.get('target_end')}." if wk else '',
+                             '**Story quests in order:** ' + ', '.join(QT.get(sl, sl) for sl in a['spine'])])
+        add('rule', f"Act {a['n']}: {a['name']}", body, f"Season pacing · levels {a['levels']}", ['act', 'pacing', 'season'], {'act': a['n']}, id_=f"act:{a['n']}")
+    BOARD = world.get('board')
 
 # ---------------------------------------------------------------- core rules and conditions (EB-01)
 eb01 = read(P('pdf_src', 'EB-01_Core_Rules.md'))
@@ -266,7 +281,8 @@ for e in entries:
     if e['kind'] == 'quest' and 'written (see Story tab)' in e['body'] and e['data']['slug'] not in SCRIPTED:
         e['body'] = e['body'].replace('written (see Story tab)', 'written in the Test Pilot session doc (not on the Story tab)')
 
-data = {'version': 1, 'generated': datetime.datetime.now().strftime('%Y-%m-%d %H:%M'), 'entries': entries, 'scripts': scripts}
+data = {'version': 1, 'generated': datetime.datetime.now().strftime('%Y-%m-%d %H:%M'), 'entries': entries, 'scripts': scripts,
+        'board': BOARD if os.path.exists(WORLD) else None}
 os.makedirs(os.path.dirname(OUT), exist_ok=True)
 json.dump(data, open(OUT, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 from collections import Counter
