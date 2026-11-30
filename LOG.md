@@ -1300,3 +1300,20 @@ Don't edit the migration, `characterTypes.ts`, `characterActions.ts`, or anythin
 **Next / open:**
 - **Owner:** approve the population (87 creatures, 131 people, 22 town guides). Then crafting: ask the owner the four crafting questions again.
 - **Art:** 87 creature cards.
+
+### 2026-11-30 11:12 CT — Claude (cloud session, via desktop app)
+**Task:** Owner (11:12), on the world's population: "I think this enough for now. If after beta testing we need to add more we will."
+**Done:**
+- Recorded the approval in EB-12 (Approved table): world population approved for beta.
+  - Covers 87 new creatures with a rare per region, 10 NPC templates, 131 people, 22 town guides and the encounter tables.
+  - Creature stats still follow the balance proposal.
+- Added two Still-open rows to EB-12:
+  - Season 1 world: premise, Calloway as the Prophet, pacing weeks, contract and event rewards, Act IV.
+  - Balance proposal v0.3.
+- Noted the approval in the atlas doc.
+**Changed (pushed to `main`):** `presentation/pdf_src/EB-12_Decisions_Log.md`, `LOG.md`.
+**Next / open:** crafting. Ask the owner the four crafting questions again:
+- Website-only crafting, or also quick crafting at the table?
+- Best crafted gear equal to top loot, or just below it?
+- Keep 5 professions with gathering through errands and contracts, or add gathering professions?
+- Real-time crafting, or instant?
