@@ -1504,3 +1504,16 @@ The Recipe Workshop and the GM Gather & Craft panel come next.
 - **Next batch:** the Recipe Workshop (inventions, budget check, Senior GM review, licences on the Auction Hall, rediscovery, "Recipe by") and the GM Table Gather & Craft panel (gathering spots, harvests, quick crafts, recording marks and wear at the table).
 - **Not built yet:** Guild Map and Survey Map bonuses (manual for now) and recipe scrolls teaching recipes (Guild recipes are already learned by skill).
 - **Then:** the printable rule books for the beta demo (no quest book).
+
+### 2026-11-30 14:28 CT — Claude (cloud session, via desktop app)
+**Task:** Owner (14:26) ran `Everbound_Crafting_Database_Update.txt` in the Supabase SQL Editor and got `ERROR 42P01: relation "the" does not exist`.
+**Done:**
+- The update runs as one transaction, so the failed run changed nothing. Both parts are also safe to re-run.
+- **Likely cause:** comments in the migration had unmatched apostrophes ("the item's base rarity", "an auction's goods"). Postgres ignores comments, but the Supabase editor seems to read them when it splits statements.
+  - Older migrations also have some of these, and they ran, so this isn't certain. A long paste on a phone may have played a part.
+- **Fix:**
+  - Reworded those comments in `20261130000001_crafting_v1.sql` and rebuilt `setup.sql`.
+  - The owner now gets two smaller files with no comments: `Everbound_Crafting_Update_Part1_Database.txt` (tables and functions, 1,147 lines) and `Everbound_Crafting_Update_Part2_Content.txt` (content, 944 lines).
+  - Tested both twice on a simulated live database. The full test suite still passes.
+**Changed (on branch `claude/character-builder`, not on `main`):** `supabase/migrations/20261130000001_crafting_v1.sql`, `supabase/setup.sql`, `LOG.md`.
+**Next / open:** the owner runs part 1, then part 2, and says "push".

@@ -13,7 +13,7 @@
 -- Step 2, professions, gathering and masters:
 --   * Everyone dabbles in all seven professions up to skill 3; two
 --     specializations go further. XP earned at the cap is banked.
---   * Skill 4 needs a Journeyman master's mark, skill 7 a master's mark.
+--   * Skill 4 needs a mark from a Journeyman master, skill 7 a mark from a master of the craft.
 --     Marks come from journeys on the website (or a GM at the table), and each
 --     master teaches a signature recipe.
 --   * Swapping a specialization goes through a master: once per 90 days plus
@@ -318,7 +318,7 @@ begin
 end $$;
 
 -- Keeps held instances equal to the ledger balance for one adventurer and one gear item.
--- New pieces arrive at the item's base rarity; removed pieces are the lowest rarity, oldest first.
+-- New pieces arrive at the base rarity of the item. Removed pieces are the lowest rarity, oldest first.
 create or replace function public._sync_instances(p_character uuid, p_item uuid)
 returns void language plpgsql security definer set search_path = public
 as $$
@@ -1063,7 +1063,7 @@ begin
   return v_id;
 end $$;
 
--- Returns or delivers an auction's goods (stackable or one piece of gear).
+-- Returns or delivers the goods of an auction (stackable or one piece of gear).
 create or replace function public._auction_goods(a public.auctions, p_to uuid, p_reason text, p_key text)
 returns void language plpgsql security definer set search_path = public
 as $$
