@@ -414,10 +414,22 @@
      "new": false
     },
     {
+     "id": "bristleback-boar",
+     "name": "Bristleback boar",
+     "tier": "Standard",
+     "new": true
+    },
+    {
      "id": "cinder-snout",
      "name": "Cinder snout",
      "tier": "Standard",
      "new": false
+    },
+    {
+     "id": "ford-snapper",
+     "name": "Ford snapper",
+     "tier": "Standard",
+     "new": true
     },
     {
      "id": "roadside-skeleton",
@@ -442,6 +454,12 @@
      "name": "Rusk",
      "tier": "Elite",
      "new": false
+    },
+    {
+     "id": "harvest-scarecrow",
+     "name": "The Harvest Scarecrow",
+     "tier": "Elite",
+     "new": true
     }
    ],
    "places": [
@@ -514,6 +532,18 @@
      "new": false
     },
     {
+     "id": "bog-leech",
+     "name": "Bog leech",
+     "tier": "Minion",
+     "new": true
+    },
+    {
+     "id": "drowned-pilgrim",
+     "name": "Drowned pilgrim",
+     "tier": "Minion",
+     "new": true
+    },
+    {
      "id": "fenwisp",
      "name": "Fenwisp",
      "tier": "Minion",
@@ -538,8 +568,26 @@
      "new": false
     },
     {
+     "id": "spearbill-heron",
+     "name": "Spearbill heron",
+     "tier": "Standard",
+     "new": true
+    },
+    {
+     "id": "grandmother-gulp",
+     "name": "Grandmother Gulp",
+     "tier": "Elite",
+     "new": true
+    },
+    {
      "id": "mire-lurker",
      "name": "Mire lurker",
+     "tier": "Elite",
+     "new": true
+    },
+    {
+     "id": "peat-golem",
+     "name": "Peat golem",
      "tier": "Elite",
      "new": true
     },
@@ -609,6 +657,12 @@
      "new": false
     },
     {
+     "id": "ridge-goat",
+     "name": "Ridge goats",
+     "tier": "Critter",
+     "new": true
+    },
+    {
      "id": "bellwing-bat",
      "name": "Bellwing bat",
      "tier": "Minion",
@@ -624,6 +678,18 @@
      "id": "knocker",
      "name": "Knocker",
      "tier": "Minion",
+     "new": true
+    },
+    {
+     "id": "slag-imp",
+     "name": "Slag imp",
+     "tier": "Minion",
+     "new": true
+    },
+    {
+     "id": "bronze-hound",
+     "name": "Bronze hound",
+     "tier": "Standard",
      "new": true
     },
     {
@@ -645,10 +711,22 @@
      "new": false
     },
     {
+     "id": "old-clank",
+     "name": "Old Clank",
+     "tier": "Elite",
+     "new": true
+    },
+    {
      "id": "rubblemaw-mole",
      "name": "Rubblemaw mole",
      "tier": "Elite",
      "new": false
+    },
+    {
+     "id": "spoil-troll",
+     "name": "Spoil-heap troll",
+     "tier": "Elite",
+     "new": true
     },
     {
      "id": "gallery-gatekeeper-construct",
@@ -703,6 +781,18 @@
      "new": false
     },
     {
+     "id": "pixie-pranksters",
+     "name": "Pixie pranksters",
+     "tier": "Critter",
+     "new": true
+    },
+    {
+     "id": "bramble-hound",
+     "name": "Bramble hound",
+     "tier": "Minion",
+     "new": true
+    },
+    {
      "id": "thimble-fox",
      "name": "Thimble fox",
      "tier": "Minion",
@@ -727,14 +817,38 @@
      "new": false
     },
     {
+     "id": "grove-spider",
+     "name": "Grove spider",
+     "tier": "Standard",
+     "new": true
+    },
+    {
      "id": "mothlight-swarm",
      "name": "Mothlight swarm",
      "tier": "Standard",
      "new": true
     },
     {
+     "id": "rootling-sentinel",
+     "name": "Rootling sentinel",
+     "tier": "Standard",
+     "new": true
+    },
+    {
+     "id": "barkskin-bear",
+     "name": "Barkskin bear",
+     "tier": "Elite",
+     "new": true
+    },
+    {
      "id": "old-mossjaw",
      "name": "Old Mossjaw",
+     "tier": "Elite",
+     "new": true
+    },
+    {
+     "id": "antlered-huntsman",
+     "name": "The Antlered Huntsman",
      "tier": "Elite",
      "new": true
     },
@@ -785,6 +899,12 @@
    "status": "known",
    "creatures": [
     {
+     "id": "rime-sprite",
+     "name": "Rime sprite",
+     "tier": "Minion",
+     "new": true
+    },
+    {
      "id": "rime-wolf",
      "name": "Rime wolf",
      "tier": "Minion",
@@ -815,10 +935,22 @@
      "new": false
     },
     {
+     "id": "frostlander-raider",
+     "name": "Frostlander outlaw",
+     "tier": "Standard",
+     "new": true
+    },
+    {
      "id": "hoarfrost-owl",
      "name": "Hoarfrost owl",
      "tier": "Standard",
      "new": false
+    },
+    {
+     "id": "ice-crawler",
+     "name": "Ice crawler",
+     "tier": "Standard",
+     "new": true
     },
     {
      "id": "roadside-skeleton",
@@ -827,10 +959,22 @@
      "new": false
     },
     {
+     "id": "grimhild-cairn-queen",
+     "name": "Grimhild, the Cairn-Queen",
+     "tier": "Elite",
+     "new": true
+    },
+    {
      "id": "rimeback-elk",
      "name": "Rimeback elk",
      "tier": "Elite",
      "new": false
+    },
+    {
+     "id": "whitepelt-bear",
+     "name": "Whitepelt bear",
+     "tier": "Elite",
+     "new": true
     },
     {
      "id": "frostbound-captain",
@@ -883,6 +1027,12 @@
    "status": "rumored",
    "creatures": [
     {
+     "id": "drowned-sailor",
+     "name": "Drowned sailor",
+     "tier": "Minion",
+     "new": true
+    },
+    {
      "id": "gullwing-raider",
      "name": "Gullwing raider",
      "tier": "Minion",
@@ -893,6 +1043,12 @@
      "name": "Reed crab",
      "tier": "Minion",
      "new": false
+    },
+    {
+     "id": "saltmere-smuggler",
+     "name": "Saltmere smuggler",
+     "tier": "Minion",
+     "new": true
     },
     {
      "id": "sleeper-s-hand-cultist",
@@ -907,9 +1063,33 @@
      "new": false
     },
     {
+     "id": "kelp-horror",
+     "name": "Kelp horror",
+     "tier": "Standard",
+     "new": true
+    },
+    {
      "id": "reefstalker",
      "name": "Reefstalker",
      "tier": "Standard",
+     "new": true
+    },
+    {
+     "id": "wrecker-bruiser",
+     "name": "Wrecker bruiser",
+     "tier": "Standard",
+     "new": true
+    },
+    {
+     "id": "captain-blackwake",
+     "name": "Captain Blackwake's Ghost",
+     "tier": "Elite",
+     "new": true
+    },
+    {
+     "id": "reef-grappler",
+     "name": "Reef grappler",
+     "tier": "Elite",
      "new": true
     },
     {
@@ -970,9 +1150,27 @@
      "new": false
     },
     {
+     "id": "ash-vulture",
+     "name": "Ash vulture",
+     "tier": "Minion",
+     "new": true
+    },
+    {
      "id": "emberling",
      "name": "Emberling",
      "tier": "Minion",
+     "new": true
+    },
+    {
+     "id": "smokeborn-outcast",
+     "name": "Smokeborn outcast",
+     "tier": "Minion",
+     "new": true
+    },
+    {
+     "id": "cinder-beetle",
+     "name": "Cinder beetle",
+     "tier": "Standard",
      "new": true
     },
     {
@@ -988,6 +1186,12 @@
      "new": true
     },
     {
+     "id": "salamander",
+     "name": "Salamander",
+     "tier": "Standard",
+     "new": true
+    },
+    {
      "id": "ashfang-drake",
      "name": "Ashfang drake",
      "tier": "Elite",
@@ -998,6 +1202,18 @@
      "name": "Charcoal prowler",
      "tier": "Elite",
      "new": false
+    },
+    {
+     "id": "obsidian-golem",
+     "name": "Obsidian golem",
+     "tier": "Elite",
+     "new": true
+    },
+    {
+     "id": "old-smolder",
+     "name": "Old Smolder",
+     "tier": "Elite",
+     "new": true
     },
     {
      "id": "wyrmblood-hulk",
@@ -1049,16 +1265,40 @@
    "status": "known",
    "creatures": [
     {
+     "id": "grave-rats",
+     "name": "Grave rats",
+     "tier": "Critter",
+     "new": true
+    },
+    {
      "id": "hollow-lantern",
      "name": "Hollow lantern",
      "tier": "Minion",
      "new": false
     },
     {
+     "id": "ruin-ghoul",
+     "name": "Ruin ghoul",
+     "tier": "Minion",
+     "new": true
+    },
+    {
      "id": "sleeper-s-hand-cultist",
      "name": "Sleeper's Hand cultist",
      "tier": "Minion",
      "new": false
+    },
+    {
+     "id": "carrion-knight",
+     "name": "Carrion knight",
+     "tier": "Standard",
+     "new": true
+    },
+    {
+     "id": "fallen-guardsman",
+     "name": "Fallen guardsman",
+     "tier": "Standard",
+     "new": true
     },
     {
      "id": "kingsfall-shade",
@@ -1081,6 +1321,18 @@
     {
      "id": "hand-ashpriest",
      "name": "Ashpriest of the Hand",
+     "tier": "Elite",
+     "new": true
+    },
+    {
+     "id": "bone-wyrmling",
+     "name": "Bone wyrmling",
+     "tier": "Elite",
+     "new": true
+    },
+    {
+     "id": "sir-aldous",
+     "name": "Sir Aldous the Unburied",
      "tier": "Elite",
      "new": true
     },
@@ -1147,14 +1399,56 @@
      "new": true
     },
     {
+     "id": "lattice-thrall",
+     "name": "Lattice thrall",
+     "tier": "Minion",
+     "new": true
+    },
+    {
+     "id": "pale-crawler",
+     "name": "Pale crawler",
+     "tier": "Minion",
+     "new": true
+    },
+    {
+     "id": "crystal-scuttler",
+     "name": "Crystal scuttler",
+     "tier": "Standard",
+     "new": true
+    },
+    {
      "id": "deep-stalker",
      "name": "Deep stalker",
      "tier": "Standard",
      "new": true
     },
     {
+     "id": "deepvine-strangler",
+     "name": "Deepvine strangler",
+     "tier": "Standard",
+     "new": true
+    },
+    {
+     "id": "stone-eyed-lizard",
+     "name": "Stone-eyed lizard",
+     "tier": "Elite",
+     "new": true
+    },
+    {
+     "id": "echo-king",
+     "name": "The Echo King",
+     "tier": "Elite",
+     "new": true
+    },
+    {
      "id": "lanternless",
      "name": "The Lanternless",
+     "tier": "Elite",
+     "new": true
+    },
+    {
+     "id": "tunnel-wurm",
+     "name": "Tunnel wurm",
      "tier": "Elite",
      "new": true
     },
@@ -1195,6 +1489,18 @@
    "status": "unknown",
    "creatures": [
     {
+     "id": "scree-goats",
+     "name": "Scree goats",
+     "tier": "Critter",
+     "new": true
+    },
+    {
+     "id": "cinder-drakeling",
+     "name": "Cinder drakeling",
+     "tier": "Minion",
+     "new": true
+    },
+    {
      "id": "hand-zealot",
      "name": "Hand zealot",
      "tier": "Minion",
@@ -1219,6 +1525,12 @@
      "new": true
     },
     {
+     "id": "red-harpy",
+     "name": "Red harpy",
+     "tier": "Standard",
+     "new": true
+    },
+    {
      "id": "wyrmspawn",
      "name": "Wyrmspawn",
      "tier": "Standard",
@@ -1227,6 +1539,12 @@
     {
      "id": "hand-warcaller",
      "name": "Hand warcaller",
+     "tier": "Elite",
+     "new": true
+    },
+    {
+     "id": "vhar-ashen-champion",
+     "name": "Vhar, the Ashen Champion",
      "tier": "Elite",
      "new": true
     },
@@ -1413,7 +1731,9 @@
    "creatures": [
     "orchard-sprig",
     "briarback-badger",
-    "giant-rabbit"
+    "giant-rabbit",
+    "bristleback-boar",
+    "harvest-scarecrow"
    ],
    "npcs": [
     "Alewife Gerta Hobb"
@@ -1439,7 +1759,8 @@
    "creatures": [
     "thimble-fox",
     "reed-crab",
-    "briarback-badger"
+    "briarback-badger",
+    "ford-snapper"
    ],
    "npcs": [
     "Ferrywarden Pipkin Rush"
@@ -1464,7 +1785,9 @@
    "creatures": [
     "giant-rabbit",
     "thimble-fox",
-    "wolf"
+    "wolf",
+    "bristleback-boar",
+    "harvest-scarecrow"
    ],
    "npcs": [
     "Map-keeper Doss Underbank"
@@ -1541,7 +1864,10 @@
    "creatures": [
     "mirrorfin-eel",
     "lantern-newt",
-    "fenwisp"
+    "fenwisp",
+    "bog-leech",
+    "spearbill-heron",
+    "grandmother-gulp"
    ],
    "npcs": [
     "Scholar Ines Varo"
@@ -1568,7 +1894,11 @@
    "creatures": [
     "reed-crab",
     "mossback-ferry-beast",
-    "lantern-newt"
+    "lantern-newt",
+    "bog-leech",
+    "spearbill-heron",
+    "peat-golem",
+    "grandmother-gulp"
    ],
    "npcs": [
     "Reeve Grusha Mudfoot (marsh orc)",
@@ -1595,7 +1925,10 @@
    "creatures": [
     "mossback-ferry-beast",
     "mirrorfin-eel",
-    "fenwisp"
+    "fenwisp",
+    "bog-leech",
+    "drowned-pilgrim",
+    "peat-golem"
    ],
    "npcs": [],
    "hooks": [
@@ -1618,7 +1951,8 @@
    "creatures": [
     "abbey-bellshade",
     "fenwisp",
-    "drowned-abbot"
+    "drowned-abbot",
+    "drowned-pilgrim"
    ],
    "npcs": [],
    "hooks": [
@@ -1646,7 +1980,9 @@
     "threadglass-spider",
     "whisperstone-echo-wraith",
     "gallery-gatekeeper-construct",
-    "knocker"
+    "knocker",
+    "ridge-goat",
+    "old-clank"
    ],
    "npcs": [
     "Foreman Dagna"
@@ -1671,7 +2007,8 @@
    "threat": null,
    "creatures": [
     "rubblemaw-mole",
-    "orelick-gecko"
+    "orelick-gecko",
+    "slag-imp"
    ],
    "npcs": [
     "Thane Borga Ironsworn",
@@ -1699,7 +2036,9 @@
    "creatures": [
     "rustbound-sentry",
     "rubblemaw-mole",
-    "knocker"
+    "knocker",
+    "slag-imp",
+    "bronze-hound"
    ],
    "npcs": [
     "Mother-Forge Unit Seven (ironforged)",
@@ -1726,7 +2065,10 @@
    "creatures": [
     "rubblemaw-mole",
     "orelick-gecko",
-    "cave-beetle"
+    "cave-beetle",
+    "ridge-goat",
+    "spoil-troll",
+    "old-clank"
    ],
    "npcs": [],
    "hooks": [
@@ -1748,7 +2090,8 @@
    "threat": "Whatever knocks",
    "creatures": [
     "knocker",
-    "gloomcap-sporeling"
+    "gloomcap-sporeling",
+    "bronze-hound"
    ],
    "npcs": [
     "Gate-sergeant Hulda Brake"
@@ -1774,7 +2117,11 @@
    "creatures": [
     "thornling",
     "wolf",
-    "thimble-fox"
+    "thimble-fox",
+    "pixie-pranksters",
+    "bramble-hound",
+    "barkskin-bear",
+    "antlered-huntsman"
    ],
    "npcs": [
     "Warden Ilsevel (wood elf)",
@@ -1802,7 +2149,10 @@
    "creatures": [
     "mothlight-swarm",
     "orchard-sprig",
-    "thornling"
+    "thornling",
+    "pixie-pranksters",
+    "grove-spider",
+    "antlered-huntsman"
    ],
    "npcs": [
     "Moot-caller Fenn Lacewing (sylph)"
@@ -1828,7 +2178,9 @@
    "creatures": [
     "wolf",
     "briarback-badger",
-    "old-mossjaw"
+    "old-mossjaw",
+    "rootling-sentinel",
+    "barkskin-bear"
    ],
    "npcs": [
     "Packmother Hrenna (wolfkin)",
@@ -1857,7 +2209,11 @@
    "creatures": [
     "thornling",
     "mothlight-swarm",
-    "briar-queen"
+    "briar-queen",
+    "bramble-hound",
+    "grove-spider",
+    "rootling-sentinel",
+    "antlered-huntsman"
    ],
    "npcs": [],
    "hooks": [
@@ -1883,7 +2239,9 @@
     "hoarfrost-owl",
     "rimeback-elk",
     "wolf",
-    "rime-wolf"
+    "rime-wolf",
+    "frostlander-raider",
+    "whitepelt-bear"
    ],
    "npcs": [],
    "hooks": [
@@ -1936,7 +2294,9 @@
    "creatures": [
     "rime-wolf",
     "rimeback-elk",
-    "snowveil-hare"
+    "snowveil-hare",
+    "frostlander-raider",
+    "ice-crawler"
    ],
    "npcs": [
     "Jarl Sigrun Halde (frostlander)",
@@ -1965,7 +2325,11 @@
    "creatures": [
     "cairn-guardian",
     "snowveil-hare",
-    "hoarfrost-owl"
+    "hoarfrost-owl",
+    "rime-sprite",
+    "ice-crawler",
+    "whitepelt-bear",
+    "grimhild-cairn-queen"
    ],
    "npcs": [],
    "hooks": [
@@ -1989,7 +2353,8 @@
    "threat": null,
    "creatures": [
     "hoarfrost-owl",
-    "snowveil-hare"
+    "snowveil-hare",
+    "rime-sprite"
    ],
    "npcs": [
     "Lorekeeper Aelith Snowmere (frost elf)"
@@ -2014,7 +2379,8 @@
    "threat": "Wreckers on the outer rocks",
    "creatures": [
     "reed-crab",
-    "gullwing-raider"
+    "gullwing-raider",
+    "saltmere-smuggler"
    ],
    "npcs": [
     "Harbormistress Ysolde Brine",
@@ -2044,7 +2410,11 @@
    "creatures": [
     "reefstalker",
     "reed-crab",
-    "brinemaw"
+    "brinemaw",
+    "drowned-sailor",
+    "kelp-horror",
+    "reef-grappler",
+    "captain-blackwake"
    ],
    "npcs": [
     "Pearl-speaker Ommu (reefkin)"
@@ -2094,7 +2464,11 @@
    "creatures": [
     "gullwing-raider",
     "sleeper-s-hand-cultist",
-    "tide-witch"
+    "tide-witch",
+    "saltmere-smuggler",
+    "drowned-sailor",
+    "wrecker-bruiser",
+    "captain-blackwake"
    ],
    "npcs": [
     "Captain Sallow Jack (wrecker)"
@@ -2118,7 +2492,12 @@
    "summary": "Islands at the edge of the charts.",
    "lore": "Reserved for a later season.",
    "threat": "Unknown",
-   "creatures": [],
+   "creatures": [
+    "drowned-sailor",
+    "kelp-horror",
+    "reef-grappler",
+    "captain-blackwake"
+   ],
    "npcs": [],
    "hooks": [
     "the-saltreach-charts"
@@ -2140,7 +2519,9 @@
    "creatures": [
     "emberling",
     "ashfang-drake",
-    "cinder-snout"
+    "cinder-snout",
+    "salamander",
+    "obsidian-golem"
    ],
    "npcs": [
     "Forge-thane Ruuk Embermantle (ember dwarf)",
@@ -2170,7 +2551,9 @@
    "creatures": [
     "ash-moth",
     "emberling",
-    "glassback-lizard"
+    "glassback-lizard",
+    "ash-vulture",
+    "smokeborn-outcast"
    ],
    "npcs": [
     "Smoke-reader Vesh (smokeborn)"
@@ -2196,7 +2579,12 @@
    "creatures": [
     "glassback-lizard",
     "emberling",
-    "charcoal-prowler"
+    "charcoal-prowler",
+    "ash-vulture",
+    "cinder-beetle",
+    "smokeborn-outcast",
+    "obsidian-golem",
+    "old-smolder"
    ],
    "npcs": [],
    "hooks": [
@@ -2219,7 +2607,10 @@
    "creatures": [
     "ashfang-drake",
     "emberling",
-    "brood-mother"
+    "brood-mother",
+    "cinder-beetle",
+    "salamander",
+    "old-smolder"
    ],
    "npcs": [],
    "hooks": [
@@ -2245,7 +2636,11 @@
     "hollow-lantern",
     "sleeper-s-hand-cultist",
     "hand-ashpriest",
-    "hollow-prophet"
+    "hollow-prophet",
+    "grave-rats",
+    "ruin-ghoul",
+    "carrion-knight",
+    "bone-wyrmling"
    ],
    "npcs": [
     "The Hollow Prophet"
@@ -2273,7 +2668,12 @@
    "creatures": [
     "kingsfall-shade",
     "roadside-skeleton",
-    "thorncrown-stag"
+    "thorncrown-stag",
+    "grave-rats",
+    "ruin-ghoul",
+    "fallen-guardsman",
+    "carrion-knight",
+    "sir-aldous"
    ],
    "npcs": [],
    "hooks": [
@@ -2297,7 +2697,10 @@
    "creatures": [
     "thorncrown-stag",
     "hollow-lantern",
-    "kingsfall-shade"
+    "kingsfall-shade",
+    "ruin-ghoul",
+    "fallen-guardsman",
+    "sir-aldous"
    ],
    "npcs": [],
    "hooks": [
@@ -2320,7 +2723,9 @@
    "lore": "The last king of Caldreth died here. The Watch's garrison walked through it three weeks ago.",
    "threat": "Legendary",
    "creatures": [
-    "wyrmspawn"
+    "wyrmspawn",
+    "cinder-drakeling",
+    "vhar-ashen-champion"
    ],
    "npcs": [],
    "hooks": [
@@ -2345,7 +2750,11 @@
    "creatures": [
     "crimson-wyrm",
     "wyrmspawn",
-    "sleeper-s-hand-cultist"
+    "sleeper-s-hand-cultist",
+    "scree-goats",
+    "cinder-drakeling",
+    "red-harpy",
+    "vhar-ashen-champion"
    ],
    "npcs": [],
    "hooks": [
@@ -2368,7 +2777,12 @@
    "threat": "Civil strife",
    "creatures": [
     "gloomcap-sporeling",
-    "deep-stalker"
+    "deep-stalker",
+    "lattice-thrall",
+    "deepvine-strangler",
+    "crystal-scuttler",
+    "tunnel-wurm",
+    "echo-king"
    ],
    "npcs": [
     "Speaker Nyx Veyl (deep elf)",
@@ -2394,7 +2808,12 @@
    "creatures": [
     "gloomcap-sporeling",
     "lanternless",
-    "cave-beetle"
+    "cave-beetle",
+    "pale-crawler",
+    "deepvine-strangler",
+    "stone-eyed-lizard",
+    "tunnel-wurm",
+    "echo-king"
    ],
    "npcs": [
     "Forager-chief Mabbet Dimwhistle (cavefoot)"
@@ -2421,7 +2840,12 @@
    "creatures": [
     "deep-stalker",
     "lanternless",
-    "pale-lattice"
+    "pale-lattice",
+    "pale-crawler",
+    "lattice-thrall",
+    "crystal-scuttler",
+    "stone-eyed-lizard",
+    "echo-king"
    ],
    "npcs": [],
    "hooks": [
@@ -7588,6 +8012,3219 @@
     ],
     "notes": "Not evil: built to keep the Wyrm in and everyone else out. A Lorekeeper's command phrase (Whitethorn's records) makes it kneel for one round."
    }
+  },
+  {
+   "id": "bristleback-boar",
+   "kind": "creature",
+   "name": "Bristleback boar",
+   "region": "heartlands",
+   "draft": true,
+   "player": {
+    "art": "art/bristleback-boar.jpg",
+    "subtitle": "",
+    "description": "A boar as tall as a pony, its back a ridge of black bristles, tusks yellow with age.",
+    "danger": 3,
+    "where": "Tumblehill's woods and the Emberfall fields",
+    "tell": "It scrapes the ground twice before it charges."
+   },
+   "gm": {
+    "tier": "Standard",
+    "level": 1,
+    "hp": "26",
+    "guard": 14,
+    "move": "6",
+    "init": "+1",
+    "resists": [
+     "+3",
+     "0",
+     "+3",
+     "-2",
+     "+1",
+     "-1"
+    ],
+    "actions": [
+     "Gore +5, 1d8+4. If it moved 3 or more squares in a straight line first, the target Resists Might vs 13 or falls Prone."
+    ],
+    "traits": [
+     "Stubborn: the first time it drops to 0 HP it keeps going until the end of its next turn.",
+     "A sack of windfall apples thrown wide makes it break off for a round."
+    ],
+    "morale": "Checks",
+    "weak": "",
+    "resistant": "",
+    "loot": [
+     "Rough Hide",
+     "Wild Game",
+     "boar tusks (Uncommon trophy)"
+    ],
+    "notes": ""
+   },
+   "habitat": [
+    "tumblehill",
+    "emberfall"
+   ],
+   "rare": false
+  },
+  {
+   "id": "ford-snapper",
+   "kind": "creature",
+   "name": "Ford snapper",
+   "region": "heartlands",
+   "draft": true,
+   "player": {
+    "art": "art/ford-snapper.jpg",
+    "subtitle": "",
+    "description": "A river turtle the size of a cart wheel, shell green with weed, jaws like a mantrap.",
+    "danger": 3,
+    "where": "Bellwater Ford and the slow river bends",
+    "tell": "A 'rock' in the ford has eyes."
+   },
+   "gm": {
+    "tier": "Standard",
+    "level": 1,
+    "hp": "28",
+    "guard": 16,
+    "move": "3, swim 6",
+    "init": "-1",
+    "resists": [
+     "+3",
+     "-1",
+     "+3",
+     "-2",
+     "+1",
+     "-2"
+    ],
+    "actions": [
+     "Snap +5, 1d10+3. On a hit the target is Pinned (escape vs 13); it doesn't let go while it holds someone."
+    ],
+    "traits": [
+     "Shell up (quick action): +3 Guard until its next turn, but it can't attack.",
+     "Ferrywarden Pipkin Rush knows it hates the smell of tar."
+    ],
+    "morale": "Checks",
+    "weak": "",
+    "resistant": "",
+    "loot": [
+     "turtle shell (Uncommon crafting)",
+     "Wild Game"
+    ],
+    "notes": ""
+   },
+   "habitat": [
+    "bellwater-ford"
+   ],
+   "rare": false
+  },
+  {
+   "id": "harvest-scarecrow",
+   "kind": "creature",
+   "name": "The Harvest Scarecrow",
+   "region": "heartlands",
+   "draft": true,
+   "player": {
+    "art": "art/harvest-scarecrow.jpg",
+    "subtitle": "",
+    "description": "A scarecrow with a carved turnip head and a rusty scythe, which is never standing where it stood a moment ago.",
+    "danger": 4,
+    "where": "Emberfall's fields after dark",
+    "tell": "Crows go quiet when it's near, then all take off at once."
+   },
+   "gm": {
+    "tier": "Elite",
+    "level": 1,
+    "hp": "44",
+    "guard": 14,
+    "move": "6",
+    "init": "+3",
+    "resists": [
+     "+2",
+     "+3",
+     "+1",
+     "0",
+     "+2",
+     "+3"
+    ],
+    "actions": [
+     "Scythe +6, 1d10+7, reach 2.",
+     "Crow cloud (recharge 5-6, action): every creature within 2 squares Resists Insight vs 14 or has Strain on attacks until the end of its next turn."
+    ],
+    "traits": [
+     "Not there: when it is hit for the first time each round, it may move 2 squares.",
+     "Burning its stake in the north field ends it for good; anything else and it is back next harvest."
+    ],
+    "morale": "Fearless (bound)",
+    "weak": "Fire",
+    "resistant": "",
+    "loot": [
+     "a scarecrow's lucky button (Rare trinket: once per session, reroll a failed Resist)",
+     "Moonpetal"
+    ],
+    "notes": "Rare. Farmers swear it's Margery Hobb's late husband guarding the harvest. Gerta Hobb will pay to have it put to rest kindly."
+   },
+   "habitat": [
+    "emberfall",
+    "tumblehill"
+   ],
+   "rare": true
+  },
+  {
+   "id": "bog-leech",
+   "kind": "creature",
+   "name": "Bog leech",
+   "region": "glimmering-marsh",
+   "draft": true,
+   "player": {
+    "art": "art/bog-leech.jpg",
+    "subtitle": "",
+    "description": "A leech as long as a forearm, striped like a wasp.",
+    "danger": 2,
+    "where": "Every warm, shallow pool in the marsh",
+    "tell": "The water around your boots goes still."
+   },
+   "gm": {
+    "tier": "Minion",
+    "level": 1,
+    "hp": "10",
+    "guard": 13,
+    "move": "2, swim 5",
+    "init": "+1",
+    "resists": [
+     "0",
+     "+1",
+     "+2",
+     "-3",
+     "0",
+     "-3"
+    ],
+    "actions": [
+     "Latch +4, 1d6+3. On a hit it stays attached: the target loses 2 HP at the start of each of its turns until someone uses an action to pull it off."
+    ],
+    "traits": [
+     "Salt or fire on it makes it drop off at once.",
+     "Leeches find the creature with the lowest HP first."
+    ],
+    "morale": "Fearless (mindless)",
+    "weak": "",
+    "resistant": "",
+    "loot": [
+     "Marsh Water",
+     "leech oil (Common alchemy)"
+    ],
+    "notes": ""
+   },
+   "habitat": [
+    "reedholm",
+    "mossback-channels",
+    "glasswater-pools"
+   ],
+   "rare": false
+  },
+  {
+   "id": "drowned-pilgrim",
+   "kind": "creature",
+   "name": "Drowned pilgrim",
+   "region": "glimmering-marsh",
+   "draft": true,
+   "player": {
+    "art": "art/drowned-pilgrim.jpg",
+    "subtitle": "",
+    "description": "A pilgrim in a waterlogged habit, still walking toward a shrine that sank a century ago.",
+    "danger": 2,
+    "where": "The flooded road to the Sunken Abbey",
+    "tell": "It hums the same three notes of a hymn."
+   },
+   "gm": {
+    "tier": "Minion",
+    "level": 1,
+    "hp": "11",
+    "guard": 13,
+    "move": "4",
+    "init": "-1",
+    "resists": [
+     "+1",
+     "-1",
+     "+2",
+     "-2",
+     "+1",
+     "0"
+    ],
+    "actions": [
+     "Grasping hands +4, 1d6+3."
+    ],
+    "traits": [
+     "Lost: it only fights if you stand between it and the Abbey. Step aside and it walks on.",
+     "Finishing its hymn (Performance vs 12) lays it to rest."
+    ],
+    "morale": "Fearless (bound)",
+    "weak": "Fire",
+    "resistant": "",
+    "loot": [
+     "a pilgrim's token",
+     "Marsh Water"
+    ],
+    "notes": ""
+   },
+   "habitat": [
+    "sunken-abbey",
+    "mossback-channels"
+   ],
+   "rare": false
+  },
+  {
+   "id": "spearbill-heron",
+   "kind": "creature",
+   "name": "Spearbill heron",
+   "region": "glimmering-marsh",
+   "draft": true,
+   "player": {
+    "art": "art/spearbill-heron.jpg",
+    "subtitle": "",
+    "description": "A grey heron taller than a man, with a beak like a fishing spear.",
+    "danger": 3,
+    "where": "The reed beds and crystal pools",
+    "tell": "It stands so still you take it for a dead tree."
+   },
+   "gm": {
+    "tier": "Standard",
+    "level": 1,
+    "hp": "24",
+    "guard": 15,
+    "move": "4, fly 8",
+    "init": "+3",
+    "resists": [
+     "+1",
+     "+3",
+     "+1",
+     "-2",
+     "+3",
+     "-1"
+    ],
+    "actions": [
+     "Spear-beak +5, 1d8+4, reach 2."
+    ],
+    "traits": [
+     "Strike and lift: after it hits, it may fly 4 squares without provoking.",
+     "Throwing it a fish gives Edge on the next Animal Handling check with it."
+    ],
+    "morale": "Skittish",
+    "weak": "",
+    "resistant": "",
+    "loot": [
+     "heron plumes (Uncommon crafting)",
+     "Wild Game"
+    ],
+    "notes": ""
+   },
+   "habitat": [
+    "glasswater-pools",
+    "reedholm"
+   ],
+   "rare": false
+  },
+  {
+   "id": "peat-golem",
+   "kind": "creature",
+   "name": "Peat golem",
+   "region": "glimmering-marsh",
+   "draft": true,
+   "player": {
+    "art": "art/peat-golem.jpg",
+    "subtitle": "",
+    "description": "A heap of black peat and bog-oak roots in the shape of a giant, steaming gently.",
+    "danger": 4,
+    "where": "The old peat cuttings east of Reedholm",
+    "tell": "The ground smells of smoke before it rises."
+   },
+   "gm": {
+    "tier": "Elite",
+    "level": 1,
+    "hp": "46",
+    "guard": 14,
+    "move": "4",
+    "init": "-2",
+    "resists": [
+     "+4",
+     "-2",
+     "+4",
+     "-3",
+     "0",
+     "-2"
+    ],
+    "actions": [
+     "Slam +6, 1d10+7.",
+     "Swallow (recharge 6): one Prone creature within reach is pulled inside: Pinned and Exposed, takes 2d6 at the start of its turns, escape vs 14."
+    ],
+    "traits": [
+     "Smoulders: fire damage against it is doubled, but if it drops to 0 HP while burning it bursts (2d6 fire to everyone within 2 squares).",
+     "Cutting its bog-oak heart-root (Guard 13, 10 HP, on its back) ends it at once."
+    ],
+    "morale": "Fearless (construct)",
+    "weak": "Fire",
+    "resistant": "",
+    "loot": [
+     "bog oak (Rare crafting)",
+     "peat bricks"
+    ],
+    "notes": ""
+   },
+   "habitat": [
+    "reedholm",
+    "mossback-channels"
+   ],
+   "rare": false
+  },
+  {
+   "id": "grandmother-gulp",
+   "kind": "creature",
+   "name": "Grandmother Gulp",
+   "region": "glimmering-marsh",
+   "draft": true,
+   "player": {
+    "art": "art/grandmother-gulp.jpg",
+    "subtitle": "",
+    "description": "A toad as big as a cottage, warty and ancient, with one milky eye and a stomach full of other people's belongings.",
+    "danger": 4,
+    "where": "Anywhere wet, usually where something went missing",
+    "tell": "Somewhere in the reeds, something croaks a note so low you feel it in your teeth."
+   },
+   "gm": {
+    "tier": "Elite",
+    "level": 1,
+    "hp": "48",
+    "guard": 14,
+    "move": "5, swim 6",
+    "init": "+0",
+    "resists": [
+     "+3",
+     "0",
+     "+4",
+     "-1",
+     "+2",
+     "0"
+    ],
+    "actions": [
+     "Tongue +6, reach 4, 1d8+6, and the target is pulled next to her.",
+     "Gulp (action): a Pinned creature next to her is swallowed: Pinned and Exposed, 2d6 at the start of its turns. 10 damage from inside makes her spit them out."
+    ],
+    "traits": [
+     "Belly of treasures: when she drops, roll twice on the marsh loot and add one lost item from a recent quest.",
+     "Reedholm's children leave her honey cakes; she has never eaten one of them."
+    ],
+    "morale": "Checks",
+    "weak": "",
+    "resistant": "",
+    "loot": [
+     "a lost item from her belly",
+     "toad-skin (Rare alchemy)"
+    ],
+    "notes": "Rare. Reeve Grusha Mudfoot thinks she's a marsh spirit and would rather she was moved than killed."
+   },
+   "habitat": [
+    "reedholm",
+    "glasswater-pools"
+   ],
+   "rare": true
+  },
+  {
+   "id": "ridge-goat",
+   "kind": "creature",
+   "name": "Ridge goats",
+   "region": "greyridge",
+   "draft": true,
+   "player": {
+    "art": "art/ridge-goat.jpg",
+    "subtitle": "",
+    "description": "A herd of shaggy grey goats that climb sheer rock as if it were a staircase.",
+    "danger": 1,
+    "where": "Cliffs and spoil heaps of the Greyridge",
+    "tell": "Pebbles patter down from above."
+   },
+   "gm": {
+    "tier": "Critter",
+    "level": 1,
+    "hp": "3",
+    "guard": 11,
+    "move": "6, climb 6",
+    "init": "+2",
+    "resists": [
+     "+1",
+     "+3",
+     "+1",
+     "-2",
+     "+1",
+     "-2"
+    ],
+    "actions": [
+     "Headbutt +3, 1d4, and the target Resists Might vs 11 or is pushed 1 square."
+    ],
+    "traits": [
+     "Critter pack: they scatter after a round.",
+     "A handful of salt makes them follow you anywhere."
+    ],
+    "morale": "Skittish",
+    "weak": "",
+    "resistant": "",
+    "loot": [
+     "Wild Game",
+     "goat wool"
+    ],
+    "notes": ""
+   },
+   "habitat": [
+    "greyridge-spoil-heaps",
+    "whisperstone-mines"
+   ],
+   "rare": false
+  },
+  {
+   "id": "slag-imp",
+   "kind": "creature",
+   "name": "Slag imp",
+   "region": "greyridge",
+   "draft": true,
+   "player": {
+    "art": "art/slag-imp.jpg",
+    "subtitle": "",
+    "description": "A knee-high creature of cooling slag with glowing cracks for eyes, giggling like a kettle.",
+    "danger": 2,
+    "where": "Furnaces and slag pits of the Forgeworks",
+    "tell": "Sparks dance in the air for no reason."
+   },
+   "gm": {
+    "tier": "Minion",
+    "level": 1,
+    "hp": "10",
+    "guard": 13,
+    "move": "5",
+    "init": "+3",
+    "resists": [
+     "-1",
+     "+3",
+     "+1",
+     "0",
+     "0",
+     "+1"
+    ],
+    "actions": [
+     "Spit slag +4, range 6, 1d6+3 fire."
+    ],
+    "traits": [
+     "Mischief: on a hit it also steals something small (a coin pouch, a torch, an arrow).",
+     "Water puts it out for a round: it can't attack."
+    ],
+    "morale": "Skittish",
+    "weak": "Frost",
+    "resistant": "Fire",
+    "loot": [
+     "Ember Shard",
+     "whatever it stole"
+    ],
+    "notes": ""
+   },
+   "habitat": [
+    "the-forgeworks",
+    "hammerdeep-hold"
+   ],
+   "rare": false
+  },
+  {
+   "id": "bronze-hound",
+   "kind": "creature",
+   "name": "Bronze hound",
+   "region": "greyridge",
+   "draft": true,
+   "player": {
+    "art": "art/bronze-hound.jpg",
+    "subtitle": "",
+    "description": "A hound of riveted bronze with a lantern for a heart, built by the Compact to guard its halls.",
+    "danger": 3,
+    "where": "Guard posts of the Forgeworks and the Deepgate",
+    "tell": "A whistle-and-click, like a kettle coming to boil."
+   },
+   "gm": {
+    "tier": "Standard",
+    "level": 1,
+    "hp": "26",
+    "guard": 16,
+    "move": "7",
+    "init": "+2",
+    "resists": [
+     "+2",
+     "+2",
+     "+3",
+     "-2",
+     "+1",
+     "-2"
+    ],
+    "actions": [
+     "Bite +5, 1d8+4.",
+     "Alarm howl (quick action, once per fight): every guard in the area hears it."
+    ],
+    "traits": [
+     "Obeys a Compact token: anyone showing one can order it to sit (Persuasion vs 12).",
+     "Lightning makes it seize up: after lightning damage it loses its next move."
+    ],
+    "morale": "Fearless (construct)",
+    "weak": "Lightning",
+    "resistant": "",
+    "loot": [
+     "Iron Ore",
+     "a lantern-heart (Rare crafting)"
+    ],
+    "notes": ""
+   },
+   "habitat": [
+    "the-forgeworks",
+    "deepgate"
+   ],
+   "rare": false
+  },
+  {
+   "id": "spoil-troll",
+   "kind": "creature",
+   "name": "Spoil-heap troll",
+   "region": "greyridge",
+   "draft": true,
+   "player": {
+    "art": "art/spoil-troll.jpg",
+    "subtitle": "",
+    "description": "A troll with skin like wet slate, scavenging iron from the spoil heaps and eating whatever else it finds.",
+    "danger": 4,
+    "where": "The Greyridge spoil heaps",
+    "tell": "A tower of junk on top of a heap is its nest."
+   },
+   "gm": {
+    "tier": "Elite",
+    "level": 1,
+    "hp": "46",
+    "guard": 14,
+    "move": "5",
+    "init": "+0",
+    "resists": [
+     "+4",
+     "0",
+     "+4",
+     "-2",
+     "+1",
+     "-1"
+    ],
+    "actions": [
+     "Club of scrap +6, 1d10+7.",
+     "Throw junk (recharge 5-6) +6, range 8, 2d6 to the target and 1d6 to anyone next to it."
+    ],
+    "traits": [
+     "Regrows: at the start of its turn it heals 5 HP unless it took fire or acid damage since its last turn.",
+     "It will trade: give it something made of iron and it leaves you alone for a day."
+    ],
+    "morale": "Checks",
+    "weak": "Fire",
+    "resistant": "",
+    "loot": [
+     "Iron Ore",
+     "copper",
+     "a scavenged curiosity (roll on the Greyridge loot)"
+    ],
+    "notes": ""
+   },
+   "habitat": [
+    "greyridge-spoil-heaps"
+   ],
+   "rare": false
+  },
+  {
+   "id": "old-clank",
+   "kind": "creature",
+   "name": "Old Clank",
+   "region": "greyridge",
+   "draft": true,
+   "player": {
+    "art": "art/old-clank.jpg",
+    "subtitle": "",
+    "description": "A runaway dwarven drill-engine, ninety years past its last repair, still digging the tunnel it was ordered to dig.",
+    "danger": 4,
+    "where": "Whatever tunnel it is digging this week",
+    "tell": "The floor shakes in a steady rhythm: chunk, chunk, chunk."
+   },
+   "gm": {
+    "tier": "Elite",
+    "level": 1,
+    "hp": "50",
+    "guard": 16,
+    "move": "4, burrow 2",
+    "init": "-1",
+    "resists": [
+     "+4",
+     "-1",
+     "+4",
+     "-3",
+     "0",
+     "-3"
+    ],
+    "actions": [
+     "Drill arm +6, 1d10+7.",
+     "Rockfall (recharge 5-6): it shakes the tunnel; everyone within 3 squares Resists Grace vs 14 or takes 2d6 and falls Prone."
+    ],
+    "traits": [
+     "Orders are orders: Tinker Brassjaw's old command words (Lore vs 15 to work out) stop it for a round.",
+     "Its boiler (Guard 14, 12 HP, on its back) bursts and ends it: 2d6 fire to anyone next to it."
+    ],
+    "morale": "Fearless (construct)",
+    "weak": "Lightning",
+    "resistant": "",
+    "loot": [
+     "a master-forged gear (Rare crafting)",
+     "Iron Ore"
+    ],
+    "notes": "Rare. Foreman Dagna has a standing bounty on it, and Tinker Brassjaw wants it captured, not scrapped."
+   },
+   "habitat": [
+    "whisperstone-mines",
+    "greyridge-spoil-heaps"
+   ],
+   "rare": true
+  },
+  {
+   "id": "pixie-pranksters",
+   "kind": "creature",
+   "name": "Pixie pranksters",
+   "region": "thornwood",
+   "draft": true,
+   "player": {
+    "art": "art/pixie-pranksters.jpg",
+    "subtitle": "",
+    "description": "A handful of finger-sized pixies with dragonfly wings, giggling as they tie bootlaces together.",
+    "danger": 1,
+    "where": "Sunny clearings of the Thornwood",
+    "tell": "Your bootlaces are tied together."
+   },
+   "gm": {
+    "tier": "Critter",
+    "level": 1,
+    "hp": "3",
+    "guard": 14,
+    "move": "1, fly 8",
+    "init": "+4",
+    "resists": [
+     "-3",
+     "+4",
+     "-1",
+     "+1",
+     "+2",
+     "+1"
+    ],
+    "actions": [
+     "Prank: one creature Resists Grace vs 11 or falls Prone, drops a held item, or gets turned around."
+    ],
+    "traits": [
+     "Critter pack: they vanish after a round.",
+     "A shiny gift or a good joke makes them helpful for the rest of the day."
+    ],
+    "morale": "Skittish",
+    "weak": "",
+    "resistant": "",
+    "loot": [
+     "moth-silk",
+     "a pixie's thimble"
+    ],
+    "notes": ""
+   },
+   "habitat": [
+    "mothlight-glades",
+    "briarwatch"
+   ],
+   "rare": false
+  },
+  {
+   "id": "bramble-hound",
+   "kind": "creature",
+   "name": "Bramble hound",
+   "region": "thornwood",
+   "draft": true,
+   "player": {
+    "art": "art/bramble-hound.jpg",
+    "subtitle": "",
+    "description": "A lean dog woven from thorny vines, with a green glow where its eyes should be.",
+    "danger": 2,
+    "where": "The bramble walls and Court hunting trails",
+    "tell": "Leaves rustle in a line toward you, with no wind."
+   },
+   "gm": {
+    "tier": "Minion",
+    "level": 1,
+    "hp": "11",
+    "guard": 13,
+    "move": "7",
+    "init": "+3",
+    "resists": [
+     "+1",
+     "+3",
+     "+1",
+     "-2",
+     "+2",
+     "-2"
+    ],
+    "actions": [
+     "Thorn bite +4, 1d6+3. On a hit the target leaves a trail of sap: Edge for other hounds to track it."
+    ],
+    "traits": [
+     "Pack hunter: +1 to hit if another bramble hound is next to the target.",
+     "Court hounds obey anyone wearing leaf-and-thorn."
+    ],
+    "morale": "Fearless near a Court guardian, otherwise Checks",
+    "weak": "Fire",
+    "resistant": "",
+    "loot": [
+     "living-wood bark"
+    ],
+    "notes": ""
+   },
+   "habitat": [
+    "briarwatch",
+    "rootdeep-barrow"
+   ],
+   "rare": false
+  },
+  {
+   "id": "grove-spider",
+   "kind": "creature",
+   "name": "Grove spider",
+   "region": "thornwood",
+   "draft": true,
+   "player": {
+    "art": "art/grove-spider.jpg",
+    "subtitle": "",
+    "description": "A moss-green spider the size of a wolf, its web strung with dew and the bones of birds.",
+    "danger": 3,
+    "where": "High branches over the forest trails",
+    "tell": "A single silk thread across the path, at neck height."
+   },
+   "gm": {
+    "tier": "Standard",
+    "level": 1,
+    "hp": "25",
+    "guard": 15,
+    "move": "5, climb 5",
+    "init": "+3",
+    "resists": [
+     "+1",
+     "+3",
+     "+1",
+     "-1",
+     "+2",
+     "-2"
+    ],
+    "actions": [
+     "Bite +5, 1d8+4.",
+     "Web (recharge 5-6) range 6: the target Resists Grace vs 13 or is Pinned (escape vs 13, or 5 fire damage burns it off)."
+    ],
+    "traits": [
+     "Ambusher: Edge on its first attack if the party didn't spot it.",
+     "Its web is valuable: a whole web carefully gathered (Survival vs 13) is moth-silk worth crafting with."
+    ],
+    "morale": "Checks",
+    "weak": "Fire",
+    "resistant": "",
+    "loot": [
+     "moth-silk",
+     "spider venom (Uncommon alchemy)"
+    ],
+    "notes": ""
+   },
+   "habitat": [
+    "mothlight-glades",
+    "rootdeep-barrow"
+   ],
+   "rare": false
+  },
+  {
+   "id": "rootling-sentinel",
+   "kind": "creature",
+   "name": "Rootling sentinel",
+   "region": "thornwood",
+   "draft": true,
+   "player": {
+    "art": "art/rootling-sentinel.jpg",
+    "subtitle": "",
+    "description": "A tall guardian of living roots wearing a mask of bark, carved by the old Court to keep its places.",
+    "danger": 3,
+    "where": "The Hollow Oak and the Court's old holdings",
+    "tell": "Roots in the ground shift to point at you."
+   },
+   "gm": {
+    "tier": "Standard",
+    "level": 1,
+    "hp": "28",
+    "guard": 15,
+    "move": "4",
+    "init": "+0",
+    "resists": [
+     "+3",
+     "0",
+     "+3",
+     "-1",
+     "+2",
+     "0"
+    ],
+    "actions": [
+     "Root lash +5, 1d8+4, reach 2.",
+     "Rooted (quick action): until it moves, it can't be pushed or knocked Prone, and gets +2 Guard."
+    ],
+    "traits": [
+     "Keeps the old law: it won't attack anyone who brings it water from the Moot spring.",
+     "Fire makes it retreat 2 squares instead of attacking on its next turn."
+    ],
+    "morale": "Fearless (bound)",
+    "weak": "Fire",
+    "resistant": "",
+    "loot": [
+     "living-wood bark",
+     "a carved bark mask"
+    ],
+    "notes": ""
+   },
+   "habitat": [
+    "rootdeep-barrow",
+    "packstone-moot"
+   ],
+   "rare": false
+  },
+  {
+   "id": "barkskin-bear",
+   "kind": "creature",
+   "name": "Barkskin bear",
+   "region": "thornwood",
+   "draft": true,
+   "player": {
+    "art": "art/barkskin-bear.jpg",
+    "subtitle": "",
+    "description": "A brown bear with bark growing over its shoulders like armor and moss on its back.",
+    "danger": 4,
+    "where": "The deep Thornwood",
+    "tell": "Claw marks on a tree, higher than you can reach."
+   },
+   "gm": {
+    "tier": "Elite",
+    "level": 1,
+    "hp": "48",
+    "guard": 15,
+    "move": "6",
+    "init": "+1",
+    "resists": [
+     "+4",
+     "0",
+     "+4",
+     "-2",
+     "+2",
+     "0"
+    ],
+    "actions": [
+     "Maul +6, 1d10+7. If both of its attacks this round hit one target, that target is Pinned (escape vs 14)."
+    ],
+    "traits": [
+     "Two attacks: it attacks twice each turn, the second at -2.",
+     "A mother with cubs: if the party backs away from the cubs, she stops at once."
+    ],
+    "morale": "Checks",
+    "weak": "",
+    "resistant": "",
+    "loot": [
+     "Rough Hide",
+     "barkskin plate (Rare crafting)",
+     "Wild Game"
+    ],
+    "notes": ""
+   },
+   "habitat": [
+    "briarwatch",
+    "packstone-moot"
+   ],
+   "rare": false
+  },
+  {
+   "id": "antlered-huntsman",
+   "kind": "creature",
+   "name": "The Antlered Huntsman",
+   "region": "thornwood",
+   "draft": true,
+   "player": {
+    "art": "art/antlered-huntsman.jpg",
+    "subtitle": "",
+    "description": "A tall figure in green, wearing a stag's skull as a helm, with a longbow made of a single bent sapling.",
+    "danger": 4,
+    "where": "Wherever a horn is heard at dusk",
+    "tell": "A hunting horn sounds three times, very far away, then very near."
+   },
+   "gm": {
+    "tier": "Elite",
+    "level": 1,
+    "hp": "44",
+    "guard": 16,
+    "move": "7",
+    "init": "+4",
+    "resists": [
+     "+2",
+     "+4",
+     "+2",
+     "+1",
+     "+4",
+     "+2"
+    ],
+    "actions": [
+     "Longbow +7, range 20, 1d10+6.",
+     "The hunt begins (once per fight): he names one quarry. He has Edge on attacks against it, and it can't hide from him."
+    ],
+    "traits": [
+     "The hunt's rules: if the quarry reaches the Moot's standing stones before the hunt ends, he bows and leaves.",
+     "He never harms anyone who isn't hunting in the Thornwood without leave."
+    ],
+    "morale": "Fearless",
+    "weak": "",
+    "resistant": "",
+    "loot": [
+     "the Huntsman's arrow (Rare: once, an automatic hit)",
+     "a horn of living wood"
+    ],
+    "notes": "Rare. The Court's old master of the hunt. The Thornwood clans fear him and would never let you kill him."
+   },
+   "habitat": [
+    "mothlight-glades",
+    "rootdeep-barrow",
+    "briarwatch"
+   ],
+   "rare": true
+  },
+  {
+   "id": "rime-sprite",
+   "kind": "creature",
+   "name": "Rime sprite",
+   "region": "frostmarch",
+   "draft": true,
+   "player": {
+    "art": "art/rime-sprite.jpg",
+    "subtitle": "",
+    "description": "A shape of drifting snowflakes with two cold blue points for eyes.",
+    "danger": 2,
+    "where": "Snowfields and frozen gardens",
+    "tell": "Your breath freezes into needles in front of your face."
+   },
+   "gm": {
+    "tier": "Minion",
+    "level": 1,
+    "hp": "10",
+    "guard": 14,
+    "move": "1, fly 7",
+    "init": "+3",
+    "resists": [
+     "-3",
+     "+3",
+     "0",
+     "0",
+     "+2",
+     "0"
+    ],
+    "actions": [
+     "Ice needle +4, range 6, 1d6+3 frost."
+    ],
+    "traits": [
+     "Snow-step: it can end its turn inside a snowbank and be hidden.",
+     "A fire bigger than a torch makes it flee."
+    ],
+    "morale": "Skittish",
+    "weak": "Fire",
+    "resistant": "Frost",
+    "loot": [
+     "frost-lichen",
+     "Glimmer Dust"
+    ],
+    "notes": ""
+   },
+   "habitat": [
+    "the-cairnfields",
+    "whitethorn-hall"
+   ],
+   "rare": false
+  },
+  {
+   "id": "frostlander-raider",
+   "kind": "creature",
+   "name": "Frostlander outlaw",
+   "region": "frostmarch",
+   "draft": true,
+   "player": {
+    "art": "art/frostlander-raider.jpg",
+    "subtitle": "",
+    "description": "An exile from Rimeford in furs and a dented iron cap, with an axe in each hand and a debt to pay.",
+    "danger": 3,
+    "where": "The King's Road passes",
+    "tell": "A tripwire of braided horsehair across the road."
+   },
+   "gm": {
+    "tier": "Standard",
+    "level": 1,
+    "hp": "26",
+    "guard": 14,
+    "move": "5",
+    "init": "+2",
+    "resists": [
+     "+3",
+     "+2",
+     "+2",
+     "-1",
+     "+1",
+     "0"
+    ],
+    "actions": [
+     "Two axes: two attacks +5, 1d6+3 each."
+    ],
+    "traits": [
+     "Outlaw's code: outlaws surrender if their leader falls, and they know a lot about the road.",
+     "Jarl Sigrun Halde has a price on each of their heads, alive."
+    ],
+    "morale": "Checks",
+    "weak": "",
+    "resistant": "",
+    "loot": [
+     "Rough Hide",
+     "furs",
+     "a few silver"
+    ],
+    "notes": ""
+   },
+   "habitat": [
+    "old-kings-road",
+    "rimeford"
+   ],
+   "rare": false
+  },
+  {
+   "id": "ice-crawler",
+   "kind": "creature",
+   "name": "Ice crawler",
+   "region": "frostmarch",
+   "draft": true,
+   "player": {
+    "art": "art/ice-crawler.jpg",
+    "subtitle": "",
+    "description": "A pale, many-legged insect the length of a canoe that swims through snow as if it were water.",
+    "danger": 3,
+    "where": "Under the frozen lake and the snowfields",
+    "tell": "A ridge moves through the snow toward you."
+   },
+   "gm": {
+    "tier": "Standard",
+    "level": 1,
+    "hp": "26",
+    "guard": 15,
+    "move": "5, burrow 5 (snow and ice only)",
+    "init": "+2",
+    "resists": [
+     "+3",
+     "+2",
+     "+2",
+     "-3",
+     "+1",
+     "-3"
+    ],
+    "actions": [
+     "Mandibles +5, 1d8+4 frost."
+    ],
+    "traits": [
+     "Ambush from below: when it surfaces next to a target, that attack has Edge.",
+     "Stamping in rhythm (any three creatures, a quick action each) draws it to the surface: it loses the ambush."
+    ],
+    "morale": "Fearless (mindless)",
+    "weak": "Fire",
+    "resistant": "Frost",
+    "loot": [
+     "crawler chitin (Uncommon crafting)",
+     "frost-lichen"
+    ],
+    "notes": ""
+   },
+   "habitat": [
+    "rimeford",
+    "the-cairnfields"
+   ],
+   "rare": false
+  },
+  {
+   "id": "whitepelt-bear",
+   "kind": "creature",
+   "name": "Whitepelt bear",
+   "region": "frostmarch",
+   "draft": true,
+   "player": {
+    "art": "art/whitepelt-bear.jpg",
+    "subtitle": "",
+    "description": "A white bear as big as a hay wain, scarred from a hundred fights, hungry all winter.",
+    "danger": 4,
+    "where": "The far snowfields north of the Cairnfields",
+    "tell": "Prints in the snow wider than a shield."
+   },
+   "gm": {
+    "tier": "Elite",
+    "level": 1,
+    "hp": "48",
+    "guard": 15,
+    "move": "6, swim 4",
+    "init": "+1",
+    "resists": [
+     "+4",
+     "0",
+     "+4",
+     "-2",
+     "+2",
+     "0"
+    ],
+    "actions": [
+     "Two attacks: claw +6, 1d8+6, and bite +6, 1d10+5."
+    ],
+    "traits": [
+     "Snow-blind: in a whiteout it has Edge on attacks, and the party has Strain on Perception against it.",
+     "A whole carcass dropped behind the party draws it off."
+    ],
+    "morale": "Checks",
+    "weak": "",
+    "resistant": "Frost",
+    "loot": [
+     "white bear pelt (Rare crafting)",
+     "Wild Game"
+    ],
+    "notes": ""
+   },
+   "habitat": [
+    "the-cairnfields",
+    "old-kings-road"
+   ],
+   "rare": false
+  },
+  {
+   "id": "grimhild-cairn-queen",
+   "kind": "creature",
+   "name": "Grimhild, the Cairn-Queen",
+   "region": "frostmarch",
+   "draft": true,
+   "player": {
+    "art": "art/grimhild-cairn-queen.jpg",
+    "subtitle": "",
+    "description": "A frost-blackened queen in a crown of iron rings, risen from the greatest cairn with her two hounds of bone.",
+    "danger": 4,
+    "where": "The highest cairn on the Cairnfields, on moonless nights",
+    "tell": "Every cairn in sight lights with a cold blue flame."
+   },
+   "gm": {
+    "tier": "Elite",
+    "level": 1,
+    "hp": "46",
+    "guard": 16,
+    "move": "5",
+    "init": "+2",
+    "resists": [
+     "+3",
+     "+1",
+     "+3",
+     "+2",
+     "+3",
+     "+4"
+    ],
+    "actions": [
+     "Rime blade +7, 1d10+6 frost.",
+     "Call the barrow (recharge 5-6): two roadside skeletons climb out of nearby cairns."
+    ],
+    "traits": [
+     "Queen's due: anyone who kneels and leaves her a gift of silver is not her target this fight.",
+     "Her crown holds her in the world. Knock it off (an attack against Guard 18) and she has Strain until she puts it back on."
+    ],
+    "morale": "Fearless (bound)",
+    "weak": "Fire",
+    "resistant": "Frost",
+    "loot": [
+     "the Cairn-Queen's iron ring (Rare: +1 to Resist frost)",
+     "Glimmer Dust"
+    ],
+    "notes": "Rare. The frostlanders' ancestor-queen. Ice-speaker Gorrak would rather she was appeased than destroyed."
+   },
+   "habitat": [
+    "the-cairnfields"
+   ],
+   "rare": true
+  },
+  {
+   "id": "saltmere-smuggler",
+   "kind": "creature",
+   "name": "Saltmere smuggler",
+   "region": "brinecoast",
+   "draft": true,
+   "player": {
+    "art": "art/saltmere-smuggler.jpg",
+    "subtitle": "",
+    "description": "A sun-browned sailor with a cutlass, a gap-toothed grin and three pockets you shouldn't look in.",
+    "danger": 2,
+    "where": "Back alleys and sea caves of the Brinecoast",
+    "tell": "A bird-whistle answered from somewhere else."
+   },
+   "gm": {
+    "tier": "Minion",
+    "level": 1,
+    "hp": "11",
+    "guard": 13,
+    "move": "5",
+    "init": "+3",
+    "resists": [
+     "+1",
+     "+3",
+     "+1",
+     "0",
+     "+1",
+     "+1"
+    ],
+    "actions": [
+     "Cutlass +4, 1d6+3.",
+     "Dirty trick (instead of attacking): sand in the eyes; the target Resists Grace vs 12 or has Strain on its next attack."
+    ],
+    "traits": [
+     "Bought loyalty: a bribe of more than they're paid (about 10 gold each) turns them.",
+     "They always know a back way out."
+    ],
+    "morale": "Checks",
+    "weak": "",
+    "resistant": "",
+    "loot": [
+     "a few silver",
+     "smuggled goods"
+    ],
+    "notes": ""
+   },
+   "habitat": [
+    "port-saltmere",
+    "wreckers-cove"
+   ],
+   "rare": false
+  },
+  {
+   "id": "drowned-sailor",
+   "kind": "creature",
+   "name": "Drowned sailor",
+   "region": "brinecoast",
+   "draft": true,
+   "player": {
+    "art": "art/drowned-sailor.jpg",
+    "subtitle": "",
+    "description": "A sailor lost at sea, swollen and blue, still wearing the ship's colors, with seaweed for hair.",
+    "danger": 2,
+    "where": "Wrecks on the outer rocks",
+    "tell": "Wet footprints walking up out of the sea."
+   },
+   "gm": {
+    "tier": "Minion",
+    "level": 1,
+    "hp": "11",
+    "guard": 12,
+    "move": "4, swim 6",
+    "init": "-1",
+    "resists": [
+     "+2",
+     "-1",
+     "+2",
+     "-2",
+     "0",
+     "-2"
+    ],
+    "actions": [
+     "Drag under +4, 1d6+3. In water, the target Resists Might vs 12 or is pulled under (can't breathe until it escapes)."
+    ],
+    "traits": [
+     "Wrecked by lights: drowned sailors attack wreckers first, if any are near.",
+     "Its ship's name, spoken aloud, makes it stop and listen for a round."
+    ],
+    "morale": "Fearless (bound)",
+    "weak": "Fire",
+    "resistant": "",
+    "loot": [
+     "a sailor's keepsake",
+     "sea-glass"
+    ],
+    "notes": ""
+   },
+   "habitat": [
+    "wreckers-cove",
+    "the-reefward",
+    "saltreach-isles"
+   ],
+   "rare": false
+  },
+  {
+   "id": "wrecker-bruiser",
+   "kind": "creature",
+   "name": "Wrecker bruiser",
+   "region": "brinecoast",
+   "draft": true,
+   "player": {
+    "art": "art/wrecker-bruiser.jpg",
+    "subtitle": "",
+    "description": "A huge wrecker with a boathook and a lantern on a pole, the kind that lures ships onto rocks.",
+    "danger": 3,
+    "where": "Wreckers' Cove",
+    "tell": "A lantern swinging on the cliffs where no lighthouse should be."
+   },
+   "gm": {
+    "tier": "Standard",
+    "level": 1,
+    "hp": "28",
+    "guard": 14,
+    "move": "5",
+    "init": "+1",
+    "resists": [
+     "+3",
+     "+1",
+     "+3",
+     "-1",
+     "+1",
+     "0"
+    ],
+    "actions": [
+     "Boathook +5, 1d8+4, reach 2. On a hit the target is pulled 1 square."
+    ],
+    "traits": [
+     "False light (quick action): it raises its lantern; one creature that can see it Resists Insight vs 12 or moves 2 squares toward it.",
+     "Knock the lantern into the sea and the cove's other wreckers lose heart: they check morale."
+    ],
+    "morale": "Checks",
+    "weak": "",
+    "resistant": "",
+    "loot": [
+     "Red Gold",
+     "a wrecker's lantern"
+    ],
+    "notes": ""
+   },
+   "habitat": [
+    "wreckers-cove"
+   ],
+   "rare": false
+  },
+  {
+   "id": "kelp-horror",
+   "kind": "creature",
+   "name": "Kelp horror",
+   "region": "brinecoast",
+   "draft": true,
+   "player": {
+    "art": "art/kelp-horror.jpg",
+    "subtitle": "",
+    "description": "A mass of kelp and driftwood with a crab's claws inside it, moving like a drowned man.",
+    "danger": 3,
+    "where": "Kelp forests off the Reefward",
+    "tell": "The kelp moves against the current."
+   },
+   "gm": {
+    "tier": "Standard",
+    "level": 1,
+    "hp": "26",
+    "guard": 14,
+    "move": "3, swim 6",
+    "init": "+0",
+    "resists": [
+     "+3",
+     "0",
+     "+3",
+     "-3",
+     "+1",
+     "-3"
+    ],
+    "actions": [
+     "Claws +5, 1d8+4. On a hit the target is Pinned (escape vs 13)."
+    ],
+    "traits": [
+     "Tangle: squares within 1 of it are difficult terrain.",
+     "Fire makes it let go of anyone it holds."
+    ],
+    "morale": "Fearless (mindless)",
+    "weak": "Fire",
+    "resistant": "Frost",
+    "loot": [
+     "coral",
+     "Marsh Water"
+    ],
+    "notes": ""
+   },
+   "habitat": [
+    "the-reefward",
+    "saltreach-isles"
+   ],
+   "rare": false
+  },
+  {
+   "id": "reef-grappler",
+   "kind": "creature",
+   "name": "Reef grappler",
+   "region": "brinecoast",
+   "draft": true,
+   "player": {
+    "art": "art/reef-grappler.jpg",
+    "subtitle": "",
+    "description": "A red octopus as big as a longboat, clever enough to unpick knots and pull sailors off decks.",
+    "danger": 4,
+    "where": "Deep channels between the isles",
+    "tell": "A tentacle tastes the gunwale."
+   },
+   "gm": {
+    "tier": "Elite",
+    "level": 1,
+    "hp": "44",
+    "guard": 15,
+    "move": "3, swim 8",
+    "init": "+3",
+    "resists": [
+     "+3",
+     "+3",
+     "+2",
+     "+1",
+     "+2",
+     "-1"
+    ],
+    "actions": [
+     "Tentacles: two attacks +6, reach 3, 1d8+5. On a hit the target is Pinned (escape vs 14); it can hold two.",
+     "Ink (recharge 5-6): until its next turn, attacks into or out of the squares within 3 of it have Strain."
+    ],
+    "traits": [
+     "Clever: if it drops below half HP it lets go of everyone and flees with one item it grabbed.",
+     "Pearl-speaker Ommu can ask it to leave, for a price: something shiny."
+    ],
+    "morale": "Checks",
+    "weak": "",
+    "resistant": "Frost",
+    "loot": [
+     "octopus ink (Uncommon alchemy)",
+     "Wild Game"
+    ],
+    "notes": ""
+   },
+   "habitat": [
+    "the-reefward",
+    "saltreach-isles"
+   ],
+   "rare": false
+  },
+  {
+   "id": "captain-blackwake",
+   "kind": "creature",
+   "name": "Captain Blackwake's Ghost",
+   "region": "brinecoast",
+   "draft": true,
+   "player": {
+    "art": "art/captain-blackwake.jpg",
+    "subtitle": "",
+    "description": "A ghostly captain in a rotted coat, his cutlass of green light, his ship made of fog and old timbers.",
+    "danger": 4,
+    "where": "Aboard a ship that wasn't there yesterday",
+    "tell": "Fog rolls in against the wind, and a ship's bell rings eight times."
+   },
+   "gm": {
+    "tier": "Elite",
+    "level": 1,
+    "hp": "44",
+    "guard": 15,
+    "move": "6, fly 6 (ship only)",
+    "init": "+3",
+    "resists": [
+     "+2",
+     "+3",
+     "+2",
+     "+1",
+     "+2",
+     "+4"
+    ],
+    "actions": [
+     "Ghost cutlass +7, 1d10+6 frost.",
+     "All hands (recharge 5-6): three drowned sailors climb over the rail."
+    ],
+    "traits": [
+     "Unfinished business: he wants the wreckers who sank him. Bring him Captain Sallow Jack's lantern and he sails away for good.",
+     "At dawn he and his ship are gone, whatever is happening."
+    ],
+    "morale": "Fearless (bound)",
+    "weak": "Fire",
+    "resistant": "Frost",
+    "loot": [
+     "Blackwake's compass (Rare: always points to the nearest wreck)",
+     "a chest of old coins"
+    ],
+    "notes": "Rare. Sallow Jack knows exactly who Blackwake is, and is terrified of him."
+   },
+   "habitat": [
+    "wreckers-cove",
+    "saltreach-isles",
+    "the-reefward"
+   ],
+   "rare": true
+  },
+  {
+   "id": "ash-vulture",
+   "kind": "creature",
+   "name": "Ash vulture",
+   "region": "cinderlands",
+   "draft": true,
+   "player": {
+    "art": "art/ash-vulture.jpg",
+    "subtitle": "",
+    "description": "A bald grey vulture with soot-black wings and a beak that glows faintly orange.",
+    "danger": 2,
+    "where": "Over the ash plains",
+    "tell": "Shadows circling on the ash."
+   },
+   "gm": {
+    "tier": "Minion",
+    "level": 1,
+    "hp": "10",
+    "guard": 13,
+    "move": "2, fly 8",
+    "init": "+2",
+    "resists": [
+     "0",
+     "+2",
+     "+1",
+     "-2",
+     "+2",
+     "-2"
+    ],
+    "actions": [
+     "Rake +4, 1d6+3."
+    ],
+    "traits": [
+     "Carrion: +2 damage against a Downed or Prone creature.",
+     "They won't land near a fire built with green wood (the smoke chokes them)."
+    ],
+    "morale": "Skittish",
+    "weak": "",
+    "resistant": "Fire",
+    "loot": [
+     "vulture feathers",
+     "Ember Shard"
+    ],
+    "notes": ""
+   },
+   "habitat": [
+    "glass-flats",
+    "smokeveil"
+   ],
+   "rare": false
+  },
+  {
+   "id": "cinder-beetle",
+   "kind": "creature",
+   "name": "Cinder beetle",
+   "region": "cinderlands",
+   "draft": true,
+   "player": {
+    "art": "art/cinder-beetle.jpg",
+    "subtitle": "",
+    "description": "A beetle the size of a pig with a glowing orange shell, rolling a ball of hot coals.",
+    "danger": 3,
+    "where": "Warm ground near the vents",
+    "tell": "A smell of burning hair, and a crackle underfoot."
+   },
+   "gm": {
+    "tier": "Standard",
+    "level": 1,
+    "hp": "26",
+    "guard": 16,
+    "move": "5",
+    "init": "+0",
+    "resists": [
+     "+3",
+     "-1",
+     "+3",
+     "-3",
+     "0",
+     "-3"
+    ],
+    "actions": [
+     "Mandibles +5, 1d8+4.",
+     "Roll coals (recharge 5-6): a line 6 squares long; each creature in it Resists Grace vs 13 or takes 2d6 fire."
+    ],
+    "traits": [
+     "Hot shell: a creature that hits it with an unarmed or metal-gloved attack takes 2 fire.",
+     "Cinderhold glassblowers pay for whole shells."
+    ],
+    "morale": "Fearless (mindless)",
+    "weak": "Frost",
+    "resistant": "Fire",
+    "loot": [
+     "beetle shell (Uncommon crafting)",
+     "fire salts"
+    ],
+    "notes": ""
+   },
+   "habitat": [
+    "glass-flats",
+    "mount-kharrow"
+   ],
+   "rare": false
+  },
+  {
+   "id": "smokeborn-outcast",
+   "kind": "creature",
+   "name": "Smokeborn outcast",
+   "region": "cinderlands",
+   "draft": true,
+   "player": {
+    "art": "art/smokeborn-outcast.jpg",
+    "subtitle": "",
+    "description": "A smokeborn exiled from the herds, hood up, face hidden in grey cloth, with a sling and a long knife.",
+    "danger": 2,
+    "where": "The smoke at the edge of Smokeveil",
+    "tell": "Smoke that moves the wrong way."
+   },
+   "gm": {
+    "tier": "Minion",
+    "level": 1,
+    "hp": "11",
+    "guard": 13,
+    "move": "6",
+    "init": "+3",
+    "resists": [
+     "+1",
+     "+3",
+     "+1",
+     "0",
+     "+2",
+     "0"
+    ],
+    "actions": [
+     "Sling +4, range 10, 1d6+3, or knife +4, 1d6+3."
+    ],
+    "traits": [
+     "Smoke-walker: in smoke it is hidden until it attacks.",
+     "Outcasts can be talked round: most were cast out for small crimes and want to go home."
+    ],
+    "morale": "Checks",
+    "weak": "",
+    "resistant": "",
+    "loot": [
+     "a few silver",
+     "obsidian"
+    ],
+    "notes": ""
+   },
+   "habitat": [
+    "smokeveil",
+    "glass-flats"
+   ],
+   "rare": false
+  },
+  {
+   "id": "salamander",
+   "kind": "creature",
+   "name": "Salamander",
+   "region": "cinderlands",
+   "draft": true,
+   "player": {
+    "art": "art/salamander.jpg",
+    "subtitle": "",
+    "description": "A long red lizard with a frill of flame down its back, swimming in lava as if it were a pond.",
+    "danger": 3,
+    "where": "Lava pools on Kharrow's slopes",
+    "tell": "A lava pool with a ripple going the wrong way."
+   },
+   "gm": {
+    "tier": "Standard",
+    "level": 1,
+    "hp": "25",
+    "guard": 15,
+    "move": "5, swim 5 (lava)",
+    "init": "+3",
+    "resists": [
+     "+2",
+     "+3",
+     "+2",
+     "-2",
+     "+1",
+     "-1"
+    ],
+    "actions": [
+     "Burning bite +5, 1d8+4 fire.",
+     "Tail sweep (instead of moving): everyone next to it Resists Grace vs 13 or falls Prone."
+    ],
+    "traits": [
+     "Heat aura: a creature that ends its turn next to it takes 2 fire.",
+     "Cold water (a full waterskin) makes it lose its aura until its next turn."
+    ],
+    "morale": "Checks",
+    "weak": "Frost",
+    "resistant": "Fire",
+    "loot": [
+     "salamander scales (Rare crafting)",
+     "Ember Shard"
+    ],
+    "notes": ""
+   },
+   "habitat": [
+    "mount-kharrow",
+    "cinderhold"
+   ],
+   "rare": false
+  },
+  {
+   "id": "obsidian-golem",
+   "kind": "creature",
+   "name": "Obsidian golem",
+   "region": "cinderlands",
+   "draft": true,
+   "player": {
+    "art": "art/obsidian-golem.jpg",
+    "subtitle": "",
+    "description": "A guardian carved from a single block of volcanic glass, its edges sharp enough to shave with.",
+    "danger": 4,
+    "where": "Old ember-dwarf outposts on the Glass Flats",
+    "tell": "Your reflection moves a moment after you do."
+   },
+   "gm": {
+    "tier": "Elite",
+    "level": 1,
+    "hp": "46",
+    "guard": 17,
+    "move": "4",
+    "init": "-1",
+    "resists": [
+     "+4",
+     "-1",
+     "+4",
+     "-3",
+     "0",
+     "-3"
+    ],
+    "actions": [
+     "Glass fists +6, 1d10+7."
+    ],
+    "traits": [
+     "Reflective: the first spell that targets it each fight bounces back at its caster instead.",
+     "Brittle: after it takes frost damage, the next hit against it is a critical hit on 18-20."
+    ],
+    "morale": "Fearless (construct)",
+    "weak": "Frost",
+    "resistant": "Fire",
+    "loot": [
+     "obsidian",
+     "a perfect glass core (Rare crafting)"
+    ],
+    "notes": ""
+   },
+   "habitat": [
+    "glass-flats",
+    "cinderhold"
+   ],
+   "rare": false
+  },
+  {
+   "id": "old-smolder",
+   "kind": "creature",
+   "name": "Old Smolder",
+   "region": "cinderlands",
+   "draft": true,
+   "player": {
+    "art": "art/old-smolder.jpg",
+    "subtitle": "",
+    "description": "A tortoise as big as a cottage, its shell a living volcano with a little fire on top that never goes out.",
+    "danger": 4,
+    "where": "Kharrow's lower vents",
+    "tell": "A hill that breathes smoke, and walks very slowly."
+   },
+   "gm": {
+    "tier": "Elite",
+    "level": 1,
+    "hp": "54",
+    "guard": 18,
+    "move": "3",
+    "init": "-2",
+    "resists": [
+     "+4",
+     "-2",
+     "+5",
+     "0",
+     "+3",
+     "0"
+    ],
+    "actions": [
+     "Beak +6, 1d10+7.",
+     "Eruption (recharge 6): everyone within 4 squares Resists Grace vs 15 or takes 3d6 fire (half on a success)."
+    ],
+    "traits": [
+     "Older than Cinderhold: the ash orcs believe it carries their ancestors' fire, and would be furious if it were killed.",
+     "It only fights if hurt or if someone climbs its shell. Riding it (Animal Handling vs 16) crosses the Glass Flats in an hour."
+    ],
+    "morale": "Checks",
+    "weak": "Frost",
+    "resistant": "Fire",
+    "loot": [
+     "a coal from its shell's fire (Rare: never goes out)",
+     "obsidian"
+    ],
+    "notes": "Rare. War-chief Askra will reward anyone who brings proof they rode it."
+   },
+   "habitat": [
+    "mount-kharrow",
+    "glass-flats"
+   ],
+   "rare": true
+  },
+  {
+   "id": "grave-rats",
+   "kind": "creature",
+   "name": "Grave rats",
+   "region": "northern-ruins",
+   "draft": true,
+   "player": {
+    "art": "art/grave-rats.jpg",
+    "subtitle": "",
+    "description": "A swarm of fat black rats with red eyes, nesting in old crypts.",
+    "danger": 1,
+    "where": "Crypts and cellars of the ruins",
+    "tell": "Squeaking under the floorboards, everywhere at once."
+   },
+   "gm": {
+    "tier": "Critter",
+    "level": 1,
+    "hp": "4",
+    "guard": 11,
+    "move": "5",
+    "init": "+2",
+    "resists": [
+     "-2",
+     "+2",
+     "+1",
+     "-3",
+     "+1",
+     "-3"
+    ],
+    "actions": [
+     "Swarm +3, 1d4, to everyone next to it."
+    ],
+    "traits": [
+     "Critter pack: they scatter after a round.",
+     "Grave rats carry grave-moss: a crafter can use the nests."
+    ],
+    "morale": "Skittish",
+    "weak": "",
+    "resistant": "",
+    "loot": [
+     "grave-moss"
+    ],
+    "notes": ""
+   },
+   "habitat": [
+    "kingsfall",
+    "black-hollow"
+   ],
+   "rare": false
+  },
+  {
+   "id": "ruin-ghoul",
+   "kind": "creature",
+   "name": "Ruin ghoul",
+   "region": "northern-ruins",
+   "draft": true,
+   "player": {
+    "art": "art/ruin-ghoul.jpg",
+    "subtitle": "",
+    "description": "A hunched grey thing that was a person once, with long nails and a mouth too wide.",
+    "danger": 2,
+    "where": "Kingsfall's collapsed streets",
+    "tell": "The smell, then the scrape of nails on stone."
+   },
+   "gm": {
+    "tier": "Minion",
+    "level": 1,
+    "hp": "11",
+    "guard": 13,
+    "move": "6",
+    "init": "+2",
+    "resists": [
+     "+2",
+     "+2",
+     "+2",
+     "-2",
+     "0",
+     "-2"
+    ],
+    "actions": [
+     "Claws +4, 1d6+3. A creature hit Resists Vigor vs 12 or is Staggered."
+    ],
+    "traits": [
+     "Hungry: ghouls fight over a fallen enemy instead of attacking someone standing.",
+     "They avoid sunlight: in daylight they have Strain."
+    ],
+    "morale": "Checks",
+    "weak": "Fire",
+    "resistant": "",
+    "loot": [
+     "grave-moss",
+     "a corroded ring"
+    ],
+    "notes": ""
+   },
+   "habitat": [
+    "kingsfall",
+    "black-hollow",
+    "thornbriar-courts"
+   ],
+   "rare": false
+  },
+  {
+   "id": "fallen-guardsman",
+   "kind": "creature",
+   "name": "Fallen guardsman",
+   "region": "northern-ruins",
+   "draft": true,
+   "player": {
+    "art": "art/fallen-guardsman.jpg",
+    "subtitle": "",
+    "description": "A king's guardsman still in his tabard, more armor than body, keeping a gate that fell two hundred years ago.",
+    "danger": 3,
+    "where": "Kingsfall's walls and gatehouses",
+    "tell": "A challenge shouted in an old accent: 'Who goes there?'"
+   },
+   "gm": {
+    "tier": "Standard",
+    "level": 1,
+    "hp": "27",
+    "guard": 16,
+    "move": "5",
+    "init": "+1",
+    "resists": [
+     "+3",
+     "+1",
+     "+3",
+     "-1",
+     "+2",
+     "+1"
+    ],
+    "actions": [
+     "Halberd +5, 1d10+4, reach 2."
+    ],
+    "traits": [
+     "Password: the old watchword (found in Kingsfall's records) lets you pass without a fight.",
+     "Guardsmen fight in pairs; while two are next to each other, both get +1 Guard."
+    ],
+    "morale": "Fearless (bound)",
+    "weak": "Fire",
+    "resistant": "",
+    "loot": [
+     "Iron Ore",
+     "a king's guard tabard"
+    ],
+    "notes": ""
+   },
+   "habitat": [
+    "kingsfall",
+    "thornbriar-courts"
+   ],
+   "rare": false
+  },
+  {
+   "id": "carrion-knight",
+   "kind": "creature",
+   "name": "Carrion knight",
+   "region": "northern-ruins",
+   "draft": true,
+   "player": {
+    "art": "art/carrion-knight.jpg",
+    "subtitle": "",
+    "description": "A dead knight held together by crows that live inside the armor and fly out when it swings.",
+    "danger": 3,
+    "where": "Battlefields around the Black Hollow",
+    "tell": "Crows burst from inside a helmet."
+   },
+   "gm": {
+    "tier": "Standard",
+    "level": 1,
+    "hp": "26",
+    "guard": 15,
+    "move": "5",
+    "init": "+1",
+    "resists": [
+     "+3",
+     "+1",
+     "+2",
+     "-2",
+     "+1",
+     "0"
+    ],
+    "actions": [
+     "Rusty sword +5, 1d8+4.",
+     "Crow burst (quick action, once per fight): everyone next to it Resists Insight vs 13 or has Strain on its next attack."
+    ],
+    "traits": [
+     "Scatter the crows (a fire or a loud noise, an action) and the armor falls apart for a round: Guard 10 until its next turn.",
+     "It never goes far from the field where it died."
+    ],
+    "morale": "Fearless (bound)",
+    "weak": "Fire",
+    "resistant": "",
+    "loot": [
+     "grave-moss",
+     "crow feathers"
+    ],
+    "notes": ""
+   },
+   "habitat": [
+    "black-hollow",
+    "kingsfall"
+   ],
+   "rare": false
+  },
+  {
+   "id": "bone-wyrmling",
+   "kind": "creature",
+   "name": "Bone wyrmling",
+   "region": "northern-ruins",
+   "draft": true,
+   "player": {
+    "art": "art/bone-wyrmling.jpg",
+    "subtitle": "",
+    "description": "The skeleton of a young dragon, dead since the Burning, raised by the Hand and filled with red smoke.",
+    "danger": 4,
+    "where": "The deepest scar of the Black Hollow",
+    "tell": "Red smoke curling from a ribcage half-buried in the ground."
+   },
+   "gm": {
+    "tier": "Elite",
+    "level": 1,
+    "hp": "46",
+    "guard": 15,
+    "move": "6, fly 6 (clumsy)",
+    "init": "+1",
+    "resists": [
+     "+4",
+     "0",
+     "+3",
+     "-1",
+     "+1",
+     "+1"
+    ],
+    "actions": [
+     "Bite +6, 1d10+7.",
+     "Smoke breath (recharge 5-6): a 4-square cone; each creature in it Resists Vigor vs 14 or takes 2d6 fire and has Strain until the end of its next turn."
+    ],
+    "traits": [
+     "Held together by the Hand: if a Hand priest within 10 squares falls, it loses its breath weapon for the fight.",
+     "Bones: weak to blunt force. Hammers and maces do +2 damage to it."
+    ],
+    "morale": "Fearless (bound)",
+    "weak": "Fire",
+    "resistant": "",
+    "loot": [
+     "dragon bone (Epic crafting)",
+     "ash-glass"
+    ],
+    "notes": ""
+   },
+   "habitat": [
+    "black-hollow"
+   ],
+   "rare": false
+  },
+  {
+   "id": "sir-aldous",
+   "kind": "creature",
+   "name": "Sir Aldous the Unburied",
+   "region": "northern-ruins",
+   "draft": true,
+   "player": {
+    "art": "art/sir-aldous.jpg",
+    "subtitle": "",
+    "description": "The old king's champion, in battered plate and a faded red cloak, who refuses to be buried until he wins one last duel.",
+    "danger": 4,
+    "where": "The Thornbriar Courts' old duelling ring",
+    "tell": "A gauntlet thrown at your feet."
+   },
+   "gm": {
+    "tier": "Elite",
+    "level": 1,
+    "hp": "46",
+    "guard": 17,
+    "move": "5",
+    "init": "+2",
+    "resists": [
+     "+4",
+     "+2",
+     "+3",
+     "+1",
+     "+3",
+     "+4"
+    ],
+    "actions": [
+     "Champion's blade +7, 1d10+7.",
+     "Riposte (reaction): when a creature next to him misses him, he attacks it."
+    ],
+    "traits": [
+     "Honor duel: he only fights one challenger at a time. Anyone else joining in makes him fight everyone, with Edge.",
+     "Beat him fairly in a duel and he kneels, gives you his sword, and is finally laid to rest."
+    ],
+    "morale": "Fearless",
+    "weak": "Fire",
+    "resistant": "",
+    "loot": [
+     "Aldous's sword (Rare: +1 to hit, a famous blade)",
+     "the king's champion's cloak"
+    ],
+    "notes": "Rare. A favorite of Lorekeeper Aelith Snowmere's histories. Duelists in the Guild will want to try."
+   },
+   "habitat": [
+    "kingsfall",
+    "thornbriar-courts"
+   ],
+   "rare": true
+  },
+  {
+   "id": "pale-crawler",
+   "kind": "creature",
+   "name": "Pale crawler",
+   "region": "underdeep",
+   "draft": true,
+   "player": {
+    "art": "art/pale-crawler.jpg",
+    "subtitle": "",
+    "description": "A white, eyeless thing like a hairless dog, which moves along walls and ceilings as easily as floors.",
+    "danger": 2,
+    "where": "The lightless tunnels",
+    "tell": "A clicking, close by, that stops when you hold your breath."
+   },
+   "gm": {
+    "tier": "Minion",
+    "level": 1,
+    "hp": "11",
+    "guard": 13,
+    "move": "6, climb 6",
+    "init": "+3",
+    "resists": [
+     "+1",
+     "+3",
+     "+1",
+     "-3",
+     "+2",
+     "-3"
+    ],
+    "actions": [
+     "Bite +4, 1d6+3."
+    ],
+    "traits": [
+     "Blind: it can't be fooled by darkness or invisibility, but loud noise within 2 squares makes it lose its next turn.",
+     "Crawlers flee from bright light (a lantern held up as an action)."
+    ],
+    "morale": "Skittish",
+    "weak": "",
+    "resistant": "",
+    "loot": [
+     "cave moss",
+     "crawler hide"
+    ],
+    "notes": ""
+   },
+   "habitat": [
+    "gloomcap-warrens",
+    "pale-lattice"
+   ],
+   "rare": false
+  },
+  {
+   "id": "lattice-thrall",
+   "kind": "creature",
+   "name": "Lattice thrall",
+   "region": "underdeep",
+   "draft": true,
+   "player": {
+    "art": "art/lattice-thrall.jpg",
+    "subtitle": "",
+    "description": "A miner with a sliver of pale crystal in their forehead, eyes glassy, walking where the lattice wants.",
+    "danger": 2,
+    "where": "Near the Pale Lattice",
+    "tell": "The thrall says your name, in a voice that isn't theirs."
+   },
+   "gm": {
+    "tier": "Minion",
+    "level": 1,
+    "hp": "11",
+    "guard": 13,
+    "move": "5",
+    "init": "+0",
+    "resists": [
+     "+1",
+     "0",
+     "+2",
+     "0",
+     "-1",
+     "-1"
+    ],
+    "actions": [
+     "Pick +4, 1d6+3."
+    ],
+    "traits": [
+     "Still a person: a Medicine check vs 13 (an action) removes the shard and frees them.",
+     "Thralls never attack while the lattice is singing (any loud music stops it)."
+    ],
+    "morale": "Fearless (bound)",
+    "weak": "",
+    "resistant": "",
+    "loot": [
+     "a lattice shard (dangerous)",
+     "deep-glass"
+    ],
+    "notes": ""
+   },
+   "habitat": [
+    "pale-lattice",
+    "lanternfall"
+   ],
+   "rare": false
+  },
+  {
+   "id": "deepvine-strangler",
+   "kind": "creature",
+   "name": "Deepvine strangler",
+   "region": "underdeep",
+   "draft": true,
+   "player": {
+    "art": "art/deepvine-strangler.jpg",
+    "subtitle": "",
+    "description": "A pale vine as thick as an arm that hangs from cavern ceilings, waiting for something warm.",
+    "danger": 3,
+    "where": "Fungus forests of the Underdeep",
+    "tell": "Something drips on your neck from above."
+   },
+   "gm": {
+    "tier": "Standard",
+    "level": 1,
+    "hp": "25",
+    "guard": 14,
+    "move": "2, climb 4",
+    "init": "+2",
+    "resists": [
+     "+3",
+     "+2",
+     "+3",
+     "-3",
+     "+1",
+     "-3"
+    ],
+    "actions": [
+     "Strangle +5, reach 3, 1d8+4, and the target is Pinned and lifted (escape vs 13)."
+    ],
+    "traits": [
+     "Lifted prey hangs in the air: allies can't reach it without climbing or cutting the vine (Guard 12, 8 HP).",
+     "Fire makes it drop everything it holds."
+    ],
+    "morale": "Fearless (mindless)",
+    "weak": "Fire",
+    "resistant": "",
+    "loot": [
+     "spore-silk",
+     "cave moss"
+    ],
+    "notes": ""
+   },
+   "habitat": [
+    "gloomcap-warrens",
+    "lanternfall"
+   ],
+   "rare": false
+  },
+  {
+   "id": "crystal-scuttler",
+   "kind": "creature",
+   "name": "Crystal scuttler",
+   "region": "underdeep",
+   "draft": true,
+   "player": {
+    "art": "art/crystal-scuttler.jpg",
+    "subtitle": "",
+    "description": "A crab-like creature with a shell of living quartz that hums when it's angry.",
+    "danger": 3,
+    "where": "Crystal grottoes",
+    "tell": "The crystals around you start to hum in harmony."
+   },
+   "gm": {
+    "tier": "Standard",
+    "level": 1,
+    "hp": "26",
+    "guard": 17,
+    "move": "4",
+    "init": "+1",
+    "resists": [
+     "+3",
+     "0",
+     "+3",
+     "-3",
+     "0",
+     "-3"
+    ],
+    "actions": [
+     "Crystal claws +5, 1d8+4."
+    ],
+    "traits": [
+     "Resonance: when it is hit by an attack with a metal weapon, everyone next to it takes 1 lightning.",
+     "A single pure note (Performance vs 13) shatters its shell: Guard 12 for the rest of the fight."
+    ],
+    "morale": "Fearless (mindless)",
+    "weak": "Lightning",
+    "resistant": "",
+    "loot": [
+     "deep-glass",
+     "living quartz (Rare crafting)"
+    ],
+    "notes": ""
+   },
+   "habitat": [
+    "pale-lattice",
+    "lanternfall"
+   ],
+   "rare": false
+  },
+  {
+   "id": "stone-eyed-lizard",
+   "kind": "creature",
+   "name": "Stone-eyed lizard",
+   "region": "underdeep",
+   "draft": true,
+   "player": {
+    "art": "art/stone-eyed-lizard.jpg",
+    "subtitle": "",
+    "description": "A heavy, eight-legged lizard with grey scales and a gaze that stiffens muscles.",
+    "danger": 4,
+    "where": "Deep caverns below the Warrens",
+    "tell": "Small stone figures of rats and bats, very lifelike, scattered on the floor."
+   },
+   "gm": {
+    "tier": "Elite",
+    "level": 1,
+    "hp": "46",
+    "guard": 15,
+    "move": "4",
+    "init": "+0",
+    "resists": [
+     "+4",
+     "0",
+     "+4",
+     "-2",
+     "+2",
+     "-2"
+    ],
+    "actions": [
+     "Bite +6, 1d10+7.",
+     "Stiffening gaze (recharge 5-6): one creature that can see it Resists Vigor vs 14 or is Pinned and Exposed until the end of its next turn. A second failure in one fight turns it to stone until a Lanternfall healer can help."
+    ],
+    "traits": [
+     "Look away: a creature that fights with its eyes shut is safe from the gaze but has Strain on attacks.",
+     "A mirror held up (an action) turns the gaze back on it once."
+    ],
+    "morale": "Checks",
+    "weak": "",
+    "resistant": "",
+    "loot": [
+     "lizard eye (Epic alchemy)",
+     "Rough Hide"
+    ],
+    "notes": ""
+   },
+   "habitat": [
+    "gloomcap-warrens",
+    "pale-lattice"
+   ],
+   "rare": false
+  },
+  {
+   "id": "tunnel-wurm",
+   "kind": "creature",
+   "name": "Tunnel wurm",
+   "region": "underdeep",
+   "draft": true,
+   "player": {
+    "art": "art/tunnel-wurm.jpg",
+    "subtitle": "",
+    "description": "A grub as long as a wagon train with a mouth like a mine shaft and a ring of grinding teeth.",
+    "danger": 4,
+    "where": "The deep road and old mine tunnels",
+    "tell": "The tunnel floor trembles, and grit falls from the ceiling."
+   },
+   "gm": {
+    "tier": "Elite",
+    "level": 1,
+    "hp": "50",
+    "guard": 14,
+    "move": "5, burrow 4",
+    "init": "-1",
+    "resists": [
+     "+5",
+     "-1",
+     "+4",
+     "-4",
+     "0",
+     "-4"
+    ],
+    "actions": [
+     "Bite +6, 1d10+7.",
+     "Swallow (recharge 6): a Medium or smaller creature it hits is swallowed: Pinned and Exposed, 2d6 at the start of its turns. 10 damage from inside makes it spit them out."
+    ],
+    "traits": [
+     "Burrower: it can go underground and come up somewhere else within 6 squares, as its move.",
+     "The Compact's gate-sergeant knows wurms hate the sound of iron bells."
+    ],
+    "morale": "Fearless (mindless)",
+    "weak": "",
+    "resistant": "",
+    "loot": [
+     "wurm hide (Rare crafting)",
+     "Iron Ore"
+    ],
+    "notes": ""
+   },
+   "habitat": [
+    "gloomcap-warrens",
+    "lanternfall"
+   ],
+   "rare": false
+  },
+  {
+   "id": "echo-king",
+   "kind": "creature",
+   "name": "The Echo King",
+   "region": "underdeep",
+   "draft": true,
+   "player": {
+    "art": "art/echo-king.jpg",
+    "subtitle": "",
+    "description": "A tall, thin shadow in a crown of stalactites, made of every word ever shouted in the Underdeep.",
+    "danger": 4,
+    "where": "Wherever a voice echoes too long",
+    "tell": "Your last words come back to you from the dark, a moment late, in someone else's voice."
+   },
+   "gm": {
+    "tier": "Elite",
+    "level": 1,
+    "hp": "44",
+    "guard": 15,
+    "move": "6",
+    "init": "+4",
+    "resists": [
+     "+1",
+     "+4",
+     "+1",
+     "+3",
+     "+4",
+     "+3"
+    ],
+    "actions": [
+     "Stolen voice +7, range 8, 1d10+6 lightning.",
+     "Mimic (recharge 5-6): it speaks in the voice of someone the party trusts; one creature Resists Insight vs 15 or spends its next turn moving toward the voice."
+    ],
+    "traits": [
+     "Silence harms it: in magical or complete silence it has Strain and can't use Mimic.",
+     "Tell it a story no one in the Underdeep has heard and it leaves, satisfied."
+    ],
+    "morale": "Fearless",
+    "weak": "Lightning",
+    "resistant": "",
+    "loot": [
+     "a crown stalactite (Rare: speak in anyone's voice once)",
+     "deep-glass"
+    ],
+    "notes": "Rare. Speaker Nyx Veyl collects stories about it, and pays for new ones."
+   },
+   "habitat": [
+    "lanternfall",
+    "gloomcap-warrens",
+    "pale-lattice"
+   ],
+   "rare": true
+  },
+  {
+   "id": "scree-goats",
+   "kind": "creature",
+   "name": "Scree goats",
+   "region": "crimson-peaks",
+   "draft": true,
+   "player": {
+    "art": "art/scree-goats.jpg",
+    "subtitle": "",
+    "description": "Red-coated goats with spiral horns, surefooted on slopes that slide underfoot.",
+    "danger": 1,
+    "where": "Red scree slopes",
+    "tell": "A trickle of red stones rolling down from above."
+   },
+   "gm": {
+    "tier": "Critter",
+    "level": 1,
+    "hp": "3",
+    "guard": 11,
+    "move": "6, climb 6",
+    "init": "+2",
+    "resists": [
+     "+1",
+     "+3",
+     "+1",
+     "-2",
+     "+1",
+     "-2"
+    ],
+    "actions": [
+     "Butt +3, 1d4, and a small rockslide: the target Resists Grace vs 11 or slides 1 square downhill."
+    ],
+    "traits": [
+     "Critter pack: they scatter after a round.",
+     "Where the goats go, the path is safe."
+    ],
+    "morale": "Skittish",
+    "weak": "",
+    "resistant": "",
+    "loot": [
+     "Wild Game",
+     "goat wool"
+    ],
+    "notes": ""
+   },
+   "habitat": [
+    "crimson-peaks"
+   ],
+   "rare": false
+  },
+  {
+   "id": "cinder-drakeling",
+   "kind": "creature",
+   "name": "Cinder drakeling",
+   "region": "crimson-peaks",
+   "draft": true,
+   "player": {
+    "art": "art/cinder-drakeling.jpg",
+    "subtitle": "",
+    "description": "A dog-sized drake with soot-black scales and a temper far bigger than it is.",
+    "danger": 2,
+    "where": "Ledges below the Sealgate",
+    "tell": "Small scorch marks on every rock."
+   },
+   "gm": {
+    "tier": "Minion",
+    "level": 1,
+    "hp": "11",
+    "guard": 14,
+    "move": "5, fly 6",
+    "init": "+3",
+    "resists": [
+     "+1",
+     "+3",
+     "+1",
+     "-2",
+     "+1",
+     "0"
+    ],
+    "actions": [
+     "Bite +4, 1d6+3 fire."
+    ],
+    "traits": [
+     "Spitfire: once per fight, a drakeling can spit fire at range 4 instead of biting.",
+     "Drakelings flee if an ashfang drake nearby falls."
+    ],
+    "morale": "Checks",
+    "weak": "Frost",
+    "resistant": "Fire",
+    "loot": [
+     "Ember Shard",
+     "drake scales (Uncommon crafting)"
+    ],
+    "notes": ""
+   },
+   "habitat": [
+    "crimson-peaks",
+    "sealgate"
+   ],
+   "rare": false
+  },
+  {
+   "id": "red-harpy",
+   "kind": "creature",
+   "name": "Red harpy",
+   "region": "crimson-peaks",
+   "draft": true,
+   "player": {
+    "art": "art/red-harpy.jpg",
+    "subtitle": "",
+    "description": "A harpy with rust-red feathers and a woman's face, singing in the Wyrm's language.",
+    "danger": 3,
+    "where": "Crags of the Crimson Peaks",
+    "tell": "A beautiful song from the cliffs, in a language you almost understand."
+   },
+   "gm": {
+    "tier": "Standard",
+    "level": 1,
+    "hp": "25",
+    "guard": 14,
+    "move": "3, fly 8",
+    "init": "+3",
+    "resists": [
+     "+1",
+     "+3",
+     "+1",
+     "0",
+     "+2",
+     "+3"
+    ],
+    "actions": [
+     "Talons +5, 1d8+4.",
+     "Wyrm song (recharge 5-6): every creature within 6 squares that can hear it Resists Presence vs 13 or moves 2 squares toward the cliff edge."
+    ],
+    "traits": [
+     "Flyer: it attacks and flies away in the same turn without provoking.",
+     "Wax in the ears protects you from the song (and gives Strain on Perception)."
+    ],
+    "morale": "Checks",
+    "weak": "",
+    "resistant": "Fire",
+    "loot": [
+     "red feathers (Uncommon crafting)"
+    ],
+    "notes": ""
+   },
+   "habitat": [
+    "crimson-peaks"
+   ],
+   "rare": false
+  },
+  {
+   "id": "vhar-ashen-champion",
+   "kind": "creature",
+   "name": "Vhar, the Ashen Champion",
+   "region": "crimson-peaks",
+   "draft": true,
+   "player": {
+    "art": "art/vhar-ashen-champion.jpg",
+    "subtitle": "",
+    "description": "The Hand's champion, an ash orc in blackened plate who walked out of Cinderhold to serve the Wyrm, and has never lost a fight.",
+    "danger": 4,
+    "where": "The red road below the Sealgate",
+    "tell": "A ring of stones on the road, and a warrior sitting in the middle, waiting."
+   },
+   "gm": {
+    "tier": "Elite",
+    "level": 1,
+    "hp": "48",
+    "guard": 17,
+    "move": "5",
+    "init": "+2",
+    "resists": [
+     "+4",
+     "+1",
+     "+4",
+     "0",
+     "+2",
+     "+3"
+    ],
+    "actions": [
+     "Greataxe +7, 1d12+7.",
+     "Cleave: when he drops a creature, he may make another attack against a different creature next to him."
+    ],
+    "traits": [
+     "Champion's pride: if challenged to single combat, he accepts and his allies stand back.",
+     "War-chief Askra is his sister. If she is present, he has Strain on his first attack against her party."
+    ],
+    "morale": "Fearless",
+    "weak": "",
+    "resistant": "Fire",
+    "loot": [
+     "Vhar's greataxe (Rare: +1 damage, cleaves like his)",
+     "Red Gold"
+    ],
+    "notes": "Rare. Could be turned back to Cinderhold's side if Askra talks to him before raid night."
+   },
+   "habitat": [
+    "crimson-peaks",
+    "sealgate"
+   ],
+   "rare": true
+  },
+  {
+   "id": "tpl-townsfolk",
+   "kind": "creature",
+   "name": "Townsfolk (template)",
+   "region": null,
+   "draft": true,
+   "player": {
+    "art": "art/tpl-townsfolk.jpg",
+    "subtitle": "",
+    "description": "An ordinary person: a farmer, a clerk, a sailor, a shopkeeper.",
+    "danger": 1,
+    "where": "Any town or village",
+    "tell": "They hesitate before they swing."
+   },
+   "gm": {
+    "tier": "Minion",
+    "level": 1,
+    "hp": "8",
+    "guard": 11,
+    "move": "5",
+    "init": "+0",
+    "resists": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "actions": [
+     "Improvised weapon +2, 1d4+1."
+    ],
+    "traits": [
+     "Not a fighter: they flee or surrender after the first hit.",
+     "Use for commoners, servants and bystanders."
+    ],
+    "morale": "Skittish",
+    "weak": "",
+    "resistant": "",
+    "loot": [
+     "a few coppers"
+    ],
+    "notes": ""
+   },
+   "habitat": [],
+   "rare": false
+  },
+  {
+   "id": "tpl-town-guard",
+   "kind": "creature",
+   "name": "Town guard (template)",
+   "region": null,
+   "draft": true,
+   "player": {
+    "art": "art/tpl-town-guard.jpg",
+    "subtitle": "",
+    "description": "A guard in a padded jacket with a spear and a whistle.",
+    "danger": 2,
+    "where": "Any town or village",
+    "tell": "A whistle, answered by another."
+   },
+   "gm": {
+    "tier": "Minion",
+    "level": 1,
+    "hp": "11",
+    "guard": 14,
+    "move": "5",
+    "init": "+1",
+    "resists": [
+     "+2",
+     "+1",
+     "+1",
+     "0",
+     "+1",
+     "0"
+    ],
+    "actions": [
+     "Spear +4, reach 2, 1d6+3."
+    ],
+    "traits": [
+     "Calls for help: each round the fight lasts in town, roll d6; on a 6 two more guards arrive.",
+     "Use for watchmen, militia and gate guards."
+    ],
+    "morale": "Checks",
+    "weak": "",
+    "resistant": "",
+    "loot": [
+     "a few silver",
+     "a whistle"
+    ],
+    "notes": ""
+   },
+   "habitat": [],
+   "rare": false
+  },
+  {
+   "id": "tpl-thug",
+   "kind": "creature",
+   "name": "Thug (template)",
+   "region": null,
+   "draft": true,
+   "player": {
+    "art": "art/tpl-thug.jpg",
+    "subtitle": "",
+    "description": "A hired bruiser with a cudgel and no interest in why.",
+    "danger": 2,
+    "where": "Back alleys and roads",
+    "tell": "Knuckles cracking."
+   },
+   "gm": {
+    "tier": "Minion",
+    "level": 1,
+    "hp": "12",
+    "guard": 12,
+    "move": "5",
+    "init": "+1",
+    "resists": [
+     "+2",
+     "+1",
+     "+2",
+     "-1",
+     "0",
+     "0"
+    ],
+    "actions": [
+     "Cudgel +4, 1d6+3."
+    ],
+    "traits": [
+     "Paid by the job: offering more coin works (Persuasion vs 12).",
+     "Use for bandits, toughs and hired muscle."
+    ],
+    "morale": "Checks",
+    "weak": "",
+    "resistant": "",
+    "loot": [
+     "a few silver"
+    ],
+    "notes": ""
+   },
+   "habitat": [],
+   "rare": false
+  },
+  {
+   "id": "tpl-scout",
+   "kind": "creature",
+   "name": "Scout (template)",
+   "region": null,
+   "draft": true,
+   "player": {
+    "art": "art/tpl-scout.jpg",
+    "subtitle": "",
+    "description": "A ranger or hunter, light on their feet, with a bow and a good knife.",
+    "danger": 3,
+    "where": "Anywhere wild",
+    "tell": "You never see them until they want you to."
+   },
+   "gm": {
+    "tier": "Standard",
+    "level": 1,
+    "hp": "24",
+    "guard": 14,
+    "move": "7",
+    "init": "+4",
+    "resists": [
+     "+1",
+     "+4",
+     "+1",
+     "+1",
+     "+3",
+     "0"
+    ],
+    "actions": [
+     "Bow +5, range 16, 1d8+4.",
+     "Knife +5, 1d6+4."
+    ],
+    "traits": [
+     "Skirmisher: after attacking, may move 2 squares without provoking.",
+     "Use for rangers, hunters, spies and outriders."
+    ],
+    "morale": "Checks",
+    "weak": "",
+    "resistant": "",
+    "loot": [
+     "arrows",
+     "trail rations"
+    ],
+    "notes": ""
+   },
+   "habitat": [],
+   "rare": false
+  },
+  {
+   "id": "tpl-veteran",
+   "kind": "creature",
+   "name": "Veteran (template)",
+   "region": null,
+   "draft": true,
+   "player": {
+    "art": "art/tpl-veteran.jpg",
+    "subtitle": "",
+    "description": "An old soldier with a scarred shield and a steady hand.",
+    "danger": 3,
+    "where": "Guild halls, garrisons and taverns",
+    "tell": "They square up to you without hurrying."
+   },
+   "gm": {
+    "tier": "Standard",
+    "level": 1,
+    "hp": "28",
+    "guard": 16,
+    "move": "5",
+    "init": "+1",
+    "resists": [
+     "+3",
+     "+1",
+     "+3",
+     "0",
+     "+2",
+     "+1"
+    ],
+    "actions": [
+     "Longsword +5, 1d8+4.",
+     "Shield bash (quick action, recharge 5-6): the target Resists Might vs 13 or falls Prone."
+    ],
+    "traits": [
+     "Steady: can't be made Frightened.",
+     "Use for sergeants, knights' squires, mercenaries and retired adventurers."
+    ],
+    "morale": "Checks",
+    "weak": "",
+    "resistant": "",
+    "loot": [
+     "a few silver",
+     "a campaign medal"
+    ],
+    "notes": ""
+   },
+   "habitat": [],
+   "rare": false
+  },
+  {
+   "id": "tpl-hedge-mage",
+   "kind": "creature",
+   "name": "Hedge mage (template)",
+   "region": null,
+   "draft": true,
+   "player": {
+    "art": "art/tpl-hedge-mage.jpg",
+    "subtitle": "",
+    "description": "A spellcaster with ink-stained fingers and a satchel of reagents.",
+    "danger": 3,
+    "where": "Towers, libraries, back rooms",
+    "tell": "The air smells of ozone."
+   },
+   "gm": {
+    "tier": "Standard",
+    "level": 1,
+    "hp": "22",
+    "guard": 13,
+    "move": "5",
+    "init": "+2",
+    "resists": [
+     "-1",
+     "+2",
+     "0",
+     "+3",
+     "+2",
+     "+1"
+    ],
+    "actions": [
+     "Bolt +5, range 12, 1d8+4 (fire, frost or lightning).",
+     "Ward (quick action, once per fight): +3 Guard until its next turn."
+    ],
+    "traits": [
+     "Fragile: it surrenders if it drops below half HP and can't flee.",
+     "Use for scholars, cultist casters and travelling magicians."
+    ],
+    "morale": "Checks",
+    "weak": "",
+    "resistant": "",
+    "loot": [
+     "Glimmer Dust",
+     "a spell scroll (Uncommon)"
+    ],
+    "notes": ""
+   },
+   "habitat": [],
+   "rare": false
+  },
+  {
+   "id": "tpl-priest",
+   "kind": "creature",
+   "name": "Temple priest (template)",
+   "region": null,
+   "draft": true,
+   "player": {
+    "art": "art/tpl-priest.jpg",
+    "subtitle": "",
+    "description": "A priest with a holy symbol and a mace, kinder than they look.",
+    "danger": 3,
+    "where": "Temples and shrines",
+    "tell": "A prayer under the breath."
+   },
+   "gm": {
+    "tier": "Standard",
+    "level": 1,
+    "hp": "24",
+    "guard": 15,
+    "move": "5",
+    "init": "+0",
+    "resists": [
+     "+1",
+     "0",
+     "+2",
+     "+1",
+     "+3",
+     "+2"
+    ],
+    "actions": [
+     "Mace +5, 1d8+3.",
+     "Mend (action, twice per fight): an ally within 6 squares heals 2d6+2."
+    ],
+    "traits": [
+     "Sanctuary: it won't fight inside its own temple unless attacked first.",
+     "Use for priests, healers and Hand chaplains."
+    ],
+    "morale": "Checks",
+    "weak": "",
+    "resistant": "",
+    "loot": [
+     "a holy symbol",
+     "a healing draught"
+    ],
+    "notes": ""
+   },
+   "habitat": [],
+   "rare": false
+  },
+  {
+   "id": "tpl-duelist",
+   "kind": "creature",
+   "name": "Duelist (template)",
+   "region": null,
+   "draft": true,
+   "player": {
+    "art": "art/tpl-duelist.jpg",
+    "subtitle": "",
+    "description": "A fencer in good clothes, who has killed men over insults.",
+    "danger": 4,
+    "where": "Noble houses and duelling rings",
+    "tell": "A slight bow, and a hand on the hilt."
+   },
+   "gm": {
+    "tier": "Elite",
+    "level": 1,
+    "hp": "40",
+    "guard": 17,
+    "move": "6",
+    "init": "+4",
+    "resists": [
+     "+2",
+     "+4",
+     "+2",
+     "+1",
+     "+3",
+     "+3"
+    ],
+    "actions": [
+     "Rapier: two attacks +7, 1d8+5.",
+     "Parry (reaction): +3 Guard against one melee attack."
+    ],
+    "traits": [
+     "Duelling rules: fights one opponent at a time if it can.",
+     "Use for noble champions, Hand assassins and rival adventurers."
+    ],
+    "morale": "Checks",
+    "weak": "",
+    "resistant": "",
+    "loot": [
+     "a fine rapier",
+     "good clothes",
+     "gold"
+    ],
+    "notes": ""
+   },
+   "habitat": [],
+   "rare": false
+  },
+  {
+   "id": "tpl-captain",
+   "kind": "creature",
+   "name": "Captain (template)",
+   "region": null,
+   "draft": true,
+   "player": {
+    "art": "art/tpl-captain.jpg",
+    "subtitle": "",
+    "description": "A commander in good armor, with a loud voice and soldiers who listen to it.",
+    "danger": 4,
+    "where": "Garrisons, ships and war camps",
+    "tell": "Orders shouted, and people move."
+   },
+   "gm": {
+    "tier": "Elite",
+    "level": 1,
+    "hp": "44",
+    "guard": 16,
+    "move": "5",
+    "init": "+2",
+    "resists": [
+     "+3",
+     "+2",
+     "+3",
+     "+1",
+     "+2",
+     "+3"
+    ],
+    "actions": [
+     "Sword +6, 1d10+6.",
+     "Command (quick action): one ally within 6 squares moves 2 squares or makes an attack."
+    ],
+    "traits": [
+     "Leader: while the captain stands, its allies check morale at -2.",
+     "Use for ship captains, guard captains, outlaw chiefs and war leaders."
+    ],
+    "morale": "Fearless near its soldiers",
+    "weak": "",
+    "resistant": "",
+    "loot": [
+     "gold",
+     "a signet"
+    ],
+    "notes": ""
+   },
+   "habitat": [],
+   "rare": false
+  },
+  {
+   "id": "tpl-archmage",
+   "kind": "creature",
+   "name": "Master mage (template)",
+   "region": null,
+   "draft": true,
+   "player": {
+    "art": "art/tpl-archmage.jpg",
+    "subtitle": "",
+    "description": "A mage of real power, calm and dangerous.",
+    "danger": 5,
+    "where": "Towers and great houses",
+    "tell": "Your torches gutter, all at once."
+   },
+   "gm": {
+    "tier": "Elite",
+    "level": 1,
+    "hp": "40",
+    "guard": 15,
+    "move": "5",
+    "init": "+3",
+    "resists": [
+     "-1",
+     "+2",
+     "+1",
+     "+4",
+     "+3",
+     "+2"
+    ],
+    "actions": [
+     "Arcane blast +7, range 12, 2d8+4 (fire, frost or lightning).",
+     "Blink (quick action, recharge 5-6): teleport 6 squares."
+    ],
+    "traits": [
+     "Countermagic (reaction, once per fight): cancel one spell cast within 12 squares.",
+     "Use for lorekeepers, court mages and the Hand's sorcerers. Rarely fights to the death."
+    ],
+    "morale": "Checks",
+    "weak": "",
+    "resistant": "",
+    "loot": [
+     "Glimmer Dust",
+     "a spellbook (Rare)"
+    ],
+    "notes": ""
+   },
+   "habitat": [],
+   "rare": false
   }
  ],
  "events": [
@@ -8531,16 +12168,21 @@
     ],
     [
      "briarback-badger",
+     "bristleback-boar",
      "giant-rabbit",
+     "harvest-scarecrow",
      "orchard-sprig"
     ],
     [
      "briarback-badger",
+     "ford-snapper",
      "reed-crab",
      "thimble-fox"
     ],
     [
+     "bristleback-boar",
      "giant-rabbit",
+     "harvest-scarecrow",
      "thimble-fox",
      "wolf"
     ],
@@ -8556,10 +12198,13 @@
      "barrow-warden",
      "bell-swift",
      "briarback-badger",
+     "bristleback-boar",
      "cave-beetle",
      "charcoal-prowler",
      "cinder-snout",
+     "ford-snapper",
      "giant-rabbit",
+     "harvest-scarecrow",
      "orchard-sprig",
      "reed-crab",
      "roadside-skeleton",
@@ -8578,36 +12223,52 @@
      "silverfen-slime"
     ],
     [
+     "bog-leech",
      "fenwisp",
+     "grandmother-gulp",
      "lantern-newt",
-     "mirrorfin-eel"
+     "mirrorfin-eel",
+     "spearbill-heron"
     ],
     [
+     "bog-leech",
+     "grandmother-gulp",
      "lantern-newt",
      "mossback-ferry-beast",
-     "reed-crab"
+     "peat-golem",
+     "reed-crab",
+     "spearbill-heron"
     ],
     [
+     "bog-leech",
+     "drowned-pilgrim",
      "fenwisp",
      "mirrorfin-eel",
-     "mossback-ferry-beast"
+     "mossback-ferry-beast",
+     "peat-golem"
     ],
     [
      "abbey-bellshade",
      "drowned-abbot",
+     "drowned-pilgrim",
      "fenwisp"
     ],
     [
      "abbey-bellshade",
+     "bog-leech",
      "drowned-abbot",
+     "drowned-pilgrim",
      "fenwisp",
      "giant-rabbit",
+     "grandmother-gulp",
      "lantern-newt",
      "mire-lurker",
      "mirrorfin-eel",
      "mossback-ferry-beast",
+     "peat-golem",
      "reed-crab",
-     "silverfen-slime"
+     "silverfen-slime",
+     "spearbill-heron"
     ]
    ],
    "greyridge": [
@@ -8616,59 +12277,93 @@
      "cave-beetle",
      "gallery-gatekeeper-construct",
      "knocker",
+     "old-clank",
      "orelick-gecko",
+     "ridge-goat",
      "threadglass-spider",
      "whisperstone-echo-wraith"
     ],
     [
-     "knocker",
+     "orelick-gecko",
      "rubblemaw-mole",
-     "rustbound-sentry"
+     "slag-imp"
     ],
     [
+     "bronze-hound",
+     "knocker",
+     "rubblemaw-mole",
+     "rustbound-sentry",
+     "slag-imp"
+    ],
+    [
+     "bronze-hound",
      "gloomcap-sporeling",
      "knocker"
     ],
     [
      "bellwing-bat",
+     "bronze-hound",
      "cave-beetle",
      "gallery-gatekeeper-construct",
      "gloomcap-sporeling",
      "knocker",
+     "old-clank",
      "orelick-gecko",
+     "ridge-goat",
      "rubblemaw-mole",
      "rustbound-sentry",
+     "slag-imp",
+     "spoil-troll",
      "threadglass-spider",
      "whisperstone-echo-wraith"
     ]
    ],
    "thornwood": [
     [
+     "antlered-huntsman",
+     "barkskin-bear",
+     "bramble-hound",
+     "pixie-pranksters",
      "thimble-fox",
      "thornling",
      "wolf"
     ],
     [
+     "antlered-huntsman",
+     "grove-spider",
      "mothlight-swarm",
      "orchard-sprig",
+     "pixie-pranksters",
      "thornling"
     ],
     [
+     "barkskin-bear",
      "briarback-badger",
      "old-mossjaw",
+     "rootling-sentinel",
      "wolf"
     ],
     [
+     "antlered-huntsman",
+     "bramble-hound",
      "briar-queen",
+     "grove-spider",
      "mothlight-swarm",
+     "rootling-sentinel",
      "thornling"
     ],
     [
+     "antlered-huntsman",
+     "barkskin-bear",
+     "bramble-hound",
      "briar-queen",
      "briarback-badger",
+     "grove-spider",
      "mothlight-swarm",
      "old-mossjaw",
      "orchard-sprig",
+     "pixie-pranksters",
+     "rootling-sentinel",
      "thimble-fox",
      "thornling",
      "wolf"
@@ -8676,10 +12371,12 @@
    ],
    "frostmarch": [
     [
+     "frostlander-raider",
      "hoarfrost-owl",
      "rime-wolf",
      "rimeback-elk",
      "roadside-skeleton",
+     "whitepelt-bear",
      "wolf"
     ],
     [
@@ -8688,39 +12385,56 @@
      "roadside-skeleton"
     ],
     [
+     "frostlander-raider",
+     "ice-crawler",
      "rime-wolf",
      "rimeback-elk",
      "snowveil-hare"
     ],
     [
      "cairn-guardian",
+     "grimhild-cairn-queen",
      "hoarfrost-owl",
-     "snowveil-hare"
+     "ice-crawler",
+     "rime-sprite",
+     "snowveil-hare",
+     "whitepelt-bear"
     ],
     [
      "hoarfrost-owl",
+     "rime-sprite",
      "snowveil-hare"
     ],
     [
      "cairn-guardian",
      "frost-touched-ghoul",
      "frostbound-captain",
+     "frostlander-raider",
+     "grimhild-cairn-queen",
      "hoarfrost-owl",
+     "ice-crawler",
+     "rime-sprite",
      "rime-wolf",
      "rimeback-elk",
      "roadside-skeleton",
      "snowveil-hare",
+     "whitepelt-bear",
      "wolf"
     ]
    ],
    "brinecoast": [
     [
      "gullwing-raider",
-     "reed-crab"
+     "reed-crab",
+     "saltmere-smuggler"
     ],
     [
      "brinemaw",
+     "captain-blackwake",
+     "drowned-sailor",
+     "kelp-horror",
      "reed-crab",
+     "reef-grappler",
      "reefstalker"
     ],
     [
@@ -8728,75 +12442,127 @@
      "hoarfrost-owl"
     ],
     [
+     "captain-blackwake",
+     "drowned-sailor",
      "gullwing-raider",
+     "saltmere-smuggler",
      "sleeper-s-hand-cultist",
-     "tide-witch"
+     "tide-witch",
+     "wrecker-bruiser"
+    ],
+    [
+     "captain-blackwake",
+     "drowned-sailor",
+     "kelp-horror",
+     "reef-grappler"
     ],
     [
      "brinemaw",
+     "captain-blackwake",
+     "drowned-sailor",
      "gullwing-raider",
      "hoarfrost-owl",
+     "kelp-horror",
      "reed-crab",
+     "reef-grappler",
      "reefstalker",
+     "saltmere-smuggler",
      "sleeper-s-hand-cultist",
-     "tide-witch"
+     "tide-witch",
+     "wrecker-bruiser"
     ]
    ],
    "cinderlands": [
     [
      "ashfang-drake",
      "cinder-snout",
-     "emberling"
+     "emberling",
+     "obsidian-golem",
+     "salamander"
     ],
     [
      "ash-moth",
+     "ash-vulture",
      "emberling",
-     "glassback-lizard"
+     "glassback-lizard",
+     "smokeborn-outcast"
     ],
     [
+     "ash-vulture",
      "charcoal-prowler",
+     "cinder-beetle",
      "emberling",
-     "glassback-lizard"
+     "glassback-lizard",
+     "obsidian-golem",
+     "old-smolder",
+     "smokeborn-outcast"
     ],
     [
      "ashfang-drake",
      "brood-mother",
-     "emberling"
+     "cinder-beetle",
+     "emberling",
+     "old-smolder",
+     "salamander"
     ],
     [
      "ash-moth",
+     "ash-vulture",
      "ashfang-drake",
      "brood-mother",
      "charcoal-prowler",
+     "cinder-beetle",
      "cinder-snout",
      "emberling",
      "glassback-lizard",
+     "obsidian-golem",
+     "old-smolder",
+     "salamander",
+     "smokeborn-outcast",
      "wyrmblood-hulk"
     ]
    ],
    "northern-ruins": [
     [
+     "bone-wyrmling",
+     "carrion-knight",
+     "grave-rats",
      "hand-ashpriest",
      "hollow-lantern",
      "hollow-prophet",
+     "ruin-ghoul",
      "sleeper-s-hand-cultist"
     ],
     [
+     "carrion-knight",
+     "fallen-guardsman",
+     "grave-rats",
      "kingsfall-shade",
      "roadside-skeleton",
+     "ruin-ghoul",
+     "sir-aldous",
      "thorncrown-stag"
     ],
     [
+     "fallen-guardsman",
      "hollow-lantern",
      "kingsfall-shade",
+     "ruin-ghoul",
+     "sir-aldous",
      "thorncrown-stag"
     ],
     [
+     "bone-wyrmling",
+     "carrion-knight",
+     "fallen-guardsman",
+     "grave-rats",
      "hand-ashpriest",
      "hollow-lantern",
      "hollow-prophet",
      "kingsfall-shade",
      "roadside-skeleton",
+     "ruin-ghoul",
+     "sir-aldous",
      "sleeper-s-hand-cultist",
      "thorncrown-stag",
      "wyrmspawn"
@@ -8804,44 +12570,76 @@
    ],
    "underdeep": [
     [
+     "crystal-scuttler",
      "deep-stalker",
-     "gloomcap-sporeling"
+     "deepvine-strangler",
+     "echo-king",
+     "gloomcap-sporeling",
+     "lattice-thrall",
+     "tunnel-wurm"
     ],
     [
      "cave-beetle",
+     "deepvine-strangler",
+     "echo-king",
      "gloomcap-sporeling",
-     "lanternless"
+     "lanternless",
+     "pale-crawler",
+     "stone-eyed-lizard",
+     "tunnel-wurm"
     ],
     [
+     "crystal-scuttler",
      "deep-stalker",
+     "echo-king",
      "lanternless",
-     "pale-lattice"
+     "lattice-thrall",
+     "pale-crawler",
+     "pale-lattice",
+     "stone-eyed-lizard"
     ],
     [
      "cave-beetle",
+     "crystal-scuttler",
      "deep-stalker",
+     "deepvine-strangler",
+     "echo-king",
      "gloomcap-sporeling",
      "lanternless",
-     "pale-lattice"
+     "lattice-thrall",
+     "pale-crawler",
+     "pale-lattice",
+     "stone-eyed-lizard",
+     "tunnel-wurm"
     ]
    ],
    "crimson-peaks": [
     [
+     "cinder-drakeling",
+     "vhar-ashen-champion",
      "wyrmspawn"
     ],
     [
+     "cinder-drakeling",
      "crimson-wyrm",
+     "red-harpy",
+     "scree-goats",
      "sleeper-s-hand-cultist",
+     "vhar-ashen-champion",
      "wyrmspawn"
     ],
     [
      "ashbound-knight",
+     "cinder-drakeling",
      "crimson-wyrm",
      "ember-wraith",
      "hand-warcaller",
      "hand-zealot",
+     "red-harpy",
+     "scree-goats",
      "sealgate-warden",
      "sleeper-s-hand-cultist",
+     "vhar-ashen-champion",
      "wyrmspawn"
     ]
    ]
@@ -8859,59 +12657,112 @@
    "soot-jackal": "Minion",
    "wolf": "Minion",
    "briarback-badger": "Standard",
+   "bristleback-boar": "Standard",
    "giant-rabbit": "Critter",
+   "harvest-scarecrow": "Elite",
    "orchard-sprig": "Critter",
+   "ford-snapper": "Standard",
    "reed-crab": "Minion",
    "barrow-warden": "Elite",
    "cave-beetle": "Critter",
    "roadside-skeleton": "Standard",
    "lantern-newt": "Critter",
    "silverfen-slime": "Critter",
+   "bog-leech": "Minion",
    "fenwisp": "Minion",
+   "grandmother-gulp": "Elite",
    "mirrorfin-eel": "Standard",
+   "spearbill-heron": "Standard",
    "mossback-ferry-beast": "Boss",
+   "peat-golem": "Elite",
+   "drowned-pilgrim": "Minion",
    "abbey-bellshade": "Standard",
    "drowned-abbot": "Boss",
    "mire-lurker": "Elite",
    "bellwing-bat": "Minion",
    "gallery-gatekeeper-construct": "Boss",
    "knocker": "Minion",
+   "old-clank": "Elite",
    "orelick-gecko": "Critter",
+   "ridge-goat": "Critter",
    "threadglass-spider": "Standard",
    "whisperstone-echo-wraith": "Standard",
    "rubblemaw-mole": "Elite",
+   "slag-imp": "Minion",
+   "bronze-hound": "Standard",
    "rustbound-sentry": "Standard",
    "gloomcap-sporeling": "Minion",
+   "spoil-troll": "Elite",
+   "antlered-huntsman": "Elite",
+   "barkskin-bear": "Elite",
+   "bramble-hound": "Minion",
+   "pixie-pranksters": "Critter",
    "thornling": "Minion",
+   "grove-spider": "Standard",
    "mothlight-swarm": "Standard",
    "old-mossjaw": "Elite",
+   "rootling-sentinel": "Standard",
    "briar-queen": "Boss",
+   "frostlander-raider": "Standard",
    "hoarfrost-owl": "Standard",
    "rime-wolf": "Minion",
    "rimeback-elk": "Elite",
+   "whitepelt-bear": "Elite",
    "frost-touched-ghoul": "Standard",
    "frostbound-captain": "Boss",
+   "ice-crawler": "Standard",
    "snowveil-hare": "Minion",
    "cairn-guardian": "Standard",
+   "grimhild-cairn-queen": "Elite",
+   "rime-sprite": "Minion",
    "gullwing-raider": "Minion",
+   "saltmere-smuggler": "Minion",
    "brinemaw": "Boss",
+   "captain-blackwake": "Elite",
+   "drowned-sailor": "Minion",
+   "kelp-horror": "Standard",
+   "reef-grappler": "Elite",
    "reefstalker": "Standard",
    "tide-witch": "Elite",
+   "wrecker-bruiser": "Standard",
    "ashfang-drake": "Elite",
    "emberling": "Minion",
+   "obsidian-golem": "Elite",
+   "salamander": "Standard",
+   "ash-vulture": "Minion",
    "glassback-lizard": "Standard",
+   "smokeborn-outcast": "Minion",
+   "cinder-beetle": "Standard",
+   "old-smolder": "Elite",
    "brood-mother": "Boss",
    "wyrmblood-hulk": "Elite",
+   "bone-wyrmling": "Elite",
+   "carrion-knight": "Standard",
+   "grave-rats": "Critter",
    "hand-ashpriest": "Elite",
    "hollow-lantern": "Minion",
    "hollow-prophet": "Boss",
+   "ruin-ghoul": "Minion",
+   "fallen-guardsman": "Standard",
    "kingsfall-shade": "Standard",
+   "sir-aldous": "Elite",
    "thorncrown-stag": "Elite",
    "wyrmspawn": "Standard",
+   "crystal-scuttler": "Standard",
    "deep-stalker": "Standard",
+   "deepvine-strangler": "Standard",
+   "echo-king": "Elite",
+   "lattice-thrall": "Minion",
+   "tunnel-wurm": "Elite",
    "lanternless": "Elite",
+   "pale-crawler": "Minion",
+   "stone-eyed-lizard": "Elite",
    "pale-lattice": "Boss",
+   "cinder-drakeling": "Minion",
+   "vhar-ashen-champion": "Elite",
    "crimson-wyrm": "Legendary",
+   "red-harpy": "Standard",
+   "scree-goats": "Critter",
    "ashbound-knight": "Standard",
    "ember-wraith": "Standard",
    "hand-warcaller": "Elite",
@@ -8919,24 +12770,44 @@
    "sealgate-warden": "Boss"
   },
   "unique": [
+   "antlered-huntsman",
    "briar-queen",
    "brinemaw",
    "brood-mother",
+   "captain-blackwake",
    "crimson-wyrm",
    "drowned-abbot",
+   "echo-king",
    "frostbound-captain",
    "gallery-gatekeeper-construct",
+   "grandmother-gulp",
+   "grimhild-cairn-queen",
    "hand-warcaller",
+   "harvest-scarecrow",
    "hollow-prophet",
    "lanternless",
    "mossback-ferry-beast",
+   "old-clank",
    "old-mossjaw",
+   "old-smolder",
    "pale-lattice",
    "rimeback-elk",
    "rusk",
    "sealgate-warden",
+   "sir-aldous",
    "thorncrown-stag",
-   "tide-witch"
+   "tide-witch",
+   "tpl-archmage",
+   "tpl-captain",
+   "tpl-duelist",
+   "tpl-hedge-mage",
+   "tpl-priest",
+   "tpl-scout",
+   "tpl-thug",
+   "tpl-town-guard",
+   "tpl-townsfolk",
+   "tpl-veteran",
+   "vhar-ashen-champion"
   ],
   "per_player": {
    "gentle": 1,
@@ -8948,6 +12819,1054 @@
    "Minion": 1,
    "Standard": 2,
    "Elite": 4
+  }
+ },
+ "npcs": [
+  {
+   "id": "aldric-venn",
+   "kind": "npc",
+   "name": "High Warden Aldric Venn",
+   "region": "heartlands",
+   "place": "highmere",
+   "role": "Head of the Adventurers Guild",
+   "look": "Sixty, broad, grey-bearded, an old campaign wound that makes him lean on the Guild Hall's rail.",
+   "manner": "Speaks slowly and never wastes a word. Remembers every adventurer's name.",
+   "wants": "To keep the five sigils out of the Hand's grip without sending children to die.",
+   "secret": "He let the Watch Sigil's guard be cut to save money ten years ago, and blames himself for the Watchtower.",
+   "fights_as": "tpl-captain",
+   "hooks": [
+    "the-muster",
+    "the-prophet-unmasked"
+   ],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "brother-calloway",
+   "kind": "npc",
+   "name": "Brother Calloway",
+   "region": "heartlands",
+   "place": "highmere",
+   "role": "Priest of the Tide (secretly the Hand's voice)",
+   "look": "Thin, kind-eyed, sea-green robes, a rope belt with knots for every prayer.",
+   "manner": "Gentle and sincere. Listens more than he talks, and remembers what you were afraid of.",
+   "wants": "To wake the Wyrm and 'burn the old world clean'.",
+   "secret": "He is the Hollow Prophet by default. If the owner chooses someone else, he is the Prophet's most loyal voice.",
+   "fights_as": "tpl-priest",
+   "hooks": [
+    "founding-charter",
+    "the-false-priest",
+    "the-red-gold-ledger"
+   ],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "edda-morrow",
+   "kind": "npc",
+   "name": "Archivist Edda Morrow",
+   "region": "heartlands",
+   "place": "highmere",
+   "role": "The Guild's vault clerk",
+   "look": "Small, ink-stained, spectacles on a chain, always carrying three ledgers at once.",
+   "manner": "Fussy and helpful. Offers tea. Corrects everyone's spelling.",
+   "wants": "To be remembered for something. Calloway promised her a place in the new world.",
+   "secret": "She has copied the sigil records for the Hand for years.",
+   "fights_as": "tpl-hedge-mage",
+   "hooks": [
+    "the-prophet-unmasked"
+   ],
+   "new": true,
+   "draft": true
+  },
+  {
+   "id": "old-teodric",
+   "kind": "npc",
+   "name": "Old Teodric",
+   "region": "heartlands",
+   "place": "ashen-crossroads",
+   "role": "Captain of the Lantern Company (road guards)",
+   "look": "Seventy, white-haired, one eye, carries a lantern on a pole everywhere, even at noon.",
+   "manner": "Gruff, funny, tells the same three stories. Calls everyone 'lad' or 'lass'.",
+   "wants": "To keep the Ashen Road lit until he dies on it.",
+   "secret": "He was one of Rusk's crew forty years ago, before he went straight.",
+   "fights_as": "tpl-veteran",
+   "hooks": [
+    "the-hand-marches"
+   ],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "gerta-hobb",
+   "kind": "npc",
+   "name": "Alewife Gerta Hobb",
+   "region": "heartlands",
+   "place": "emberfall",
+   "role": "Runs the Emberfall alehouse",
+   "look": "Round, red-cheeked, forearms like hams, an apron with a hundred stains.",
+   "manner": "Loud, warm, nosy. Knows everyone's business and shares it.",
+   "wants": "A good harvest, and for her nephew to stop running off with adventurers.",
+   "secret": "She knows the Harvest Scarecrow is her dead brother-in-law, and leaves him a pint every autumn.",
+   "fights_as": "tpl-townsfolk",
+   "hooks": [],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "pipkin-rush",
+   "kind": "npc",
+   "name": "Ferrywarden Pipkin Rush",
+   "region": "heartlands",
+   "place": "bellwater-ford",
+   "role": "Runs the ferry at Bellwater Ford",
+   "look": "A halfling with a boathook taller than he is, wet to the knees, smelling of river and tar.",
+   "manner": "Cheerful, chatty, haggles over the ferry toll for sport.",
+   "wants": "A proper bridge, so he can retire.",
+   "secret": "He's been taking bribes to let Hand wagons cross after dark, and is scared stiff.",
+   "fights_as": "tpl-townsfolk",
+   "hooks": [],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "doss-underbank",
+   "kind": "npc",
+   "name": "Map-keeper Doss Underbank",
+   "region": "heartlands",
+   "place": "tumblehill",
+   "role": "The Guild's cartographer",
+   "look": "A gnome in a coat made of pockets, each holding a rolled map.",
+   "manner": "Distracted and precise. Asks for exact distances and gets cross about estimates.",
+   "wants": "To fill in every blank on the Guild's map before he dies.",
+   "secret": "He's drawn maps of Sunscour and Galeward from sailors' stories, and is sure they're real.",
+   "fights_as": "tpl-townsfolk",
+   "hooks": [
+    "sails-to-the-west"
+   ],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "dana-thorne",
+   "kind": "npc",
+   "name": "Dana Thorne",
+   "region": "heartlands",
+   "place": "ashen-crossroads",
+   "role": "Leader of the Silver Spurs, a rival adventuring party",
+   "look": "Tall, sharp-featured, silver spurs that ring when she walks, a smile that isn't friendly.",
+   "manner": "Charming in public, cutting in private. Keeps score.",
+   "wants": "To be the first party in the Guild's Chronicle every month.",
+   "secret": "The Spurs owe a Highmere broker a fortune, and take Hand jobs on the side to pay it.",
+   "fights_as": "tpl-duelist",
+   "hooks": [],
+   "new": true,
+   "draft": true
+  },
+  {
+   "id": "ozzie-pennywhistle",
+   "kind": "npc",
+   "name": "Ozzie Pennywhistle",
+   "region": "heartlands",
+   "place": "ashen-road",
+   "role": "A travelling peddler",
+   "look": "A cheerful gnome with a cart pulled by a very old goat, rattling with pots and trinkets.",
+   "manner": "Never stops talking or selling. Will trade gossip for anything.",
+   "wants": "To find a buyer for the 'magic' teapot he's been carrying for twenty years.",
+   "secret": "The teapot really is magic: it pours whatever was last drunk from it.",
+   "fights_as": "tpl-townsfolk",
+   "hooks": [],
+   "new": true,
+   "draft": true
+  },
+  {
+   "id": "ines-varo",
+   "kind": "npc",
+   "name": "Scholar Ines Varo",
+   "region": "glimmering-marsh",
+   "place": "glasswater-pools",
+   "role": "Crystal scholar from Highmere",
+   "look": "Young, sunburned, hair tied up with a pencil, waders and a satchel of instruments.",
+   "manner": "Brilliant, impatient, forgets to eat. Talks fast when excited.",
+   "wants": "To prove the crystals can hold back the Wyrm's fire.",
+   "secret": "She's been testing on herself, and her fingertips glow faintly at night.",
+   "fights_as": "tpl-hedge-mage",
+   "hooks": [
+    "the-crystal-ward"
+   ],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "grusha-mudfoot",
+   "kind": "npc",
+   "name": "Reeve Grusha Mudfoot",
+   "region": "glimmering-marsh",
+   "place": "reedholm",
+   "role": "Head of Reedholm (marsh orc)",
+   "look": "Huge, slow-moving, tusks capped with copper, a reed crown she pretends is a joke.",
+   "manner": "Calm and dry-witted. Makes visitors wait, then gives them her full attention.",
+   "wants": "To keep Reedholm out of the Guild's and the Hand's business.",
+   "secret": "She pays Grandmother Gulp in honey cakes, and believes the toad keeps the flood away.",
+   "fights_as": "tpl-veteran",
+   "hooks": [],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "fennick-weedwhistle",
+   "kind": "npc",
+   "name": "Old Fennick Weedwhistle",
+   "region": "glimmering-marsh",
+   "place": "reedholm",
+   "role": "Marshfoot elder and punt-pilot",
+   "look": "Tiny, ancient, a hat made of a woven eel-trap, a long pole always in hand.",
+   "manner": "Speaks in riddles he thinks are obvious. Laughs at his own jokes.",
+   "wants": "To see the Sunken Abbey's bells ring once more before he dies.",
+   "secret": "He was a novice at the Abbey as a boy and fled the night it sank.",
+   "fights_as": "tpl-townsfolk",
+   "hooks": [],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "brother-abel",
+   "kind": "npc",
+   "name": "Brother Abel",
+   "region": "glimmering-marsh",
+   "place": "sunken-abbey",
+   "role": "The last monk of the Abbey of the Tide, a hermit",
+   "look": "A grey-bearded hermit in a patched habit, living in the Abbey's dry bell tower.",
+   "manner": "Quiet, sad, polite. Prays aloud for the drowned every evening.",
+   "wants": "To lay the Drowned Abbot to rest without destroying him.",
+   "secret": "He gave the Tide Sigil to the Guild, and has regretted it ever since he heard the Hand wants it.",
+   "fights_as": "tpl-priest",
+   "hooks": [
+    "the-drowned-abbot"
+   ],
+   "new": true,
+   "draft": true
+  },
+  {
+   "id": "mags-eelwife",
+   "kind": "npc",
+   "name": "Mags the eel-wife",
+   "region": "glimmering-marsh",
+   "place": "silverfen",
+   "role": "Eel-fisher and Silverfen's best guide",
+   "look": "Weathered, missing two fingers, eel-skin boots, a pipe that's never lit.",
+   "manner": "Blunt. Prices everything in eels. Trusts no one with clean boots.",
+   "wants": "Someone to deal with the bog leeches eating her catch.",
+   "secret": "She found a Hand messenger drowned in her traps last month, and kept his letters.",
+   "fights_as": "tpl-scout",
+   "hooks": [],
+   "new": true,
+   "draft": true
+  },
+  {
+   "id": "borga-ironsworn",
+   "kind": "npc",
+   "name": "Thane Borga Ironsworn",
+   "region": "greyridge",
+   "place": "hammerdeep-hold",
+   "role": "Ruler of Hammerdeep and the Compact",
+   "look": "Stout and grey-braided, in a mail coat polished to a mirror, with a hammer she has never needed to lift.",
+   "manner": "Formal, proud, fair. Every promise is written down.",
+   "wants": "Respect for the Compact, and a fair price for the Deep Sigil the Guild still owes her for.",
+   "secret": "She's not sure the Compact's oath binds her if the Guild breaks its own.",
+   "fights_as": "tpl-captain",
+   "hooks": [
+    "the-compacts-price",
+    "the-thanes-due"
+   ],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "kell-ashgrip",
+   "kind": "npc",
+   "name": "Runesmith Kell Ashgrip",
+   "region": "greyridge",
+   "place": "hammerdeep-hold",
+   "role": "Runesmith (ember dwarf exile)",
+   "look": "Red-bearded, burn-scarred arms, a leather apron covered in chalk runes.",
+   "manner": "Grumpy, honest, a perfectionist. Calls good work 'adequate'.",
+   "wants": "To go home to Cinderhold one day without shame.",
+   "secret": "He was exiled for a rune-forging accident that killed his apprentice. Forge-thane Ruuk was the judge.",
+   "fights_as": "tpl-veteran",
+   "hooks": [
+    "the-compacts-hammer"
+   ],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "mother-forge-seven",
+   "kind": "npc",
+   "name": "Mother-Forge Unit Seven",
+   "region": "greyridge",
+   "place": "the-forgeworks",
+   "role": "Overseer of the Forgeworks (ironforged)",
+   "look": "A tall ironforged woman of black iron and brass, her chest a glowing furnace.",
+   "manner": "Precise and polite, with a dry sense of humor nobody notices.",
+   "wants": "To finish the Forgeworks' great work: a gate strong enough to hold the Wyrm.",
+   "secret": "She has a list of every Compact construct that ever went rogue, Old Clank included.",
+   "fights_as": "tpl-captain",
+   "hooks": [],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "tinker-brassjaw",
+   "kind": "npc",
+   "name": "Tinker Brassjaw",
+   "region": "greyridge",
+   "place": "the-forgeworks",
+   "role": "Inventor (bronzeforged)",
+   "look": "Small and squat, bronze body covered in add-ons, a magnifying lens for one eye.",
+   "manner": "Excitable, easily distracted, talks to machines like pets.",
+   "wants": "To catch Old Clank alive and fix him.",
+   "secret": "Old Clank was his first invention, and the reason he was banned from the deep mines.",
+   "fights_as": "tpl-hedge-mage",
+   "hooks": [],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "hulda-brake",
+   "kind": "npc",
+   "name": "Gate-sergeant Hulda Brake",
+   "region": "greyridge",
+   "place": "deepgate",
+   "role": "Keeper of the Deepgate",
+   "look": "A broad dwarf in full plate, with a lantern on her helmet and a ledger under one arm.",
+   "manner": "By the book. Nobody passes without a token. Softens for children and dogs.",
+   "wants": "To keep what's below the Deepgate below the Deepgate.",
+   "secret": "She's heard the Echo King call her name in her dead husband's voice.",
+   "fights_as": "tpl-veteran",
+   "hooks": [
+    "the-compacts-price"
+   ],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "pike-coppercup",
+   "kind": "npc",
+   "name": "Pike Coppercup",
+   "region": "greyridge",
+   "place": "whisperstone-mines",
+   "role": "Ore-buyer and moneylender",
+   "look": "A sleek, well-dressed halfling with copper rings and a set of jeweler's scales.",
+   "manner": "Friendly, fair-seeming, always counting.",
+   "wants": "To buy the Whisperstone claim cheap when the miners give up.",
+   "secret": "He's paying someone to make the mine's echoes worse.",
+   "fights_as": "tpl-townsfolk",
+   "hooks": [],
+   "new": true,
+   "draft": true
+  },
+  {
+   "id": "warden-ilsevel",
+   "kind": "npc",
+   "name": "Warden Ilsevel",
+   "region": "thornwood",
+   "place": "briarwatch",
+   "role": "Keeper of Briarwatch (wood elf)",
+   "look": "Tall and still, in green and grey leathers, a bow of living wood that still grows leaves.",
+   "manner": "Patient, quiet, judges people by how they treat the forest.",
+   "wants": "To keep outsiders on the paths and the Court's secrets safe.",
+   "secret": "She knows who cut the Thorn Sigil from the Hollow Oak: her own brother.",
+   "fights_as": "tpl-scout",
+   "hooks": [
+    "thornlings-in-the-orchard"
+   ],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "packmother-hrenna",
+   "kind": "npc",
+   "name": "Packmother Hrenna",
+   "region": "thornwood",
+   "place": "packstone-moot",
+   "role": "Leader of the wolfkin clans",
+   "look": "A grey wolfkin with a torn ear and a necklace of teeth from every clan she's beaten.",
+   "manner": "Blunt, teasing, tests everyone. Loves a wager.",
+   "wants": "Respect for the clans, and a seat at the Guild's table.",
+   "secret": "Her own pack is split: some want to join the Hand, who promise them the whole forest.",
+   "fights_as": "tpl-veteran",
+   "hooks": [
+    "the-packstone-wager",
+    "oaths-of-the-court"
+   ],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "fenn-lacewing",
+   "kind": "npc",
+   "name": "Moot-caller Fenn Lacewing",
+   "region": "thornwood",
+   "place": "mothlight-glades",
+   "role": "Voice of the sylphs",
+   "look": "A sylph no taller than a hand, with moth wings dusted in light.",
+   "manner": "Speaks in a sing-song, bargains for songs and stories, never gives anything free.",
+   "wants": "New songs. Sylphs feed on them.",
+   "secret": "The moths remember everyone who has passed through the Glades, including the Hand's agents.",
+   "fights_as": "tpl-hedge-mage",
+   "hooks": [
+    "the-moth-queens-price"
+   ],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "elder-thistledown",
+   "kind": "npc",
+   "name": "Elder Thistledown",
+   "region": "thornwood",
+   "place": "packstone-moot",
+   "role": "Rabbitkin elder and keeper of riddles",
+   "look": "An old rabbitkin with long white ears, spectacles and a walking stick carved with riddles.",
+   "manner": "Mild, mischievous, answers questions with questions.",
+   "wants": "To find someone clever enough to inherit the riddle-stick.",
+   "secret": "The riddles carved on the stick are a map to the Court's hidden vault.",
+   "fights_as": "tpl-townsfolk",
+   "hooks": [
+    "the-packstone-wager"
+   ],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "moss-cub",
+   "kind": "npc",
+   "name": "Moss",
+   "region": "thornwood",
+   "place": "briarwatch",
+   "role": "A wolfkin cub who follows adventurers",
+   "look": "A scruffy wolfkin child with a stick-sword and a crown of daisies.",
+   "manner": "Fearless, loud, asks a hundred questions.",
+   "wants": "To be an adventurer. Today.",
+   "secret": "Moss is Packmother Hrenna's granddaughter, and has run away again.",
+   "fights_as": "tpl-townsfolk",
+   "hooks": [],
+   "new": true,
+   "draft": true
+  },
+  {
+   "id": "oren-vale",
+   "kind": "npc",
+   "name": "Oren Vale",
+   "region": "thornwood",
+   "place": "briarwatch",
+   "role": "Poacher from Highmere",
+   "look": "A wiry man in a stolen Guild cloak, with a crossbow and a bag that drips.",
+   "manner": "Smooth, jokey, lies easily. Gets nervous around elves.",
+   "wants": "To sell a barkskin bear's hide in Highmere for a fortune.",
+   "secret": "He's been hunting under a forged Guild licence, with the Guild's seal stolen from the vault.",
+   "fights_as": "tpl-scout",
+   "hooks": [],
+   "new": true,
+   "draft": true
+  },
+  {
+   "id": "sigrun-halde",
+   "kind": "npc",
+   "name": "Jarl Sigrun Halde",
+   "region": "frostmarch",
+   "place": "rimeford",
+   "role": "Ruler of Rimeford (frostlander)",
+   "look": "Tall, braided blonde-grey hair, a fur cloak, a sword worn smooth by her grandmother's hand.",
+   "manner": "Loud, generous, quick to anger, quicker to laugh. Toasts everything.",
+   "wants": "To keep Rimeford fed through the winter and free of the Watch's old debts.",
+   "secret": "Half her outlaws are her own cousins, exiled for siding with her rival.",
+   "fights_as": "tpl-captain",
+   "hooks": [
+    "the-wolves-of-rimeford",
+    "siege-of-rimeford"
+   ],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "ice-speaker-gorrak",
+   "kind": "npc",
+   "name": "Ice-speaker Gorrak",
+   "region": "frostmarch",
+   "place": "rimeford",
+   "role": "Frost orc shaman",
+   "look": "A huge frost orc with blue-white skin, ice beads in his beard, and a staff of whale bone.",
+   "manner": "Slow, deep-voiced, listens to the ice before he answers.",
+   "wants": "To keep the old spirits of the north, Grimhild among them, honored.",
+   "secret": "The ice told him the Wyrm will wake, whatever the Guild does. He hasn't decided whether to tell anyone.",
+   "fights_as": "tpl-priest",
+   "hooks": [],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "aelith-snowmere",
+   "kind": "npc",
+   "name": "Lorekeeper Aelith Snowmere",
+   "region": "frostmarch",
+   "place": "whitethorn-hall",
+   "role": "Keeper of Whitethorn Hall's records (frost elf)",
+   "look": "Ageless, silver-haired, robes of pale blue, ink frozen on her fingertips.",
+   "manner": "Exact, formal, slightly cold. Warms to anyone who loves old books.",
+   "wants": "To keep the Watch's history safe and complete.",
+   "secret": "She knows the Sealgate Warden's command phrase, but only half of it.",
+   "fights_as": "tpl-archmage",
+   "hooks": [
+    "whitethorns-debt",
+    "the-watch-sigils-song"
+   ],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "steward-odric-pale",
+   "kind": "npc",
+   "name": "Steward Odric Pale",
+   "region": "frostmarch",
+   "place": "whitethorn-hall",
+   "role": "Whitethorn Hall's house steward",
+   "look": "A neat, nervous man with a chain of keys and a cough he blames on the cold.",
+   "manner": "Overly polite. Answers questions you didn't ask.",
+   "wants": "To pay off his gambling debts before anyone finds out.",
+   "secret": "He sold the Hall's records to the Hand.",
+   "fights_as": "tpl-townsfolk",
+   "hooks": [
+    "whitethorns-debt"
+   ],
+   "new": true,
+   "draft": true
+  },
+  {
+   "id": "yrsa-trapper",
+   "kind": "npc",
+   "name": "Yrsa One-Mitt",
+   "region": "frostmarch",
+   "place": "old-kings-road",
+   "role": "Trapper and guide",
+   "look": "A frostlander woman in white furs, one hand in a huge mitten, the other bare and scarred.",
+   "manner": "Few words. Points instead of talking.",
+   "wants": "To find out what is eating the elk before the herders starve.",
+   "secret": "She saw Grimhild's lights and the Elk King's ice-charm on the same night.",
+   "fights_as": "tpl-scout",
+   "hooks": [
+    "the-elk-king"
+   ],
+   "new": true,
+   "draft": true
+  },
+  {
+   "id": "ysolde-brine",
+   "kind": "npc",
+   "name": "Harbormistress Ysolde Brine",
+   "region": "brinecoast",
+   "place": "port-saltmere",
+   "role": "Runs Port Saltmere's harbor",
+   "look": "Weather-beaten, short grey hair, a captain's coat with the buttons cut off, a brass spyglass.",
+   "manner": "Sharp and practical. Has no time for people who waste hers.",
+   "wants": "A safe harbor, and the wreckers hanged.",
+   "secret": "Her own brother runs with the wreckers.",
+   "fights_as": "tpl-captain",
+   "hooks": [
+    "the-drowned-bell"
+   ],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "mara-quell",
+   "kind": "npc",
+   "name": "Captain Mara Quell",
+   "region": "brinecoast",
+   "place": "port-saltmere",
+   "role": "Captain of the Gull Company",
+   "look": "Young, bold, a gull feather in her hat and a cutlass with a broken tip.",
+   "manner": "Reckless, funny, loyal to her crew above all.",
+   "wants": "To sail past the edge of every map.",
+   "secret": "The Saltreach charts are her life's dream, and she'll pay almost anything for them.",
+   "fights_as": "tpl-duelist",
+   "hooks": [
+    "the-saltmere-blockade",
+    "sails-to-the-west"
+   ],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "pearl-speaker-ommu",
+   "kind": "npc",
+   "name": "Pearl-speaker Ommu",
+   "region": "brinecoast",
+   "place": "the-reefward",
+   "role": "Voice of the reefkin",
+   "look": "A reefkin with pearl-grey skin, gills at the neck, and a crown of shells.",
+   "manner": "Gentle and formal. Always asks after the sea's health first.",
+   "wants": "To keep the Reefward's waters clean and its creatures unharmed.",
+   "secret": "The Brinemaw is an old friend of the reefkin, and Ommu has been feeding it.",
+   "fights_as": "tpl-priest",
+   "hooks": [
+    "the-drowned-bell"
+   ],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "eyrie-mother-kesska",
+   "kind": "npc",
+   "name": "Eyrie-mother Kesska",
+   "region": "brinecoast",
+   "place": "gullcry-aerie",
+   "role": "Leader of the eaglekin",
+   "look": "A tall eaglekin with golden eyes and grey wing-arms, a bead for each fledgling she has raised.",
+   "manner": "Fierce, protective, proud. Never forgets a debt or a slight.",
+   "wants": "Her clutch safe, and the raiders who took her eggs punished.",
+   "secret": "Her sky-watch has already seen the Hand's ships, and she's been waiting to be asked.",
+   "fights_as": "tpl-scout",
+   "hooks": [
+    "the-gullcry-eggs"
+   ],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "sallow-jack",
+   "kind": "npc",
+   "name": "Captain Sallow Jack",
+   "region": "brinecoast",
+   "place": "wreckers-cove",
+   "role": "Captain of the wreckers",
+   "look": "Gaunt, yellow-toothed, a coat made from a dozen ships' flags.",
+   "manner": "Charming, cowardly, always negotiating.",
+   "wants": "To get out of the Hand's debt alive, with his crew.",
+   "secret": "He wrecked Captain Blackwake's ship forty years ago, and the ghost has been looking for him since.",
+   "fights_as": "tpl-captain",
+   "hooks": [
+    "the-wreckers-bargain"
+   ],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "barnaby-gills",
+   "kind": "npc",
+   "name": "Barnaby Gills",
+   "region": "brinecoast",
+   "place": "port-saltmere",
+   "role": "Chef of the Saltmere Arms",
+   "look": "A big, sweating man in a stained apron, with a cleaver he waves when he talks.",
+   "manner": "Passionate about food, rude about everyone else's cooking.",
+   "wants": "Gull eggs, eel, kraken: anything rare for his menu.",
+   "secret": "He's the buyer for the stolen Gullcry eggs.",
+   "fights_as": "tpl-thug",
+   "hooks": [
+    "the-gullcry-eggs"
+   ],
+   "new": true,
+   "draft": true
+  },
+  {
+   "id": "imra-dass",
+   "kind": "npc",
+   "name": "Factor Imra Dass",
+   "region": "brinecoast",
+   "place": "saltreach-isles",
+   "role": "Agent of the Saltreach Traders",
+   "look": "Elegant, dark-skinned, rings on every finger, a parasol even on a ship.",
+   "manner": "Polite, patient, always making a deal.",
+   "wants": "Safe charts through the isles, and the Saltreach's share of every cargo.",
+   "secret": "The Saltreach Traders have been trading with lands to the west for years, and keep it quiet.",
+   "fights_as": "tpl-duelist",
+   "hooks": [
+    "the-saltreach-charts"
+   ],
+   "new": true,
+   "draft": true
+  },
+  {
+   "id": "ruuk-embermantle",
+   "kind": "npc",
+   "name": "Forge-thane Ruuk Embermantle",
+   "region": "cinderlands",
+   "place": "cinderhold",
+   "role": "Ruler of the ember dwarves of Cinderhold",
+   "look": "Massive, black-bearded with streaks of grey, eyes red from the forge-glow.",
+   "manner": "Proud, stern, generous to those who prove themselves.",
+   "wants": "Cinderhold's forges lit and its people safe from the drakes.",
+   "secret": "He exiled Kell Ashgrip for an accident that was really Ruuk's fault.",
+   "fights_as": "tpl-captain",
+   "hooks": [
+    "the-glassblowers-guild",
+    "fire-on-cinderhold"
+   ],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "war-chief-askra",
+   "kind": "npc",
+   "name": "War-chief Askra",
+   "region": "cinderlands",
+   "place": "cinderhold",
+   "role": "Leader of the ash orcs",
+   "look": "A lean ash orc with soot-grey skin and a drake-tooth necklace, a spear taller than she is.",
+   "manner": "Direct, proud, tests strangers with challenges.",
+   "wants": "To raise a drake of her own and ride it into battle.",
+   "secret": "Her brother is Vhar, the Hand's champion.",
+   "fights_as": "tpl-captain",
+   "hooks": [
+    "eggs-of-the-brood"
+   ],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "smoke-reader-vesh",
+   "kind": "npc",
+   "name": "Smoke-reader Vesh",
+   "region": "cinderlands",
+   "place": "smokeveil",
+   "role": "Seer of the smokeborn",
+   "look": "A thin smokeborn whose eyes are pale grey and who is never quite in focus.",
+   "manner": "Speaks in a whisper. Reads the smoke of whatever is burning nearby.",
+   "wants": "To find out why the children are dreaming of fire.",
+   "secret": "The smoke shows her the Wyrm's dreams, and she's starting to like them.",
+   "fights_as": "tpl-hedge-mage",
+   "hooks": [
+    "smokeveils-missing"
+   ],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "tamsin-glassbright",
+   "kind": "npc",
+   "name": "Tamsin Glassbright",
+   "region": "cinderlands",
+   "place": "cinderhold",
+   "role": "Master glassblower",
+   "look": "A soot-streaked human with leather gloves, singed eyebrows and a laugh like a bell.",
+   "manner": "Cheerful, loud, very proud of her work.",
+   "wants": "Glassback scales and cinder beetle shells for her finest work.",
+   "secret": "She can make the glass armor the Forge-thane promised, but only she knows the recipe.",
+   "fights_as": "tpl-townsfolk",
+   "hooks": [
+    "the-glassblowers-guild"
+   ],
+   "new": true,
+   "draft": true
+  },
+  {
+   "id": "korr-herder",
+   "kind": "npc",
+   "name": "Korr",
+   "region": "cinderlands",
+   "place": "smokeveil",
+   "role": "Smokeborn herder",
+   "look": "A young smokeborn with a crook and a herd of ash-grey goats.",
+   "manner": "Shy, honest, knows every path through the ash.",
+   "wants": "His sister home safe from the smoke.",
+   "secret": "His sister is one of the children walking into the smoke.",
+   "fights_as": "tpl-scout",
+   "hooks": [
+    "smokeveils-missing"
+   ],
+   "new": true,
+   "draft": true
+  },
+  {
+   "id": "jory-flint",
+   "kind": "npc",
+   "name": "Scout-captain Jory Flint",
+   "region": "northern-ruins",
+   "place": "kingsfall",
+   "role": "Leads the Guild's scouts in the north",
+   "look": "Lean, sunburned, a patchwork cloak that blends with stone, a spyglass on a cord.",
+   "manner": "Practical, tired, gallows humor.",
+   "wants": "To get her scouts home alive.",
+   "secret": "Two of her scouts were turned by the Hand, and she doesn't know which two.",
+   "fights_as": "tpl-scout",
+   "hooks": [
+    "kingsfalls-last-herald",
+    "lanterns-in-the-hollow"
+   ],
+   "new": true,
+   "draft": true
+  },
+  {
+   "id": "mabel-crane",
+   "kind": "npc",
+   "name": "Mabel Crane",
+   "region": "northern-ruins",
+   "place": "kingsfall",
+   "role": "Relic-hunter",
+   "look": "A tall woman in a battered hat and many belts of tools, with a crowbar on her back.",
+   "manner": "Excitable, greedy, oddly honorable about deals.",
+   "wants": "The old king's crown fragments, to sell to the highest bidder.",
+   "secret": "She has sold relics to the Hand before, and doesn't care what they're for.",
+   "fights_as": "tpl-scout",
+   "hooks": [],
+   "new": true,
+   "draft": true
+  },
+  {
+   "id": "brother-nail",
+   "kind": "npc",
+   "name": "Brother Nail",
+   "region": "northern-ruins",
+   "place": "black-hollow",
+   "role": "A Sleeper's Hand defector",
+   "look": "A young man with the Hand's red palm tattooed on his face, half scrubbed off.",
+   "manner": "Frightened, eager to please, flinches at fire.",
+   "wants": "Safety, and a new name.",
+   "secret": "He knows the way into the Black Hollow. He also left a sister inside.",
+   "fights_as": "tpl-priest",
+   "hooks": [],
+   "new": true,
+   "draft": true
+  },
+  {
+   "id": "nyx-veyl",
+   "kind": "npc",
+   "name": "Speaker Nyx Veyl",
+   "region": "underdeep",
+   "place": "lanternfall",
+   "role": "Voice of Lanternfall's deep elves",
+   "look": "Pale-skinned, white-eyed, robes of spore-silk, a lantern held but never lit.",
+   "manner": "Soft-spoken, curious, collects stories like coins.",
+   "wants": "To understand the Pale Lattice, and to keep Lanternfall out of the surface's war.",
+   "secret": "She is slowly being called by the lattice, and hides the shard in her palm.",
+   "fights_as": "tpl-archmage",
+   "hooks": [
+    "the-silent-hunt"
+   ],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "holt-gravelbeard",
+   "kind": "npc",
+   "name": "Deepwarden Holt Gravelbeard",
+   "region": "underdeep",
+   "place": "lanternfall",
+   "role": "Commander of Lanternfall's guard (deep dwarf)",
+   "look": "Broad, beard braided with iron rings, eyes adapted to the dark.",
+   "manner": "Stern, fair, distrustful of surface folk.",
+   "wants": "To keep the deep road safe and Lanternfall independent.",
+   "secret": "He's been secretly trading with the Hand for food since the Deepgate closed.",
+   "fights_as": "tpl-veteran",
+   "hooks": [],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "mabbet-dimwhistle",
+   "kind": "npc",
+   "name": "Forager-chief Mabbet Dimwhistle",
+   "region": "underdeep",
+   "place": "gloomcap-warrens",
+   "role": "Leader of the cavefoot foragers",
+   "look": "A cavefoot with huge dark eyes, a mushroom-cap hat and a basket bigger than herself.",
+   "manner": "Chatty, cheerful, obsessed with fungi.",
+   "wants": "To clean the cistern and grow the perfect mushroom.",
+   "secret": "She knows a fungus that eats lattice crystal, and has been too scared to try it.",
+   "fights_as": "tpl-townsfolk",
+   "hooks": [
+    "spores-in-the-water"
+   ],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "lamplighter-tibb",
+   "kind": "npc",
+   "name": "Lamplighter Tibb",
+   "region": "underdeep",
+   "place": "lanternfall",
+   "role": "Keeps Lanternfall's lamps lit",
+   "look": "An old cavefoot with a long pole and a satchel of glow-oil.",
+   "manner": "Talks to the lamps. Knows every tunnel by its echo.",
+   "wants": "For no lamp to ever go out on his watch.",
+   "secret": "He has heard the Echo King, and leaves it stories on the lamp posts.",
+   "fights_as": "tpl-townsfolk",
+   "hooks": [],
+   "new": true,
+   "draft": true
+  },
+  {
+   "id": "ysolt-shardseller",
+   "kind": "npc",
+   "name": "Ysolt",
+   "region": "underdeep",
+   "place": "lanternfall",
+   "role": "Trader at the Deep Market",
+   "look": "A hooded deep elf with silver nails and a lead-lined box she never opens in public.",
+   "manner": "Smooth, quiet, always polite. Never names a price first.",
+   "wants": "To sell her lattice shards to anyone who'll pay.",
+   "secret": "She's selling lattice shards, and doesn't know what they do to people.",
+   "fights_as": "tpl-hedge-mage",
+   "hooks": [],
+   "new": true,
+   "draft": true
+  },
+  {
+   "id": "hollis-grey",
+   "kind": "npc",
+   "name": "Captain Hollis Grey",
+   "region": "crimson-peaks",
+   "place": "crimson-peaks",
+   "role": "Commander of the Free Companies",
+   "look": "A tall, scarred mercenary in mismatched armor from a dozen campaigns.",
+   "manner": "Cynical, honest about money, respects courage.",
+   "wants": "To be paid, and to bring his people home.",
+   "secret": "He's taken the Hand's coin too, and will fight for whoever wins the tourney.",
+   "fights_as": "tpl-captain",
+   "hooks": [
+    "the-free-companies-choose"
+   ],
+   "new": true,
+   "draft": true
+  },
+  {
+   "id": "sister-marigold",
+   "kind": "npc",
+   "name": "Sister Marigold",
+   "region": "crimson-peaks",
+   "place": "crimson-peaks",
+   "role": "Healer of the war camp",
+   "look": "A small, tough old woman in a blood-spattered apron with a sack of bandages.",
+   "manner": "Brisk, bossy, kind. Calls everyone 'dearie'.",
+   "wants": "Fewer bodies on her tables.",
+   "secret": "She was a Hand priestess forty years ago, and knows their rites.",
+   "fights_as": "tpl-priest",
+   "hooks": [
+    "ash-and-remembrance"
+   ],
+   "new": true,
+   "draft": true
+  }
+ ],
+ "encounters": {
+  "sights": {
+   "heartlands": [
+    "A milestone of the old King's Road with fresh flowers left on it, and a name nobody recognizes.",
+    "A burned-out cart with no bodies, no horses and a full strongbox under the seat.",
+    "A wedding party on the road, short one fiddler. They'll pay well for music.",
+    "Two farmers arguing over a boundary stone that has moved overnight.",
+    "A scarecrow facing the wrong way. Every scarecrow in the next field faces it.",
+    "A Guild runner asleep under a hedge, satchel open, a sealed letter half out."
+   ],
+   "glimmering-marsh": [
+    "A bell rings under the water, somewhere toward the Sunken Abbey.",
+    "Crystals in a pool light up in a pattern, like a map of stars.",
+    "An empty punt drifting, a lantern still lit in its bow.",
+    "A marsh orc fishing with her bare hands. She offers to teach for a price.",
+    "Footprints that walk into a pool and don't come out.",
+    "A heron standing perfectly still on a drowned statue's head."
+   ],
+   "greyridge": [
+    "A knocking in the rock: three knocks, a pause, three knocks.",
+    "An abandoned ore-cart full of silver-grey stone that sings when touched.",
+    "A dwarven memorial carved into the cliff, with one name freshly chiselled out.",
+    "A goat herd on a cliff, and a goatherd stuck on a ledge below them.",
+    "Steam rising from a crack, smelling of cooking meat.",
+    "A Compact patrol asking for tokens. Yours are out of date."
+   ],
+   "thornwood": [
+    "A ring of mushrooms with a tiny, perfect table laid inside it.",
+    "A tree with a door in it, locked from the inside.",
+    "Wolfkin howling a song, and one voice singing it wrong.",
+    "A path that is there when you look away and gone when you look back.",
+    "A Highmere hunter's snare holding a sylph by the wing.",
+    "Antlers hung on a branch, decorated with ribbons: a warning or an offering."
+   ],
+   "frostmarch": [
+    "A Watch beacon tower with its fire laid but not lit, and fresh tracks leading away.",
+    "A frozen lake with a figure under the ice, eyes open, moving very slowly.",
+    "A frostlander funeral on the road: they ask strangers to carry the bier for luck.",
+    "Wolves sitting in a line on a ridge, watching, not hunting.",
+    "An elk skull hung with blue ice beads: Gorrak's mark. Someone has cut it down.",
+    "A sled of furs, abandoned, the dogs still harnessed and whining."
+   ],
+   "brinecoast": [
+    "A message in a bottle, written in a hand that matches someone in the party.",
+    "A lighthouse with its lamp lit and no keeper anywhere.",
+    "Gulls mobbing a sea cave, and something inside throwing stones back.",
+    "A reefkin child stranded in a rock pool as the tide goes out.",
+    "A ship's figurehead washed ashore, its painted eyes wet as if crying.",
+    "Smugglers unloading in broad daylight, waving cheerfully."
+   ],
+   "cinderlands": [
+    "A glass statue on the flats, so lifelike it must have been a person.",
+    "Ash falls like snow, warm on the skin, for exactly one minute.",
+    "An ash orc and an ember dwarf playing dice on a rock, each accusing the other of cheating.",
+    "A drake's shed skin, big enough to make a tent from.",
+    "A smokeborn child who walks out of the smoke, says your name, and walks back in.",
+    "A hot spring with three goats sitting in it, very contented."
+   ],
+   "northern-ruins": [
+    "A ghostly market in a ruined square, selling things that don't exist any more.",
+    "A crow that speaks one word, over and over: a name.",
+    "A Hand shrine of red handprints, still wet.",
+    "A royal banner hanging perfectly clean on a broken tower.",
+    "Two skeletons in armor, holding hands.",
+    "A Guild scout's camp, fire still warm, no scout."
+   ],
+   "underdeep": [
+    "Total silence. Even your own footsteps make no sound.",
+    "A lantern-post with a story pinned to it, addressed to 'the King'.",
+    "Glowing mushrooms that dim when you speak and brighten when you're quiet.",
+    "A deep dwarf cart going the other way, its driver asking for news from the surface.",
+    "A wall of pale crystal humming the Wyrm's heartbeat.",
+    "A cavefoot forager stuck up a stalagmite, waving frantically."
+   ],
+   "crimson-peaks": [
+    "Red snow that tastes of iron.",
+    "A Hand war banner planted on a ridge, unguarded.",
+    "The ground shakes in a slow rhythm: the Wyrm breathing.",
+    "A wounded Guild scout with a map, too weak to walk.",
+    "Drake eggshells, still warm.",
+    "Old carvings on a cliff: the last king, sealing the Wyrm, with five figures at his side."
+   ]
+  },
+  "rares": {
+   "heartlands": [
+    "harvest-scarecrow"
+   ],
+   "glimmering-marsh": [
+    "grandmother-gulp"
+   ],
+   "greyridge": [
+    "old-clank"
+   ],
+   "thornwood": [
+    "antlered-huntsman"
+   ],
+   "frostmarch": [
+    "grimhild-cairn-queen"
+   ],
+   "brinecoast": [
+    "captain-blackwake"
+   ],
+   "cinderlands": [
+    "old-smolder"
+   ],
+   "northern-ruins": [
+    "sir-aldous"
+   ],
+   "underdeep": [
+    "echo-king"
+   ],
+   "crimson-peaks": [
+    "vhar-ashen-champion"
+   ],
+   "sunscour": [],
+   "galeward": []
   }
  }
 }

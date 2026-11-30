@@ -115,6 +115,17 @@ if os.path.exists(WORLD):
         add('quest', q['title'], body, f"Act {q['act']} · {q['type']} · level {q['level']} · {q['difficulty']} · {PN.get(q['place'], RNAME.get(q['region'], ''))}",
             [RNAME.get(q['region'], ''), PN.get(q['place'], ''), q['type'], q['difficulty'], 'spine' if q.get('spine') else '', 'pvp' if q.get('pvp') else ''],
             {'slug': q['slug'], 'act': q['act']}, id_=f"quest:{q['slug']}")
+    TPL = {c['id']: c['name'].replace(' (template)', '') for c in wc if c.get('region') is None}
+    for n in world.get('npcs', []):
+        body = '\n\n'.join(x for x in [f"*{n['role']}.*", f"**Look:** {n['look']}", f"**Play them:** {n['manner']}",
+                                       f"**Wants:** {n['wants']}", f"**Secret:** {n['secret']}",
+                                       f"**Fights as:** {TPL.get(n['fights_as'], n['fights_as'])} (search the template for stats)",
+                                       '**Appears in:** ' + ', '.join(QT.get(h, h) for h in n['hooks']) if n['hooks'] else '',
+                                       '*Draft character card.*'] if x)
+        add('npc', n['name'], body, f"{n['role']} · {PN.get(n['place'], '')} · draft", [RNAME.get(n['region'], ''), PN.get(n['place'], ''), 'person', 'draft'],
+            {'region': n['region'], 'place': n['place'], 'fights_as': n['fights_as'], 'wants': n['wants']}, id_=f"person:{n['id']}")
+    ENC = dict(world.get('encounters', {}))
+    ENC['people'] = {r['id']: [f"person:{n['id']}" for n in world.get('npcs', []) if n['region'] == r['id']] for r in world['regions']}
     for ev in world.get('events', []):
         body = '\n\n'.join([f"*{ev['pitch']}*", '**What tables do:**\n' + '\n'.join(f"- {a}" for a in ev['activities']),
                              f"**World result:** {ev['results']}", f"**Reward (proposal):** {ev['reward']}",
@@ -282,7 +293,7 @@ for e in entries:
         e['body'] = e['body'].replace('written (see Story tab)', 'written in the Test Pilot session doc (not on the Story tab)')
 
 data = {'version': 1, 'generated': datetime.datetime.now().strftime('%Y-%m-%d %H:%M'), 'entries': entries, 'scripts': scripts,
-        'board': BOARD if os.path.exists(WORLD) else None}
+        'board': BOARD if os.path.exists(WORLD) else None, 'encounters': ENC if os.path.exists(WORLD) else None}
 os.makedirs(os.path.dirname(OUT), exist_ok=True)
 json.dump(data, open(OUT, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 from collections import Counter

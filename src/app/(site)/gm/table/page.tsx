@@ -20,7 +20,7 @@ import { LiveCharacterPanel } from "@/components/LiveCharacterPanel";
 import {
   KIND_LABEL, creature, loadReference, mdToHtml, searchReference, statNum, type QuestScript, type RefEntry, type RefKind, type Reference,
 } from "@/lib/gmReference";
-import { drawContract, parseCode, scaleFor, type Contract, type Difficulty } from "@/lib/contracts";
+import { drawContract, parseCode, rollEncounter, scaleFor, type Contract, type Difficulty, type Encounter } from "@/lib/contracts";
 import {
   addFoe, checkIn, clearFoes, d20, findAdventurers, liveFoes, markFoe, removeFoe, setCheckIn, setScript, toggleScene,
   type FoundAdventurer, type LiveFoe,
@@ -553,6 +553,7 @@ function BoardTab({ session, roster, canRun, run, ref_, openEntry, onAdded }: {
   const [num, setNum] = useState<number | null>(null);
   const [code, setCode] = useState("");
   const [err, setErr] = useState("");
+  const [enc, setEnc] = useState<Encounter | null>(null);
   const entries = useMemo(() => new Map((ref_?.entries ?? []).filter((e) => e.kind === "creature").map((e) => [e.id.replace(/^creature:/, ""), e])), [ref_]);
   const names = useMemo(() => Object.fromEntries([...entries].map(([k, e]) => [k, e.title.replace(/\s*\(.*?\)$/, "")])), [entries]);
   if (!ref_) return <Loading label="Opening the GM reference…" />;
@@ -596,6 +597,36 @@ function BoardTab({ session, roster, canRun, run, ref_, openEntry, onAdded }: {
           <button className="btn-ghost" type="submit">Open</button>
         </form>
         {err && <p className="text-sm text-ember-light">{err}</p>}
+
+        <div className="mt-2 border-t border-arcane/20 pt-3">
+          <h3 className="heading text-lg">Off the map</h3>
+          <p className="muted text-sm">Players went somewhere unplanned? Roll the region&apos;s encounter table: creatures (1-8), someone (9-12), something strange (13-16), signs (17-19) or the rare one (20).</p>
+          <button type="button" className="btn-ghost mt-2" disabled={!ref_.encounters} onClick={() => ref_.encounters && setEnc(rollEncounter(d, ref_.encounters, region, size))}>Roll an encounter</button>
+          {enc && (() => {
+            const e = enc.ref ? ref_.entries.find((x) => x.id === enc.ref) ?? null : null;
+            const tell = enc.kind === "signs" && e ? /\*\*Tell:\*\* (.*)/.exec(e.body)?.[1] : null;
+            return (
+              <div className="mt-3 grid gap-2 rounded border border-arcane/20 p-3 text-sm">
+                <p><b className="text-gold-light">{enc.roll}: {enc.title}.</b> {tell ? <i>{tell}</i> : enc.text}</p>
+                {tell && <p className="muted">{enc.text}</p>}
+                {e && <button type="button" className="link text-left" onClick={() => openEntry(e)}>Open {e.title}</button>}
+                {enc.foes.length > 0 && enc.kind !== "signs" && (
+                  <ul className="grid gap-1">
+                    {enc.foes.map(([id, n]) => {
+                      const fe = entries.get(id); const t = String(fe?.data.tier ?? "");
+                      return (
+                        <li key={id} className="flex flex-wrap items-center justify-between gap-2">
+                          <span>{t === "Critter" ? "a pack of" : `${n} ×`} <button type="button" className="link" onClick={() => fe && openEntry(fe)}>{names[id] ?? id}</button> <span className="muted">{t}</span></span>
+                          {canRun && <button type="button" className="btn-ghost btn-sm" onClick={async () => { if (await addOne(id, t === "Critter" ? 1 : n)) await onAdded(); }}>Add</button>}
+                        </li>
+                      );
+                    })}
+                  </ul>
+                )}
+              </div>
+            );
+          })()}
+        </div>
       </section>
 
       <section className="panel">

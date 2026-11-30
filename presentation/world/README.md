@@ -8,11 +8,14 @@ Missing Caravan script are untouched; the 28 new creatures use the v0.3 balance 
 |---|---|
 | `data/realm.py` | The realm, its history, the five sigils, the 12 regions and the factions |
 | `data/places.py` | 45 places (10 existing, 35 new) with map coordinates, creatures, people and quest hooks |
-| `data/creatures.py` | 34 new creature cards, in the same format as `presentation/cards/cards.json` |
+| `data/creatures.py` | 34 new creature cards (the first batch), in the same format as `presentation/cards/cards.json` |
 | `data/quests.py` | The four acts (with their pacing in season weeks), the world counters and the first 55 quests (8 scripted) |
 | `data/quests_more.py` | 46 more quests for Acts 2-4, including the War for the Sealgate, and the war readiness counter |
 | `data/contracts.py` | The contract board: repeatable jobs for every region, drawn by number (the GM Table's Contracts tab uses the same rules in `src/lib/contracts.ts`) |
 | `data/events.py` | Twelve monthly world events every table can join |
+| `data/creatures_more.py` | 53 more creatures (every region now has 12-21 kinds, each with a named rare) and 10 NPC fight templates |
+| `data/npcs.py` | 53 people: character cards (look, manner, wants, secret, how they fight) for every named person and new travellers |
+| `data/encounters.py` | The off-script encounter table (d20) and each region's strange sights |
 | `build_world.py` | Checks everything and writes `world.json`, `world_creatures.json` and `supabase/world_season1.sql` |
 | `draw_map.py` | Draws the atlas (`map/*.svg`), the site's terrain art and `src/lib/worldGeo.ts` |
 

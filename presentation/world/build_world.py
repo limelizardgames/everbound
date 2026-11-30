@@ -17,6 +17,11 @@ sys.path.insert(0, str(HERE / "data"))
 from realm import REALM, REGIONS, FACTIONS          # noqa: E402
 from places import PLACES                            # noqa: E402
 from creatures import CREATURES                      # noqa: E402
+from creatures_more import MORE_CREATURES, TEMPLATES  # noqa: E402
+from npcs import NPCS                                # noqa: E402
+from encounters import SIGHTS                        # noqa: E402
+
+CREATURES = CREATURES + MORE_CREATURES + TEMPLATES
 from quests import ACTS, QUESTS, WORLD_FLAGS         # noqa: E402
 from quests_more import MORE_QUESTS, MORE_FLAGS      # noqa: E402
 import contracts                                     # noqa: E402
@@ -69,6 +74,30 @@ def main():
         for f in q["flags"]:
             if f not in {w["key"] for w in WORLD_FLAGS}: errors.append(f"{q['slug']}: flag {f} unknown")
 
+    # new creatures live in their habitat places (so the board and encounter tables draw them with their neighbours)
+    for c in CREATURES:
+        for h in c.get("habitat", []):
+            pl = next((p for p in PLACES if p["slug"] == h), None)
+            if not pl: errors.append(f"{c['id']}: habitat {h} unknown"); continue
+            if pl["region"] != c["region"]: warnings.append(f"{c['id']}: habitat {h} is outside its region")
+            if c["id"] not in pl["creatures"]: pl["creatures"].append(c["id"])
+    rares = {r["id"]: [c["id"] for c in CREATURES if c.get("rare") and c["region"] == r["id"]] for r in REGIONS}
+    contracts.UNIQUE |= {c["id"] for c in CREATURES if c.get("rare") or c["region"] is None}
+
+    # people: every card in a real place, fighting as a real template, in real quests
+    tpl_ids = {t["id"] for t in TEMPLATES}
+    npc_ids = [n["id"] for n in NPCS]
+    if len(set(npc_ids)) != len(npc_ids): errors.append("duplicate NPC ids")
+    for n in NPCS:
+        if n["region"] not in region_ids: errors.append(f"npc {n['id']}: unknown region")
+        if n["place"] not in place_ids: errors.append(f"npc {n['id']}: unknown place {n['place']}")
+        elif next(p for p in PLACES if p["slug"] == n["place"])["region"] != n["region"]: errors.append(f"npc {n['id']}: place outside region")
+        if n["fights_as"] not in tpl_ids: errors.append(f"npc {n['id']}: template {n['fights_as']} unknown")
+        for h in n["hooks"]:
+            if h not in quest_ids: errors.append(f"npc {n['id']}: hook {h} unknown")
+    for rid in SIGHTS:
+        if rid not in region_ids: errors.append(f"sights: unknown region {rid}")
+
     # every quest is hooked to the place it starts at (places.py lists the original hooks; new quests join here)
     for p in PLACES:
         for q in QUESTS:
@@ -93,7 +122,8 @@ def main():
     for p in PLACES:
         by_region[p["region"]].update(p["creatures"])
     for c in CREATURES:
-        by_region[c["region"]].add(c["id"])
+        if c["region"]:
+            by_region[c["region"]].add(c["id"])
     unplaced = sorted(cid for cid, c in existing.items() if c["kind"] == "creature" and not any(cid in s for s in by_region.values()))
     if unplaced: warnings.append(f"existing creatures not placed in any region: {unplaced}")
 
@@ -129,14 +159,15 @@ def main():
 
     world = {"version": "season-1-draft", "generated": "2026-11-30", "realm": REALM, "factions": FACTIONS,
              "acts": ACTS, "flags": WORLD_FLAGS, "regions": regions_out, "places": PLACES, "quests": QUESTS,
-             "creatures": CREATURES, "events": EVENTS, "board": board}
+             "creatures": CREATURES, "events": EVENTS, "board": board, "npcs": NPCS,
+             "encounters": {"sights": SIGHTS, "rares": rares}}
     (HERE / "world.json").write_text(json.dumps(world, indent=1, ensure_ascii=False))
     (HERE / "world_creatures.json").write_text(json.dumps({"_format": "Same card format as presentation/cards/cards.json. Draft, v0.3 level-1 numbers.", "cards": CREATURES}, indent=1, ensure_ascii=False))
     (ROOT / "supabase" / "world_season1.sql").write_text(sql(world))
 
     print(f"{len(REGIONS)} regions · {len(PLACES)} places ({sum(not p['existing'] for p in PLACES)} new) · "
           f"{len(QUESTS)} quests ({sum(q['status'] == 'scripted' for q in QUESTS)} scripted, {sum(q['sessions'] for q in QUESTS)} sessions) · "
-          f"{len(CREATURES)} new creatures · {len(WORLD_FLAGS)} counters · {len(EVENTS)} events · {len(contracts.BOARDS)} contract boards")
+          f"{len(CREATURES) - len(TEMPLATES)} new creatures + {len(TEMPLATES)} NPC templates · {len(NPCS)} people · {len(WORLD_FLAGS)} counters · {len(EVENTS)} events · {len(contracts.BOARDS)} contract boards")
     for a in ACTS:
         qs = [q for q in QUESTS if q["act"] == a["n"]]
         print(f"  Act {a['n']}: {len(qs)} quests, {sum(q['sessions'] for q in qs)} sessions, weeks {a['weeks']['opens']}-{a['weeks']['target_end']}")

@@ -117,3 +117,35 @@ export function scaleFor(tier: string, level: number) {
   const L = Math.min(10, Math.max(1, level));
   return { hpMult: 1 + 0.06 * (L - 1), plus: Math.floor((L - 1) / 2), dmg: (DMG_BY_LEVEL[tier] ?? DMG_BY_LEVEL.Minion)[L - 1] };
 }
+
+/** Off-script encounters (presentation/world/data/encounters.py): roll a d20 for the region the party is in. */
+export type Encounters = { sights: Record<string, string[]>; rares: Record<string, string[]>; people: Record<string, string[]> };
+export type Encounter = { roll: number; kind: "creatures" | "someone" | "sight" | "signs" | "rare"; title: string; text: string; foes: [string, number][]; ref: string | null };
+
+export function rollEncounter(d: BoardData, enc: Encounters, region: string, size: number): Encounter {
+  const R = rng(Math.floor(Math.random() * 2 ** 31));
+  const roll = 1 + Math.floor(R.next() * 20);
+  const groups = d.groups[region] ?? [];
+  const all = groups.length ? groups[groups.length - 1] : [];
+  const pickable = [...new Set(all)].filter((c) => d.tiers[c] && !d.unique.includes(c));
+  if (roll <= 8 && groups.length) {
+    const mix = R.pick(["pack", "mixed", "beast"] as Goal["mix"][]);
+    const foes = buildFoes(d, R, mix, roster(d, R.pick(groups)), Math.floor(2 * size), size);
+    return { roll, kind: "creatures", title: "Creatures", text: "Something that lives here, sized for the party (routine).", foes, ref: null };
+  }
+  if (roll <= 12) {
+    const people = enc.people[region] ?? [];
+    return people.length
+      ? { roll, kind: "someone", title: "Someone on the road", text: "Open their card: what they want right now is the hook.", foes: [], ref: R.pick(people) }
+      : { roll, kind: "someone", title: "A traveller", text: "A stranger with a problem. Use the Townsfolk template if it comes to blows.", foes: [], ref: null };
+  }
+  if (roll <= 16) return { roll, kind: "sight", title: "Something strange", text: R.pick(enc.sights[region] ?? ["Nothing out of the ordinary. For now."]), foes: [], ref: null };
+  if (roll <= 19 && pickable.length) {
+    const c = R.pick(pickable);
+    return { roll, kind: "signs", title: "Signs", text: "Tracks or traces of something nearby. Follow them, or don't.", foes: [[c, 1]], ref: `creature:${c}` };
+  }
+  const rare = (enc.rares[region] ?? [])[0];
+  const elite = pickable.filter((c) => d.tiers[c] === "Elite");
+  const c = rare ?? (elite.length ? R.pick(elite) : pickable[0]);
+  return { roll, kind: "rare", title: rare ? "The rare one" : "Something big", text: rare ? "The region's rare creature: a named wanderer with better loot." : "The strongest thing around here.", foes: c ? [[c, 1]] : [], ref: c ? `creature:${c}` : null };
+}
