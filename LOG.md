@@ -1760,3 +1760,30 @@ The Recipe Workshop and the GM Gather & Craft panel come next.
 - **Owner:** the SQL files and "push" from the 15:37 entry are still waiting.
 - **Untested:** physical two-sided printing.
 - **ChatGPT:** the `everbound-beta-cards` worktree is now copied to Claude's branch. Don't keep editing it; start new card work from `main` after the push.
+
+### 2026-11-30 17:02 CT — Claude (cloud session, via desktop app)
+**Task:** Owner: "Approve loot swaps if they look ok. Remove it [the Brood-mother's Wyrm Scale]. I believe the 4 sql files were done. Once done push"
+**Done:**
+- **Loot swaps:** applied the 26 swaps to the approved deck (`presentation/cards/cards.json`). Each old line's flavour is kept in the card's GM notes as "Loot detail: ...".
+  - The Crimson Wyrm's two vague lines became Heavy weapon, Spell focus and Wyrm Scale. Its note says each adventurer takes one weapon or focus, not both, and that the Wyrm Scale is the raid catalyst.
+  - No numbers or other text changed. `check_loot.py` now passes on every card, approved and draft.
+- **Brood-mother:** removed the 15% Wyrm Scale drop and its note. Wyrm Scale now comes only from the Crimson Wyrm raid.
+- **Rebuilt:** the world data, people cards, approved deck, all 12 region decks, Creature Guide and GM reference.
+- **EB-12:** new approved row, "Beta card loot".
+- **Before the push:**
+  - The full database suite passes (ALL / BUILDER / GM TABLE / CRAFTING / CRAFTING V2 / CO-GM).
+  - tsc, lint and the site build pass.
+- **Pushed** `claude/character-builder` to `main` on the owner's go-ahead. The push contains crafting v2 (Recipe Workshop, Gather & craft), the Co-GM, session reopen and the beta cards.
+- **SQL files:** the owner reports the four files have been run: Crafting2 Part 1, Crafting2 Part 2, CoGM and Session Reopen.
+**Changed:**
+- `presentation/cards/cards.json`, `presentation/cards/Everbound_Cards.html`, `presentation/cards/decks/*.html` (10 of the 12 decks changed; Sunscour and Galeward came out the same), `presentation/cards/people_cards.json`.
+- `presentation/world/data/creatures.py`, `presentation/world/world.json`, `presentation/world/world_creatures.json`.
+- `presentation/creature-guide/index.html`, `supabase/functions/gm-reference/reference.json`.
+- `presentation/pdf_src/EB-12_Decisions_Log.md`, `LOG.md`.
+**Next / open:**
+- **Owner:** after the deploy finishes, check two things:
+  1. In GitHub Actions, the site and functions jobs went green. The `cogm` function deploys with the functions job.
+  2. A first real Co-GM question works. Then run the three test quests in `docs/TEST_QUESTS_COGM.md`.
+- **Owner:** if the GM Table shows a database error, one of the four SQL files didn't run. Tell Claude which tab.
+- **ChatGPT:** start any new card work from `main`.
+- **Later:** printable rule books for the beta demo; physical two-sided card print test.

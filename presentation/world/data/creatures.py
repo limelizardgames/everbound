@@ -204,8 +204,8 @@ CREATURES = [
       ["Bite +7, 1d10+5 fire." + BOSS_ATTACKS],
       ["Firestorm: at half HP she rises and beats her wings. Mark a 3-by-3 area. At the start of her next turn creatures there Resist Grace vs 14 or take 2d6 fire (half on a success). This happens once.",
        "Threaten the clutch and she spends her next turn shielding it instead of attacking."],
-      "Fearless", ["Spell focus", "Wyrm Scale"], weak="Frost", resistant="Fire",
-      notes="A rehearsal for the Crimson Wyrm. Smoke-reader Vesh knows what the eggs mean. Loot detail: a drake-heart focus; Wyrm Scale (15% per adventurer, as raid loot)."),
+      "Fearless", ["Spell focus"], weak="Frost", resistant="Fire",
+      notes="A rehearsal for the Crimson Wyrm. Smoke-reader Vesh knows what the eggs mean. Loot detail: a drake-heart focus."),
 
     # ---------------------------------------------------------------- Northern Ruins
     C("kingsfall-shade", "Kingsfall shade", "Standard", "northern-ruins", "Kingsfall and the Thornbriar Courts", 3,

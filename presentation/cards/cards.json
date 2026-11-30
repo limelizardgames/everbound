@@ -165,11 +165,11 @@
         "weak": "",
         "resistant": "",
         "loot": [
-          "Sabre",
+          "Standard weapon",
           "Shield",
           "Torn Caravan Ledger (story item, bound on pickup)"
         ],
-        "notes": "His ledger and Oswin matter more than his HP. Spared, he can become an informant."
+        "notes": "His ledger and Oswin matter more than his HP. Spared, he can become an informant. Loot detail: sabre."
       }
     },
     {
@@ -341,9 +341,9 @@
         "weak": "",
         "resistant": "",
         "loot": [
-          "Moonpetal from its flower patch"
+          "Moonpetal"
         ],
-        "notes": ""
+        "notes": "Loot detail: Moonpetal from its flower patch."
       }
     },
     {
@@ -384,9 +384,9 @@
         "resistant": "",
         "loot": [
           "Rough Hide",
-          "light weapon from its hoard"
+          "Light weapon"
         ],
-        "notes": ""
+        "notes": "Loot detail: light weapon from its hoard."
       }
     },
     {
@@ -427,9 +427,9 @@
         "resistant": "",
         "loot": [
           "Rough Hide",
-          "standard weapon beside an abandoned trap"
+          "Standard weapon"
         ],
-        "notes": ""
+        "notes": "Loot detail: standard weapon beside an abandoned trap."
       }
     },
     {
@@ -469,9 +469,9 @@
         "weak": "",
         "resistant": "",
         "loot": [
-          "Ashwood Timber beneath a nesting hollow"
+          "Ashwood Timber"
         ],
-        "notes": ""
+        "notes": "Loot detail: Ashwood Timber beneath a nesting hollow."
       }
     },
     {
@@ -512,9 +512,9 @@
         "resistant": "",
         "loot": [
           "Rough Hide",
-          "light weapon from a scavenged campsite"
+          "Light weapon"
         ],
-        "notes": ""
+        "notes": "Loot detail: light weapon from a scavenged campsite."
       }
     },
     {
@@ -555,9 +555,9 @@
         "resistant": "Fire",
         "loot": [
           "Ember Root",
-          "hunting bow recovered from its territory"
+          "Bow"
         ],
-        "notes": ""
+        "notes": "Loot detail: hunting bow recovered from its territory."
       }
     },
     {
@@ -598,9 +598,9 @@
         "resistant": "",
         "loot": [
           "Marsh Water",
-          "light weapon from a snagged tackle bag"
+          "Light weapon"
         ],
-        "notes": ""
+        "notes": "Loot detail: light weapon from a snagged tackle bag."
       }
     },
     {
@@ -683,10 +683,10 @@
         "weak": "",
         "resistant": "",
         "loot": [
-          "Recovered shield",
-          "spell focus from the wreck beneath its resting place"
+          "Shield",
+          "Spell focus"
         ],
-        "notes": ""
+        "notes": "Loot detail: recovered shield; spell focus from the wreck beneath its resting place."
       }
     },
     {
@@ -726,9 +726,9 @@
         "weak": "",
         "resistant": "",
         "loot": [
-          "Iron Ore scraped loose from its feeding seam"
+          "Iron Ore"
         ],
-        "notes": ""
+        "notes": "Loot detail: Iron Ore scraped loose from its feeding seam."
       }
     },
     {
@@ -769,9 +769,9 @@
         "resistant": "",
         "loot": [
           "Iron Ore",
-          "Glimmer Dust caught in its web"
+          "Glimmer Dust"
         ],
-        "notes": ""
+        "notes": "Loot detail: Glimmer Dust caught in its web."
       }
     },
     {
@@ -812,9 +812,9 @@
         "resistant": "",
         "loot": [
           "Iron Ore",
-          "a miner's shield uncovered in its tunnel"
+          "Shield"
         ],
-        "notes": ""
+        "notes": "Loot detail: a miner's shield uncovered in its tunnel."
       }
     },
     {
@@ -855,9 +855,9 @@
         "resistant": "",
         "loot": [
           "Rough Hide",
-          "Frost Lichen from its grazing patch"
+          "Frost Lichen"
         ],
-        "notes": ""
+        "notes": "Loot detail: Frost Lichen from its grazing patch."
       }
     },
     {
@@ -898,9 +898,9 @@
         "resistant": "Frost",
         "loot": [
           "Frost Lichen",
-          "bow dropped below its roost"
+          "Bow"
         ],
-        "notes": ""
+        "notes": "Loot detail: bow dropped below its roost."
       }
     },
     {
@@ -941,9 +941,9 @@
         "resistant": "",
         "loot": [
           "Iron Ore",
-          "shield recovered beside the cairn"
+          "Shield"
         ],
-        "notes": ""
+        "notes": "Loot detail: shield recovered beside the cairn."
       }
     },
     {
@@ -984,9 +984,9 @@
         "resistant": "",
         "loot": [
           "Glimmer Dust",
-          "a ceremonial focus in the flooded vestry"
+          "Spell focus"
         ],
-        "notes": ""
+        "notes": "Loot detail: a ceremonial focus in the flooded vestry."
       }
     },
     {
@@ -1026,10 +1026,10 @@
         "weak": "Fire",
         "resistant": "Frost",
         "loot": [
-          "Coal from its stone cup",
+          "Coal",
           "Glimmer Dust"
         ],
-        "notes": ""
+        "notes": "Loot detail: Coal from its stone cup."
       }
     },
     {
@@ -1070,9 +1070,9 @@
         "resistant": "",
         "loot": [
           "Moonpetal",
-          "focus left as an offering in its grove"
+          "Spell focus"
         ],
-        "notes": ""
+        "notes": "Loot detail: focus left as an offering in its grove."
       }
     },
     {
@@ -1112,9 +1112,9 @@
         "weak": "",
         "resistant": "",
         "loot": [
-          "Ashwood Timber from discarded nesting twigs"
+          "Ashwood Timber"
         ],
-        "notes": ""
+        "notes": "Loot detail: Ashwood Timber from discarded nesting twigs."
       }
     },
     {
@@ -1283,9 +1283,9 @@
         "resistant": "Frost",
         "loot": [
           "Frost Lichen",
-          "a trail-warden's lost shield"
+          "Shield"
         ],
-        "notes": ""
+        "notes": "Loot detail: a trail-warden's lost shield."
       }
     },
     {
@@ -1325,9 +1325,9 @@
         "weak": "",
         "resistant": "",
         "loot": [
-          "Iron Ore from its gravel nest"
+          "Iron Ore"
         ],
-        "notes": ""
+        "notes": "Loot detail: Iron Ore from its gravel nest."
       }
     },
     {
@@ -1368,9 +1368,9 @@
         "resistant": "",
         "loot": [
           "Rough Hide",
-          "hunter's knife from an abandoned camp"
+          "Iron Dagger"
         ],
-        "notes": ""
+        "notes": "Loot detail: hunter's knife from an abandoned camp."
       }
     },
     {
@@ -1582,10 +1582,10 @@
         "weak": "Lightning",
         "resistant": "",
         "loot": [
-          "Hammer",
+          "Warhammer",
           "shield"
         ],
-        "notes": ""
+        "notes": "Loot detail: hammer."
       }
     },
     {
@@ -1625,10 +1625,11 @@
         "weak": "",
         "resistant": "",
         "loot": [
-          "Wyrm-themed weapon or focus",
-          "raid catalyst as below"
+          "Heavy weapon",
+          "Spell focus",
+          "Wyrm Scale"
         ],
-        "notes": "At round end mark an 8 x 2 lane. Next round end: Grace vs 15, 3d6 fire, half on success. Mark next lane. At half HP defenders choose between two visible lanes before raiders move."
+        "notes": "At round end mark an 8 x 2 lane. Next round end: Grace vs 15, 3d6 fire, half on success. Mark next lane. At half HP defenders choose between two visible lanes before raiders move. Loot detail: each adventurer takes one wyrm-themed weapon or focus, not both; the Wyrm Scale is the raid catalyst."
       }
     },
     {
@@ -1647,7 +1648,8 @@
         "knows": [
           "Oswin last traveled the Ashen Road near the burned bridge."
         ],
-        "attitude": "Anxious and direct."
+        "attitude": "Anxious and direct.",
+        "notes": ""
       }
     },
     {
@@ -1666,7 +1668,8 @@
         "knows": [
           "Voices carry up from the lower galleries. Ask her to distinguish a real call from an echo."
         ],
-        "attitude": "Practical and alert."
+        "attitude": "Practical and alert.",
+        "notes": ""
       }
     },
     {
@@ -1685,7 +1688,8 @@
         "knows": [
           "Moonpetal grows at the marsh edge. The lights take a different route."
         ],
-        "attitude": "Patient with first-time gatherers."
+        "attitude": "Patient with first-time gatherers.",
+        "notes": ""
       }
     },
     {
@@ -1704,7 +1708,8 @@
         "knows": [
           "The garrison passed through a gate beneath the tower. Direct the party toward the captain’s quarters."
         ],
-        "attitude": "Quiet until reassured."
+        "attitude": "Quiet until reassured.",
+        "notes": ""
       }
     },
     {
@@ -1723,7 +1728,8 @@
         "knows": [
           "Saw where the cart overturned. Can direct a helpful party toward the hidden fragment."
         ],
-        "attitude": "Neutral toward both parties."
+        "attitude": "Neutral toward both parties.",
+        "notes": ""
       }
     }
   ]

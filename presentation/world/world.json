@@ -7463,10 +7463,9 @@
     "weak": "Frost",
     "resistant": "Fire",
     "loot": [
-     "Spell focus",
-     "Wyrm Scale"
+     "Spell focus"
     ],
-    "notes": "A rehearsal for the Crimson Wyrm. Smoke-reader Vesh knows what the eggs mean. Loot detail: a drake-heart focus; Wyrm Scale (15% per adventurer, as raid loot)."
+    "notes": "A rehearsal for the Crimson Wyrm. Smoke-reader Vesh knows what the eggs mean. Loot detail: a drake-heart focus."
    }
   },
   {
