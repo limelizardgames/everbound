@@ -1356,3 +1356,29 @@ Don't edit the migration, `characterTypes.ts`, `characterActions.ts`, or anythin
 **Next / open:**
 - **Owner:** review the 11 decisions in the proposal, including how many specializations and which swap option.
 - **Tailoring master:** a new NPC in Highmere's Market Quarter is needed if the apprenticeship option is chosen.
+
+### 2026-11-30 13:19 CT — Claude (cloud session, via desktop app)
+**Task:** Owner (13:16) asked about professions that need travel to meet regional masters, each giving a unique recipe. He said "Everything else I believe looks about right." He also directed that invented recipes not be freely shared: the item can be shown, the inventor can sell it or give it away, and someone who replicates it independently may do so, "maybe still have the original creators name on there". He asked for thoughts on that.
+**Done:**
+- **EB-12 updated:**
+  - The crafting proposal is approved as drafted, with starting numbers.
+  - The owner's direction on invented-recipe ownership is recorded.
+  - The master and ownership details are left open.
+- **Proposal doc updated (claude.ai/artifact/BxgA9xatSowQNPC8fij4Qd):**
+  - **"Masters across Caldreth":**
+    - Journeyman and Master marks from masters in different towns, earned at the table or by a 24/48h website journey errand.
+    - A signature recipe per master, learned only in person, with a master list for all 7 professions.
+    - Swapping goes through the masters.
+  - **"Who owns an invention":**
+    - Secret recipe, public item.
+    - The inventor keeps it, sells licences on the Auction Hall (their price) or gives it free; licences can't be resold.
+    - Items show "Recipe by" next to "Made by".
+  - **"If someone works it out":**
+    - A similarity check; the rediscovery trial fails on 1-40.
+    - The rediscoverer can make and sell the items but not licences, and the original name stays (recommended).
+  - **Recipe scrolls:** limited to ordinary Guild recipes.
+  - **Decisions:** split into approved and still to confirm.
+**Changed (pushed to `main`):** `presentation/pdf_src/EB-12_Decisions_Log.md`, `LOG.md`.
+**Next / open:**
+- **Owner:** confirm masters and signatures, swapping through masters, licences and rediscovery, and a Tailoring master NPC.
+- **Then build:** per-item rarity and durability first (Phase 5).
