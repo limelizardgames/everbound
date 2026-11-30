@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Turn a balance proposal (proposal_v0.2.json) into proposed stat blocks for every creature card.
+Turn a balance proposal (proposal_v0.3.json) into proposed stat blocks for every creature card.
 Writes proposed_creatures.json and prints a Markdown table. It does NOT change cards.json:
 the cards are owner-approved, so the proposal is applied only after the owner signs off.
 """
@@ -48,7 +48,7 @@ def table(out):
     return "\n".join(rows)
 
 if __name__ == "__main__":
-    prop = json.loads((HERE / "proposal_v0.2.json").read_text())
+    prop = json.loads((HERE / "proposal_v0.3.json").read_text())
     out = propose(prop)
     (HERE / "proposed_creatures.json").write_text(json.dumps(out, indent=1, ensure_ascii=False))
     print(table(out))

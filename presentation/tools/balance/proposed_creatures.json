@@ -19,7 +19,7 @@
     "−1"
    ],
    "actions": [
-    "Cudgel +4, 1d6+2."
+    "Cudgel +4, 1d6+3."
    ],
    "traits": [
     "Wants tolls and live witnesses, not corpses.",
@@ -86,7 +86,7 @@
     "−1"
    ],
    "actions": [
-    "Shortbow +4, range 16/32, 1d6+2.",
+    "Shortbow +4, range 16/32, 1d6+3.",
     "Knife +3, 1d4+1."
    ],
    "traits": [
@@ -140,7 +140,7 @@
   "gm": {
    "tier": "Elite",
    "level": 1,
-   "hp": "39",
+   "hp": "44",
    "guard": 15,
    "move": "6",
    "init": "+2",
@@ -153,7 +153,7 @@
     "+3"
    ],
    "actions": [
-    "Sabre +6, 1d8+6.",
+    "Sabre +6, 1d8+8.",
     "Rally (quick action, once per fight): one ally within 6 squares who hears him gets Edge on its next attack before Rusk's next turn."
    ],
    "traits": [
@@ -328,7 +328,7 @@
     "0"
    ],
    "actions": [
-    "Nip +4, 1d6+1."
+    "Nip +4, 1d6+2."
    ],
    "traits": [
     "As an action, snatch one unattended palm-sized object within reach. It carries the object to its den and exchanges it for food placed outside."
@@ -380,7 +380,7 @@
   "gm": {
    "tier": "Standard",
    "level": 1,
-   "hp": "25",
+   "hp": "28",
    "guard": 14,
    "move": "4",
    "init": "0",
@@ -393,7 +393,7 @@
     "0"
    ],
    "actions": [
-    "Claw +5, 1d8+3."
+    "Claw +5, 1d8+4."
    ],
    "traits": [
     "Its thorny coat catches close blows. Once per round as a reaction after a melee hit, deal 2 damage to the attacker. It scrapes the thorns against rocks before charging."
@@ -492,7 +492,7 @@
     "0"
    ],
    "actions": [
-    "Bite +4, 1d6+2."
+    "Bite +4, 1d6+3."
    ],
    "traits": [
     "Once per fight as a quick action, kick ash into an adjacent creature's face. The target Resists Grace vs 12 or has Strain on its next attack before the end of its next turn."
@@ -544,7 +544,7 @@
   "gm": {
    "tier": "Elite",
    "level": 1,
-   "hp": "38",
+   "hp": "43",
    "guard": 15,
    "move": "7",
    "init": "+3",
@@ -557,7 +557,7 @@
     "+1"
    ],
    "actions": [
-    "Claw +6, 1d8+6."
+    "Claw +6, 1d8+8."
    ],
    "traits": [
     "Once per fight after moving at least 3 squares toward a target, a hit also forces Grace Resist vs 14 or Prone. This large cat's cracked charcoal coat sheds glowing flecks that reveal its trail."
@@ -622,7 +622,7 @@
     "-1"
    ],
    "actions": [
-    "Pincer +4, 1d6+2."
+    "Pincer +4, 1d6+3."
    ],
    "traits": [
     "Instead of attacking, clamp an adjacent loose object and hold it. An adjacent creature can use an action and Might vs 12 to free the object. The crab releases it when offered fish."
@@ -674,7 +674,7 @@
   "gm": {
    "tier": "Standard",
    "level": 1,
-   "hp": "22",
+   "hp": "25",
    "guard": 14,
    "move": "2, swim 7",
    "init": "+3",
@@ -687,7 +687,7 @@
     "0"
    ],
    "actions": [
-    "Shock bite +5, 1d6+4 lightning."
+    "Shock bite +5, 1d6+5 lightning."
    ],
    "traits": [
     "Once per fight as an action, pulse through the water. Creatures in the same pool within 2 squares Resist Vigor vs 13 for half of 1d6 lightning, rounded down. Its mirrored fins flash before the pulse."
@@ -752,7 +752,7 @@
     "+1"
    ],
    "actions": [
-    "Shell shove +7, 1d10+4, reach 1. Attacks once per two adventurers each turn (3: one, 4–5: two, 6: three)."
+    "Shell shove +7, 1d10+5, reach 1. Attacks once per two adventurers each turn (3: one, 4–5: two, 6: three)."
    ],
    "traits": [
     "At half HP, this enormous turtle sinks its shell and marks a 2-by-3 area beside it. At the start of its next regular turn a surge strikes that area for 2d6 damage, Grace Resist vs 14 for half, rounded down. This happens once. It then takes its normal action. Use the Boss crowd rule."
@@ -839,7 +839,7 @@
   "gm": {
    "tier": "Standard",
    "level": 1,
-   "hp": "21",
+   "hp": "24",
    "guard": 14,
    "move": "5, climb 5",
    "init": "+2",
@@ -852,7 +852,7 @@
     "-1"
    ],
    "actions": [
-    "Bite +5, 1d6+4."
+    "Bite +5, 1d6+5."
    ],
    "traits": [
     "Once per fight as an action, cast a glittering thread at a target within 4 squares. Grace Resist vs 13 or Pinned until the end of its next turn. Escape uses Athletics or Acrobatics vs 13. Lantern light reveals the thread before the spider pulls it taut."
@@ -904,7 +904,7 @@
   "gm": {
    "tier": "Elite",
    "level": 1,
-   "hp": "41",
+   "hp": "46",
    "guard": 14,
    "move": "4, burrow 3",
    "init": "0",
@@ -917,7 +917,7 @@
     "0"
    ],
    "actions": [
-    "Shovel claw +6, 1d8+6."
+    "Shovel claw +6, 1d8+8."
    ],
    "traits": [
     "Burrows through loose earth only. Once per fight as an action, loosen a 2-by-2 patch of floor within 3 squares. Mark the cracks immediately. At the start of its next turn creatures still there Resist Grace vs 14 or fall Prone. The patch becomes difficult terrain for the fight."
@@ -982,7 +982,7 @@
     "-1"
    ],
    "actions": [
-    "Hind kick +4, 1d6+1."
+    "Hind kick +4, 1d6+2."
    ],
    "traits": [
     "Once per fight as a quick action, scatter loose snow. It gains +2 Guard against ranged attacks until the start of its next turn. Needs snow on the ground."
@@ -1034,7 +1034,7 @@
   "gm": {
    "tier": "Standard",
    "level": 1,
-   "hp": "21",
+   "hp": "24",
    "guard": 14,
    "move": "2, fly 8",
    "init": "+3",
@@ -1047,7 +1047,7 @@
     "+1"
    ],
    "actions": [
-    "Talons +5, 1d6+4."
+    "Talons +5, 1d6+5."
    ],
    "traits": [
     "Instead, shed frost at a target within 4 squares. The target Resists Vigor vs 13 or loses 2 move until the end of its next turn. The owl's feathers chime as it gathers frost."
@@ -1099,7 +1099,7 @@
   "gm": {
    "tier": "Standard",
    "level": 1,
-   "hp": "26",
+   "hp": "29",
    "guard": 15,
    "move": "3",
    "init": "-1",
@@ -1112,7 +1112,7 @@
     "0"
    ],
    "actions": [
-    "Stone fist +5, 1d8+3."
+    "Stone fist +5, 1d8+4."
    ],
    "traits": [
     "This small stone construct blocks passage while its cairn is disturbed. Replacing a displaced marker takes an adjacent creature's action. When all displaced stones are restored, it stops attacking and returns to the cairn."
@@ -1164,7 +1164,7 @@
   "gm": {
    "tier": "Standard",
    "level": 1,
-   "hp": "23",
+   "hp": "26",
    "guard": 13,
    "move": "5 hovering",
    "init": "+1",
@@ -1177,7 +1177,7 @@
     "+2"
    ],
    "actions": [
-    "Toll +5, range 6, 1d6+4 sonic."
+    "Toll +5, range 6, 1d6+5 sonic."
    ],
    "traits": [
     "Instead, ring a warning at a listener within 6 squares. Insight Resist vs 13 or Frightened, repeating the same Resist at each turn's end. Restoring its fallen handbell to the altar ends its hostility."
@@ -1242,7 +1242,7 @@
     "+1"
    ],
    "actions": [
-    "Cold spark +4, range 4, 1d6+2 frost."
+    "Cold spark +4, range 4, 1d6+3 frost."
    ],
    "traits": [
     "As an action, imitate the glow of a nearby light until its next turn. Carrying the real light behind full cover exposes the imitation. It hovers up to 1 square above a surface."
@@ -1294,7 +1294,7 @@
   "gm": {
    "tier": "Elite",
    "level": 1,
-   "hp": "39",
+   "hp": "44",
    "guard": 15,
    "move": "7",
    "init": "+2",
@@ -1307,7 +1307,7 @@
     "+2"
    ],
    "actions": [
-    "Antlers +6, 1d8+6."
+    "Antlers +6, 1d8+8."
    ],
    "traits": [
     "Once per fight as an action, raise roots in a visible 2-by-2 patch within 6 squares. Creatures there Resist Might vs 14 or become Pinned until the end of their next turn, with escape Athletics or Acrobatics vs 14. Roots break the surface before closing."
@@ -1427,7 +1427,7 @@
   "gm": {
    "tier": "Standard",
    "level": 1,
-   "hp": "24",
+   "hp": "27",
    "guard": 13,
    "move": "6",
    "init": "+1",
@@ -1440,7 +1440,7 @@
     "0"
    ],
    "actions": [
-    "Tusk +5, 1d8+3."
+    "Tusk +5, 1d8+4."
    ],
    "traits": [
     "After moving at least 3 squares straight toward its target, a hit also pushes the target 1 square. This boar abandons a chase as soon as it can get back to rooting."
@@ -1505,7 +1505,7 @@
     "-2"
    ],
    "actions": [
-    "Wing buffet +3, 1d6+1."
+    "Wing buffet +3, 1d6+2."
    ],
    "traits": [
     "It follows the strongest echo. An adventurer can use an action to ring metal against stone within 6 squares. On its next turn the bat spends its movement investigating the sound and its action listening."
@@ -1557,7 +1557,7 @@
   "gm": {
    "tier": "Elite",
    "level": 1,
-   "hp": "40",
+   "hp": "45",
    "guard": 15,
    "move": "7",
    "init": "+2",
@@ -1570,7 +1570,7 @@
     "+1"
    ],
    "actions": [
-    "Antlers +6, 1d8+6."
+    "Antlers +6, 1d8+8."
    ],
    "traits": [
     "Once per fight, stamp the ice as an action. Creatures within 2 squares standing on the same ice Resist Grace vs 13 or fall Prone. A low groan from the ice warns of the stamp."
@@ -1669,7 +1669,7 @@
     "−1"
    ],
    "actions": [
-    "Bite +4, 1d6+2."
+    "Bite +4, 1d6+3."
    ],
    "traits": [
     "Once per turn after hitting a target beside another wolf, shift 1 square without provoking."
@@ -1734,7 +1734,7 @@
     "+2"
    ],
    "actions": [
-    "Hooked blade +4, 1d6+2."
+    "Hooked blade +4, 1d6+3."
    ],
    "traits": [
     "Instead of attacking, Help a visible ally within 1 square carry or conceal the objective."
@@ -1786,7 +1786,7 @@
   "gm": {
    "tier": "Standard",
    "level": 1,
-   "hp": "22",
+   "hp": "25",
    "guard": 14,
    "move": "5",
    "init": "+1",
@@ -1799,7 +1799,7 @@
     "−2"
    ],
    "actions": [
-    "Rusted spear +5, 1d8+3."
+    "Rusted spear +5, 1d8+4."
    ],
    "traits": [
     "Rattling joints reveal it within 6 squares even in fog."
@@ -1851,7 +1851,7 @@
   "gm": {
    "tier": "Standard",
    "level": 1,
-   "hp": "23",
+   "hp": "26",
    "guard": 14,
    "move": "5",
    "init": "+2",
@@ -1864,7 +1864,7 @@
     "+1"
    ],
    "actions": [
-    "Echo lash +5, range 6, 1d6+4 sonic."
+    "Echo lash +5, range 6, 1d6+5 sonic."
    ],
    "traits": [
     "Instead, mimic a companion's warning: one listener within 6 Resists Insight vs 13 or becomes Exposed. A listener who identifies the voice's impossible echo is immune to that mimic for the fight."
@@ -1916,7 +1916,7 @@
   "gm": {
    "tier": "Standard",
    "level": 1,
-   "hp": "23",
+   "hp": "26",
    "guard": 14,
    "move": "5",
    "init": "+1",
@@ -1929,7 +1929,7 @@
     "−1"
    ],
    "actions": [
-    "Claws +5, 1d8+3."
+    "Claws +5, 1d8+4."
    ],
    "traits": [
     "Once per fight on a hit, the target Resists Vigor vs 13 or is Pinned by ice. Use the usual Pinned duration and escape DC 12. Frost visibly gathers around its hands before use."
@@ -1994,7 +1994,7 @@
     "−3"
    ],
    "actions": [
-    "Hammer +7, 1d10+4. Attacks once per two adventurers each turn (3: one, 4–5: two, 6: three)."
+    "Hammer +7, 1d10+5. Attacks once per two adventurers each turn (3: one, 4–5: two, 6: three)."
    ],
    "traits": [
     "At half HP, a cracked counterweight swings free. Mark a 2-by-3 area touching it. At the start of its next turn all creatures still there Resist Grace vs 14 for half of 2d6 damage (round down). This happens once. Its hammer still takes its normal action."

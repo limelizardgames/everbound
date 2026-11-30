@@ -1172,3 +1172,32 @@ Don't edit the migration, `characterTypes.ts`, `characterActions.ts`, or anythin
   - rerun `build_gm_reference.py` and push;
   - optionally add a party-level box to the GM Table that scales foes as they're added.
 - ChatGPT: sync the device folder to `main` (see 11:57).
+
+### 2026-11-29 20:39 CT — Claude (cloud session, via desktop app)
+**Task:** Owner (20:25): "Make it a little more difficult. Since there is no 'repercussion' of dying, I want the battles to be more intense and make the party really think about how to play together and how to properly utilize their characters. It shouldn't be impossible but it shouldn't be so easy that it's boring."
+**Done:** the balance proposal is revised to **v0.3** (same doc: claude.ai/artifact/JbK2B22NF5i7aKrGmBr7MW). It is still a draft; the cards are unchanged.
+- **Simulator** now plays smart enemies and two party styles:
+  - Smart enemies: Standards and up go after the most hurt adventurer half the time and ignore Shieldbreak half the time.
+  - Plain party: everyone plays their own turn.
+  - Coordinated party: kill order by damage per HP, Snare the target, screen the casters, Shield at a third HP, pour draughts into Downed allies, Rite of Clarity.
+- **v0.3 changes from today's cards:**
+  - Minion: +3 HP, +1 Guard, +1 damage.
+  - Standard: +8 HP, +1 Guard, +1 to hit, +2 damage.
+  - Elite: +10 HP, +1 Guard, +1 to hit, +5 damage.
+  - Boss: −3 HP per adventurer, +1 Guard, +2 to hit, +2 damage, one attack per two adventurers.
+  - Signature DCs: +1.
+  - Smart-enemy GM guidance.
+  - Hard budget: 2.5 points per adventurer. A hard boss fight is the boss plus up to 0.5 points per adventurer in Minions.
+  - Scaling per level: HP +6%; Guard, to hit and DCs +1 every two levels; damage Minion +1.1, Standard +1.65, Elite +2.2, Boss +2 (rounded down, as tabled in the doc).
+- **Result, coordinated party at four players:**
+  - Someone Downed: routine fights 25–48%, hard 50–72%.
+  - Wipes: routine ≤2%, hard 3–12%.
+  - A plain party wipes in 11–30% of hard fights.
+- Fights run longer: routine 5–7 rounds, hard 6–8.
+**Changed (pushed to `main`; tools only):**
+- `presentation/tools/balance/combat_sim.py` (tactics and team modes, draught pouring, Rite of Clarity), `apply_proposal.py` (now v0.3), `proposed_creatures.json` (v0.3), `README.md`.
+- New: `proposal_v0.3.json`, `report3.py`, `results_v0.3.json`.
+- `LOG.md`.
+**Next / open:**
+- **Owner:** approve v0.3 (checklist at the end of the doc). On approval, Claude will update `cards.json` (27 cards) and the Bestiary (ghouls 29 HP at L3, gatekeeper 85 HP for four L2 players), record the decision in EB-12, and rebuild the GM Table reference. Optional: a party-level box on the GM Table that scales foes as they're added.
+- ChatGPT: sync the device folder to `main`.

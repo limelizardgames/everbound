@@ -19,6 +19,15 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 CARDS = ROOT / "cards" / "cards.json"
 ATTRS = ["Might", "Grace", "Vigor", "Wits", "Insight", "Presence"]
+# Play styles (set by run()):
+#  TACTICS: smart enemies. Standards and up go for the most hurt adventurer they can reach half the time,
+#           and only half of them obey a Vanguard's Shieldbreak (the rest take Strain instead).
+#  TEAM:    a coordinated party. Everyone focuses the enemy that does the most damage for its remaining HP;
+#           the Wildstrider Snares that target so the others get Edge; the front line screens the casters
+#           (smart enemies reach the most hurt adventurer less often, Stand Before Me is in reach more often);
+#           the Luminary Shields an ally at a third of their HP; the Arcanist saves Sigilburst for 3+ foes;
+#           a Downed ally gets a draught poured in (a full action) or the Luminary's Rite of Clarity.
+MODE = {"tactics": False, "team": False}
 
 # ------------------------------------------------------------------ dice
 def d(n, s): return sum(random.randint(1, s) for _ in range(n))
@@ -86,7 +95,7 @@ class PC:
         self.reset_fight()
     def reset_fight(self):
         self.down = False; self.out = False; self.succ = 0; self.fail = 0
-        self.once = True; self.shielded = False
+        self.once = True; self.shielded = False; self.defending = False; self.boost = 0
 
     @property
     def up(self): return not self.down and not self.out
@@ -165,7 +174,7 @@ def harm(pc, n, party, log):
     """Damage a PC, with Stand Before Me from an adjacent Vanguard on a hit that would drop them."""
     if not pc.up: return
     vg = next((p for p in party if p.cls == "Vanguard" and p.up and p is not pc and p.once), None)
-    if vg and pc.hp - n <= 0 and random.random() < 0.6:
+    if vg and pc.hp - n <= 0 and random.random() < (0.85 if MODE["team"] else 0.6):
         vg.once = False
         n = max(0, n - (d(1, 8) + 1)); pc = vg
     pc.hp -= n
@@ -177,6 +186,14 @@ def harm(pc, n, party, log):
 def heal(pc, n):
     pc.hp = min(pc.max, pc.hp + n)
     if pc.hp > 0 and pc.down and not pc.out: pc.down = False; pc.succ = pc.fail = 0
+
+def threat(f):
+    n, s_, b = f.dice
+    return f.multi * (n * (s_ + 1) / 2 + b)
+
+def priority(live):
+    """Kill order a coordinated table uses: most damage removed per HP it takes."""
+    return max(live, key=lambda f: (threat(f) + (6 if f.extra and not f.extra_used else 0)) / max(1, f.hp))
 
 def pick_target(foes, pc):
     live = [f for f in foes if f.alive]
@@ -243,8 +260,12 @@ def pc_turn(pc, party, foes, log, rnd):
         return
     live = [f for f in foes if f.alive]
     if not live: return
+    pc.defending = False
+    if pc.cls == "Luminary":
+        for p in party: p.shielded = False
     if pc.draught and pc.hp < pc.max * 0.4:          # quick action: drink, then still act
         pc.draught -= 1; heal(pc, d(2, 4) + 2)
+    team = MODE["team"]
     # Class choices
     if pc.cls == "Luminary":
         hurt = [p for p in party if (p.down and not p.out) or (p.up and p.hp < p.max * 0.35)]
@@ -260,16 +281,32 @@ def pc_turn(pc, party, foes, log, rnd):
         return
     if pc.cls == "Wildstrider" and pc.once and any(f.tier in ("Standard", "Elite", "Boss") for f in live):
         pc.once = False
-        f = max(live, key=lambda f: f.max)
+        f = priority(live) if team else max(live, key=lambda f: f.max)
         if d20() + f.res[1] < pc.dc: f.edge_against = rnd
         return
-    t = pick_target(foes, pc)
+    if team:
+        downed = [p for p in party if p.down and not p.out]
+        if downed:
+            who = downed[0]
+            if who.draught or pc.draught:              # pour a draught into a Downed ally: full action
+                if who.draught: who.draught -= 1
+                else: pc.draught -= 1
+                heal(who, d(2, 4) + 2); return
+            if pc.cls == "Luminary":                   # Rite of Clarity: stabilize, no roll
+                who.out = True; who.succ = 3; return
+    if team and pc.cls == "Luminary":
+        hurt = [p for p in party if p.up and p is not pc and p.hp < p.max * 0.35]
+        if hurt:
+            min(hurt, key=lambda p: p.hp / p.max).shielded = True; return
+    t = priority(live) if team else pick_target(foes, pc)
     edge = 1 if getattr(t, "edge_against", -9) in (rnd, rnd - 1) else 0
     if pc.cls == "Resonant":
         if d20() + t.res[5] < pc.dc:
             hit_foe(t, d(1, 6)); t.strain = 2
         return
-    hit = attack_roll(pc.atk, t.guard, edge)
+    bonus = d(1, 4) if pc.boost else 0
+    pc.boost = 0
+    hit = attack_roll(pc.atk + bonus, t.guard, edge)
     if hit:
         n = d(hit, pc.die) + pc.dmg
         if pc.cls == "Shadowblade" and random.random() < 0.75: n += d(hit * (1 + pc.scale), 6)
@@ -297,12 +334,16 @@ def foe_turn(f, party, foes, log):
         up = [p for p in party if p.up]
         if not up: return
         vg = next((p for p in up if p.cls == "Vanguard"), None)
-        if f.taunt and vg and random.random() < 0.7: tgt, strain = vg, 0
+        smart = MODE["tactics"] and f.tier in ("Standard", "Elite", "Boss")
+        obey = 0.5 if smart else 0.7
+        if f.taunt and vg and random.random() < obey: tgt, strain = vg, 0
+        elif smart and random.random() < (0.3 if MODE["team"] else 0.5):
+            tgt = min(up, key=lambda p: (p.hp, p.guard)); strain = 1 if f.taunt and tgt is not vg else 0
         elif vg and random.random() < 0.4: tgt, strain = vg, 0
         else:
             tgt = random.choice(up); strain = 1 if f.taunt and tgt is not vg else 0
         if f.strain: strain = 1
-        guard = tgt.guard + (2 if tgt.shielded else 0)
+        guard = tgt.guard + (2 if tgt.shielded else 0) + (2 if tgt.defending else 0)
         hit = attack_roll(f.atk, guard, -1 if strain else f.edge)
         if hit:
             n, s, b = f.dice
@@ -310,9 +351,10 @@ def foe_turn(f, party, foes, log):
     f.taunt = False; f.edge = 0
 
 # ------------------------------------------------------------------ scenarios
-def run(scn, creatures, n=3000, level=1, size=4, gear="typical", breather=True, seed=1):
+def run(scn, creatures, n=3000, level=1, size=4, gear="typical", breather=True, seed=1, tactics=False, team=False):
     """scn = list of fights; each fight is a list of (creature id, count)."""
     random.seed(seed)
+    MODE["tactics"], MODE["team"] = tactics, team
     out = []
     for _ in range(n):
         party = [PC(ORDER[i % 6], level, gear) for i in range(size)]
