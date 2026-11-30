@@ -1640,7 +1640,23 @@
     "Quartermaster Bram",
     "Bryn Tallow",
     "High Warden Aldric Venn",
-    "Brother Calloway (secretly the Hand)"
+    "Brother Calloway (secretly the Hand)",
+    "Archivist Edda Morrow",
+    "Torvald Ashgrin",
+    "Ivetta Brask",
+    "Master Corvin Ashbury",
+    "Pell and Posy Underbough",
+    "Hetta Brune",
+    "Sabine Fenlow",
+    "Sister Odile",
+    "Tamsin Quickfingers",
+    "Captain Marek Dunholt",
+    "Councillor Ambrose Dellacourt",
+    "Registrar Mott Fairweather",
+    "Lark Amberly",
+    "Nib",
+    "Old Josiah Tillet",
+    "Widow Hespera Vane"
    ],
    "hooks": [
     "founding-charter",
@@ -1677,7 +1693,8 @@
    ],
    "npcs": [
     "Rusk",
-    "Oswin"
+    "Oswin",
+    "Ozzie Pennywhistle"
    ],
    "hooks": [
     "the-missing-caravan",
@@ -1706,7 +1723,11 @@
    ],
    "npcs": [
     "Old Teodric of the Lantern Company",
-    "The wounded courier"
+    "The wounded courier",
+    "Dana Thorne",
+    "Marta Greaves",
+    "Reeve Absalom Stroud",
+    "Tobin"
    ],
    "hooks": [
     "clash-at-the-ashen-crossroads",
@@ -1736,7 +1757,10 @@
     "harvest-scarecrow"
    ],
    "npcs": [
-    "Alewife Gerta Hobb"
+    "Alewife Gerta Hobb",
+    "Reeve Corrin Tull",
+    "Mad Margery Hobb",
+    "Wil the carter"
    ],
    "hooks": [
     "the-harvest-that-walked",
@@ -1763,7 +1787,9 @@
     "ford-snapper"
    ],
    "npcs": [
-    "Ferrywarden Pipkin Rush"
+    "Ferrywarden Pipkin Rush",
+    "Granny Rosehip Rush",
+    "Tilly Burrows"
    ],
    "hooks": [
     "the-bell-that-rings-dry"
@@ -1790,7 +1816,9 @@
     "harvest-scarecrow"
    ],
    "npcs": [
-    "Map-keeper Doss Underbank"
+    "Map-keeper Doss Underbank",
+    "Warren-mother Clover",
+    "Barnabus Goodbarrel"
    ],
    "hooks": [
     "the-mapmakers-mistake"
@@ -1839,7 +1867,10 @@
     "giant-rabbit"
    ],
    "npcs": [
-    "Mother Wren"
+    "Mother Wren",
+    "Mags the eel-wife",
+    "Thessaly Moorcroft",
+    "Dunstan Reed"
    ],
    "hooks": [
     "herbs-for-the-apothecary",
@@ -1902,7 +1933,10 @@
    ],
    "npcs": [
     "Reeve Grusha Mudfoot (marsh orc)",
-    "Old Fennick Weedwhistle (marshfoot)"
+    "Old Fennick Weedwhistle (marshfoot)",
+    "Ollo Fenbuck",
+    "Urza Bogtooth",
+    "Tipple"
    ],
    "hooks": [
     "the-punting-race",
@@ -1954,7 +1988,9 @@
     "drowned-abbot",
     "drowned-pilgrim"
    ],
-   "npcs": [],
+   "npcs": [
+    "Brother Abel"
+   ],
    "hooks": [
     "the-bells-at-low-tide",
     "the-drowned-abbot"
@@ -1985,7 +2021,8 @@
     "old-clank"
    ],
    "npcs": [
-    "Foreman Dagna"
+    "Foreman Dagna",
+    "Pike Coppercup"
    ],
    "hooks": [
     "whispers-beneath-stone",
@@ -2012,7 +2049,13 @@
    ],
    "npcs": [
     "Thane Borga Ironsworn",
-    "Runesmith Kell Ashgrip (ember dwarf exile)"
+    "Runesmith Kell Ashgrip (ember dwarf exile)",
+    "Gatewarden Haldis Ironsworn",
+    "Thane-heir Bruni Ironsworn",
+    "Lorekeeper Grimmet Deepdelve",
+    "Ottla Barrelbreaker",
+    "Factor Sten Coalbright",
+    "Mother Agna"
    ],
    "hooks": [
     "the-thanes-due",
@@ -2042,7 +2085,10 @@
    ],
    "npcs": [
     "Mother-Forge Unit Seven (ironforged)",
-    "Tinker Brassjaw (bronzeforged)"
+    "Tinker Brassjaw (bronzeforged)",
+    "Foundry-boss Gauge",
+    "Ladle",
+    "Hekla Cinderbraid"
    ],
    "hooks": [
     "the-rustbound-patrol",
@@ -2094,7 +2140,8 @@
     "bronze-hound"
    ],
    "npcs": [
-    "Gate-sergeant Hulda Brake"
+    "Gate-sergeant Hulda Brake",
+    "Corporal Pim Ashlock"
    ],
    "hooks": [
     "knocking-from-below",
@@ -2125,7 +2172,12 @@
    ],
    "npcs": [
     "Warden Ilsevel (wood elf)",
-    "Packmother Hrenna (wolfkin)"
+    "Packmother Hrenna (wolfkin)",
+    "Moss",
+    "Oren Vale",
+    "The Thorn Regent, Aubrel",
+    "Bramblewick",
+    "Sorrel Quickpaw"
    ],
    "hooks": [
     "the-cut-reliquary",
@@ -2184,7 +2236,9 @@
    ],
    "npcs": [
     "Packmother Hrenna (wolfkin)",
-    "Elder Thistledown (rabbitkin)"
+    "Elder Thistledown (rabbitkin)",
+    "Clan-chief Grath Ironhide",
+    "Whisper"
    ],
    "hooks": [
     "the-moon-sets-on-packstone",
@@ -2243,7 +2297,9 @@
     "frostlander-raider",
     "whitepelt-bear"
    ],
-   "npcs": [],
+   "npcs": [
+    "Yrsa One-Mitt"
+   ],
    "hooks": [
     "the-road-at-night",
     "escort-to-rimeford",
@@ -2300,7 +2356,11 @@
    ],
    "npcs": [
     "Jarl Sigrun Halde (frostlander)",
-    "Ice-speaker Gorrak (frost orc)"
+    "Ice-speaker Gorrak (frost orc)",
+    "Ragna Steelbreath",
+    "Old Torfi",
+    "Eira Halde",
+    "Skald Hallvard"
    ],
    "hooks": [
     "escort-to-rimeford",
@@ -2357,7 +2417,10 @@
     "rime-sprite"
    ],
    "npcs": [
-    "Lorekeeper Aelith Snowmere (frost elf)"
+    "Lorekeeper Aelith Snowmere (frost elf)",
+    "Steward Odric Pale",
+    "Lady Ysmeine Whitethorn",
+    "Frostwarden Kael"
    ],
    "hooks": [
     "the-captains-oath",
@@ -2384,7 +2447,14 @@
    ],
    "npcs": [
     "Harbormistress Ysolde Brine",
-    "Captain Mara Quell (Gull Company)"
+    "Captain Mara Quell (Gull Company)",
+    "Barnaby Gills",
+    "Customs-master Fennimore Slate",
+    "Madam Coralie",
+    "Bastian Oakes",
+    "Old Salt Mungo",
+    "Mother Pelagia",
+    "Siva Danesh"
    ],
    "hooks": [
     "the-false-lights",
@@ -2417,7 +2487,10 @@
     "captain-blackwake"
    ],
    "npcs": [
-    "Pearl-speaker Ommu (reefkin)"
+    "Pearl-speaker Ommu (reefkin)",
+    "Shark-captain Thresh",
+    "Coral-singer Lumi",
+    "Barnacle Bess"
    ],
    "hooks": [
     "the-reef-that-sang-back"
@@ -2441,7 +2514,9 @@
     "hoarfrost-owl"
    ],
    "npcs": [
-    "Eyrie-mother Kesska (eaglekin)"
+    "Eyrie-mother Kesska (eaglekin)",
+    "Skywatch Kett",
+    "Old Feathers"
    ],
    "hooks": [
     "the-false-lights",
@@ -2471,7 +2546,10 @@
     "captain-blackwake"
    ],
    "npcs": [
-    "Captain Sallow Jack (wrecker)"
+    "Captain Sallow Jack (wrecker)",
+    "Gilly Nine-Fingers",
+    "Pip",
+    "'Mr. Red'"
    ],
    "hooks": [
     "the-false-lights",
@@ -2498,7 +2576,9 @@
     "reef-grappler",
     "captain-blackwake"
    ],
-   "npcs": [],
+   "npcs": [
+    "Factor Imra Dass"
+   ],
    "hooks": [
     "the-saltreach-charts"
    ]
@@ -2525,7 +2605,13 @@
    ],
    "npcs": [
     "Forge-thane Ruuk Embermantle (ember dwarf)",
-    "War-chief Askra (ash orc)"
+    "War-chief Askra (ash orc)",
+    "Ilka Glassbright",
+    "Ash-shaman Ghora",
+    "Forge-captain Durra Embermantle",
+    "Drake-wrangler Skarn",
+    "Water-warden Ibbet",
+    "'Slag' Tobbs"
    ],
    "hooks": [
     "the-forges-run-hot",
@@ -2556,7 +2642,10 @@
     "smokeborn-outcast"
    ],
    "npcs": [
-    "Smoke-reader Vesh (smokeborn)"
+    "Smoke-reader Vesh (smokeborn)",
+    "Korr",
+    "Herd-mother Ashra",
+    "Whist"
    ],
    "hooks": [
     "he-is-dreaming-of-us",
@@ -2643,7 +2732,8 @@
     "bone-wyrmling"
    ],
    "npcs": [
-    "The Hollow Prophet"
+    "The Hollow Prophet",
+    "Brother Nail"
    ],
    "hooks": [
     "the-black-hollow-stirs",
@@ -2675,7 +2765,10 @@
     "carrion-knight",
     "sir-aldous"
    ],
-   "npcs": [],
+   "npcs": [
+    "Scout-captain Jory Flint",
+    "Mabel Crane"
+   ],
    "hooks": [
     "the-empty-throne",
     "kingsfalls-last-herald"
@@ -2756,7 +2849,12 @@
     "red-harpy",
     "vhar-ashen-champion"
    ],
-   "npcs": [],
+   "npcs": [
+    "Captain Hollis Grey",
+    "Sister Marigold",
+    "Marshal Odessa Graymantle",
+    "Pockets"
+   ],
    "hooks": [
     "the-crimson-wyrm",
     "scouts-on-the-peaks"
@@ -2786,7 +2884,13 @@
    ],
    "npcs": [
     "Speaker Nyx Veyl (deep elf)",
-    "Deepwarden Holt Gravelbeard (deep dwarf)"
+    "Deepwarden Holt Gravelbeard (deep dwarf)",
+    "Lamplighter Tibb",
+    "Ysolt",
+    "Ferryman Orrin Glimmerdeep",
+    "Archivist Vael Duskmere",
+    "Grub Foamcap",
+    "Durgan Coldforge"
    ],
    "hooks": [
     "the-council-of-lanterns"
@@ -13544,9 +13648,9 @@
    "draft": true
   },
   {
-   "id": "tamsin-glassbright",
+   "id": "ilka-glassbright",
    "kind": "npc",
-   "name": "Tamsin Glassbright",
+   "name": "Ilka Glassbright",
    "region": "cinderlands",
    "place": "cinderhold",
    "role": "Master glassblower",
@@ -13749,6 +13853,1273 @@
    ],
    "new": true,
    "draft": true
+  },
+  {
+   "id": "torvald-ashgrin",
+   "kind": "npc",
+   "name": "Torvald Ashgrin",
+   "region": "heartlands",
+   "place": "highmere",
+   "role": "Weaponsmith, Ashgrin's Forge (ember dwarf)",
+   "look": "Burn-speckled forearms, a beard tied in a knot, a laugh like a bellows.",
+   "manner": "Booming and proud. Names every blade he makes ('This is Gretchen') and is offended if you don't ask.",
+   "wants": "Good iron from Whisperstone again, and a customer worthy of his best blade.",
+   "secret": "He trained alongside Kell Ashgrip in Cinderhold and knows the truth of Kell's exile.",
+   "fights_as": "tpl-veteran",
+   "hooks": [],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "ivetta-brask",
+   "kind": "npc",
+   "name": "Ivetta Brask",
+   "region": "heartlands",
+   "place": "highmere",
+   "role": "Armourer, Hide & Hauberk (steppe orc)",
+   "look": "Broad-shouldered, tape measure round her neck, scars on both hands from rivets.",
+   "manner": "Blunt. Sizes you up from the doorway and has guessed your fit before you reach the counter.",
+   "wants": "Hides that don't arrive scorched, and an apprentice who listens.",
+   "secret": "She keeps a ledger of every adventurer she has armoured who didn't come back.",
+   "fights_as": "tpl-veteran",
+   "hooks": [],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "corvin-ashbury",
+   "kind": "npc",
+   "name": "Master Corvin Ashbury",
+   "region": "heartlands",
+   "place": "highmere",
+   "role": "Keeper of the Arcane Exchange (ravenkin)",
+   "look": "Black-feathered, spectacles on a silver chain, glass cases floor to ceiling.",
+   "manner": "Speaks in a hush, as if every item might be asleep. Thrilled by any new rumour of magic.",
+   "wants": "To hear a Silverfen crystal sing, and the trinket order that vanished on the Ashen Road.",
+   "secret": "He is the one buying maps of the Northern Ruins through Tamsin Quickfingers.",
+   "fights_as": "tpl-hedge-mage",
+   "hooks": [],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "pell-and-posy",
+   "kind": "npc",
+   "name": "Pell and Posy Underbough",
+   "region": "heartlands",
+   "place": "highmere",
+   "role": "Alchemists, the Copper Kettle (hillfoot halfling twins)",
+   "look": "Matching aprons, matching freckles, two handwritings on every label.",
+   "manner": "Finish each other's sentences and argue about everything else.",
+   "wants": "Posy wants to try every new herb; Pell wants to sell what they have.",
+   "secret": "Their best remedy is Mother Wren's recipe, and they've never told her they sell it.",
+   "fights_as": "tpl-townsfolk",
+   "hooks": [],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "hetta-brune",
+   "kind": "npc",
+   "name": "Hetta Brune",
+   "region": "heartlands",
+   "place": "highmere",
+   "role": "Keeper of the Cracked Bell tavern (highlander)",
+   "look": "Broad and cheerful, sleeves rolled, a tally-board of debts behind the bar.",
+   "manner": "Warm and loud. Never forgets an order, a name or a debt.",
+   "wants": "Her tabs paid, and her two missing scouts found.",
+   "secret": "The crack in the bell on her sign is real: it's the old Watch bell, and she has the other half.",
+   "fights_as": "tpl-townsfolk",
+   "hooks": [],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "sabine-fenlow",
+   "kind": "npc",
+   "name": "Sabine Fenlow",
+   "region": "heartlands",
+   "place": "highmere",
+   "role": "Trapper, Fenlow's Fletchery (wood elf)",
+   "look": "Weathered leathers, drying fletchings in her hair, eyes always on the north road.",
+   "manner": "Few words, all useful.",
+   "wants": "To know what is marching in the woods north of the gate.",
+   "secret": "She is Warden Ilsevel's cousin, and the Thornwood Court's eyes in Highmere.",
+   "fights_as": "tpl-scout",
+   "hooks": [],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "sister-odile",
+   "kind": "npc",
+   "name": "Sister Odile",
+   "region": "heartlands",
+   "place": "highmere",
+   "role": "Healer, the Chapel of the Bell (moon elf)",
+   "look": "Silver-haired, a grey habit, hands that smell of lavender and iodine.",
+   "manner": "Gentle and unhurried. Remembers every scar she has stitched.",
+   "wants": "Fewer young adventurers on her table.",
+   "secret": "She sheltered Sergeant Hale and is keeping his secret.",
+   "fights_as": "tpl-priest",
+   "hooks": [],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "tamsin-quickfingers",
+   "kind": "npc",
+   "name": "Tamsin Quickfingers",
+   "region": "heartlands",
+   "place": "highmere",
+   "role": "Trader, the Magpie's Nest (foxkin)",
+   "look": "A dozen rings, a too-wide smile, a live magpie on the counter.",
+   "manner": "Charming, evasive, always selling. Never asks where things came from.",
+   "wants": "A buyer for everything, and to know everyone's secrets before they know hers.",
+   "secret": "She fences for the Silver Spurs and knows Dana Thorne's debts to the coin.",
+   "fights_as": "tpl-duelist",
+   "hooks": [],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "marek-dunholt",
+   "kind": "npc",
+   "name": "Captain Marek Dunholt",
+   "region": "heartlands",
+   "place": "highmere",
+   "role": "Captain of the City Watch",
+   "look": "A grey-moustached veteran in a blue tabard, keys and a whistle at his belt.",
+   "manner": "Weary, decent, follows the rules and bends them for good reasons.",
+   "wants": "Quiet streets, and the Guild's adventurers to stop brawling in them.",
+   "secret": "He suspects someone in the Guild Hall is leaking, and has no proof.",
+   "fights_as": "tpl-captain",
+   "hooks": [],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "ambrose-dellacourt",
+   "kind": "npc",
+   "name": "Councillor Ambrose Dellacourt",
+   "region": "heartlands",
+   "place": "highmere",
+   "role": "Head of the Merchants' Council",
+   "look": "Plump, beautifully dressed, a gold chain of office and ink on one cuff.",
+   "manner": "Smooth and reasonable. Every sentence has a price in it somewhere.",
+   "wants": "The roads open, the taxes paid, and the Guild a little less powerful.",
+   "secret": "He paid Rusk's 'toll' for his own caravans to get through.",
+   "fights_as": "tpl-townsfolk",
+   "hooks": [],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "mott-fairweather",
+   "kind": "npc",
+   "name": "Registrar Mott Fairweather",
+   "region": "heartlands",
+   "place": "highmere",
+   "role": "Guild Hall registrar and keeper of the bounty board",
+   "look": "A young, earnest clerk with a quill behind each ear.",
+   "manner": "Over-eager, apologises constantly, knows every rule in the charter.",
+   "wants": "To be an adventurer himself one day.",
+   "secret": "He has noticed Archivist Morrow working late in the vault, and thinks she's in love.",
+   "fights_as": "tpl-townsfolk",
+   "hooks": [],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "lark-amberly",
+   "kind": "npc",
+   "name": "Lark Amberly",
+   "region": "heartlands",
+   "place": "highmere",
+   "role": "Bard at the Cracked Bell",
+   "look": "A lanky young half-elf with a battered lute and a feather in his cap.",
+   "manner": "Flirtatious, dramatic, turns every story into a song.",
+   "wants": "Material. He'll follow any party that looks like it's going somewhere interesting.",
+   "secret": "His songs about the Guild are popular with the Hand, who use them to count adventurers.",
+   "fights_as": "tpl-townsfolk",
+   "hooks": [],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "nib",
+   "kind": "npc",
+   "name": "Nib",
+   "region": "heartlands",
+   "place": "highmere",
+   "role": "Street urchin and informant",
+   "look": "A small, quick child in a coat three sizes too big.",
+   "manner": "Cheeky, hungry, knows every alley and every rooftop.",
+   "wants": "A hot meal, a warm place, and nobody asking about her family.",
+   "secret": "Her mother is one of Calloway's converts and hasn't come home.",
+   "fights_as": "tpl-townsfolk",
+   "hooks": [],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "josiah-tillet",
+   "kind": "npc",
+   "name": "Old Josiah Tillet",
+   "region": "heartlands",
+   "place": "highmere",
+   "role": "Stablemaster and coachman at the North Gate",
+   "look": "Bow-legged, leathery, a pipe and a horse blanket over his shoulders.",
+   "manner": "Slow, kind to animals, rude to everyone else.",
+   "wants": "Horses back in their stalls; too many have gone north and not come back.",
+   "secret": "He drove the coach that took Calloway out of the city.",
+   "fights_as": "tpl-townsfolk",
+   "hooks": [],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "hespera-vane",
+   "kind": "npc",
+   "name": "Widow Hespera Vane",
+   "region": "heartlands",
+   "place": "highmere",
+   "role": "A respectable widow (the Hand's cell in Highmere after Calloway)",
+   "look": "Elegant, in mourning grey, a lace veil and a cane she doesn't need.",
+   "manner": "Gracious and generous. Gives to every charity, asks after everyone's family.",
+   "wants": "To keep the Hand's cell alive in Highmere once Calloway has gone.",
+   "secret": "She runs what is left of the Hand in the city after Act 1, and she pays Archivist Morrow.",
+   "fights_as": "tpl-hedge-mage",
+   "hooks": [
+    "the-prophet-unmasked"
+   ],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "marta-greaves",
+   "kind": "npc",
+   "name": "Marta Greaves",
+   "region": "heartlands",
+   "place": "ashen-crossroads",
+   "role": "Keeper of the Lantern & Gallows coaching inn",
+   "look": "A tall, iron-grey woman with a ladle she uses as a gavel.",
+   "manner": "Strict about her house rules, generous with the soup.",
+   "wants": "No fights under her roof, and the road safe again.",
+   "secret": "The inn's cellar connects to an old smugglers' tunnel she pretends not to know about.",
+   "fights_as": "tpl-veteran",
+   "hooks": [],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "absalom-stroud",
+   "kind": "npc",
+   "name": "Reeve Absalom Stroud",
+   "region": "heartlands",
+   "place": "ashen-crossroads",
+   "role": "Crossroads reeve and hangman",
+   "look": "A thin, black-coated man with a ledger of sentences.",
+   "manner": "Grave, precise, oddly gentle.",
+   "wants": "Justice done properly, by law and not by mobs.",
+   "secret": "He hanged an innocent man ten years ago and visits his grave every week.",
+   "fights_as": "tpl-townsfolk",
+   "hooks": [],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "tobin-stableboy",
+   "kind": "npc",
+   "name": "Tobin",
+   "region": "heartlands",
+   "place": "ashen-crossroads",
+   "role": "Stable boy at the coaching inn",
+   "look": "A gangly, freckled lad with straw in his hair.",
+   "manner": "Shy until you mention horses or adventures.",
+   "wants": "To join the Lantern Company.",
+   "secret": "He's been carrying messages for the Silver Spurs and doesn't know what's in them.",
+   "fights_as": "tpl-townsfolk",
+   "hooks": [],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "corrin-tull",
+   "kind": "npc",
+   "name": "Reeve Corrin Tull",
+   "region": "heartlands",
+   "place": "emberfall",
+   "role": "Village reeve and farmer",
+   "look": "Sunburned, big hands, a straw hat with the brim chewed by a goat.",
+   "manner": "Worried, honest, slow to trust strangers with swords.",
+   "wants": "A harvest in safely, and the Scarecrow left alone.",
+   "secret": "He owes Councillor Dellacourt for seed grain he can't repay.",
+   "fights_as": "tpl-townsfolk",
+   "hooks": [],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "margery-hobb",
+   "kind": "npc",
+   "name": "Mad Margery Hobb",
+   "region": "heartlands",
+   "place": "emberfall",
+   "role": "Widow and hedge-witch",
+   "look": "Tiny, wild-haired, a shawl of crow feathers and a basket of charms.",
+   "manner": "Talks to crows and to her dead husband. Usually right about the weather.",
+   "wants": "For her husband to rest, and for nobody to burn his stake.",
+   "secret": "The Harvest Scarecrow is her husband, and she raised him herself.",
+   "fights_as": "tpl-hedge-mage",
+   "hooks": [],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "wil-carter",
+   "kind": "npc",
+   "name": "Wil the carter",
+   "region": "heartlands",
+   "place": "emberfall",
+   "role": "Carter on the Emberfall-Highmere road",
+   "look": "A cheerful young man with a cart, a mule called Duchess and a terrible singing voice.",
+   "manner": "Friendly, talks too much, scared of the dark.",
+   "wants": "To get the harvest to Highmere and come home alive.",
+   "secret": "He saw the Scarecrow move one night and has told no one.",
+   "fights_as": "tpl-townsfolk",
+   "hooks": [],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "rosehip-rush",
+   "kind": "npc",
+   "name": "Granny Rosehip Rush",
+   "region": "heartlands",
+   "place": "bellwater-ford",
+   "role": "Keeps the Ford teahouse (riverfoot halfling)",
+   "look": "Round and rosy, with a teapot always in hand.",
+   "manner": "Motherly and nosy. Feeds everyone, asks everything.",
+   "wants": "Pipkin married, and the ford quiet.",
+   "secret": "She knows her son takes bribes and is quietly furious.",
+   "fights_as": "tpl-townsfolk",
+   "hooks": [],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "tilly-burrows",
+   "kind": "npc",
+   "name": "Tilly Burrows",
+   "region": "heartlands",
+   "place": "bellwater-ford",
+   "role": "Bait, nets and eel traps",
+   "look": "A young halfling with mud to the elbows and a net over one shoulder.",
+   "manner": "Practical, bossy, competitive.",
+   "wants": "To beat the ford snapper, which ate her best trap.",
+   "secret": "She has seen Hand wagons cross at night and wrote down the dates.",
+   "fights_as": "tpl-townsfolk",
+   "hooks": [],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "warren-mother-clover",
+   "kind": "npc",
+   "name": "Warren-mother Clover",
+   "region": "heartlands",
+   "place": "tumblehill",
+   "role": "Leader of the rabbitkin warrens",
+   "look": "A plump rabbitkin with one ear bent and a necklace of polished acorns.",
+   "manner": "Kind, fussy, counts everyone twice.",
+   "wants": "All her kits home before dark.",
+   "secret": "Her warrens connect to tunnels under the Kingsmile Barrows.",
+   "fights_as": "tpl-townsfolk",
+   "hooks": [],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "barnabus-goodbarrel",
+   "kind": "npc",
+   "name": "Barnabus Goodbarrel",
+   "region": "heartlands",
+   "place": "tumblehill",
+   "role": "Brewer (hillfoot halfling)",
+   "look": "Rotund, red-nosed, a barrel-stave walking stick.",
+   "manner": "Jolly, boastful, very sensitive about Emberfall's ale.",
+   "wants": "To win the harvest festival's brewing contest, just once.",
+   "secret": "He sabotages Emberfall's ale every year, and that's why it's terrible.",
+   "fights_as": "tpl-townsfolk",
+   "hooks": [],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "thessaly-moorcroft",
+   "kind": "npc",
+   "name": "Thessaly Moorcroft",
+   "region": "glimmering-marsh",
+   "place": "silverfen",
+   "role": "Keeper of the Crooked Heron inn",
+   "look": "A tall, bony woman with a heron feather in her bun.",
+   "manner": "Dry humor, says less than she knows.",
+   "wants": "Scholars who pay their bills.",
+   "secret": "She used to be a Guild adventurer and left after a party died in the Sunken Abbey.",
+   "fights_as": "tpl-veteran",
+   "hooks": [],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "dunstan-reed",
+   "kind": "npc",
+   "name": "Dunstan Reed",
+   "region": "glimmering-marsh",
+   "place": "silverfen",
+   "role": "Apprentice scholar to Ines Varo",
+   "look": "A nervous, gangly young man with ink on his nose.",
+   "manner": "Eager to please, terrified of eels.",
+   "wants": "For Ines to notice his work.",
+   "secret": "He's noticed her fingertips glow, and is trying to find a cure in secret.",
+   "fights_as": "tpl-hedge-mage",
+   "hooks": [],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "ollo-fenbuck",
+   "kind": "npc",
+   "name": "Ollo Fenbuck",
+   "region": "glimmering-marsh",
+   "place": "reedholm",
+   "role": "Boatwright (marshfoot halfling)",
+   "look": "Tiny, sawdust in his beard, a pencil behind each ear.",
+   "manner": "Cheerful, chatty, insults every boat he didn't build.",
+   "wants": "To build the fastest punt in the marsh.",
+   "secret": "He built the empty punt drifting in the reeds, for a Hand courier who paid in red gold.",
+   "fights_as": "tpl-townsfolk",
+   "hooks": [],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "urza-bogtooth",
+   "kind": "npc",
+   "name": "Urza Bogtooth",
+   "region": "glimmering-marsh",
+   "place": "reedholm",
+   "role": "Marsh orc shaman",
+   "look": "An old marsh orc woman with green-painted tusks and a staff hung with fish bones.",
+   "manner": "Cryptic, kind, speaks to the water before she speaks to you.",
+   "wants": "To keep the old marsh spirits fed and Grandmother Gulp happy.",
+   "secret": "She is Reeve Grusha's mother, and the real power in Reedholm.",
+   "fights_as": "tpl-priest",
+   "hooks": [],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "tipple-floating-market",
+   "kind": "npc",
+   "name": "Tipple",
+   "region": "glimmering-marsh",
+   "place": "reedholm",
+   "role": "Trader at the floating market",
+   "look": "A sharp-eyed marsh orc boy poling a raft piled with goods.",
+   "manner": "Haggles like his life depends on it.",
+   "wants": "To own two rafts, then three.",
+   "secret": "He sells crystal shards stolen from Silverfen.",
+   "fights_as": "tpl-townsfolk",
+   "hooks": [],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "haldis-ironsworn",
+   "kind": "npc",
+   "name": "Gatewarden Haldis Ironsworn",
+   "region": "greyridge",
+   "place": "hammerdeep-hold",
+   "role": "Keeper of the Nine Gates",
+   "look": "A broad dwarf woman in gate-plate, a ring of nine keys at her belt.",
+   "manner": "Formal and suspicious. Every visitor is written down.",
+   "wants": "No one through the gates who shouldn't be.",
+   "secret": "She is Borga's sister and thinks Borga is too soft on the Guild.",
+   "fights_as": "tpl-captain",
+   "hooks": [],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "bruni-ironsworn",
+   "kind": "npc",
+   "name": "Thane-heir Bruni Ironsworn",
+   "region": "greyridge",
+   "place": "hammerdeep-hold",
+   "role": "Borga's son and heir",
+   "look": "Young, handsome, gold-braided beard, a ceremonial axe he has never used.",
+   "manner": "Proud, impatient, charming when he wants something.",
+   "wants": "To rule, and to break the Compact's oath to the Guild.",
+   "secret": "The Hand has offered him his mother's throne.",
+   "fights_as": "tpl-duelist",
+   "hooks": [],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "grimmet-deepdelve",
+   "kind": "npc",
+   "name": "Lorekeeper Grimmet Deepdelve",
+   "region": "greyridge",
+   "place": "hammerdeep-hold",
+   "role": "Archivist of the Compact",
+   "look": "Ancient, white-bearded, spectacles as thick as coins.",
+   "manner": "Slow, precise, delighted by questions.",
+   "wants": "To finish his history of the Deep Sigil.",
+   "secret": "He knows the Guild never fully paid for the Deep Sigil, and has the receipts.",
+   "fights_as": "tpl-hedge-mage",
+   "hooks": [],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "ottla-barrelbreaker",
+   "kind": "npc",
+   "name": "Ottla Barrelbreaker",
+   "region": "greyridge",
+   "place": "hammerdeep-hold",
+   "role": "Brewmistress of the Ninth Gate alehall",
+   "look": "Huge, red-cheeked, braids tied with copper wire.",
+   "manner": "Loud, loves a drinking contest, never loses one.",
+   "wants": "A worthy opponent at the table.",
+   "secret": "She's Foreman Dagna's cousin and is hiding Whisperstone miners who fled the voices.",
+   "fights_as": "tpl-thug",
+   "hooks": [],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "sten-coalbright",
+   "kind": "npc",
+   "name": "Factor Sten Coalbright",
+   "region": "greyridge",
+   "place": "hammerdeep-hold",
+   "role": "Compact metal-trader",
+   "look": "Neat, ink-stained, a ledger chained to his wrist.",
+   "manner": "Courteous, exact, never gives credit.",
+   "wants": "A contract to arm the Guild for the war.",
+   "secret": "He sold iron to the Hand through a Highmere middleman (Councillor Dellacourt).",
+   "fights_as": "tpl-townsfolk",
+   "hooks": [],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "mother-agna",
+   "kind": "npc",
+   "name": "Mother Agna",
+   "region": "greyridge",
+   "place": "hammerdeep-hold",
+   "role": "Healer of the hold",
+   "look": "A stooped old dwarf with a basket of cave moss and a stone hearing-horn.",
+   "manner": "Kind, deaf, shouts everything.",
+   "wants": "Moss from the Underdeep, which only grows past the Deepgate.",
+   "secret": "She delivered Borga, Haldis and Bruni, and knows which one was born first.",
+   "fights_as": "tpl-priest",
+   "hooks": [],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "foundry-boss-gauge",
+   "kind": "npc",
+   "name": "Foundry-boss Gauge",
+   "region": "greyridge",
+   "place": "the-forgeworks",
+   "role": "Shift boss of the great furnaces (ironforged)",
+   "look": "A heavy ironforged with a pressure gauge for an eye.",
+   "manner": "Barks orders, counts everything, secretly sentimental.",
+   "wants": "Quotas met and nobody hurt.",
+   "secret": "He covered up the sentries turning on the smiths, to protect the Forgeworks.",
+   "fights_as": "tpl-veteran",
+   "hooks": [],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "ladle",
+   "kind": "npc",
+   "name": "Ladle",
+   "region": "greyridge",
+   "place": "the-forgeworks",
+   "role": "Apprentice (a young forgeborn)",
+   "look": "A small new forgeborn with a copper shell still shiny.",
+   "manner": "Curious about everything, asks what food tastes like.",
+   "wants": "To see the sea.",
+   "secret": "Ladle was built from Old Clank's spare parts and can hear him from miles away.",
+   "fights_as": "tpl-townsfolk",
+   "hooks": [],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "hekla-cinderbraid",
+   "kind": "npc",
+   "name": "Hekla Cinderbraid",
+   "region": "greyridge",
+   "place": "the-forgeworks",
+   "role": "Smelter and workers' spokeswoman",
+   "look": "A soot-black human woman with a scarred jaw and arms like cables.",
+   "manner": "Angry, brave, funny when she's had a drink.",
+   "wants": "Fair pay and safe furnaces for the workers.",
+   "secret": "She is organising a strike and needs the Guild on her side.",
+   "fights_as": "tpl-thug",
+   "hooks": [],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "pim-ashlock",
+   "kind": "npc",
+   "name": "Corporal Pim Ashlock",
+   "region": "greyridge",
+   "place": "deepgate",
+   "role": "Young guard at the Deepgate",
+   "look": "A wide-eyed dwarf lad in armour too big for him.",
+   "manner": "Nervous, chatty, very proud of his post.",
+   "wants": "To hear the Echo King's stories, which he thinks are a test of courage.",
+   "secret": "He opens the small gate at night for Deepwarden Holt's food smugglers.",
+   "fights_as": "tpl-town-guard",
+   "hooks": [],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "thorn-regent-aubrel",
+   "kind": "npc",
+   "name": "The Thorn Regent, Aubrel",
+   "region": "thornwood",
+   "place": "briarwatch",
+   "role": "Regent of the Thornwood Court (wood elf)",
+   "look": "Tall, ageless, a crown of living thorns that slowly blooms and fades.",
+   "manner": "Courtly, cold, speaks of centuries as others speak of weeks.",
+   "wants": "To keep the Court's secrets and the forest whole until the sleeping queen wakes.",
+   "secret": "Aubrel let the Thorn Sigil be taken, to keep the Court out of the war.",
+   "fights_as": "tpl-archmage",
+   "hooks": [
+    "oaths-of-the-court"
+   ],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "bramblewick",
+   "kind": "npc",
+   "name": "Bramblewick",
+   "region": "thornwood",
+   "place": "briarwatch",
+   "role": "Keeper of the Nest, the canopy lodge",
+   "look": "A wiry old woodfoot halfling with acorn buttons and a rope bridge for a hallway.",
+   "manner": "Hospitable, gossipy, terrified of fire.",
+   "wants": "Guests who don't bring torches up the trees.",
+   "secret": "He hides Oren Vale's poached hides in the lodge's attic for a cut.",
+   "fights_as": "tpl-townsfolk",
+   "hooks": [],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "sorrel-quickpaw",
+   "kind": "npc",
+   "name": "Sorrel Quickpaw",
+   "region": "thornwood",
+   "place": "briarwatch",
+   "role": "Court courier (foxkin)",
+   "look": "A lean foxkin with a message satchel and a ribbon for each delivery.",
+   "manner": "Fast-talking, cheeky, always in a hurry.",
+   "wants": "To be first everywhere.",
+   "secret": "She reads every message she carries, and sells the interesting ones.",
+   "fights_as": "tpl-scout",
+   "hooks": [],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "grath-ironhide",
+   "kind": "npc",
+   "name": "Clan-chief Grath Ironhide",
+   "region": "thornwood",
+   "place": "packstone-moot",
+   "role": "Chief of the bearkin",
+   "look": "A huge bearkin with a grey muzzle and a cloak of oak leaves.",
+   "manner": "Slow to speak, slower to anger, terrifying once angry.",
+   "wants": "Peace between the clans, and honey.",
+   "secret": "His clan's feud with the wolfkin started over a theft he committed as a cub.",
+   "fights_as": "tpl-captain",
+   "hooks": [
+    "oaths-of-the-court"
+   ],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "moot-judge-whisper",
+   "kind": "npc",
+   "name": "Whisper",
+   "region": "thornwood",
+   "place": "packstone-moot",
+   "role": "Moot-judge (owlkin)",
+   "look": "A small grey owlkin who sits on the tallest stone and blinks very slowly.",
+   "manner": "Silent until a judgment is needed, then exact.",
+   "wants": "The Moot's law kept.",
+   "secret": "Whisper has never ruled against the wolfkin, and the bearkin know it.",
+   "fights_as": "tpl-hedge-mage",
+   "hooks": [],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "ragna-steelbreath",
+   "kind": "npc",
+   "name": "Ragna Steelbreath",
+   "region": "frostmarch",
+   "place": "rimeford",
+   "role": "Smith (frostlander)",
+   "look": "A tall woman with a braided red beard-tail and an apron of white bear hide.",
+   "manner": "Few words, much hammering.",
+   "wants": "Cold-forged steel from the Cairnfields' old iron.",
+   "secret": "She forged the outlaws' axes and still sends them repairs.",
+   "fights_as": "tpl-veteran",
+   "hooks": [],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "old-torfi",
+   "kind": "npc",
+   "name": "Old Torfi",
+   "region": "frostmarch",
+   "place": "rimeford",
+   "role": "Keeper of the Elk's Rest mead hall",
+   "look": "A barrel-chested old man with a frost-white beard down to his belt.",
+   "manner": "Jovial, sentimental, cries at sagas.",
+   "wants": "A full hall and the old songs sung.",
+   "secret": "He keeps a room for Sergeant Hale that nobody else may use.",
+   "fights_as": "tpl-townsfolk",
+   "hooks": [],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "eira-halde",
+   "kind": "npc",
+   "name": "Eira Halde",
+   "region": "frostmarch",
+   "place": "rimeford",
+   "role": "The Jarl's daughter and heir",
+   "look": "Young, fierce, a spear and a hawk on her shoulder.",
+   "manner": "Impatient, brave, wants to prove herself.",
+   "wants": "To lead the war band herself.",
+   "secret": "She's been meeting her outlaw cousins in secret, trying to bring them home.",
+   "fights_as": "tpl-scout",
+   "hooks": [],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "skald-hallvard",
+   "kind": "npc",
+   "name": "Skald Hallvard",
+   "region": "frostmarch",
+   "place": "rimeford",
+   "role": "Saga-teller",
+   "look": "A one-eyed old man with a harp and a voice like gravel.",
+   "manner": "Dramatic, exaggerates everything, remembers everything.",
+   "wants": "A new saga worth telling, with himself in it.",
+   "secret": "He knows Grimhild's real story, and it isn't flattering to Rimeford.",
+   "fights_as": "tpl-townsfolk",
+   "hooks": [],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "ysmeine-whitethorn",
+   "kind": "npc",
+   "name": "Lady Ysmeine Whitethorn",
+   "region": "frostmarch",
+   "place": "whitethorn-hall",
+   "role": "Matriarch of Whitethorn Hall (frost elf)",
+   "look": "Silver-white, still as ice, a gown that seems to be made of frost.",
+   "manner": "Courteous, distant, never raises her voice.",
+   "wants": "The Hall's honor and its records kept.",
+   "secret": "She knows her steward is selling records, and is waiting to see who's buying.",
+   "fights_as": "tpl-archmage",
+   "hooks": [],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "frostwarden-kael",
+   "kind": "npc",
+   "name": "Frostwarden Kael",
+   "region": "frostmarch",
+   "place": "whitethorn-hall",
+   "role": "Captain of the Hall's guard (frost elf)",
+   "look": "A tall frost elf in white scale with a glaive of blue steel.",
+   "manner": "Stern, loyal, dry.",
+   "wants": "A real fight, after a century of guarding a library.",
+   "secret": "He was in love with the Watchtower's captain, Ysra Coldwater.",
+   "fights_as": "tpl-captain",
+   "hooks": [],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "fennimore-slate",
+   "kind": "npc",
+   "name": "Customs-master Fennimore Slate",
+   "region": "brinecoast",
+   "place": "port-saltmere",
+   "role": "Collects the harbor duties",
+   "look": "A grey, thin man in a grey coat with a grey ledger.",
+   "manner": "Pedantic, incorruptible, utterly humorless.",
+   "wants": "Every barrel counted.",
+   "secret": "He's the only official the wreckers can't bribe, and they've tried to kill him twice.",
+   "fights_as": "tpl-townsfolk",
+   "hooks": [],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "madam-coralie",
+   "kind": "npc",
+   "name": "Madam Coralie",
+   "region": "brinecoast",
+   "place": "port-saltmere",
+   "role": "Keeper of the Drowned Rat tavern",
+   "look": "A big laughing woman with a parrot and a peg leg.",
+   "manner": "Bawdy, generous, protective of her regulars.",
+   "wants": "Paying customers, and no fights she didn't start.",
+   "secret": "She was a wrecker once, and still owes Sallow Jack a favor.",
+   "fights_as": "tpl-thug",
+   "hooks": [],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "bastian-oakes",
+   "kind": "npc",
+   "name": "Bastian Oakes",
+   "region": "brinecoast",
+   "place": "port-saltmere",
+   "role": "Shipwright",
+   "look": "A big man with sawdust in his beard and a carpenter's pencil behind his ear.",
+   "manner": "Slow, careful, proud of every hull.",
+   "wants": "To build Captain Quell's ship for the west.",
+   "secret": "He's building it already, in secret, with Saltreach money.",
+   "fights_as": "tpl-veteran",
+   "hooks": [
+    "sails-to-the-west"
+   ],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "old-salt-mungo",
+   "kind": "npc",
+   "name": "Old Salt Mungo",
+   "region": "brinecoast",
+   "place": "port-saltmere",
+   "role": "Beggar on the harbor steps",
+   "look": "A ragged old sailor with one eye, a wooden cup and a hundred tattoos.",
+   "manner": "Rambling, funny, sharper than he lets on.",
+   "wants": "A coin, a drink, and someone to listen.",
+   "secret": "He was Captain Blackwake's cabin boy, the only survivor of the wreck.",
+   "fights_as": "tpl-townsfolk",
+   "hooks": [],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "mother-pelagia",
+   "kind": "npc",
+   "name": "Mother Pelagia",
+   "region": "brinecoast",
+   "place": "port-saltmere",
+   "role": "High priestess of the Tide shrine",
+   "look": "A stately old woman in sea-green robes with a crown of shells.",
+   "manner": "Serene, formal, troubled.",
+   "wants": "To cleanse her order's name after Calloway.",
+   "secret": "She trained Calloway herself, and suspects there are others like him in the order.",
+   "fights_as": "tpl-priest",
+   "hooks": [
+    "the-false-priest"
+   ],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "siva-danesh",
+   "kind": "npc",
+   "name": "Siva Danesh",
+   "region": "brinecoast",
+   "place": "port-saltmere",
+   "role": "Pearl-broker",
+   "look": "A slender woman with pearl-drop earrings and a jeweller's loupe on a chain.",
+   "manner": "Polite, calculating, fond of riddles.",
+   "wants": "The Reefward's finest pearls before anyone else gets them.",
+   "secret": "Some of her pearls come from the Brinemaw's lair, through Pearl-speaker Ommu.",
+   "fights_as": "tpl-townsfolk",
+   "hooks": [],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "captain-thresh",
+   "kind": "npc",
+   "name": "Shark-captain Thresh",
+   "region": "brinecoast",
+   "place": "the-reefward",
+   "role": "Captain of the reef guard (sharkkin)",
+   "look": "A huge sharkkin with three rows of teeth and a coral-tipped trident.",
+   "manner": "Gruff, territorial, fiercely fair.",
+   "wants": "No more wreckers' ships on the reef.",
+   "secret": "He wants to kill the Brinemaw, and Ommu won't let him.",
+   "fights_as": "tpl-captain",
+   "hooks": [],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "coral-singer-lumi",
+   "kind": "npc",
+   "name": "Coral-singer Lumi",
+   "region": "brinecoast",
+   "place": "the-reefward",
+   "role": "Healer (raykin)",
+   "look": "A graceful raykin with wide fin-sleeves and glowing spots.",
+   "manner": "Gentle, sings when she works.",
+   "wants": "To heal the coral the wreckers' anchors broke.",
+   "secret": "Her songs can calm the Brinemaw, and she's the only one who knows it.",
+   "fights_as": "tpl-priest",
+   "hooks": [],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "barnacle-bess",
+   "kind": "npc",
+   "name": "Barnacle Bess",
+   "region": "brinecoast",
+   "place": "the-reefward",
+   "role": "Trader (tidekin)",
+   "look": "A squat tidekin covered in barnacles, with a shell-backed market stall.",
+   "manner": "Grumpy, honest, haggles hard.",
+   "wants": "Iron tools from the surface, which rust too fast underwater.",
+   "secret": "She trades with Wreckers' Cove too, because they pay best.",
+   "fights_as": "tpl-townsfolk",
+   "hooks": [],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "skywatch-kett",
+   "kind": "npc",
+   "name": "Skywatch Kett",
+   "region": "brinecoast",
+   "place": "gullcry-aerie",
+   "role": "Young eaglekin scout",
+   "look": "A young eaglekin with half-grown flight feathers and a spyglass.",
+   "manner": "Brave, show-off, desperate to be useful.",
+   "wants": "To fly with the adults on the long patrol.",
+   "secret": "She saw the Hand's ships first and nobody believed her.",
+   "fights_as": "tpl-scout",
+   "hooks": [],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "old-feathers",
+   "kind": "npc",
+   "name": "Old Feathers",
+   "region": "brinecoast",
+   "place": "gullcry-aerie",
+   "role": "Keeper of the rope ladders (falconkin)",
+   "look": "An ancient falconkin who can't fly any more, with a rope over each shoulder.",
+   "manner": "Grumpy, superstitious, kind to climbers.",
+   "wants": "Everyone up and down the cliff safely.",
+   "secret": "He cuts the ladders for anyone Kesska doesn't trust.",
+   "fights_as": "tpl-townsfolk",
+   "hooks": [],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "gilly-ninefingers",
+   "kind": "npc",
+   "name": "Gilly Nine-Fingers",
+   "region": "brinecoast",
+   "place": "wreckers-cove",
+   "role": "The wreckers' quartermaster",
+   "look": "A wiry woman missing a finger, a ring of keys and a cutlass.",
+   "manner": "Hard, practical, loyal to Jack and nobody else.",
+   "wants": "Her share, and a way out of the cove.",
+   "secret": "She keeps the Hand's payment ledger, and would trade it for a pardon.",
+   "fights_as": "tpl-duelist",
+   "hooks": [
+    "the-wreckers-bargain"
+   ],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "pip-lampboy",
+   "kind": "npc",
+   "name": "Pip",
+   "region": "brinecoast",
+   "place": "wreckers-cove",
+   "role": "The lamp-boy",
+   "look": "A thin boy with a lantern bigger than his head and soot on his face.",
+   "manner": "Silent, watchful, flinches at shouting.",
+   "wants": "To go home to his mother in Emberfall.",
+   "secret": "He's the one who swings the false lights. He hates it.",
+   "fights_as": "tpl-townsfolk",
+   "hooks": [
+    "the-false-lights"
+   ],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "mr-red",
+   "kind": "npc",
+   "name": "'Mr. Red'",
+   "region": "brinecoast",
+   "place": "wreckers-cove",
+   "role": "The Hand's paymaster",
+   "look": "A soft-spoken man in a fine coat with red-stained fingers.",
+   "manner": "Polite, patient, never threatens anyone directly.",
+   "wants": "Ships wrecked on schedule and the relics shipped north.",
+   "secret": "He is Councillor Dellacourt's younger brother.",
+   "fights_as": "tpl-hedge-mage",
+   "hooks": [
+    "the-wreckers-bargain"
+   ],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "ash-shaman-ghora",
+   "kind": "npc",
+   "name": "Ash-shaman Ghora",
+   "region": "cinderlands",
+   "place": "cinderhold",
+   "role": "Elder of the ash orcs",
+   "look": "A blind old ash orc with ash-white eyes and a staff of drake bone.",
+   "manner": "Speaks rarely and in images.",
+   "wants": "Old Smolder's fire honored, and the clans united.",
+   "secret": "She foresaw Vhar's betrayal, and told no one, hoping to be wrong.",
+   "fights_as": "tpl-priest",
+   "hooks": [],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "durra-embermantle",
+   "kind": "npc",
+   "name": "Forge-captain Durra Embermantle",
+   "region": "cinderlands",
+   "place": "cinderhold",
+   "role": "Captain of the citadel guard, Ruuk's daughter",
+   "look": "A stocky ember dwarf in red-lacquered plate, hammer on her back.",
+   "manner": "Disciplined, quick-tempered, protective of her father.",
+   "wants": "Cinderhold's gates held against drakes and the Hand.",
+   "secret": "She knows Kell Ashgrip was innocent, and her father knows she knows.",
+   "fights_as": "tpl-captain",
+   "hooks": [],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "drake-wrangler-skarn",
+   "kind": "npc",
+   "name": "Drake-wrangler Skarn",
+   "region": "cinderlands",
+   "place": "cinderhold",
+   "role": "Keeper of the drake pens (ash orc)",
+   "look": "A scarred ash orc with burned arms and a hooked pole.",
+   "manner": "Swaggering, fearless, gentle with animals.",
+   "wants": "A tame drake. Any drake.",
+   "secret": "He's been selling drake eggs to the Hand.",
+   "fights_as": "tpl-veteran",
+   "hooks": [],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "water-warden-ibbet",
+   "kind": "npc",
+   "name": "Water-warden Ibbet",
+   "region": "cinderlands",
+   "place": "cinderhold",
+   "role": "Keeps the cisterns",
+   "look": "A small, damp-looking human with a dowsing rod and a bucket on a pole.",
+   "manner": "Anxious, precise, measures everything.",
+   "wants": "Enough water for the summer.",
+   "secret": "The cisterns are drying faster than she reports, to stop a panic.",
+   "fights_as": "tpl-townsfolk",
+   "hooks": [],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "slag-tobbs",
+   "kind": "npc",
+   "name": "'Slag' Tobbs",
+   "region": "cinderlands",
+   "place": "cinderhold",
+   "role": "Trader at the glass market",
+   "look": "A round, cheerful human with sunburned cheeks and a cart of glass trinkets.",
+   "manner": "Jolly, pushy, sells anything as 'genuine Cinderhold'.",
+   "wants": "To get rich before the volcano blows.",
+   "secret": "Half his 'Cinderhold glass' is made in Highmere.",
+   "fights_as": "tpl-townsfolk",
+   "hooks": [],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "herd-mother-ashra",
+   "kind": "npc",
+   "name": "Herd-mother Ashra",
+   "region": "cinderlands",
+   "place": "smokeveil",
+   "role": "Leader of the smokeborn herds",
+   "look": "A tall smokeborn woman whose shape blurs at the edges, with a crook of black glass.",
+   "manner": "Quiet, watchful, decisive.",
+   "wants": "Her herds safe, and the children's dreams ended.",
+   "secret": "She has started dreaming of fire too.",
+   "fights_as": "tpl-veteran",
+   "hooks": [],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "smoke-tender-whist",
+   "kind": "npc",
+   "name": "Whist",
+   "region": "cinderlands",
+   "place": "smokeveil",
+   "role": "Smoke-tender (keeps the vents)",
+   "look": "A small, coughing smokeborn with a long brass rake.",
+   "manner": "Cheerful despite everything, hums while he works.",
+   "wants": "The vents clear and the valley hidden.",
+   "secret": "He knows a vent that leads into Kharrow's lava tubes.",
+   "fights_as": "tpl-townsfolk",
+   "hooks": [],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "orrin-glimmerdeep",
+   "kind": "npc",
+   "name": "Ferryman Orrin Glimmerdeep",
+   "region": "underdeep",
+   "place": "lanternfall",
+   "role": "Ferryman on the underground lake (deep elf)",
+   "look": "A gaunt deep elf with a pole of white wood and a lantern on his boat's prow.",
+   "manner": "Speaks only in questions.",
+   "wants": "A good answer, which is his fare.",
+   "secret": "He ferried the Pale Lattice's first thralls across, without knowing.",
+   "fights_as": "tpl-townsfolk",
+   "hooks": [],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "vael-duskmere",
+   "kind": "npc",
+   "name": "Archivist Vael Duskmere",
+   "region": "underdeep",
+   "place": "lanternfall",
+   "role": "Keeper of Lanternfall's archive",
+   "look": "A pale deep elf with fungus-ink tattoos of text on her arms.",
+   "manner": "Excitable, whispers, loves surface books.",
+   "wants": "Any book from the surface.",
+   "secret": "She has the only map of where the Pale Lattice ends.",
+   "fights_as": "tpl-hedge-mage",
+   "hooks": [],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "grub-foamcap",
+   "kind": "npc",
+   "name": "Grub Foamcap",
+   "region": "underdeep",
+   "place": "lanternfall",
+   "role": "Keeper of the Glowing Cup alehouse (cavefoot)",
+   "look": "A round cavefoot with glowing mushroom-ale stains on his apron.",
+   "manner": "Merry, loud, loves surface gossip.",
+   "wants": "Surface hops, which won't grow in the dark.",
+   "secret": "His cellar is where Deepwarden Holt meets the Hand's traders.",
+   "fights_as": "tpl-townsfolk",
+   "hooks": [],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "durgan-coldforge",
+   "kind": "npc",
+   "name": "Durgan Coldforge",
+   "region": "underdeep",
+   "place": "lanternfall",
+   "role": "Smith (deep dwarf)",
+   "look": "A pale dwarf with a beard of white braids and eyes that shine in the dark.",
+   "manner": "Gruff, fair, works by touch.",
+   "wants": "Iron from the surface, now the Deepgate's closed.",
+   "secret": "He's making deep-glass blades for the Guild, if the Compact opens the gate.",
+   "fights_as": "tpl-veteran",
+   "hooks": [],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "odessa-graymantle",
+   "kind": "npc",
+   "name": "Marshal Odessa Graymantle",
+   "region": "crimson-peaks",
+   "place": "crimson-peaks",
+   "role": "The Guild's field commander for the war",
+   "look": "A tall, grey-braided woman in battered plate with a map case on her back.",
+   "manner": "Calm, decisive, remembers the name of every soldier.",
+   "wants": "Every company in its place on raid night.",
+   "secret": "She was High Warden Venn's rival for the Guild's leadership, and still thinks she'd do it better.",
+   "fights_as": "tpl-captain",
+   "hooks": [
+    "the-muster",
+    "the-sealgate-breach"
+   ],
+   "new": false,
+   "draft": true
+  },
+  {
+   "id": "sutler-pockets",
+   "kind": "npc",
+   "name": "Pockets",
+   "region": "crimson-peaks",
+   "place": "crimson-peaks",
+   "role": "Camp trader (sutler)",
+   "look": "A small, cheerful gnome in a coat of a hundred pockets, pulling a cart of everything.",
+   "manner": "Always selling, always cheerful, always has one more thing.",
+   "wants": "To survive the war rich.",
+   "secret": "He's Ozzie Pennywhistle's cousin, and sells the same 'magic' teapots.",
+   "fights_as": "tpl-townsfolk",
+   "hooks": [],
+   "new": false,
+   "draft": true
   }
  ],
  "encounters": {
@@ -13868,5 +15239,1288 @@
    "sunscour": [],
    "galeward": []
   }
- }
+ },
+ "settlements": [
+  {
+   "place": "highmere",
+   "kind": "city",
+   "size": "About 12,000 people inside the walls",
+   "ruled_by": "aldric-venn",
+   "feel": "Bells, wet cobbles, bread ovens and wagon wheels; Guild banners on every tower.",
+   "spots": [
+    {
+     "name": "The Guild Hall",
+     "what": "The heart of the city: charter, bounty board, quartermaster's counter and the sigil vault.",
+     "keeper": "aldric-venn"
+    },
+    {
+     "name": "Bram's Counter",
+     "what": "Guild Hall supplies under the great bell.",
+     "keeper": "bram"
+    },
+    {
+     "name": "Registry and bounty board",
+     "what": "Charters, contracts and bounties. Codes from the contract board are logged here.",
+     "keeper": "mott-fairweather"
+    },
+    {
+     "name": "Ashgrin's Forge",
+     "what": "Weapons, on Anvil Row.",
+     "keeper": "torvald-ashgrin"
+    },
+    {
+     "name": "Hide & Hauberk",
+     "what": "Armour, shields and belts.",
+     "keeper": "ivetta-brask"
+    },
+    {
+     "name": "The Arcane Exchange",
+     "what": "Foci, trinkets and curious magic.",
+     "keeper": "corvin-ashbury"
+    },
+    {
+     "name": "The Copper Kettle",
+     "what": "Potions and alchemy.",
+     "keeper": "pell-and-posy"
+    },
+    {
+     "name": "The Cracked Bell",
+     "what": "The adventurers' tavern: food, drink, rooms and rumours.",
+     "keeper": "hetta-brune"
+    },
+    {
+     "name": "Fenlow's Fletchery",
+     "what": "Arrows, traps and trail gear by the north gate.",
+     "keeper": "sabine-fenlow"
+    },
+    {
+     "name": "The Chapel of the Bell",
+     "what": "Healing and blessings; the door is never locked.",
+     "keeper": "sister-odile"
+    },
+    {
+     "name": "The Magpie's Nest",
+     "what": "Curiosities, maps and second-hand goods.",
+     "keeper": "tamsin-quickfingers"
+    },
+    {
+     "name": "The Watch-house",
+     "what": "City Watch, cells and the lost-and-found.",
+     "keeper": "marek-dunholt"
+    },
+    {
+     "name": "The Merchants' Council",
+     "what": "Counting-house on the market square; permits and taxes.",
+     "keeper": "ambrose-dellacourt"
+    },
+    {
+     "name": "North Gate stables",
+     "what": "Horses, mules and the daily coach to Emberfall and the Crossroads.",
+     "keeper": "josiah-tillet"
+    },
+    {
+     "name": "The Tide shrine (closed)",
+     "what": "Calloway's chapel, shuttered after Act 1; the Hand still uses its cellar.",
+     "keeper": "hespera-vane"
+    }
+   ],
+   "services": [
+    "Every shop in the Market Quarter guide",
+    "Rooms at the Cracked Bell",
+    "Healing at the Chapel of the Bell",
+    "Coach to Emberfall and the Crossroads",
+    "Guild Trials and training in the Guild Hall yard",
+    "The Auction Hall (on the site)"
+   ],
+   "customs": [
+    "The great bell rings once at dawn, noon and dusk; adventurers touch the Guild Hall door for luck on the way out.",
+    "Hetta's tab-board: your name goes up when you owe, and comes down with a cheer when you pay."
+   ],
+   "law": "The City Watch keeps the peace. Weapons may be carried but not drawn; drawing steel in the street is a night in the cells and a 10-gold fine.",
+   "rumours": [
+    "Someone in the Guild Hall is talking to the Hand.",
+    "Councillor Dellacourt's caravans never seem to be robbed.",
+    "A ravenkin has been buying every map of the Northern Ruins in the city.",
+    "Hetta's two scouts were seen in the Black Hollow, alive.",
+    "The Watch found red gold in the river, a whole sack of it.",
+    "The Silver Spurs are deep in debt to someone dangerous."
+   ],
+   "troubles": [
+    "A street urchin (Nib) steals a party member's purse and leads them on a rooftop chase to the Tide shrine's cellar.",
+    "Two Guild parties brawl in the Cracked Bell over the same bounty; the Watch wants the party to sort it out.",
+    "A coach comes back to the North Gate with no driver and a Hand handprint on the door."
+   ],
+   "note": ""
+  },
+  {
+   "place": "ashen-crossroads",
+   "kind": "coaching inn and road post",
+   "size": "About 60 people, plus travellers",
+   "ruled_by": "absalom-stroud",
+   "feel": "Coach horns, a creaking gallows, lanterns lit all day; fog in the mornings.",
+   "spots": [
+    {
+     "name": "The Lantern & Gallows",
+     "what": "Coaching inn: hot soup, hard beds, house rules nailed to the door.",
+     "keeper": "marta-greaves"
+    },
+    {
+     "name": "The Lantern Company post",
+     "what": "Road guards and their lantern poles; volunteers always wanted.",
+     "keeper": "old-teodric"
+    },
+    {
+     "name": "The reeve's house and gallows",
+     "what": "Courts, sentences and the road's justice.",
+     "keeper": "absalom-stroud"
+    },
+    {
+     "name": "The stables",
+     "what": "Fresh horses for the coach.",
+     "keeper": "tobin-stableboy"
+    }
+   ],
+   "services": [
+    "Rooms and meals",
+    "Fresh coach horses",
+    "Escorts from the Lantern Company"
+   ],
+   "customs": [
+    "Travellers hang a ribbon on the gallows for a safe road; the reeve takes them down every evening without comment."
+   ],
+   "law": "The reeve's court sits every morning. Highway robbery is hanged; everything else is fined.",
+   "rumours": [
+    "The fog brings rival parties as well as bandits.",
+    "The Silver Spurs drink here and pay in odd coins.",
+    "There's a tunnel under the inn, older than the inn.",
+    "Old Teodric used to ride with Rusk.",
+    "A courier came in wounded, with a letter nobody has read.",
+    "The gallows creaks on windless nights."
+   ],
+   "troubles": [
+    "Dana Thorne's Silver Spurs challenge the party to race them to the next bounty.",
+    "Marta's cellar door is open and her ale is gone; tracks lead into the tunnel.",
+    "A prisoner awaiting the gallows swears he's innocent, and the reeve half believes him."
+   ],
+   "note": ""
+  },
+  {
+   "place": "emberfall",
+   "kind": "village",
+   "size": "About 300 people",
+   "ruled_by": "corrin-tull",
+   "feel": "Wheat, wood smoke, crows and the smell of Gerta's terrible ale.",
+   "spots": [
+    {
+     "name": "The Emberfall alehouse",
+     "what": "The village's one tavern. The ale really is terrible.",
+     "keeper": "gerta-hobb"
+    },
+    {
+     "name": "The reeve's farm",
+     "what": "Village meetings in the barn.",
+     "keeper": "corrin-tull"
+    },
+    {
+     "name": "Margery's cottage",
+     "what": "Charms, cures and weather-telling at the edge of the north field.",
+     "keeper": "margery-hobb"
+    },
+    {
+     "name": "The carters' yard",
+     "what": "Carts for hire to Highmere.",
+     "keeper": "wil-carter"
+    }
+   ],
+   "services": [
+    "A room over the alehouse",
+    "Cart to Highmere",
+    "Charms and simple cures from Margery"
+   ],
+   "customs": [
+    "The harvest festival: a scarecrow is burned on the last night (never the one in the north field)."
+   ],
+   "law": "The reeve settles disputes; anything serious goes to Highmere.",
+   "rumours": [
+    "Margery Hobb talks to her dead husband every night.",
+    "The north-field scarecrow is never where it was.",
+    "Tumblehill's brewer has it in for Gerta.",
+    "Seed grain is short, and the reeve owes money in the city.",
+    "Crows have stopped landing in the north field.",
+    "A boy from the village works the lights at Wreckers' Cove."
+   ],
+   "troubles": [
+    "A cow has gone missing and the farmers blame the Scarecrow.",
+    "Gerta's ale has gone from terrible to poisonous; someone tampered with it.",
+    "Wil's cart has broken an axle on the Highmere road at dusk."
+   ],
+   "note": ""
+  },
+  {
+   "place": "bellwater-ford",
+   "kind": "village",
+   "size": "About 150 riverfoot halflings",
+   "ruled_by": "pipkin-rush",
+   "feel": "Rushing water, frogs, tea and tar.",
+   "spots": [
+    {
+     "name": "The ferry",
+     "what": "The only safe crossing of the Aldwen for miles.",
+     "keeper": "pipkin-rush"
+    },
+    {
+     "name": "Granny Rosehip's teahouse",
+     "what": "Tea, seed-cake and every piece of gossip on the river.",
+     "keeper": "rosehip-rush"
+    },
+    {
+     "name": "Tilly's bait shop",
+     "what": "Nets, traps and river news.",
+     "keeper": "tilly-burrows"
+    }
+   ],
+   "services": [
+    "Ferry crossing (2 copper a head, 1 silver a cart)",
+    "Meals at the teahouse",
+    "Nets and fishing gear"
+   ],
+   "customs": [
+    "Nobody crosses the ford on foot on the first night of a new moon."
+   ],
+   "law": "The ferrywarden's word is law on the river.",
+   "rumours": [
+    "Pipkin's been taking bribes.",
+    "The ford snapper ate a whole cart once.",
+    "Wagons cross at night with no lanterns.",
+    "Granny Rosehip makes the best seed-cake in Caldreth.",
+    "There's a bell at the bottom of the ford.",
+    "Tilly keeps a list of night crossings."
+   ],
+   "troubles": [
+    "The ferry chain snaps with the party halfway across.",
+    "Tilly asks the party to catch the ford snapper alive.",
+    "A Hand wagon arrives at night and Pipkin begs the party not to see it."
+   ],
+   "note": ""
+  },
+  {
+   "place": "tumblehill",
+   "kind": "village",
+   "size": "About 250 halflings and rabbitkin",
+   "ruled_by": "warren-mother-clover",
+   "feel": "Green downs, round doors, beer and baking.",
+   "spots": [
+    {
+     "name": "The Guild map-room",
+     "what": "Doss Underbank's maps of Caldreth, and the blank ones.",
+     "keeper": "doss-underbank"
+    },
+    {
+     "name": "Goodbarrel's brewhouse",
+     "what": "The best beer in the Heartlands.",
+     "keeper": "barnabus-goodbarrel"
+    },
+    {
+     "name": "The great warren",
+     "what": "Rabbitkin homes under the hill.",
+     "keeper": "warren-mother-clover"
+    }
+   ],
+   "services": [
+    "Maps and map copying",
+    "Beer and beds in the brewhouse loft"
+   ],
+   "customs": [
+    "Visitors must take off their boots inside a burrow."
+   ],
+   "law": "The warren-mother and the hillfoot elders settle everything over tea.",
+   "rumours": [
+    "The warrens reach the Kingsmile Barrows.",
+    "Doss has a map of lands nobody has seen.",
+    "Goodbarrel cheats at the harvest contest.",
+    "A barrow warden walks the downs at night.",
+    "Rabbitkin kits are going missing near the barrows.",
+    "There's treasure in the barrows, and a curse."
+   ],
+   "troubles": [
+    "A rabbitkin kit is lost in the tunnels under the Kingsmile Barrows.",
+    "Doss needs a party to measure a hill that keeps changing size.",
+    "Barnabus asks the party to carry a 'gift' barrel to Emberfall."
+   ],
+   "note": ""
+  },
+  {
+   "place": "silverfen",
+   "kind": "village",
+   "size": "About 200 people, plus visiting scholars",
+   "ruled_by": "mother-wren",
+   "feel": "Reeds, mist, eel smoke and the faint hum of crystals.",
+   "spots": [
+    {
+     "name": "Mother Wren's apothecary",
+     "what": "Herbs, remedies and advice.",
+     "keeper": "mother-wren"
+    },
+    {
+     "name": "The Crooked Heron",
+     "what": "Inn on stilts, full of scholars.",
+     "keeper": "thessaly-moorcroft"
+    },
+    {
+     "name": "The eel-sheds",
+     "what": "Smoked eel and guides into the marsh.",
+     "keeper": "mags-eelwife"
+    },
+    {
+     "name": "The crystal works",
+     "what": "Where scholars cut and study the shards.",
+     "keeper": "dunstan-reed"
+    }
+   ],
+   "services": [
+    "Rooms at the Crooked Heron",
+    "Remedies from Mother Wren",
+    "Marsh guides",
+    "Crystal shards (when the scholars sell)"
+   ],
+   "customs": [
+    "Every house hangs a crystal in the window to 'listen'."
+   ],
+   "law": "Mother Wren settles quarrels; the scholars' guild settles everything to do with crystals.",
+   "rumours": [
+    "The crystals hum louder every month.",
+    "Ines Varo's fingers glow at night.",
+    "A Hand messenger drowned in Mags's traps.",
+    "The bog lights take a different route this year.",
+    "The Abbey bells rang twice last week.",
+    "Someone is stealing shards from the works."
+   ],
+   "troubles": [
+    "A crate of crystal shards has vanished from the works, and the trail leads to Reedholm.",
+    "Mags's eel traps are full of bog leeches; she wants them cleared.",
+    "A scholar has walked into the Glasswater Pools in his sleep."
+   ],
+   "note": ""
+  },
+  {
+   "place": "reedholm",
+   "kind": "stilt town",
+   "size": "About 700 marshfoot halflings and marsh orcs",
+   "ruled_by": "grusha-mudfoot",
+   "feel": "Creaking walkways, frogs, peat smoke and fish; boats instead of streets.",
+   "spots": [
+    {
+     "name": "The reeve's longhouse",
+     "what": "Where Grusha hears petitions, slowly.",
+     "keeper": "grusha-mudfoot"
+    },
+    {
+     "name": "The floating market",
+     "what": "Rafts of goods that move every morning.",
+     "keeper": "tipple-floating-market"
+    },
+    {
+     "name": "Fenbuck's boatyard",
+     "what": "Punts and canoes, built and mended.",
+     "keeper": "ollo-fenbuck"
+    },
+    {
+     "name": "The spirit-pole",
+     "what": "Shrine to the marsh spirits; honey cakes for Grandmother Gulp.",
+     "keeper": "urza-bogtooth"
+    },
+    {
+     "name": "Fennick's landing",
+     "what": "Punt rides anywhere in the marsh.",
+     "keeper": "fennick-weedwhistle"
+    }
+   ],
+   "services": [
+    "Boats and punts",
+    "Market goods (marsh herbs, eel, reed-silk)",
+    "A hammock in the longhouse"
+   ],
+   "customs": [
+    "Honey cakes are left on the spirit-pole every evening.",
+    "Never whistle on the walkways: it calls the leeches."
+   ],
+   "law": "The reeve's justice is slow and fair. Thieves are dunked; worse is exile on a raft.",
+   "rumours": [
+    "Grandmother Gulp ate a boat last month.",
+    "Tipple sells crystal shards that aren't his.",
+    "The Sunken Abbey's bells rang at high tide.",
+    "Urza is the real power in Reedholm.",
+    "Peat golems walk in the old cuttings.",
+    "A drifting punt has a Hand mark carved inside."
+   ],
+   "troubles": [
+    "Grandmother Gulp has swallowed the reeve's ceremonial crown.",
+    "Tipple begs the party to hide him from angry scholars.",
+    "A section of walkway collapses under the party; something in the water saw them fall."
+   ],
+   "note": ""
+  },
+  {
+   "place": "hammerdeep-hold",
+   "kind": "dwarven city",
+   "size": "About 8,000 dwarves behind nine gates",
+   "ruled_by": "borga-ironsworn",
+   "feel": "Echoing halls, hammer-ring, forge heat and stone dust; everything carved, nothing wasted.",
+   "spots": [
+    {
+     "name": "The Throne Hall",
+     "what": "Where the Thane holds court and every promise is written down.",
+     "keeper": "borga-ironsworn"
+    },
+    {
+     "name": "The Nine Gates",
+     "what": "Visitors are logged, searched and given a token.",
+     "keeper": "haldis-ironsworn"
+    },
+    {
+     "name": "The Rune Forge",
+     "what": "Runesmithing and enchantment.",
+     "keeper": "kell-ashgrip"
+    },
+    {
+     "name": "The Compact Archive",
+     "what": "Records, treaties and the Deep Sigil's history.",
+     "keeper": "grimmet-deepdelve"
+    },
+    {
+     "name": "The Ninth Gate alehall",
+     "what": "Ale, stew and drinking contests.",
+     "keeper": "ottla-barrelbreaker"
+    },
+    {
+     "name": "The Metal Exchange",
+     "what": "Ingots, ore and arms contracts.",
+     "keeper": "sten-coalbright"
+    },
+    {
+     "name": "The healing hall",
+     "what": "Cave-moss poultices and bone-setting.",
+     "keeper": "mother-agna"
+    }
+   ],
+   "services": [
+    "Runesmithing",
+    "Metal and ore at good prices",
+    "Rooms in the guest halls (with a gate token)",
+    "Healing"
+   ],
+   "customs": [
+    "Visitors carry a gate token at all times.",
+    "A promise made in the Throne Hall is carved on a stone tablet."
+   ],
+   "law": "Compact law: a crime against the Hold is judged by the Thane; outsiders without a token are escorted out.",
+   "rumours": [
+    "The Thane-heir wants his mother's throne.",
+    "The Guild still owes for the Deep Sigil.",
+    "Ottla is hiding Whisperstone miners.",
+    "Someone sells Compact iron to the Hand.",
+    "The Deepgate guard opens the small door at night.",
+    "Old Clank was seen in the lower galleries."
+   ],
+   "troubles": [
+    "A gate token is stolen from the party, and they're arrested for not carrying one.",
+    "Ottla challenges the strongest party member to a drinking contest; the stakes are a map of the deep road.",
+    "The Thane-heir asks the party to deliver a sealed letter, and not to tell his mother."
+   ],
+   "note": ""
+  },
+  {
+   "place": "the-forgeworks",
+   "kind": "foundry town",
+   "size": "About 1,200 forgeborn, dwarves and human workers",
+   "ruled_by": "mother-forge-seven",
+   "feel": "Chimneys, slag rivers, the boom of drop-hammers, hot metal and oil.",
+   "spots": [
+    {
+     "name": "The Great Furnace",
+     "what": "Where Mother-Forge Unit Seven oversees everything.",
+     "keeper": "mother-forge-seven"
+    },
+    {
+     "name": "Brassjaw's workshop",
+     "what": "Inventions, repairs and explosions.",
+     "keeper": "tinker-brassjaw"
+    },
+    {
+     "name": "The furnace floor",
+     "what": "Shifts, quotas and danger.",
+     "keeper": "foundry-boss-gauge"
+    },
+    {
+     "name": "The workers' canteen",
+     "what": "Strike talk over cheap stew.",
+     "keeper": "hekla-cinderbraid"
+    },
+    {
+     "name": "The apprentice yard",
+     "what": "Young forgeborn learning their trade.",
+     "keeper": "ladle"
+    }
+   ],
+   "services": [
+    "Repairs to metal gear and constructs",
+    "Custom metalwork (slow, expensive)",
+    "Bunks in the workers' barracks"
+   ],
+   "customs": [
+    "Every new forgeborn is given a name by the first worker who speaks to it."
+   ],
+   "law": "Mother-Forge's rules: safety first, quotas second, everything else a distant third.",
+   "rumours": [
+    "The sentries have been attacking smiths.",
+    "Hekla is planning a strike.",
+    "Gauge covered up an accident.",
+    "Ladle can hear Old Clank.",
+    "Brassjaw built Old Clank.",
+    "The Forgeworks are building something big for the Sealgate."
+   ],
+   "troubles": [
+    "A bronze hound won't let anyone into the apprentice yard; Ladle is inside.",
+    "Hekla asks the party to stand with the workers at the strike vote.",
+    "A crate of runes goes missing from Brassjaw's workshop."
+   ],
+   "note": ""
+  },
+  {
+   "place": "deepgate",
+   "kind": "gate garrison",
+   "size": "About 40 dwarven guards",
+   "ruled_by": "hulda-brake",
+   "feel": "Cold stone, lantern light, the ring of armoured boots and the hum from below.",
+   "spots": [
+    {
+     "name": "The gatehouse",
+     "what": "Tokens checked, ledgers written, no exceptions.",
+     "keeper": "hulda-brake"
+    },
+    {
+     "name": "The small gate",
+     "what": "A night door for those with an arrangement.",
+     "keeper": "pim-ashlock"
+    }
+   ],
+   "services": [
+    "Guides to the deep road (when the gate is open)",
+    "A cot in the guardroom"
+   ],
+   "customs": [
+    "Every guard touches the gate before going off duty, to be sure it's still there."
+   ],
+   "law": "Gate-sergeant Brake's ledger is law. No token, no passage.",
+   "rumours": [
+    "The Echo King calls guards by name.",
+    "The small gate opens at night.",
+    "Food goes down and red gold comes up.",
+    "Something knocks on the gate from below.",
+    "Stalkers hunt the deep road.",
+    "The Compact may open the gate for the Guild."
+   ],
+   "troubles": [
+    "Pim asks the party to keep watch with him because 'the voices' scare him.",
+    "A merchant demands passage without a token and offers a bribe.",
+    "Knocking from the other side of the gate, in the rhythm of a Guild code."
+   ],
+   "note": ""
+  },
+  {
+   "place": "briarwatch",
+   "kind": "canopy town",
+   "size": "About 900 wood elves, sylphs and beastkin",
+   "ruled_by": "thorn-regent-aubrel",
+   "feel": "Rope bridges, lantern-moths, birdsong; no fires, only glowing fungus.",
+   "spots": [
+    {
+     "name": "The Court of Thorns",
+     "what": "The Regent's hall in the great oak.",
+     "keeper": "thorn-regent-aubrel"
+    },
+    {
+     "name": "Briarwatch gate",
+     "what": "Wardens on the paths; strangers stay on the trails.",
+     "keeper": "warden-ilsevel"
+    },
+    {
+     "name": "The Nest",
+     "what": "Canopy lodge with hammocks and rope-bridge hallways.",
+     "keeper": "bramblewick"
+    },
+    {
+     "name": "The courier perch",
+     "what": "Messages to anywhere in the forest.",
+     "keeper": "sorrel-quickpaw"
+    }
+   ],
+   "services": [
+    "Hammocks at the Nest",
+    "Living-wood bows and arrows",
+    "Couriers through the Thornwood"
+   ],
+   "customs": [
+    "No fire in the canopy, ever. Torches are left at the foot of the tree.",
+    "Guests wear a leaf-and-thorn token while in Court lands."
+   ],
+   "law": "Court law: harm to the forest is judged by the Regent. Poachers are banished; worse is given to the Huntsman.",
+   "rumours": [
+    "The Regent let the Thorn Sigil be stolen.",
+    "Ilsevel's brother is missing.",
+    "A poacher wears a stolen Guild cloak.",
+    "The Antlered Huntsman rode at the last new moon.",
+    "The sleeping queen will wake if the Wyrm does.",
+    "Couriers read the messages they carry."
+   ],
+   "troubles": [
+    "A guest lit a pipe in the Nest, and the Court wants him punished.",
+    "Moss the wolfkin cub has followed the party up the tree.",
+    "Sorrel offers to sell the party a message meant for the Regent."
+   ],
+   "note": ""
+  },
+  {
+   "place": "packstone-moot",
+   "kind": "gathering place",
+   "size": "Up to 400 beastkin at a Moot; a dozen keepers between",
+   "ruled_by": "packmother-hrenna",
+   "feel": "Standing stones, drums, campfires, and a hundred voices howling, hooting and singing.",
+   "spots": [
+    {
+     "name": "The stone ring",
+     "what": "Where the clans meet and judgments are given.",
+     "keeper": "moot-judge-whisper"
+    },
+    {
+     "name": "The wolfkin fires",
+     "what": "Packmother Hrenna's camp.",
+     "keeper": "packmother-hrenna"
+    },
+    {
+     "name": "The bearkin hollow",
+     "what": "Honey, slow talk and old grudges.",
+     "keeper": "grath-ironhide"
+    },
+    {
+     "name": "The riddle stone",
+     "what": "Elder Thistledown's seat.",
+     "keeper": "elder-thistledown"
+    }
+   ],
+   "services": [
+    "Guides through the Thornwood",
+    "Trade in pelts, honey and herbs",
+    "A place at a clan fire (if invited)"
+   ],
+   "customs": [
+    "Wagers are binding. Gifts are expected. Outsiders speak last."
+   ],
+   "law": "The moot-judge's ruling is final; the clans enforce it themselves.",
+   "rumours": [
+    "The wolfkin are split over the Hand.",
+    "Grath started the clan feud as a cub.",
+    "Thistledown's stick is a map.",
+    "Whisper favours the wolfkin.",
+    "A wolfkin pack has been seen with red handprints.",
+    "The spring Moot will choose whether to join the war."
+   ],
+   "troubles": [
+    "Two cubs from feuding clans have run off together.",
+    "Hrenna bets the party they can't win the long silence.",
+    "A Highmere poacher's snares are found inside the stone ring."
+   ],
+   "note": ""
+  },
+  {
+   "place": "rimeford",
+   "kind": "log-walled town",
+   "size": "About 1,500 frostlanders and frost orcs",
+   "ruled_by": "sigrun-halde",
+   "feel": "Wood smoke, snow, mead and wet fur; a great hall with dragon-headed gables.",
+   "spots": [
+    {
+     "name": "The Jarl's hall",
+     "what": "Feasts, judgments and the war band.",
+     "keeper": "sigrun-halde"
+    },
+    {
+     "name": "The Elk's Rest",
+     "what": "Mead hall and the warmest beds in the north.",
+     "keeper": "old-torfi"
+    },
+    {
+     "name": "Steelbreath's forge",
+     "what": "Axes, spears and cold-forged steel.",
+     "keeper": "ragna-steelbreath"
+    },
+    {
+     "name": "The ice-shrine",
+     "what": "Gorrak reads the ice here.",
+     "keeper": "ice-speaker-gorrak"
+    },
+    {
+     "name": "The skald's bench",
+     "what": "Sagas for a cup of mead.",
+     "keeper": "skald-hallvard"
+    }
+   ],
+   "services": [
+    "Beds and mead at the Elk's Rest",
+    "Cold-weather gear and furs",
+    "Guides north (Yrsa One-Mitt, when in town)",
+    "Smithing"
+   ],
+   "customs": [
+    "Strangers are offered mead at the gate; refusing is an insult.",
+    "Oaths are sworn on the Jarl's grandmother's sword."
+   ],
+   "law": "The Jarl's word. Feuds can be settled by duel; killing a guest is the worst crime there is.",
+   "rumours": [
+    "Half the outlaws are the Jarl's cousins.",
+    "Eira meets outlaws in the woods.",
+    "Grimhild's lights burned on the Cairnfields.",
+    "Hale has a room at the Elk's Rest.",
+    "The Watchtower's dead walk toward Rimeford.",
+    "Gorrak knows something about the Wyrm he won't say."
+   ],
+   "troubles": [
+    "A guest is found dead in the Elk's Rest, and a party member is accused.",
+    "Eira asks the party to come with her to meet the outlaws, without her mother knowing.",
+    "The wolves are inside the walls."
+   ],
+   "note": ""
+  },
+  {
+   "place": "whitethorn-hall",
+   "kind": "frost elf hall",
+   "size": "About 120 frost elves and their servants",
+   "ruled_by": "ysmeine-whitethorn",
+   "feel": "Silence, ice, ink and old paper; white thorn hedges frozen into sculpture.",
+   "spots": [
+    {
+     "name": "The great library",
+     "what": "The Watch's records, and many older.",
+     "keeper": "aelith-snowmere"
+    },
+    {
+     "name": "The Lady's hall",
+     "what": "Formal audiences, rarely granted.",
+     "keeper": "ysmeine-whitethorn"
+    },
+    {
+     "name": "The steward's office",
+     "what": "Visitors, supplies and the Hall's accounts.",
+     "keeper": "steward-odric-pale"
+    },
+    {
+     "name": "The frost guard",
+     "what": "A small, bored, excellent guard.",
+     "keeper": "frostwarden-kael"
+    }
+   ],
+   "services": [
+    "Research in the library (with permission)",
+    "Guest rooms (cold)",
+    "Copies of old records"
+   ],
+   "customs": [
+    "Visitors speak softly. Fire is kept only in the guest wing."
+   ],
+   "law": "The Lady's justice: quiet, absolute, and usually banishment.",
+   "rumours": [
+    "Records are going missing.",
+    "The steward gambles.",
+    "Kael loved the Watchtower's captain.",
+    "The Lorekeeper knows how to command the Sealgate Warden.",
+    "The Lady knows more than she says.",
+    "The Hall's ice never melts, even in summer."
+   ],
+   "troubles": [
+    "A record the party needs was sold last week; the buyer is in Rimeford.",
+    "Kael challenges a party fighter to a duel 'for practice'.",
+    "A guest-wing fire spreads toward the library."
+   ],
+   "note": ""
+  },
+  {
+   "place": "port-saltmere",
+   "kind": "port city",
+   "size": "About 9,000 people of every lineage",
+   "ruled_by": "ysolde-brine",
+   "feel": "Gulls, tar, fish, spices and a hundred languages on the docks.",
+   "spots": [
+    {
+     "name": "The harbor office",
+     "what": "Berths, permits and the harbormistress.",
+     "keeper": "ysolde-brine"
+    },
+    {
+     "name": "The customs house",
+     "what": "Duties, seizures and Fennimore Slate.",
+     "keeper": "fennimore-slate"
+    },
+    {
+     "name": "The Drowned Rat",
+     "what": "Sailors' tavern with a parrot and rooms upstairs.",
+     "keeper": "madam-coralie"
+    },
+    {
+     "name": "The Saltmere Arms",
+     "what": "The good inn, with the best kitchen on the coast.",
+     "keeper": "barnaby-gills"
+    },
+    {
+     "name": "Oakes's shipyard",
+     "what": "Ships built and mended.",
+     "keeper": "bastian-oakes"
+    },
+    {
+     "name": "The Tide shrine",
+     "what": "Calloway's old order, under a cloud.",
+     "keeper": "mother-pelagia"
+    },
+    {
+     "name": "The pearl market",
+     "what": "Pearls, coral and Saltreach silk.",
+     "keeper": "siva-danesh"
+    },
+    {
+     "name": "The Gull Company's berth",
+     "what": "Captain Quell's ship and crew.",
+     "keeper": "mara-quell"
+    },
+    {
+     "name": "The harbor steps",
+     "what": "Where everyone passes, and Mungo sees them.",
+     "keeper": "old-salt-mungo"
+    }
+   ],
+   "services": [
+    "Passage by sea along the coast",
+    "Rooms at the Drowned Rat or the Saltmere Arms",
+    "Ship repairs",
+    "Pearls, silk and imported goods"
+   ],
+   "customs": [
+    "Sailors toss a copper to the harbor for every safe voyage.",
+    "Nobody whistles on a ship."
+   ],
+   "law": "Harbor law: the harbormistress for the docks, the customs-master for goods, the town watch for the rest. Wrecking is hanged.",
+   "rumours": [
+    "The harbormistress's brother runs with the wreckers.",
+    "Barnaby buys stolen gull eggs.",
+    "Oakes is building a ship for the west.",
+    "Blackwake's ghost ship was seen in the fog.",
+    "Calloway trained at the Tide shrine.",
+    "Pearls from the Brinemaw's lair are sold here."
+   ],
+   "troubles": [
+    "A customs seizure turns out to be a crate of red gold; someone wants it back tonight.",
+    "Mungo offers to tell the party Blackwake's story for a drink, and then won't stop.",
+    "A brawl in the Drowned Rat spills onto the party's table."
+   ],
+   "note": ""
+  },
+  {
+   "place": "the-reefward",
+   "kind": "reef town",
+   "size": "About 1,000 tidekin, half above water and half below",
+   "ruled_by": "pearl-speaker-ommu",
+   "feel": "Waves, singing coral, kelp and salt; homes grown from living reef.",
+   "spots": [
+    {
+     "name": "The pearl hall",
+     "what": "Where Ommu speaks for the reefkin.",
+     "keeper": "pearl-speaker-ommu"
+    },
+    {
+     "name": "The reef guard",
+     "what": "Sharkkin guards on the outer reef.",
+     "keeper": "captain-thresh"
+    },
+    {
+     "name": "The coral garden",
+     "what": "Healing and song.",
+     "keeper": "coral-singer-lumi"
+    },
+    {
+     "name": "Bess's shell market",
+     "what": "Trade above and below the water.",
+     "keeper": "barnacle-bess"
+    }
+   ],
+   "services": [
+    "Healing (underwater, with a breath charm)",
+    "Pearls and coral",
+    "Diving guides"
+   ],
+   "customs": [
+    "Visitors are given a breath charm and must return it before leaving.",
+    "Never anchor on living coral."
+   ],
+   "law": "Reef law: harm to the reef is repaid in work. Wreckers caught on the reef are given to the sea.",
+   "rumours": [
+    "Ommu feeds the Brinemaw.",
+    "Thresh wants to kill it.",
+    "Lumi can sing it calm.",
+    "Bess trades with the wreckers.",
+    "The coral sang back to a scholar.",
+    "Anchors are breaking the reef faster than Lumi can heal it."
+   ],
+   "troubles": [
+    "A breath charm fails underwater.",
+    "Thresh asks the party to help him hunt the Brinemaw behind Ommu's back.",
+    "A wreckers' longboat drops anchor on the reef at night."
+   ],
+   "note": ""
+  },
+  {
+   "place": "gullcry-aerie",
+   "kind": "cliff aerie",
+   "size": "About 200 eaglekin, falconkin and hawkin",
+   "ruled_by": "eyrie-mother-kesska",
+   "feel": "Wind, gull-cry, salt spray and rope ladders; nests carved into the cliff.",
+   "spots": [
+    {
+     "name": "The eyrie-mother's ledge",
+     "what": "Kesska's nest and council.",
+     "keeper": "eyrie-mother-kesska"
+    },
+    {
+     "name": "The ladder-foot",
+     "what": "The only way up for those without wings.",
+     "keeper": "old-feathers"
+    },
+    {
+     "name": "The sky-watch",
+     "what": "Lookouts with spyglasses, day and night.",
+     "keeper": "skywatch-kett"
+    }
+   ],
+   "services": [
+    "Sky-watch reports (for favors)",
+    "Messages carried by air"
+   ],
+   "customs": [
+    "Climbers must be invited; uninvited ladders are cut."
+   ],
+   "law": "The eyrie-mother's ruling; thieves are carried out to sea and dropped in the shallows.",
+   "rumours": [
+    "Eggs have been stolen from the cliffs.",
+    "Kett saw the Hand's ships first.",
+    "Old Feathers cuts ladders.",
+    "A chef in Saltmere buys eggs.",
+    "The aerie could see the whole coast for the Guild.",
+    "Storms are coming earlier this year."
+   ],
+   "troubles": [
+    "The party's ladder is cut halfway up.",
+    "Kett begs to fly with the party on a job.",
+    "A fledgling is stuck on a ledge below the nests."
+   ],
+   "note": ""
+  },
+  {
+   "place": "wreckers-cove",
+   "kind": "smugglers' hideout",
+   "size": "About 80 wreckers, smugglers and their families",
+   "ruled_by": "sallow-jack",
+   "feel": "Salvaged hulls, cook fires, false lanterns and the smell of tar and fear.",
+   "spots": [
+    {
+     "name": "Jack's hulk",
+     "what": "The captain's quarters in an upturned ship.",
+     "keeper": "sallow-jack"
+    },
+    {
+     "name": "The store-hull",
+     "what": "Salvage, stolen cargo and the ledger.",
+     "keeper": "gilly-ninefingers"
+    },
+    {
+     "name": "The lamp ledge",
+     "what": "Where the false lights are swung.",
+     "keeper": "pip-lampboy"
+    },
+    {
+     "name": "The paymaster's tent",
+     "what": "The Hand's man, and his red gold.",
+     "keeper": "mr-red"
+    }
+   ],
+   "services": [
+    "Stolen goods at low prices",
+    "Passage on a smuggler's boat (no questions)"
+   ],
+   "customs": [
+    "Everyone takes a share of a wreck, even the children."
+   ],
+   "law": "Jack's law, and the Hand's money. Informers are drowned.",
+   "rumours": [
+    "Jack owes the Hand more than he can pay.",
+    "Gilly keeps the Hand's ledger.",
+    "Mr. Red has a brother in Highmere.",
+    "Blackwake's ghost is looking for Jack.",
+    "Pip wants to go home.",
+    "The cove has a sea-tunnel the Guild doesn't know about."
+   ],
+   "troubles": [
+    "Pip slips the party a note: 'take me with you'.",
+    "Gilly offers the ledger for a pardon, tonight only.",
+    "A storm brings a real wreck in, with survivors, and the wreckers argue about what to do with them."
+   ],
+   "note": "A hostile settlement: the party is only welcome in disguise or under Jack's protection."
+  },
+  {
+   "place": "cinderhold",
+   "kind": "citadel city",
+   "size": "About 6,000 ember dwarves and ash orcs",
+   "ruled_by": "ruuk-embermantle",
+   "feel": "Black stone, red light, forge heat, sulfur and drums; glass windows in every color.",
+   "spots": [
+    {
+     "name": "The Forge-thane's hall",
+     "what": "Ember dwarf court and judgments.",
+     "keeper": "ruuk-embermantle"
+    },
+    {
+     "name": "The war-chief's fire",
+     "what": "Ash orc council around a fire that never goes out.",
+     "keeper": "war-chief-askra"
+    },
+    {
+     "name": "The citadel gate",
+     "what": "The guard and its captain.",
+     "keeper": "durra-embermantle"
+    },
+    {
+     "name": "The glassworks",
+     "what": "Glass armor, lenses and art.",
+     "keeper": "ilka-glassbright"
+    },
+    {
+     "name": "The glass market",
+     "what": "Trinkets, some genuine.",
+     "keeper": "slag-tobbs"
+    },
+    {
+     "name": "The drake pens",
+     "what": "Young drakes, chained and furious.",
+     "keeper": "drake-wrangler-skarn"
+    },
+    {
+     "name": "The ancestor fire",
+     "what": "Ash orc shrine and the elder's seat.",
+     "keeper": "ash-shaman-ghora"
+    },
+    {
+     "name": "The cisterns",
+     "what": "Water, measured and guarded.",
+     "keeper": "water-warden-ibbet"
+    }
+   ],
+   "services": [
+    "Glass armor (when Ilka has scales)",
+    "Smithing and fire-salts",
+    "Rooms in the travellers' hall",
+    "Water (sold by the cup in summer)"
+   ],
+   "customs": [
+    "Water is shared before food. A guest who wastes water is shown the gate."
+   ],
+   "law": "Two laws: the Forge-thane's for dwarves, the war-chief's for orcs, and a joint court for everything between.",
+   "rumours": [
+    "Kell Ashgrip was innocent.",
+    "Skarn sells drake eggs.",
+    "The cisterns are drying.",
+    "Vhar is Askra's brother.",
+    "Ghora foresaw a betrayal.",
+    "Half the 'Cinderhold glass' is made in Highmere."
+   ],
+   "troubles": [
+    "A drake breaks out of the pens.",
+    "An ash orc and an ember dwarf both claim the party's help in the same dispute.",
+    "Ibbet catches someone poisoning a cistern."
+   ],
+   "note": ""
+  },
+  {
+   "place": "smokeveil",
+   "kind": "hidden town",
+   "size": "About 500 smokeborn and their herds",
+   "ruled_by": "herd-mother-ashra",
+   "feel": "Steam, goats, smoke and silence; houses that are hard to see even up close.",
+   "spots": [
+    {
+     "name": "The herd-mother's fold",
+     "what": "Ashra's home and council.",
+     "keeper": "herd-mother-ashra"
+    },
+    {
+     "name": "The smoke-reader's vent",
+     "what": "Vesh reads the smoke here.",
+     "keeper": "smoke-reader-vesh"
+    },
+    {
+     "name": "The vent-paths",
+     "what": "Tunnels and steam vents, kept clear.",
+     "keeper": "smoke-tender-whist"
+    },
+    {
+     "name": "The high pastures",
+     "what": "Goats and herders.",
+     "keeper": "korr-herder"
+    }
+   ],
+   "services": [
+    "Guides across the ash",
+    "Goat cheese, wool and smoked meat"
+   ],
+   "customs": [
+    "Strangers are led in blindfolded; the way in is a secret."
+   ],
+   "law": "The herd-mother decides. Those who betray the valley are cast out into the smoke.",
+   "rumours": [
+    "The children dream of fire.",
+    "Vesh likes the Wyrm's dreams.",
+    "Ashra dreams of fire too.",
+    "A vent leads into Kharrow.",
+    "Outcasts want to come home.",
+    "Something in the smoke is calling names."
+   ],
+   "troubles": [
+    "A sleepwalking child walks past the party into the smoke.",
+    "Whist is trapped in a collapsed vent.",
+    "An outcast asks the party to plead his case to Ashra."
+   ],
+   "note": ""
+  },
+  {
+   "place": "lanternfall",
+   "kind": "underground city",
+   "size": "About 5,000 deep elves, deep dwarves and cavefoot",
+   "ruled_by": "nyx-veyl",
+   "feel": "Glowing fungus lanterns, a black lake, dripping water, whispers and spore-scent.",
+   "spots": [
+    {
+     "name": "The Speaker's terrace",
+     "what": "Lanternfall's council above the lake.",
+     "keeper": "nyx-veyl"
+    },
+    {
+     "name": "The Deepwarden's barracks",
+     "what": "The city guard.",
+     "keeper": "holt-gravelbeard"
+    },
+    {
+     "name": "The lake ferry",
+     "what": "The only way to the far shore.",
+     "keeper": "orrin-glimmerdeep"
+    },
+    {
+     "name": "The archive",
+     "what": "Fungus-ink books and maps of the deep.",
+     "keeper": "vael-duskmere"
+    },
+    {
+     "name": "The Glowing Cup",
+     "what": "Mushroom ale and surface gossip.",
+     "keeper": "grub-foamcap"
+    },
+    {
+     "name": "Coldforge's smithy",
+     "what": "Deep-glass and iron.",
+     "keeper": "durgan-coldforge"
+    },
+    {
+     "name": "The lamplighters' tunnels",
+     "what": "Every lamp in the city, kept lit.",
+     "keeper": "lamplighter-tibb"
+    },
+    {
+     "name": "The Deep Market",
+     "what": "Open once a year to the surface.",
+     "keeper": "ysolt-shardseller"
+    }
+   ],
+   "services": [
+    "Rooms at the Glowing Cup",
+    "Deep-glass blades and tools",
+    "Maps of the Underdeep",
+    "Ferry across the lake (fare: a good answer)"
+   ],
+   "customs": [
+    "Surface visitors carry a lit lantern at all times; walking dark is for those who belong.",
+    "Stories are currency."
+   ],
+   "law": "The Speaker's council judges; the Deepwarden enforces. Breaking a lamp is a serious crime.",
+   "rumours": [
+    "The Speaker hides a shard in her palm.",
+    "Holt trades with the Hand.",
+    "Ysolt sells lattice shards.",
+    "The Echo King steals voices.",
+    "The archive has a map of the Lattice.",
+    "The lake has no bottom."
+   ],
+   "troubles": [
+    "A lamp goes out and the street goes dark around the party.",
+    "Orrin asks the party a question nobody has ever answered.",
+    "A lattice thrall walks into the Glowing Cup and says a party member's name."
+   ],
+   "note": ""
+  },
+  {
+   "place": "crimson-peaks",
+   "kind": "war camp (Act IV only)",
+   "size": "Up to 2,000 Guild fighters, Free Companies and allies",
+   "ruled_by": "odessa-graymantle",
+   "feel": "Tents, banners, smithies, mud, red snow, and the slow rumble of the Wyrm breathing.",
+   "spots": [
+    {
+     "name": "The command tent",
+     "what": "Maps, orders and the marshal.",
+     "keeper": "odessa-graymantle"
+    },
+    {
+     "name": "The healers' tents",
+     "what": "Wounds, bandages and Sister Marigold.",
+     "keeper": "sister-marigold"
+    },
+    {
+     "name": "The Free Companies' lines",
+     "what": "Mercenaries, dice and dubious loyalty.",
+     "keeper": "hollis-grey"
+    },
+    {
+     "name": "The sutler's cart",
+     "what": "Everything a soldier needs, at war prices.",
+     "keeper": "sutler-pockets"
+    }
+   ],
+   "services": [
+    "Healing",
+    "Supplies (Highmere prices +50%)",
+    "Training with the Free Companies"
+   ],
+   "customs": [
+    "Each company flies its banner; a fallen banner must be recovered before nightfall."
+   ],
+   "law": "Military law under the marshal. Desertion is the worst crime; theft from the camp is next.",
+   "rumours": [
+    "The Free Companies took Hand coin too.",
+    "Marigold was a Hand priestess.",
+    "The marshal wants Venn's job.",
+    "Pockets is Ozzie's cousin.",
+    "The Wyrm breathes slower at night.",
+    "A deserter knows the Sealgate's weak stone."
+   ],
+   "troubles": [
+    "A company's banner is stolen in the night.",
+    "Supplies are being sold to the Hand from inside the camp.",
+    "A Free Company captain asks the party to settle a dispute over pay before it turns into a mutiny."
+   ],
+   "note": "Appears when Act IV opens (season week 39)."
+  }
+ ]
 }

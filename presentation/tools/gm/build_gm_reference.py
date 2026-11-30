@@ -94,12 +94,25 @@ if os.path.exists(WORLD):
     PN = {pl['slug']: pl['name'] for pl in world['places']}
     def cname(cid):
         return CREATURES.get(cid, {}).get('name', cid)
+    PEOPLE = {n['id']: n['name'] for n in world.get('npcs', [])}
+    PEOPLE.update({c['id']: c['name'] for c in json.load(open(P('cards', 'cards.json'), encoding='utf-8'))['cards'] if c['kind'] == 'npc'})
+    TOWN = {t['place']: t for t in world.get('settlements', [])}
+    def town_guide(t):
+        who = lambda i: PEOPLE.get(i, i)
+        parts = [f"### Town guide: {t['kind']}", f"**Size:** {t['size']} · **Ruled by:** {who(t['ruled_by'])}", f"*{t['feel']}*",
+                 '**Where to go:**\n' + '\n'.join(f"- **{sp['name']}**: {sp['what']}" + (f" ({who(sp['keeper'])})" if sp['keeper'] else '') for sp in t['spots']),
+                 '**Services:** ' + '; '.join(t['services']), '**Customs:** ' + ' '.join(t['customs']), f"**Law:** {t['law']}",
+                 '**Rumours (d6):**\n' + '\n'.join(f"{i + 1}. {r}" for i, r in enumerate(t['rumours'])),
+                 '**Small troubles:**\n' + '\n'.join(f"- {x}" for x in t['troubles'])]
+        if t.get('note'): parts.insert(1, f"*{t['note']}*")
+        return '\n\n'.join(parts)
     for pl in world['places']:
         body = '\n\n'.join(x for x in [f"*{pl['summary']}*", pl.get('lore') or '', f"**Threat:** {pl['threat']}" if pl.get('threat') else '',
                                        '**Creatures here:** ' + ', '.join(cname(c) for c in pl.get('creatures', [])) if pl.get('creatures') else '',
                                        '**People:** ' + ', '.join(pl.get('npcs', [])) if pl.get('npcs') else '',
                                        '**Quests that start here:** ' + ', '.join(QT.get(h, h) for h in pl.get('hooks', [])) if pl.get('hooks') else '',
-                                       '' if pl.get('discovered') else '*Hidden from players until a session reveals it.*'] if x)
+                                       '' if pl.get('discovered') else '*Hidden from players until a session reveals it.*',
+                                       town_guide(TOWN[pl['slug']]) if pl['slug'] in TOWN else ''] if x)
         add('place', pl['name'], body, f"{RNAME.get(pl['region'], '')} · {pl['kind']}" + ('' if pl.get('discovered') else ' · hidden'),
             [RNAME.get(pl['region'], ''), pl['kind'], pl.get('status', '')], {'region': pl['region'], 'slug': pl['slug']}, id_=f"place:{pl['slug']}")
     for q in world['quests']:

@@ -273,7 +273,7 @@ NPCS = [
       "To find out why the children are dreaming of fire.",
       "The smoke shows her the Wyrm's dreams, and she's starting to like them.",
       "tpl-hedge-mage", ["smokeveils-missing"]),
-    N("tamsin-glassbright", "Tamsin Glassbright", "cinderlands", "cinderhold", "Master glassblower",
+    N("ilka-glassbright", "Ilka Glassbright", "cinderlands", "cinderhold", "Master glassblower",
       "A soot-streaked human with leather gloves, singed eyebrows and a laugh like a bell.",
       "Cheerful, loud, very proud of her work.",
       "Glassback scales and cinder beetle shells for her finest work.",

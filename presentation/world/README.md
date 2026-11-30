@@ -15,6 +15,8 @@ Missing Caravan script are untouched; the 28 new creatures use the v0.3 balance 
 | `data/events.py` | Twelve monthly world events every table can join |
 | `data/creatures_more.py` | 53 more creatures (every region now has 12-21 kinds, each with a named rare) and 10 NPC fight templates |
 | `data/npcs.py` | 53 people: character cards (look, manner, wants, secret, how they fight) for every named person and new travellers |
+| `data/npcs_towns.py` | 78 townsfolk: the people who run each settlement's inns, shops, gates and temples (Highmere's shopkeepers from the Market Quarter guide) |
+| `data/settlements.py` | 22 town guides: size, ruler, feel, spots and who runs them, services, customs, law, six rumours and three small troubles |
 | `data/encounters.py` | The off-script encounter table (d20) and each region's strange sights |
 | `build_world.py` | Checks everything and writes `world.json`, `world_creatures.json` and `supabase/world_season1.sql` |
 | `draw_map.py` | Draws the atlas (`map/*.svg`), the site's terrain art and `src/lib/worldGeo.ts` |

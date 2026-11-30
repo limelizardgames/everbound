@@ -19,6 +19,10 @@ from places import PLACES                            # noqa: E402
 from creatures import CREATURES                      # noqa: E402
 from creatures_more import MORE_CREATURES, TEMPLATES  # noqa: E402
 from npcs import NPCS                                # noqa: E402
+from npcs_towns import TOWNSFOLK                     # noqa: E402
+from settlements import SETTLEMENTS                  # noqa: E402
+
+NPCS = NPCS + TOWNSFOLK
 from encounters import SIGHTS                        # noqa: E402
 
 CREATURES = CREATURES + MORE_CREATURES + TEMPLATES
@@ -95,6 +99,21 @@ def main():
         if n["fights_as"] not in tpl_ids: errors.append(f"npc {n['id']}: template {n['fights_as']} unknown")
         for h in n["hooks"]:
             if h not in quest_ids: errors.append(f"npc {n['id']}: hook {h} unknown")
+    # town guides: a real place, and every ruler and keeper is a real person (a new card or an approved NPC card)
+    people = set(npc_ids) | {cid for cid, c in existing.items() if c["kind"] == "npc"}
+    seen = set()
+    for t in SETTLEMENTS:
+        if t["place"] not in place_ids: errors.append(f"settlement {t['place']}: unknown place"); continue
+        if t["place"] in seen: errors.append(f"settlement {t['place']}: listed twice")
+        seen.add(t["place"])
+        for who in [t["ruled_by"]] + [sp["keeper"] for sp in t["spots"] if sp["keeper"]]:
+            if who not in people: errors.append(f"settlement {t['place']}: {who} has no card")
+        if len(t["rumours"]) != 6: errors.append(f"settlement {t['place']}: needs 6 rumours")
+    # every card's name joins its place's people list (keeping the names places.py already had)
+    for p in PLACES:
+        for n in NPCS:
+            if n["place"] == p["slug"] and not any(x.startswith(n["name"]) or n["name"].startswith(x) for x in p["npcs"]):
+                p["npcs"].append(n["name"])
     for rid in SIGHTS:
         if rid not in region_ids: errors.append(f"sights: unknown region {rid}")
 
@@ -160,14 +179,14 @@ def main():
     world = {"version": "season-1-draft", "generated": "2026-11-30", "realm": REALM, "factions": FACTIONS,
              "acts": ACTS, "flags": WORLD_FLAGS, "regions": regions_out, "places": PLACES, "quests": QUESTS,
              "creatures": CREATURES, "events": EVENTS, "board": board, "npcs": NPCS,
-             "encounters": {"sights": SIGHTS, "rares": rares}}
+             "encounters": {"sights": SIGHTS, "rares": rares}, "settlements": SETTLEMENTS}
     (HERE / "world.json").write_text(json.dumps(world, indent=1, ensure_ascii=False))
     (HERE / "world_creatures.json").write_text(json.dumps({"_format": "Same card format as presentation/cards/cards.json. Draft, v0.3 level-1 numbers.", "cards": CREATURES}, indent=1, ensure_ascii=False))
     (ROOT / "supabase" / "world_season1.sql").write_text(sql(world))
 
     print(f"{len(REGIONS)} regions · {len(PLACES)} places ({sum(not p['existing'] for p in PLACES)} new) · "
           f"{len(QUESTS)} quests ({sum(q['status'] == 'scripted' for q in QUESTS)} scripted, {sum(q['sessions'] for q in QUESTS)} sessions) · "
-          f"{len(CREATURES) - len(TEMPLATES)} new creatures + {len(TEMPLATES)} NPC templates · {len(NPCS)} people · {len(WORLD_FLAGS)} counters · {len(EVENTS)} events · {len(contracts.BOARDS)} contract boards")
+          f"{len(CREATURES) - len(TEMPLATES)} new creatures + {len(TEMPLATES)} NPC templates · {len(NPCS)} people · {len(SETTLEMENTS)} town guides · {len(WORLD_FLAGS)} counters · {len(EVENTS)} events · {len(contracts.BOARDS)} contract boards")
     for a in ACTS:
         qs = [q for q in QUESTS if q["act"] == a["n"]]
         print(f"  Act {a['n']}: {len(qs)} quests, {sum(q['sessions'] for q in qs)} sessions, weeks {a['weeks']['opens']}-{a['weeks']['target_end']}")
