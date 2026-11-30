@@ -74,7 +74,7 @@ A record of what the founders have decided, so the other documents can be checke
 | Portraits | Three paint attempts a day per account. Repaints come only from GM-granted special cosmetics earned in play (2026-11-29). |
 | GM Table | Each session has a GM Table screen: check-in, walk-ins, party stats, the quest script, the foe and initiative tracker, and one search across the rules and bestiary. Walk-ins are allowed, seated as pay-at-table. Once anyone is checked in, only checked-in adventurers get live sheets (2026-11-29). |
 | World population (Season 1) | Approved for beta as enough for now: 87 new creatures (12 to 21 kinds per region, each region with a named rare), 10 NPC fight templates, 131 people with character cards, 22 town guides, and a d20 encounter table per region. More can be added after beta testing. Creature stats follow the balance proposal and change with it (2026-11-30). |
-| Crafting direction | Crafting happens on the website, plus quick crafting at the table. The best crafted gear sits just below top loot. Gathering professions are added. Small crafts are instant and big ones take real time. The details are in the Crafting and Gathering Proposal (draft) (2026-11-30). |
+| Crafting direction | Crafting happens on the website, plus quick crafting at the table. The best crafted gear sits just below top loot. Small crafts are instant and big ones take real time. Everyone can dabble in every profession, with progression only in a chosen number of them. Gathering is open to everyone, with bonuses when it ties to a profession. Players can invent their own recipes, checked against the core rules for feasibility. Two more crafting professions and two more gathering roles are added. The details are in the Crafting and Gathering Proposal (draft) (2026-11-30). |
 
 ## Still open <span class="badge draft">DRAFT</span>
 
@@ -84,4 +84,4 @@ A record of what the founders have decided, so the other documents can be checke
 | Seat price, playtest date, legal documents | EB-10 |
 | Season 1 world (Caldreth): the realm and premise, Brother Calloway as the Hollow Prophet, the act pacing weeks, contract gold and renown, event rewards, Act IV as a ten-week war | `presentation/world/`, the atlas doc |
 | Balance proposal v0.3 (creature numbers) | `presentation/tools/balance/` |
-| Crafting and gathering details: slots (2 crafting + 1 gathering), gathering tiers and DCs, crafting times, quick crafts, signature items, materials and the first 66 recipes | Crafting and Gathering Proposal (Claude doc) |
+| Crafting and gathering details: number of specializations (2 proposed), Tailoring and Runescribing, Fishing and Salvaging, gathering tiers, tie bonus and DCs, swapping (apprenticeship once per act proposed), the Recipe Workshop budget, crafting times, quick crafts, signature items, materials and the first 91 recipes | Crafting and Gathering Proposal (Claude doc) |

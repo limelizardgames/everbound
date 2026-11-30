@@ -1339,3 +1339,20 @@ Don't edit the migration, `characterTypes.ts`, `characterActions.ts`, or anythin
 **Next / open:**
 - **Owner:** review the proposal and its decisions list (everything marked ✎).
 - **After approval:** item rarity and durability per item (Phase 5 gear part), then crafting and gathering on the site, then the GM Table Gather & Craft panel.
+
+### 2026-11-30 11:33 CT — Claude (cloud session, via desktop app)
+**Task:** Owner (11:29): "Let's make 'regular' professions so that everyone can 'dabble' in all of the professions but then only allow progression in a chosen amount. Also I think the gathering should be for everyone just bonus aspects if 'tied' to a profession that makes sense. I would also like players to be able to work on crafting their own recipes similar to how I would like new 'skills' based on players own ingenuity, albeit still checked against the core game mechanics for feasibility so they aren't overboard. Let's add a couple more gathering roles and a couple more profession roles. Maybe a potential to swap these professions later on (give me ideas on how to best incorporate that aspect or your recommendations on whether not to)."
+**Done:**
+- Revised the Crafting and Gathering Proposal (claude.ai/artifact/BxgA9xatSowQNPC8fij4Qd):
+  - **Professions:** 7 crafting professions (+ Tailoring, Runescribing); everyone dabbles to skill 3 and specializes in 2, with banked XP.
+  - **Gathering:** 5 roles (+ Fishing, Salvaging), open to everyone with skills 1-10 and a tie bonus for matching specializations.
+  - **Swapping:** four options compared; recommended an apprenticeship with a town master once per act, the old skill sleeping, plus a free swap each season.
+  - **Recipe Workshop:** inventors need skill 4; budget table and effect list; a trial craft; Senior GM review; named recipes and recipe scrolls. Noted it can be the model for player-invented skills.
+  - **Materials:** updated for the new roles.
+  - **Recipes:** 13 Tailoring and 12 Runescribing added (91 in all).
+  - **Decisions list:** updated.
+- Updated EB-12: the crafting-direction row, and the Still-open details row.
+**Changed (pushed to `main`):** `presentation/pdf_src/EB-12_Decisions_Log.md`, `LOG.md`.
+**Next / open:**
+- **Owner:** review the 11 decisions in the proposal, including how many specializations and which swap option.
+- **Tailoring master:** a new NPC in Highmere's Market Quarter is needed if the apprenticeship option is chosen.
