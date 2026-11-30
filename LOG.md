@@ -1382,3 +1382,33 @@ Don't edit the migration, `characterTypes.ts`, `characterActions.ts`, or anythin
 **Next / open:**
 - **Owner:** confirm masters and signatures, swapping through masters, licences and rediscovery, and a Tailoring master NPC.
 - **Then build:** per-item rarity and durability first (Phase 5).
+
+### 2026-11-30 13:41 CT — Claude (cloud session, via desktop app)
+**Task:** Owner (13:33) answered the four crafting questions: "1. I think is fine. 2. That's fine 3. I agree with you. 4. Add it." The approved points: masters and signature recipes; swapping through masters; licences and rediscovery with the original name kept; and a Tailoring master. He asked for a new character sheet page for crafting, and for the player-facing pages to be updated so players can choose. Next project after this: printable books that compile everything, like the race and lineage book.
+**Done:**
+- **EB-12:** new row "Crafting masters and invention ownership" (Approved, 2026-11-30). The crafting details are now fully approved.
+- **Tailoring master:** Maren Silverstitch, the Silver Needle, in Highmere. Added to `npcs_towns.py` and Highmere's town guide. World and GM reference rebuilt (132 people).
+- **Rules doc:** `Everbound_Crafting_and_Gathering_v0.1.md`, a markdown export of the approved crafting doc.
+- **Player guide:** new `Everbound_Choosing_Your_Crafts_v0.1_draft.md`:
+  - the professions, with suggested pairs for each class;
+  - gathering, masters, swapping, inventing and quick crafts;
+  - what page 3 of the sheet holds.
+  - The Players' Guide "Craft and trade" bullet now links to it.
+- **Character sheet page 3:** "Crafts, gathering and masters" in `sheet.js` (site, builder and print):
+  - 7 professions with specialization ticks and 10-box skill tracks, with seals before skills 4 (Journeyman) and 7 (Master);
+  - 5 gathering skills starting at 1, with the tie bonus;
+  - masters' marks and signature recipes, invented recipes, licences held, and materials.
+  - It renders as write-in blanks until the site passes `opts.crafting`; then it fills in, shades the locked boxes and ticks the ties.
+  - Checked at 1100px and 390px with no overflow. The print PDF is exactly 3 Letter pages.
+- **Paper sheet:** `build_sheet.py` builds a matching 3rd page. Profession boxes on page 2 were replaced with a pointer to page 3. The blank sheet was rebuilt.
+- **Wording:** "two pages" changed to "three" in the builder print hint and dialog, the sheet preview, How it works, the Test Pilot Quick Start and the sheet design brief.
+- tsc, lint and the site build all pass.
+**Changed (pushed to `main`):** `presentation/pdf_src/EB-12_Decisions_Log.md`, `presentation/world/data/npcs_towns.py`, `presentation/world/data/settlements.py`, `presentation/world/world.json`, `supabase/functions/gm-reference/reference.json`, `presentation/docs/Everbound_Crafting_and_Gathering_v0.1.md` (new), `presentation/docs/Everbound_Choosing_Your_Crafts_v0.1_draft.md` (new), `presentation/docs/Everbound_Players_Guide_v0.1_draft.md`, `presentation/docs/Everbound_Test_Pilot_Quick_Start_v0.1_draft.md`, `presentation/builder/sheet.js`, `presentation/builder/app.js`, `presentation/builder/sheet-preview.html`, `presentation/builder/design/SHEET_DESIGN_BRIEF.md`, `presentation/tools/sheets/build_sheet.py`, `presentation/sheets/Everbound_Character_Sheet.html`, `src/app/(site)/how-it-works/page.tsx`, `LOG.md`.
+**Next / open:**
+- **Website Workshop and How it works §7:** these still describe the old two-slot professions. Update them when the crafting backend is built, which needs the owner's go-ahead. Planned order:
+  1. Per-item rarity and durability (Phase 5).
+  2. Professions with dabbling, specializations, gathering, marks and journey errands.
+  3. The Recipe Workshop, with licences and rediscovery.
+  4. The GM Table Gather & Craft panel.
+  5. Pass `crafting` into `GuildRecord` so page 3 fills in.
+- **Next project (owner):** printable books that compile the rules, like the race and lineage book.

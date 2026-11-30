@@ -29,6 +29,7 @@ SETTLEMENTS = [
        ("Fenlow's Fletchery", "Arrows, traps and trail gear by the north gate.", "sabine-fenlow"),
        ("The Chapel of the Bell", "Healing and blessings; the door is never locked.", "sister-odile"),
        ("The Magpie's Nest", "Curiosities, maps and second-hand goods.", "tamsin-quickfingers"),
+       ("The Silver Needle", "Robes, cloaks and fine clothes; the Journeyman master of Tailoring.", "maren-silverstitch"),
        ("The Watch-house", "City Watch, cells and the lost-and-found.", "marek-dunholt"),
        ("The Merchants' Council", "Counting-house on the market square; permits and taxes.", "ambrose-dellacourt"),
        ("North Gate stables", "Horses, mules and the daily coach to Emberfall and the Crossroads.", "josiah-tillet"),

@@ -56,6 +56,13 @@ TOWNSFOLK = [
       "She fences for the Silver Spurs and knows Dana Thorne's debts to the coin.",
       "tpl-duelist"),
 
+    N("maren-silverstitch", "Maren Silverstitch", "heartlands", "highmere", "Tailor, the Silver Needle; Journeyman master of Tailoring",
+      "A tall, sharp-eyed woman with a pincushion on her wrist and a measuring tape always around her neck.",
+      "Precise and dry-humored. Judges people by their hems. Warms instantly to anyone who notices good stitching.",
+      "Moth-silk from the Thornwood, and an apprentice with patience.",
+      "She sews the Guild's ceremonial banners, and has been asked to sew a red-hand banner too. She took the job to find out who ordered it.",
+      "tpl-townsfolk", new=True),
+
     # ================================================================ Highmere: the rest of the city
     N("marek-dunholt", "Captain Marek Dunholt", "heartlands", "highmere", "Captain of the City Watch",
       "A grey-moustached veteran in a blue tabard, keys and a whistle at his belt.",

@@ -1,4 +1,4 @@
-/* Everbound character sheet: the Guild Record. Renders the same two pages on screen and for print.
+/* Everbound character sheet: the Guild Record. Renders the same three pages on screen and for print (page 3: crafts, gathering and masters; pass opts.crafting to fill it).
    render(d, play, opts) -> HTML string. d = rules-engine derive() result; play = the player's at-the-table marks. */
 (function (root) {
   'use strict';
@@ -116,7 +116,75 @@
     <div class="notes"><span>Notes, allies, rivals and quests</span><p>${esc(st.notes || '')}</p></div></div>
   <footer class="rf">Between sessions: your GM raises your level as you earn XP. Level up to spend new Skill and Racial Points; attributes rise at levels 4 and 8. HP, Recovery Dice and once-per-fight uses reset at check-in.</footer>
 </section>`;
-    return `<div class="record">${page1}${page2}</div>`;
+    const page3 = craftPage(b, opts.crafting || {});
+    return `<div class="record">${page1}${page2}${page3}</div>`;
+  }
+
+  const CRAFTS = [
+    ['blacksmithing', 'Blacksmithing', 'Metal weapons, medium and heavy armor, shields'],
+    ['leatherworking', 'Leatherworking', 'Light armor, packs, snare and climbing kits'],
+    ['tailoring', 'Tailoring', 'Cloth armor, robes, cloaks, pouches'],
+    ['alchemy', 'Alchemy', 'Draughts, antidotes, bombs, salves, elixirs'],
+    ['cooking', 'Cooking', 'Well Fed meals, party meals'],
+    ['artificing', 'Artificing', 'Spell foci, trinkets, charms, wards'],
+    ['runescribing', 'Runescribing', 'Scrolls, maps, runes for your gear'],
+  ];
+  const GATHER = [
+    ['mining', 'Mining', 'Ore, stone, crystal, gems', ['blacksmithing', 'artificing']],
+    ['herbalism', 'Herbalism', 'Herbs, roots, moss, fungus', ['tailoring', 'alchemy', 'cooking']],
+    ['skinning', 'Skinning', 'Hide, bone, scale, silk', ['leatherworking', 'tailoring']],
+    ['fishing', 'Fishing', 'Fish, ink, shells, pearls', ['alchemy', 'cooking']],
+    ['salvaging', 'Salvaging', 'Old iron, relics, runestones', ['blacksmithing', 'artificing', 'runescribing']],
+  ];
+  const CRAFT_NAME = Object.fromEntries(CRAFTS.map(([k, n]) => [k, n]));
+
+  // Ten skill boxes; a seal before 4 and 7 marks where a master's mark is needed.
+  function track(skill, locked) {
+    let out = '<span class="trk">';
+    for (let i = 1; i <= 10; i++) {
+      if (i === 4 || i === 7) out += `<i class="gate" title="Master's mark needed">${i === 4 ? 'J' : 'M'}</i>`;
+      out += `<b class="${i <= skill ? 'on' : ''}${locked && i > 3 ? ' lock' : ''}"></b>`;
+    }
+    return out + '</span>';
+  }
+  const blankRows = (list, n, cols) => list.concat(Array.from({ length: Math.max(0, n - list.length) }, () => null))
+    .map((r) => `<tr>${cols.map((f) => `<td>${r ? esc(f(r) ?? '') : ''}</td>`).join('')}</tr>`).join('');
+
+  function craftPage(b, c) {
+    const known = !!(c.professions || c.gathering);
+    const prof = {};
+    for (const p of c.professions || []) prof[p.key] = p;
+    const specs = CRAFTS.filter(([k]) => prof[k] && prof[k].specialized).map(([k]) => k);
+    const rows = CRAFTS.map(([k, n, makes]) => {
+      const p = prof[k] || {};
+      const spec = !!p.specialized;
+      return `<tr class="${spec ? 'spec' : ''}"><td class="ck"><span class="chk ${spec ? 'on' : ''}"></span></td><td><b>${n}</b></td><td class="mut mk">${makes}</td><td>${track(p.skill || 0, known && !spec)}</td><td class="mut gt">${GATHER.filter((g) => g[3].includes(k)).map((g) => g[1]).join(', ')}</td></tr>`;
+    }).join('');
+    const gath = GATHER.map(([k, n, what, ties]) => {
+      const skill = (c.gathering && c.gathering[k]) || 1;
+      const tied = ties.filter((t) => specs.includes(t));
+      return `<tr><td><b>${n}</b></td><td class="mut wh">${what}</td><td>${track(skill, false)}</td><td class="tie"><span class="chk ${tied.length ? 'on' : ''}"></span>${tied.length ? esc(tied.map((t) => CRAFT_NAME[t]).join(', ')) : ''}</td></tr>`;
+    }).join('');
+    const marks = blankRows(c.marks || [], 4, [(m) => CRAFT_NAME[m.craft] || m.craft, (m) => m.tier, (m) => m.master, (m) => m.signature]);
+    const inv = blankRows(c.inventions || [], 3, [(r) => r.name, (r) => CRAFT_NAME[r.craft] || r.craft, (r) => r.sharing]);
+    const lic = blankRows(c.licences || [], 3, [(r) => r.name, (r) => r.inventor]);
+    return `<section class="page p3">${corners}
+  <header class="rh">${crest()}<div class="rt">${esc(b.name || 'Adventurer')} · Crafts, gathering and masters</div><div class="gcard">Specializations <b class="gold">${known ? specs.length : '__'} / 2</b></div></header>
+  <div class="box"><h3>Professions <small>tick your two specializations · everyone can reach skill 3 in every craft</small></h3>
+    <table class="crafts"><thead><tr><th class="ck">Spec</th><th>Profession</th><th class="mk">Makes</th><th>Skill <span class="lg"><i class="gate">J</i> Journeyman mark · <i class="gate">M</i> Master mark</span></th><th class="gt">Gathering tie</th></tr></thead><tbody>${rows}</tbody></table></div>
+  <div class="box"><h3>Gathering <small>everyone starts at 1 · skill 1–3 takes Common materials, 4–6 Uncommon, 7–10 Rare</small></h3>
+    <table class="gath"><thead><tr><th>Role</th><th class="wh">Gathers</th><th>Skill</th><th>Tied to a specialization <span class="lg">+2 on checks, +1 of every haul</span></th></tr></thead><tbody>${gath}</tbody></table></div>
+  <div class="box"><h3>Masters' marks <small>and the signature recipe each one taught you</small></h3>
+    <table class="wr"><thead><tr><th>Craft</th><th>Mark</th><th>Master, place</th><th>Signature recipe</th></tr></thead><tbody>${marks}</tbody></table></div>
+  <div class="two">
+    <div class="box"><h3>Recipes I invented <small>from skill 4</small></h3>
+      <table class="wr"><thead><tr><th>Recipe</th><th>Craft</th><th>Shared as</th></tr></thead><tbody>${inv}</tbody></table></div>
+    <div class="box"><h3>Licences held <small>recipes bought or given</small></h3>
+      <table class="wr"><thead><tr><th>Recipe</th><th>Inventor</th></tr></thead><tbody>${lic}</tbody></table></div>
+  </div>
+  <div class="box mats"><h3>Materials and notes <small>what's in your pack to craft with</small></h3><p>${esc(c.notes || '')}</p></div>
+  <footer class="rf">Quick craft: during a Breather, make one small thing from your pack (specialists +2); the GM marks the materials used. Bigger work is timed and done on the website. Swap a specialization through a master, at most once per act; the old one sleeps at skill 3.</footer>
+</section>`;
   }
 
   const CSS = `
@@ -221,11 +289,43 @@
 .record .story .qa{display:grid;grid-template-columns:1fr 1fr;gap:4px 12px} .record .story span{font:700 8pt "Cinzel",serif;color:var(--plum)} .record .story p{margin:0 0 2px;min-height:26px;border-bottom:1px solid var(--line);font-size:9pt;white-space:pre-wrap}
 .record .story .notes p{min-height:57px}
 .record .p2>.story{margin-top:5px}
+.record .p3 .two{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.record .p3 td{vertical-align:middle}
+.record .p3 .mut.sm,.record .p3 .sm{font-size:8pt;line-height:1.15}
+.record .p3 .crafts td{padding-top:4px;padding-bottom:4px}
+.record .p3 .crafts tr.spec td{background:#e9d3a733}
+.record .p3 .crafts .ck{width:.32in;text-align:center}
+.record .p3 .crafts .mk{font-size:8.5pt;max-width:2in}
+.record .p3 .crafts .gt,.record .p3 .wh{font-size:8.5pt}
+.record .p3 th{white-space:nowrap}
+.record .p3 .wr td{overflow-wrap:normal}
+.record .p3 .chk{display:inline-block;width:11px;height:11px;border:1.3px solid #9b784e;border-radius:2px;background:#fff7e6;vertical-align:-1px;margin-right:4px;position:relative}
+.record .p3 .chk.on::after{content:"✓";position:absolute;left:0;right:0;top:-3px;text-align:center;font:700 11px/1 Georgia,serif;color:var(--plum)}
+.record .p3 .trk{display:inline-flex;align-items:center;gap:2px;white-space:nowrap}
+.record .p3 .trk b{width:11px;height:11px;border:1.2px solid #9b784e;border-radius:2px;background:#fff7e6;display:inline-block}
+.record .p3 .trk b.on{background:var(--plum);border-color:var(--plum)}
+.record .p3 .trk b.lock{background:repeating-linear-gradient(135deg,#fff7e6 0 2px,#dcc49c 2px 3px)}
+.record .p3 .gate{display:inline-grid;place-items:center;width:12px;height:12px;border-radius:50%;background:#8c2f2a;color:#f9dfaa;font:700 7pt/1 "Cinzel",Georgia,serif;font-style:normal;margin:0 1px}
+.record .p3 th .lg{font:italic 400 7.5pt "Crimson Pro",Georgia,serif;color:#5f4937;letter-spacing:0;margin-left:6px}
+.record .p3 th .lg .gate{width:10px;height:10px;font-size:6pt;vertical-align:1px}
+.record .p3 .gath td{padding-top:3px;padding-bottom:3px}
+.record .p3 .gath .tie{font-size:8.5pt}
+.record .p3 .wr td{height:22px;border-bottom:1px solid var(--line);font-size:9pt}
+.record .p3 .two>.box{display:flex;flex-direction:column;gap:3px}
+.record .p3 .mats{flex:1;display:flex;flex-direction:column;min-height:1.2in}
+.record .p3 .mats p{flex:1;margin:0;white-space:pre-wrap;font-size:9pt;background:repeating-linear-gradient(to bottom,transparent 0 21px,var(--line) 21px 22px)}
 .record .empty{color:#6b503c;font-style:italic;text-align:center}
 @media screen and (max-width:700px){
   .record .page{min-height:0;padding:18px 16px;gap:10px}
   .record .page::before{inset:6px}.record .folio-corners{display:none}
-  .record .two,.record .p2 .two{grid-template-columns:1fr}
+  .record .two,.record .p2 .two,.record .p3 .two{grid-template-columns:1fr}
+  .record .p3 .crafts .mk,.record .p3 .crafts .gt,.record .p3 .wh,.record .p3 th .lg{display:none}
+  .record .p3 th{white-space:normal}
+  .record .p3 th.ck,.record .p3 td b{white-space:nowrap;overflow-wrap:normal}
+  .record .p3 .trk{gap:1px}
+  .record .p3 .trk b{width:9px;height:9px}
+  .record .p3 .gate{width:10px;height:10px;font-size:6pt}
+  .record .p3 td{padding-left:2px;padding-right:2px}
   .record .hall{grid-template-columns:1fr 1fr;gap:10px 8px}
   .record .hall .arch{grid-column:1/-1;grid-row:1;max-width:2.3in}
   .record .hall .col{grid-row:2;gap:6px}
@@ -249,7 +349,7 @@
   body{margin:0;padding:0;background:#fff!important}
   .record{display:block;print-color-adjust:exact;-webkit-print-color-adjust:exact}
   .record .page{width:8.5in;min-height:10.99in;height:10.99in;box-shadow:none;margin:0;break-inside:avoid-page;padding-top:.31in;padding-bottom:.28in;gap:6px}
-  .record .p1{break-after:page}
+  .record .p1,.record .p2{break-after:page}
   .record button{cursor:default}
   .record .hpbtns{display:none}
   .record .box{padding-top:4px;padding-bottom:4px}

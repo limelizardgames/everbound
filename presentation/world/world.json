@@ -1650,6 +1650,7 @@
     "Sabine Fenlow",
     "Sister Odile",
     "Tamsin Quickfingers",
+    "Maren Silverstitch",
     "Captain Marek Dunholt",
     "Councillor Ambrose Dellacourt",
     "Registrar Mott Fairweather",
@@ -13983,6 +13984,22 @@
    "draft": true
   },
   {
+   "id": "maren-silverstitch",
+   "kind": "npc",
+   "name": "Maren Silverstitch",
+   "region": "heartlands",
+   "place": "highmere",
+   "role": "Tailor, the Silver Needle; Journeyman master of Tailoring",
+   "look": "A tall, sharp-eyed woman with a pincushion on her wrist and a measuring tape always around her neck.",
+   "manner": "Precise and dry-humored. Judges people by their hems. Warms instantly to anyone who notices good stitching.",
+   "wants": "Moth-silk from the Thornwood, and an apprentice with patience.",
+   "secret": "She sews the Guild's ceremonial banners, and has been asked to sew a red-hand banner too. She took the job to find out who ordered it.",
+   "fights_as": "tpl-townsfolk",
+   "hooks": [],
+   "new": true,
+   "draft": true
+  },
+  {
    "id": "marek-dunholt",
    "kind": "npc",
    "name": "Captain Marek Dunholt",
@@ -15302,6 +15319,11 @@
      "name": "The Magpie's Nest",
      "what": "Curiosities, maps and second-hand goods.",
      "keeper": "tamsin-quickfingers"
+    },
+    {
+     "name": "The Silver Needle",
+     "what": "Robes, cloaks and fine clothes; the Journeyman master of Tailoring.",
+     "keeper": "maren-silverstitch"
     },
     {
      "name": "The Watch-house",

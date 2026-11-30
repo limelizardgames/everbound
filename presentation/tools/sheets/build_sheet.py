@@ -1,10 +1,10 @@
-"""Build the Everbound character sheet (2 pages, US Letter).
+"""Build the Everbound character sheet (3 pages, US Letter).
 
 Usage:  python3 presentation/tools/sheets/build_sheet.py            -> blank sheet
         python3 presentation/tools/sheets/build_sheet.py pregens    -> one filled sheet per character in sheets/pregens.json
 Writes: presentation/sheets/Everbound_Character_Sheet.html (blank)
         presentation/sheets/Everbound_Pregens.html (filled, if pregens.json exists)
-Print at 100% scale, double-sided (flip on long edge) for one sheet of paper per character.
+Print at 100% scale, double-sided (flip on long edge): pages 1-2 on one sheet, page 3 (crafts) on a second.
 """
 import html, json, os, sys
 
@@ -109,7 +109,7 @@ def sheet(c=None):
       <h4>Belt <span class="mut">(quick action to use; grey = no slot)</span></h4><div class="belts">{belt_html}</div>
       <h4>Pack</h4>{pack_html}
       <div class="row"><div class="box w3"><div class="v">{e(c.get("materials"))}</div><div class="l">Crafting materials and essences</div></div></div>
-      <div class="row">{box("Profession 1 · skill (1–10)", c.get("prof1"), "w2")}{box("Profession 2 · skill (1–10)", c.get("prof2"), "w2")}</div>
+      <div class="mut small">Professions, gathering and masters' marks: page 3.</div>
     </div>
     <div class="right">
       <h4>Skill Points (SP) <span class="mut">class tree and specialization, 1 each</span></h4>
@@ -126,6 +126,54 @@ def sheet(c=None):
   </div>
   <div class="row"><div class="box w6 notes"><div class="v">{e(c.get("notes"))}</div><div class="l">Notes, backstory, allies, rivals, quests</div></div></div>
   <footer>Between sessions: level up (SP, RP, attributes at 4 and 8) · run errands · craft · trade on the Auction Hall · book Guild Trials. HP, Recovery Dice and uses reset at check-in.</footer>
+</section>''' + crafts_page(c)
+
+CRAFTS = [('Blacksmithing', 'Metal weapons, medium/heavy armor, shields', 'Mining, Salvaging'),
+          ('Leatherworking', 'Light armor, packs, snare and climbing kits', 'Skinning'),
+          ('Tailoring', 'Cloth armor, robes, cloaks, pouches', 'Herbalism, Skinning'),
+          ('Alchemy', 'Draughts, antidotes, bombs, salves, elixirs', 'Herbalism, Fishing'),
+          ('Cooking', 'Well Fed meals, party meals', 'Fishing, Herbalism'),
+          ('Artificing', 'Spell foci, trinkets, charms, wards', 'Mining, Salvaging'),
+          ('Runescribing', 'Scrolls, maps, runes for your gear', 'Salvaging')]
+GATHER = [('Mining', 'Ore, stone, crystal, gems'), ('Herbalism', 'Herbs, roots, moss, fungus'), ('Skinning', 'Hide, bone, scale, silk'),
+          ('Fishing', 'Fish, ink, shells, pearls'), ('Salvaging', 'Old iron, relics, runestones')]
+
+def track(filled=0):
+    out = ''
+    for i in range(1, 11):
+        if i in (4, 7):
+            out += f'<i class="gate">{"J" if i == 4 else "M"}</i>'
+        out += '■' if i <= filled else '□'
+    return f'<span class="trk">{out}</span>'
+
+def crafts_page(c):
+    rows = ''.join(f'<tr><td class="ck">□</td><td><b>{n}</b></td><td class="mut">{m}</td><td>{track()}</td><td class="mut">{g}</td></tr>' for n, m, g in CRAFTS)
+    gath = ''.join(f'<tr><td><b>{n}</b> <span class="mut">{w}</span></td><td>{track(1)}</td><td class="ck">□</td></tr>' for n, w in GATHER)
+    blank = lambda cols, n: ''.join('<tr>' + '<td></td>' * cols + '</tr>' for _ in range(n))
+    return f'''
+<section class="page">
+  <header><div class="logo">EVERBOUND</div><div class="ttl">{e(c.get("name")) or "Crafts, gathering and masters"}</div><div class="card">Specializations: ___ / 2</div></header>
+  <h4>Professions <span class="mut">(tick your two specializations; everyone can reach skill 3 in every craft. <b>J</b> = Journeyman master's mark needed for skill 4, <b>M</b> = Master's mark for skill 7)</span></h4>
+  <table class="crafts"><tr><th>Spec</th><th>Profession</th><th>Makes</th><th>Skill</th><th>Gathering tie</th></tr>{rows}</table>
+  <div class="cols">
+    <div class="half">
+      <h4>Gathering <span class="mut">(everyone starts at 1)</span></h4>
+      <table class="crafts"><tr><th>Role</th><th>Skill</th><th>Tied</th></tr>{gath}</table>
+      <div class="mut small">Skill 1–3 takes Common materials, 4–6 Uncommon, 7–10 Rare. Tied to a specialization: +2 on checks, +1 of every haul.</div>
+    </div>
+    <div class="half">
+      <h4>Masters' marks <span class="mut">(and the signature recipe each taught)</span></h4>
+      <table class="wr"><tr><th>Craft</th><th>Mark</th><th>Master, place</th><th>Signature recipe</th></tr>{blank(4, 5)}</table>
+    </div>
+  </div>
+  <div class="cols">
+    <div class="half"><h4>Recipes I invented <span class="mut">(from skill 4)</span></h4>
+      <table class="wr"><tr><th>Recipe</th><th>Craft</th><th>Shared as</th></tr>{blank(3, 4)}</table></div>
+    <div class="half"><h4>Licences held <span class="mut">(recipes bought or given)</span></h4>
+      <table class="wr"><tr><th>Recipe</th><th>Inventor</th></tr>{blank(2, 4)}</table></div>
+  </div>
+  <div class="row"><div class="box w6 notes"><div class="v">{e(c.get("materials"))}</div><div class="l">Materials and notes</div></div></div>
+  <footer>Quick craft: during a Breather, make one small thing from your pack (specialists +2); the GM marks the materials used. Bigger work is timed and done on the website. Swap a specialization through a master, at most once per act; the old one sleeps at skill 3.</footer>
 </section>'''
 
 CSS = '''
@@ -163,6 +211,10 @@ td { border-bottom: 1px solid #e3dcd2; padding: 1.6pt 3pt; vertical-align: top; 
 .circ { letter-spacing: 1pt; } .faint { color: #cfc6b9; }
 .ref { margin-top: 8pt; border: 1px solid #b8ad9e; border-radius: 4pt; padding: 5pt 6pt; background: #fbf8f2; font-size: 7.2pt; line-height: 1.5; }
 .notes { min-height: 1.3in; flex: 1; } .page > .row:last-of-type { flex: 1; } .notes .v { font-size: 8pt; font-weight: 400; }
+.half { flex: 1; min-width: 0; }
+.crafts td { height: 0.27in; vertical-align: middle; font-size: 7.5pt; } .crafts .ck { text-align: center; font-size: 10pt; }
+.trk { font-size: 10pt; letter-spacing: 1pt; white-space: nowrap; } .gate { font-style: normal; font-size: 6pt; font-weight: 700; color: #fff; background: #8c2f2a; border-radius: 50%; padding: 0 2.5pt; margin: 0 1pt; vertical-align: 2pt; letter-spacing: 0; }
+.wr td { height: 0.27in; }
 footer { margin-top: auto; font-size: 7pt; color: #4a1d3f; border-top: 1px solid #b8ad9e; padding-top: 3pt; }
 '''
 

@@ -13,7 +13,7 @@ All paths are in `presentation/` in the repo. Open each `.html` page in a browse
 | Item | File | How many |
 |---|---|---|
 | Player Quick-Start (8 pages; the last page is a cheat sheet) | `docs/Everbound_Quick_Start_v0.1_draft.md` (also inside the Playtest Packet) | 1 per player, or 1 to share plus a cheat sheet each |
-| Character sheet (2 pages) | `sheets/Everbound_Character_Sheet.html` | 1 per player + 2 spare |
+| Character sheet (3 pages) | `sheets/Everbound_Character_Sheet.html` | 1 per player + 2 spare |
 | Ability Bar cards | `cards/Everbound_Ability_Bars.html` | the class each player picks (print all six) |
 | Race, lineage and class comparison | `docs/Everbound_Character_Options_v0.1_draft.md` (in the Packet) | 1–2 to pass around |
 | Player Battle Guide | `docs/Everbound_Player_Battle_Guide_v0.1_draft.md` (in the Packet) | 1 to pass around |

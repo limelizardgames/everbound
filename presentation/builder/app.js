@@ -468,7 +468,7 @@ async function inlineArt(html) {
   return html.replace(re, (m) => ART_CACHE[m] || m);
 }
 function printableHTML() {
-  return `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>${esc(S.b.name || 'Adventurer')} · Everbound sheet</title><link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Crimson+Pro:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet"><style>body{margin:0;background:#3a3f4a;padding:20px}.hint{max-width:8.5in;margin:0 auto 12px;color:#eee;font:14px system-ui,sans-serif}@media print{.hint{display:none}body{padding:0;background:#fff}}${SH.CSS}</style></head><body><p class="hint">Print this page (Ctrl+P or ⌘P): two Letter pages, “Background graphics” on.</p>${SH.render(d, {}, { portrait: S.portrait, questions: D.backstory.questions })}</body></html>`;
+  return `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>${esc(S.b.name || 'Adventurer')} · Everbound sheet</title><link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Crimson+Pro:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet"><style>body{margin:0;background:#3a3f4a;padding:20px}.hint{max-width:8.5in;margin:0 auto 12px;color:#eee;font:14px system-ui,sans-serif}@media print{.hint{display:none}body{padding:0;background:#fff}}${SH.CSS}</style></head><body><p class="hint">Print this page (Ctrl+P or ⌘P): three Letter pages, “Background graphics” on.</p>${SH.render(d, {}, { portrait: S.portrait, questions: D.backstory.questions })}</body></html>`;
 }
 async function download() {
   if (HOST) {
@@ -482,7 +482,7 @@ async function download() {
   let dl = null;
   try { dl = window.claude && window.claude.use ? await window.claude.use('downloads') : null; } catch (e) { dl = null; }
   const name = (S.b.name || 'Adventurer').replace(/[^\w\- ]+/g, '').trim().replace(/\s+/g, '_') + '_Everbound_Sheet.html';
-  if (!dl) { dialog(`<h2>Printable sheet</h2><p>Downloads aren’t available in this view. On the site, this button opens the print dialog with the two-page sheet ready.</p><button class="btn" data-close>Close</button>`); return; }
+  if (!dl) { dialog(`<h2>Printable sheet</h2><p>Downloads aren’t available in this view. On the site, this button opens the print dialog with the three-page sheet ready.</p><button class="btn" data-close>Close</button>`); return; }
   try { await dl.save({ filename: name, data: new Blob([await inlineArt(printableHTML())], { type: 'text/html' }) }); toast('Saved ' + name + '. Open it and print: two Letter pages.'); }
   catch (e) { toast('The download was cancelled.'); }
 }
