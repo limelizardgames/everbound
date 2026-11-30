@@ -1279,3 +1279,24 @@ Don't edit the migration, `characterTypes.ts`, `characterActions.ts`, or anythin
 - **Crafting talk with the owner.** Gear & Crafting §10 (quality roll, essences, push the forge, salvage) is Approved but not built: the site's craft RPC still makes fixed items.
   - Regional materials named on the new cards (moth-silk, obsidian, deep-glass, coral and others) aren't items yet.
 - **Art:** 87 new creature cards need pictures.
+
+### 2026-11-30 11:07 CT — Claude (cloud session, via desktop app)
+**Task:** Owner (11:00): "Let's finish the population of the game. I think the added creatures are good for now, make sure to still populate with NPCs too. If need be we can start working on building out each area that has 'towns' or 'gatherings' of people before we build out how many NPCs in each area. Areas that are just out in the wild I believe are fine with the ones you added such as the peddler. Once we finish this aspect and I approve then we will focus on the crafting."
+**Done (draft until the owner approves):**
+- **22 town guides** (`settlements.py`): every city, town, village, hold, aerie, moot and hideout, plus the Act IV war camp.
+  - Each gives size, ruler, feel, spots and who runs them, services, customs, law, six rumours (d6) and three small troubles.
+  - Wild places, roads and dungeons rely on the encounter tables instead.
+- **78 townsfolk** (`npcs_towns.py`): 131 people with cards in all.
+  - Highmere's nine Market Quarter shopkeepers are carded with their guide descriptions unchanged.
+  - Secrets link the people across towns.
+  - Renamed Tamsin Glassbright to Ilka Glassbright (clashed with Tamsin Quickfingers).
+- **Build checks:** every ruler and keeper has a card (new or approved), every town has six rumours, and each place's people list now includes its cards.
+- **GM Table:** each place's search entry now includes its town guide.
+- **Docs:** the atlas page shows town guides; the plan doc has a "Towns and gatherings" table.
+**Changed (pushed to `main`, db22334):**
+- New: `presentation/world/data/npcs_towns.py`, `settlements.py`.
+- Changed: `presentation/world/data/npcs.py`, `build_world.py`, `README.md`, `world.json`, `presentation/tools/gm/build_gm_reference.py`, `supabase/functions/gm-reference/reference.json`, `LOG.md`.
+- No database or site-code change.
+**Next / open:**
+- **Owner:** approve the population (87 creatures, 131 people, 22 town guides). Then crafting: ask the owner the four crafting questions again.
+- **Art:** 87 creature cards.
