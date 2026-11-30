@@ -1140,3 +1140,35 @@ Don't edit the migration, `characterTypes.ts`, `characterActions.ts`, or anythin
 - Owner runs the SQL and tries the GM Table with the TEST character and session. The cleanup script already removes TEST foes, because they cascade with the session.
 - ChatGPT: sync this folder to `main` (see 11:57).
 - Optional: Healing Draught item text.
+
+### 2026-11-29 18:37 CT — Claude (cloud session, via desktop app)
+**Task:** Owner (18:11): "I would like for the fights to be a bit harder … every enemy died instantly. Start working on a better balance of the creature and enemy stats compared to what we already have for the characters."
+**Findings (simulator, 2,000 runs per fight, four level-1 adventurers):**
+- Today a routine fight costs the party about 23% of its HP.
+- At the burned bridge, half the bandits and archers drop to the first hit.
+- The Bestiary's scaling rule stops at level 4 and never raises Guard. From level 5 up, nobody goes down even in hard fights.
+**Proposal (draft, nothing applied; the creature cards are Approved in EB-12):** doc "Everbound Creature Balance Proposal v0.2" (claude.ai/artifact/JbK2B22NF5i7aKrGmBr7MW).
+- Tier changes:
+  - Minion: +3 HP, +1 Guard.
+  - Standard: +5 HP, +1 Guard, +1 to hit, +1 damage.
+  - Elite: +5 HP, +1 Guard, +1 to hit, +3 damage.
+  - Boss: −3 HP per adventurer, +1 Guard, +2 to hit, +1 damage, and one attack per two adventurers. This replaces the boss crowd rule.
+  - Standard, Elite and Boss signature DCs: +1.
+  - Critters and the Wyrm: unchanged.
+- Hard finale budget: 2.5 points per adventurer instead of 3.
+- New level 1–10 scaling table:
+  - HP: +8% per level.
+  - Guard, to hit and DCs: +1 every two levels.
+  - Damage per level: Minion +1, Standard +1.5, Elite +2, Boss +1.
+- Result: routine fights cost 34–43% of party HP at every level, and hard fights cost 47–61%. Fights run about one round longer.
+**Changed (pushed to `main`; tools only, no site or database change):**
+- `presentation/tools/balance/` (new): `combat_sim.py`, `proposal_v0.2.json`, `apply_proposal.py`, `proposed_creatures.json`, `report.py`, `results.json`, `README.md`.
+- `LOG.md`.
+**Next / open:**
+- **Owner:** approve or adjust the targets, tier changes, boss rule, budget and scaling table (checklist at the end of the doc).
+- **After approval (Claude):**
+  - update the 27 cards in `presentation/cards/cards.json` and the Bestiary (roster, budget, scaling, boss rule; Rusk's roster line, ghouls 27 HP at L3, gatekeeper 86 HP for four L2 players);
+  - record the decision in EB-12;
+  - rerun `build_gm_reference.py` and push;
+  - optionally add a party-level box to the GM Table that scales foes as they're added.
+- ChatGPT: sync the device folder to `main` (see 11:57).

@@ -1,0 +1,58 @@
+{
+ "_tiers": {
+  "Minion": {
+   "hp_add": 3,
+   "guard": 1
+  },
+  "Standard": {
+   "hp_add": 5,
+   "guard": 1,
+   "atk": 1,
+   "dmg": 1
+  },
+  "Elite": {
+   "hp_add": 5,
+   "guard": 1,
+   "atk": 1,
+   "dmg": 3
+  },
+  "Boss": {
+   "hp_add": -3,
+   "guard": 1,
+   "atk": 2,
+   "dmg": 1,
+   "attacks": "half-party"
+  }
+ },
+ "_scaling": {
+  "Minion": {
+   "hp_pct": 0.08,
+   "guard": 0.5,
+   "atk": 0.5,
+   "dmg": 1.0,
+   "extra_dmg": 1.0
+  },
+  "Standard": {
+   "hp_pct": 0.08,
+   "guard": 0.5,
+   "atk": 0.5,
+   "dmg": 1.5,
+   "extra_dmg": 1.5
+  },
+  "Elite": {
+   "hp_pct": 0.08,
+   "guard": 0.5,
+   "atk": 0.5,
+   "dmg": 2.0,
+   "extra_dmg": 2.0
+  },
+  "Boss": {
+   "hp_pct": 0.08,
+   "guard": 0.5,
+   "atk": 0.5,
+   "dmg": 1.0,
+   "extra_dmg": 1.0
+  }
+ },
+ "_about": "Everbound creature balance proposal (2026-11-29, Claude). _tiers = level-1 changes to every card of that tier; _scaling = per level above 1. Critters and the Crimson Wyrm are unchanged."
+}

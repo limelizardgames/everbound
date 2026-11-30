@@ -1,0 +1,2078 @@
+{
+ "bandit": {
+  "name": "Bandit",
+  "tier": "Minion",
+  "changed": true,
+  "gm": {
+   "tier": "Minion",
+   "level": 1,
+   "hp": "12",
+   "guard": 13,
+   "move": "6",
+   "init": "+1",
+   "resists": [
+    "+2",
+    "+1",
+    "+1",
+    "0",
+    "0",
+    "−1"
+   ],
+   "actions": [
+    "Cudgel +4, 1d6+2."
+   ],
+   "traits": [
+    "Wants tolls and live witnesses, not corpses.",
+    "On a failed morale check, surrenders and hands over its weapon."
+   ],
+   "morale": "Checks",
+   "weak": "",
+   "resistant": "",
+   "loot": [
+    "Ashwood Timber",
+    "Light weapon"
+   ],
+   "notes": "Works in pairs. Breaks fast once its captain falls."
+  },
+  "old": {
+   "tier": "Minion",
+   "level": 1,
+   "hp": "9",
+   "guard": 12,
+   "move": "6",
+   "init": "+1",
+   "resists": [
+    "+2",
+    "+1",
+    "+1",
+    "0",
+    "0",
+    "−1"
+   ],
+   "actions": [
+    "Cudgel +4, 1d6+2."
+   ],
+   "traits": [
+    "Wants tolls and live witnesses, not corpses.",
+    "On a failed morale check, surrenders and hands over its weapon."
+   ],
+   "morale": "Checks",
+   "weak": "",
+   "resistant": "",
+   "loot": [
+    "Ashwood Timber",
+    "Light weapon"
+   ],
+   "notes": "Works in pairs. Breaks fast once its captain falls."
+  }
+ },
+ "bandit-archer": {
+  "name": "Bandit Archer",
+  "tier": "Minion",
+  "changed": true,
+  "gm": {
+   "tier": "Minion",
+   "level": 1,
+   "hp": "10",
+   "guard": 14,
+   "move": "6",
+   "init": "+2",
+   "resists": [
+    "0",
+    "+2",
+    "+1",
+    "0",
+    "+1",
+    "−1"
+   ],
+   "actions": [
+    "Shortbow +4, range 16/32, 1d6+2.",
+    "Knife +3, 1d4+1."
+   ],
+   "traits": [
+    "Uses broken cart wheels for half cover (+2 Guard) until flanked."
+   ],
+   "morale": "Checks",
+   "weak": "",
+   "resistant": "",
+   "loot": [
+    "Ashwood Timber",
+    "Bow"
+   ],
+   "notes": "Shoots whoever is closest to the captain."
+  },
+  "old": {
+   "tier": "Minion",
+   "level": 1,
+   "hp": "7",
+   "guard": 13,
+   "move": "6",
+   "init": "+2",
+   "resists": [
+    "0",
+    "+2",
+    "+1",
+    "0",
+    "+1",
+    "−1"
+   ],
+   "actions": [
+    "Shortbow +4, range 16/32, 1d6+2.",
+    "Knife +3, 1d4+1."
+   ],
+   "traits": [
+    "Uses broken cart wheels for half cover (+2 Guard) until flanked."
+   ],
+   "morale": "Checks",
+   "weak": "",
+   "resistant": "",
+   "loot": [
+    "Ashwood Timber",
+    "Bow"
+   ],
+   "notes": "Shoots whoever is closest to the captain."
+  }
+ },
+ "rusk": {
+  "name": "Rusk",
+  "tier": "Elite",
+  "changed": true,
+  "gm": {
+   "tier": "Elite",
+   "level": 1,
+   "hp": "39",
+   "guard": 15,
+   "move": "6",
+   "init": "+2",
+   "resists": [
+    "+3",
+    "+2",
+    "+2",
+    "+1",
+    "+1",
+    "+3"
+   ],
+   "actions": [
+    "Sabre +6, 1d8+6.",
+    "Rally (quick action, once per fight): one ally within 6 squares who hears him gets Edge on its next attack before Rusk's next turn."
+   ],
+   "traits": [
+    "Surrender offer: Oswin's safe release in exchange for safe passage.",
+    "Checks morale only when his own leader falls (he has none here) or when forced by a Command check."
+   ],
+   "morale": "Elite",
+   "weak": "",
+   "resistant": "",
+   "loot": [
+    "Sabre",
+    "Shield",
+    "Torn Caravan Ledger (story item, bound on pickup)"
+   ],
+   "notes": "His ledger and Oswin matter more than his HP. Spared, he can become an informant."
+  },
+  "old": {
+   "tier": "Elite",
+   "level": 1,
+   "hp": "34",
+   "guard": 14,
+   "move": "6",
+   "init": "+2",
+   "resists": [
+    "+3",
+    "+2",
+    "+2",
+    "+1",
+    "+1",
+    "+3"
+   ],
+   "actions": [
+    "Sabre +5, 1d8+3.",
+    "Rally (quick action, once per fight): one ally within 6 squares who hears him gets Edge on its next attack before Rusk's next turn."
+   ],
+   "traits": [
+    "Surrender offer: Oswin's safe release in exchange for safe passage.",
+    "Checks morale only when his own leader falls (he has none here) or when forced by a Command check."
+   ],
+   "morale": "Elite",
+   "weak": "",
+   "resistant": "",
+   "loot": [
+    "Sabre",
+    "Shield",
+    "Torn Caravan Ledger (story item, bound on pickup)"
+   ],
+   "notes": "His ledger and Oswin matter more than his HP. Spared, he can become an informant."
+  }
+ },
+ "giant-rabbit": {
+  "name": "Giant Rabbit",
+  "tier": "Critter",
+  "changed": false,
+  "gm": {
+   "tier": "Critter",
+   "level": 1,
+   "hp": "3",
+   "guard": 12,
+   "move": "7",
+   "init": "+3",
+   "resists": [
+    "0",
+    "+3",
+    "0",
+    "−2",
+    "+1",
+    "−2"
+   ],
+   "actions": [
+    "Kick +3, 1d4."
+   ],
+   "traits": [
+    "Bounds across one square of mud at normal cost.",
+    "A dropped handful of grain draws it clear of the herb bed."
+   ],
+   "morale": "Skittish",
+   "weak": "",
+   "resistant": "",
+   "loot": [
+    "Wild Game"
+   ],
+   "notes": "Critter pack: one quick round, then it scatters. Luring it off is as good as a fight."
+  }
+ },
+ "silverfen-slime": {
+  "name": "Silverfen Slime",
+  "tier": "Critter",
+  "changed": false,
+  "gm": {
+   "tier": "Critter",
+   "level": 1,
+   "hp": "3",
+   "guard": 9,
+   "move": "2",
+   "init": "−2",
+   "resists": [
+    "0",
+    "−2",
+    "+2",
+    "−3",
+    "−2",
+    "−3"
+   ],
+   "actions": [
+    "Splash +2, 1 acid."
+   ],
+   "traits": [
+    "Seeps through gaps as narrow as a finger.",
+    "Its puddle ripples just before it moves."
+   ],
+   "morale": "Fearless (mindless)",
+   "weak": "",
+   "resistant": "Acid (proposed)",
+   "loot": [
+    "Marsh Water"
+   ],
+   "notes": "A gentle first fight: it's slow and almost harmless."
+  }
+ },
+ "orchard-sprig": {
+  "name": "Orchard sprig",
+  "tier": "Critter",
+  "changed": false,
+  "gm": {
+   "tier": "Critter",
+   "level": 1,
+   "hp": "3",
+   "guard": 10,
+   "move": "4",
+   "init": "+1",
+   "resists": [
+    "-2",
+    "+1",
+    "+1",
+    "0",
+    "+1",
+    "-2"
+   ],
+   "actions": [
+    "Twig scratch +2, 1 damage."
+   ],
+   "traits": [
+    "This walking seedling mimics the last pose it saw. Holding still lets it settle and root beside you."
+   ],
+   "morale": "Skittish",
+   "weak": "",
+   "resistant": "",
+   "loot": [
+    "Moonpetal from its flower patch"
+   ],
+   "notes": ""
+  }
+ },
+ "thimble-fox": {
+  "name": "Thimble fox",
+  "tier": "Minion",
+  "changed": true,
+  "gm": {
+   "tier": "Minion",
+   "level": 1,
+   "hp": "10",
+   "guard": 14,
+   "move": "7",
+   "init": "+3",
+   "resists": [
+    "-1",
+    "+3",
+    "0",
+    "+1",
+    "+2",
+    "0"
+   ],
+   "actions": [
+    "Nip +4, 1d6+1."
+   ],
+   "traits": [
+    "As an action, snatch one unattended palm-sized object within reach. It carries the object to its den and exchanges it for food placed outside."
+   ],
+   "morale": "Checks",
+   "weak": "",
+   "resistant": "",
+   "loot": [
+    "Rough Hide",
+    "light weapon from its hoard"
+   ],
+   "notes": ""
+  },
+  "old": {
+   "tier": "Minion",
+   "level": 1,
+   "hp": "7",
+   "guard": 13,
+   "move": "7",
+   "init": "+3",
+   "resists": [
+    "-1",
+    "+3",
+    "0",
+    "+1",
+    "+2",
+    "0"
+   ],
+   "actions": [
+    "Nip +4, 1d6+1."
+   ],
+   "traits": [
+    "As an action, snatch one unattended palm-sized object within reach. It carries the object to its den and exchanges it for food placed outside."
+   ],
+   "morale": "Checks",
+   "weak": "",
+   "resistant": "",
+   "loot": [
+    "Rough Hide",
+    "light weapon from its hoard"
+   ],
+   "notes": ""
+  }
+ },
+ "briarback-badger": {
+  "name": "Briarback badger",
+  "tier": "Standard",
+  "changed": true,
+  "gm": {
+   "tier": "Standard",
+   "level": 1,
+   "hp": "25",
+   "guard": 14,
+   "move": "4",
+   "init": "0",
+   "resists": [
+    "+3",
+    "0",
+    "+3",
+    "-1",
+    "+1",
+    "0"
+   ],
+   "actions": [
+    "Claw +5, 1d8+3."
+   ],
+   "traits": [
+    "Its thorny coat catches close blows. Once per round as a reaction after a melee hit, deal 2 damage to the attacker. It scrapes the thorns against rocks before charging."
+   ],
+   "morale": "Checks",
+   "weak": "",
+   "resistant": "",
+   "loot": [
+    "Rough Hide",
+    "standard weapon beside an abandoned trap"
+   ],
+   "notes": ""
+  },
+  "old": {
+   "tier": "Standard",
+   "level": 1,
+   "hp": "20",
+   "guard": 13,
+   "move": "4",
+   "init": "0",
+   "resists": [
+    "+3",
+    "0",
+    "+3",
+    "-1",
+    "+1",
+    "0"
+   ],
+   "actions": [
+    "Claw +4, 1d8+2."
+   ],
+   "traits": [
+    "Its thorny coat catches close blows. Once per round as a reaction after a melee hit, deal 2 damage to the attacker. It scrapes the thorns against rocks before charging."
+   ],
+   "morale": "Checks",
+   "weak": "",
+   "resistant": "",
+   "loot": [
+    "Rough Hide",
+    "standard weapon beside an abandoned trap"
+   ],
+   "notes": ""
+  }
+ },
+ "ash-moth": {
+  "name": "Ash moth",
+  "tier": "Critter",
+  "changed": false,
+  "gm": {
+   "tier": "Critter",
+   "level": 1,
+   "hp": "2",
+   "guard": 11,
+   "move": "6 flying",
+   "init": "+2",
+   "resists": [
+    "-3",
+    "+2",
+    "0",
+    "0",
+    "+1",
+    "-2"
+   ],
+   "actions": [
+    "Dust flutter +2, 1 damage."
+   ],
+   "traits": [
+    "Cold ash clings to its wings. The moths gather around warm stone after sunset and disperse when bright light approaches."
+   ],
+   "morale": "Skittish",
+   "weak": "",
+   "resistant": "",
+   "loot": [
+    "Ashwood Timber beneath a nesting hollow"
+   ],
+   "notes": ""
+  }
+ },
+ "soot-jackal": {
+  "name": "Soot jackal",
+  "tier": "Minion",
+  "changed": true,
+  "gm": {
+   "tier": "Minion",
+   "level": 1,
+   "hp": "12",
+   "guard": 13,
+   "move": "7",
+   "init": "+2",
+   "resists": [
+    "+1",
+    "+2",
+    "+1",
+    "-1",
+    "+2",
+    "0"
+   ],
+   "actions": [
+    "Bite +4, 1d6+2."
+   ],
+   "traits": [
+    "Once per fight as a quick action, kick ash into an adjacent creature's face. The target Resists Grace vs 12 or has Strain on its next attack before the end of its next turn."
+   ],
+   "morale": "Checks",
+   "weak": "",
+   "resistant": "",
+   "loot": [
+    "Rough Hide",
+    "light weapon from a scavenged campsite"
+   ],
+   "notes": ""
+  },
+  "old": {
+   "tier": "Minion",
+   "level": 1,
+   "hp": "9",
+   "guard": 12,
+   "move": "7",
+   "init": "+2",
+   "resists": [
+    "+1",
+    "+2",
+    "+1",
+    "-1",
+    "+2",
+    "0"
+   ],
+   "actions": [
+    "Bite +4, 1d6+2."
+   ],
+   "traits": [
+    "Once per fight as a quick action, kick ash into an adjacent creature's face. The target Resists Grace vs 12 or has Strain on its next attack before the end of its next turn."
+   ],
+   "morale": "Checks",
+   "weak": "",
+   "resistant": "",
+   "loot": [
+    "Rough Hide",
+    "light weapon from a scavenged campsite"
+   ],
+   "notes": ""
+  }
+ },
+ "charcoal-prowler": {
+  "name": "Charcoal prowler",
+  "tier": "Elite",
+  "changed": true,
+  "gm": {
+   "tier": "Elite",
+   "level": 1,
+   "hp": "38",
+   "guard": 15,
+   "move": "7",
+   "init": "+3",
+   "resists": [
+    "+3",
+    "+3",
+    "+2",
+    "0",
+    "+2",
+    "+1"
+   ],
+   "actions": [
+    "Claw +6, 1d8+6."
+   ],
+   "traits": [
+    "Once per fight after moving at least 3 squares toward a target, a hit also forces Grace Resist vs 14 or Prone. This large cat's cracked charcoal coat sheds glowing flecks that reveal its trail."
+   ],
+   "morale": "Elite",
+   "weak": "Frost",
+   "resistant": "Fire",
+   "loot": [
+    "Ember Root",
+    "hunting bow recovered from its territory"
+   ],
+   "notes": ""
+  },
+  "old": {
+   "tier": "Elite",
+   "level": 1,
+   "hp": "33",
+   "guard": 14,
+   "move": "7",
+   "init": "+3",
+   "resists": [
+    "+3",
+    "+3",
+    "+2",
+    "0",
+    "+2",
+    "+1"
+   ],
+   "actions": [
+    "Claw +5, 1d8+3."
+   ],
+   "traits": [
+    "Once per fight after moving at least 3 squares toward a target, a hit also forces Grace Resist vs 13 or Prone. This large cat's cracked charcoal coat sheds glowing flecks that reveal its trail."
+   ],
+   "morale": "Elite",
+   "weak": "Frost",
+   "resistant": "Fire",
+   "loot": [
+    "Ember Root",
+    "hunting bow recovered from its territory"
+   ],
+   "notes": ""
+  }
+ },
+ "reed-crab": {
+  "name": "Reed crab",
+  "tier": "Minion",
+  "changed": true,
+  "gm": {
+   "tier": "Minion",
+   "level": 1,
+   "hp": "12",
+   "guard": 14,
+   "move": "4, swim 4",
+   "init": "0",
+   "resists": [
+    "+2",
+    "0",
+    "+2",
+    "-2",
+    "+1",
+    "-1"
+   ],
+   "actions": [
+    "Pincer +4, 1d6+2."
+   ],
+   "traits": [
+    "Instead of attacking, clamp an adjacent loose object and hold it. An adjacent creature can use an action and Might vs 12 to free the object. The crab releases it when offered fish."
+   ],
+   "morale": "Checks",
+   "weak": "",
+   "resistant": "",
+   "loot": [
+    "Marsh Water",
+    "light weapon from a snagged tackle bag"
+   ],
+   "notes": ""
+  },
+  "old": {
+   "tier": "Minion",
+   "level": 1,
+   "hp": "9",
+   "guard": 13,
+   "move": "4, swim 4",
+   "init": "0",
+   "resists": [
+    "+2",
+    "0",
+    "+2",
+    "-2",
+    "+1",
+    "-1"
+   ],
+   "actions": [
+    "Pincer +4, 1d6+2."
+   ],
+   "traits": [
+    "Instead of attacking, clamp an adjacent loose object and hold it. An adjacent creature can use an action and Might vs 12 to free the object. The crab releases it when offered fish."
+   ],
+   "morale": "Checks",
+   "weak": "",
+   "resistant": "",
+   "loot": [
+    "Marsh Water",
+    "light weapon from a snagged tackle bag"
+   ],
+   "notes": ""
+  }
+ },
+ "mirrorfin-eel": {
+  "name": "Mirrorfin eel",
+  "tier": "Standard",
+  "changed": true,
+  "gm": {
+   "tier": "Standard",
+   "level": 1,
+   "hp": "22",
+   "guard": 14,
+   "move": "2, swim 7",
+   "init": "+3",
+   "resists": [
+    "+1",
+    "+3",
+    "+1",
+    "0",
+    "+2",
+    "0"
+   ],
+   "actions": [
+    "Shock bite +5, 1d6+4 lightning."
+   ],
+   "traits": [
+    "Once per fight as an action, pulse through the water. Creatures in the same pool within 2 squares Resist Vigor vs 13 for half of 1d6 lightning, rounded down. Its mirrored fins flash before the pulse."
+   ],
+   "morale": "Checks",
+   "weak": "",
+   "resistant": "Lightning",
+   "loot": [
+    "Marsh Water",
+    "Glimmer Dust"
+   ],
+   "notes": ""
+  },
+  "old": {
+   "tier": "Standard",
+   "level": 1,
+   "hp": "17",
+   "guard": 13,
+   "move": "2, swim 7",
+   "init": "+3",
+   "resists": [
+    "+1",
+    "+3",
+    "+1",
+    "0",
+    "+2",
+    "0"
+   ],
+   "actions": [
+    "Shock bite +4, 1d6+3 lightning."
+   ],
+   "traits": [
+    "Once per fight as an action, pulse through the water. Creatures in the same pool within 2 squares Resist Vigor vs 12 for half of 1d6 lightning, rounded down. Its mirrored fins flash before the pulse."
+   ],
+   "morale": "Checks",
+   "weak": "",
+   "resistant": "Lightning",
+   "loot": [
+    "Marsh Water",
+    "Glimmer Dust"
+   ],
+   "notes": ""
+  }
+ },
+ "mossback-ferry-beast": {
+  "name": "Mossback ferry beast",
+  "tier": "Boss",
+  "changed": true,
+  "gm": {
+   "tier": "Boss",
+   "level": 1,
+   "hp": "20 x players",
+   "guard": 14,
+   "move": "4, swim 6",
+   "init": "0",
+   "resists": [
+    "+4",
+    "0",
+    "+4",
+    "-2",
+    "+2",
+    "+1"
+   ],
+   "actions": [
+    "Shell shove +7, 1d10+4, reach 1. Attacks once per two adventurers each turn (3: one, 4–5: two, 6: three)."
+   ],
+   "traits": [
+    "At half HP, this enormous turtle sinks its shell and marks a 2-by-3 area beside it. At the start of its next regular turn a surge strikes that area for 2d6 damage, Grace Resist vs 14 for half, rounded down. This happens once. It then takes its normal action. Use the Boss crowd rule."
+   ],
+   "morale": "Fearless",
+   "weak": "",
+   "resistant": "",
+   "loot": [
+    "Recovered shield",
+    "spell focus from the wreck beneath its resting place"
+   ],
+   "notes": "",
+   "attacks": "half-party"
+  },
+  "old": {
+   "tier": "Boss",
+   "level": 1,
+   "hp": "23 x players",
+   "guard": 13,
+   "move": "4, swim 6",
+   "init": "0",
+   "resists": [
+    "+4",
+    "0",
+    "+4",
+    "-2",
+    "+2",
+    "+1"
+   ],
+   "actions": [
+    "Shell shove +5, 1d10+3, reach 1."
+   ],
+   "traits": [
+    "At half HP, this enormous turtle sinks its shell and marks a 2-by-3 area beside it. At the start of its next regular turn a surge strikes that area for 2d6 damage, Grace Resist vs 13 for half, rounded down. This happens once. It then takes its normal action. Use the Boss crowd rule."
+   ],
+   "morale": "Fearless",
+   "weak": "",
+   "resistant": "",
+   "loot": [
+    "Recovered shield",
+    "spell focus from the wreck beneath its resting place"
+   ],
+   "notes": ""
+  }
+ },
+ "orelick-gecko": {
+  "name": "Orelick gecko",
+  "tier": "Critter",
+  "changed": false,
+  "gm": {
+   "tier": "Critter",
+   "level": 1,
+   "hp": "3",
+   "guard": 12,
+   "move": "5, climb 5",
+   "init": "+2",
+   "resists": [
+    "-2",
+    "+2",
+    "+1",
+    "0",
+    "+1",
+    "-2"
+   ],
+   "actions": [
+    "Tail flick +2, 1 damage."
+   ],
+   "traits": [
+    "Coppery scales brighten after licking mineral seams. It pauses to shed worn scales on flat ledges."
+   ],
+   "morale": "Skittish",
+   "weak": "",
+   "resistant": "",
+   "loot": [
+    "Iron Ore scraped loose from its feeding seam"
+   ],
+   "notes": ""
+  }
+ },
+ "threadglass-spider": {
+  "name": "Threadglass spider",
+  "tier": "Standard",
+  "changed": true,
+  "gm": {
+   "tier": "Standard",
+   "level": 1,
+   "hp": "21",
+   "guard": 14,
+   "move": "5, climb 5",
+   "init": "+2",
+   "resists": [
+    "0",
+    "+2",
+    "+1",
+    "+1",
+    "+2",
+    "-1"
+   ],
+   "actions": [
+    "Bite +5, 1d6+4."
+   ],
+   "traits": [
+    "Once per fight as an action, cast a glittering thread at a target within 4 squares. Grace Resist vs 13 or Pinned until the end of its next turn. Escape uses Athletics or Acrobatics vs 13. Lantern light reveals the thread before the spider pulls it taut."
+   ],
+   "morale": "Checks",
+   "weak": "",
+   "resistant": "",
+   "loot": [
+    "Iron Ore",
+    "Glimmer Dust caught in its web"
+   ],
+   "notes": ""
+  },
+  "old": {
+   "tier": "Standard",
+   "level": 1,
+   "hp": "16",
+   "guard": 13,
+   "move": "5, climb 5",
+   "init": "+2",
+   "resists": [
+    "0",
+    "+2",
+    "+1",
+    "+1",
+    "+2",
+    "-1"
+   ],
+   "actions": [
+    "Bite +4, 1d6+3."
+   ],
+   "traits": [
+    "Once per fight as an action, cast a glittering thread at a target within 4 squares. Grace Resist vs 12 or Pinned until the end of its next turn. Escape uses Athletics or Acrobatics vs 12. Lantern light reveals the thread before the spider pulls it taut."
+   ],
+   "morale": "Checks",
+   "weak": "",
+   "resistant": "",
+   "loot": [
+    "Iron Ore",
+    "Glimmer Dust caught in its web"
+   ],
+   "notes": ""
+  }
+ },
+ "rubblemaw-mole": {
+  "name": "Rubblemaw mole",
+  "tier": "Elite",
+  "changed": true,
+  "gm": {
+   "tier": "Elite",
+   "level": 1,
+   "hp": "41",
+   "guard": 14,
+   "move": "4, burrow 3",
+   "init": "0",
+   "resists": [
+    "+4",
+    "0",
+    "+3",
+    "-1",
+    "+1",
+    "0"
+   ],
+   "actions": [
+    "Shovel claw +6, 1d8+6."
+   ],
+   "traits": [
+    "Burrows through loose earth only. Once per fight as an action, loosen a 2-by-2 patch of floor within 3 squares. Mark the cracks immediately. At the start of its next turn creatures still there Resist Grace vs 14 or fall Prone. The patch becomes difficult terrain for the fight."
+   ],
+   "morale": "Elite",
+   "weak": "",
+   "resistant": "",
+   "loot": [
+    "Iron Ore",
+    "a miner's shield uncovered in its tunnel"
+   ],
+   "notes": ""
+  },
+  "old": {
+   "tier": "Elite",
+   "level": 1,
+   "hp": "36",
+   "guard": 13,
+   "move": "4, burrow 3",
+   "init": "0",
+   "resists": [
+    "+4",
+    "0",
+    "+3",
+    "-1",
+    "+1",
+    "0"
+   ],
+   "actions": [
+    "Shovel claw +5, 1d8+3."
+   ],
+   "traits": [
+    "Burrows through loose earth only. Once per fight as an action, loosen a 2-by-2 patch of floor within 3 squares. Mark the cracks immediately. At the start of its next turn creatures still there Resist Grace vs 13 or fall Prone. The patch becomes difficult terrain for the fight."
+   ],
+   "morale": "Elite",
+   "weak": "",
+   "resistant": "",
+   "loot": [
+    "Iron Ore",
+    "a miner's shield uncovered in its tunnel"
+   ],
+   "notes": ""
+  }
+ },
+ "snowveil-hare": {
+  "name": "Snowveil hare",
+  "tier": "Minion",
+  "changed": true,
+  "gm": {
+   "tier": "Minion",
+   "level": 1,
+   "hp": "10",
+   "guard": 14,
+   "move": "7",
+   "init": "+3",
+   "resists": [
+    "-1",
+    "+3",
+    "+1",
+    "0",
+    "+2",
+    "-1"
+   ],
+   "actions": [
+    "Hind kick +4, 1d6+1."
+   ],
+   "traits": [
+    "Once per fight as a quick action, scatter loose snow. It gains +2 Guard against ranged attacks until the start of its next turn. Needs snow on the ground."
+   ],
+   "morale": "Checks",
+   "weak": "",
+   "resistant": "",
+   "loot": [
+    "Rough Hide",
+    "Frost Lichen from its grazing patch"
+   ],
+   "notes": ""
+  },
+  "old": {
+   "tier": "Minion",
+   "level": 1,
+   "hp": "7",
+   "guard": 13,
+   "move": "7",
+   "init": "+3",
+   "resists": [
+    "-1",
+    "+3",
+    "+1",
+    "0",
+    "+2",
+    "-1"
+   ],
+   "actions": [
+    "Hind kick +4, 1d6+1."
+   ],
+   "traits": [
+    "Once per fight as a quick action, scatter loose snow. It gains +2 Guard against ranged attacks until the start of its next turn. Needs snow on the ground."
+   ],
+   "morale": "Checks",
+   "weak": "",
+   "resistant": "",
+   "loot": [
+    "Rough Hide",
+    "Frost Lichen from its grazing patch"
+   ],
+   "notes": ""
+  }
+ },
+ "hoarfrost-owl": {
+  "name": "Hoarfrost owl",
+  "tier": "Standard",
+  "changed": true,
+  "gm": {
+   "tier": "Standard",
+   "level": 1,
+   "hp": "21",
+   "guard": 14,
+   "move": "2, fly 8",
+   "init": "+3",
+   "resists": [
+    "0",
+    "+3",
+    "+1",
+    "0",
+    "+3",
+    "+1"
+   ],
+   "actions": [
+    "Talons +5, 1d6+4."
+   ],
+   "traits": [
+    "Instead, shed frost at a target within 4 squares. The target Resists Vigor vs 13 or loses 2 move until the end of its next turn. The owl's feathers chime as it gathers frost."
+   ],
+   "morale": "Checks",
+   "weak": "Fire",
+   "resistant": "Frost",
+   "loot": [
+    "Frost Lichen",
+    "bow dropped below its roost"
+   ],
+   "notes": ""
+  },
+  "old": {
+   "tier": "Standard",
+   "level": 1,
+   "hp": "16",
+   "guard": 13,
+   "move": "2, fly 8",
+   "init": "+3",
+   "resists": [
+    "0",
+    "+3",
+    "+1",
+    "0",
+    "+3",
+    "+1"
+   ],
+   "actions": [
+    "Talons +4, 1d6+3."
+   ],
+   "traits": [
+    "Instead, shed frost at a target within 4 squares. The target Resists Vigor vs 12 or loses 2 move until the end of its next turn. The owl's feathers chime as it gathers frost."
+   ],
+   "morale": "Checks",
+   "weak": "Fire",
+   "resistant": "Frost",
+   "loot": [
+    "Frost Lichen",
+    "bow dropped below its roost"
+   ],
+   "notes": ""
+  }
+ },
+ "cairn-guardian": {
+  "name": "Cairn guardian",
+  "tier": "Standard",
+  "changed": true,
+  "gm": {
+   "tier": "Standard",
+   "level": 1,
+   "hp": "26",
+   "guard": 15,
+   "move": "3",
+   "init": "-1",
+   "resists": [
+    "+3",
+    "-1",
+    "+3",
+    "0",
+    "+1",
+    "0"
+   ],
+   "actions": [
+    "Stone fist +5, 1d8+3."
+   ],
+   "traits": [
+    "This small stone construct blocks passage while its cairn is disturbed. Replacing a displaced marker takes an adjacent creature's action. When all displaced stones are restored, it stops attacking and returns to the cairn."
+   ],
+   "morale": "Fearless",
+   "weak": "",
+   "resistant": "",
+   "loot": [
+    "Iron Ore",
+    "shield recovered beside the cairn"
+   ],
+   "notes": ""
+  },
+  "old": {
+   "tier": "Standard",
+   "level": 1,
+   "hp": "21",
+   "guard": 14,
+   "move": "3",
+   "init": "-1",
+   "resists": [
+    "+3",
+    "-1",
+    "+3",
+    "0",
+    "+1",
+    "0"
+   ],
+   "actions": [
+    "Stone fist +4, 1d8+2."
+   ],
+   "traits": [
+    "This small stone construct blocks passage while its cairn is disturbed. Replacing a displaced marker takes an adjacent creature's action. When all displaced stones are restored, it stops attacking and returns to the cairn."
+   ],
+   "morale": "Fearless",
+   "weak": "",
+   "resistant": "",
+   "loot": [
+    "Iron Ore",
+    "shield recovered beside the cairn"
+   ],
+   "notes": ""
+  }
+ },
+ "abbey-bellshade": {
+  "name": "Abbey bellshade",
+  "tier": "Standard",
+  "changed": true,
+  "gm": {
+   "tier": "Standard",
+   "level": 1,
+   "hp": "23",
+   "guard": 13,
+   "move": "5 hovering",
+   "init": "+1",
+   "resists": [
+    "0",
+    "+1",
+    "+1",
+    "+2",
+    "+2",
+    "+2"
+   ],
+   "actions": [
+    "Toll +5, range 6, 1d6+4 sonic."
+   ],
+   "traits": [
+    "Instead, ring a warning at a listener within 6 squares. Insight Resist vs 13 or Frightened, repeating the same Resist at each turn's end. Restoring its fallen handbell to the altar ends its hostility."
+   ],
+   "morale": "Checks",
+   "weak": "",
+   "resistant": "",
+   "loot": [
+    "Glimmer Dust",
+    "a ceremonial focus in the flooded vestry"
+   ],
+   "notes": ""
+  },
+  "old": {
+   "tier": "Standard",
+   "level": 1,
+   "hp": "18",
+   "guard": 12,
+   "move": "5 hovering",
+   "init": "+1",
+   "resists": [
+    "0",
+    "+1",
+    "+1",
+    "+2",
+    "+2",
+    "+2"
+   ],
+   "actions": [
+    "Toll +4, range 6, 1d6+3 sonic."
+   ],
+   "traits": [
+    "Instead, ring a warning at a listener within 6 squares. Insight Resist vs 12 or Frightened, repeating the same Resist at each turn's end. Restoring its fallen handbell to the altar ends its hostility."
+   ],
+   "morale": "Checks",
+   "weak": "",
+   "resistant": "",
+   "loot": [
+    "Glimmer Dust",
+    "a ceremonial focus in the flooded vestry"
+   ],
+   "notes": ""
+  }
+ },
+ "hollow-lantern": {
+  "name": "Hollow lantern",
+  "tier": "Minion",
+  "changed": true,
+  "gm": {
+   "tier": "Minion",
+   "level": 1,
+   "hp": "11",
+   "guard": 13,
+   "move": "5 hovering",
+   "init": "+2",
+   "resists": [
+    "-2",
+    "+2",
+    "+1",
+    "+1",
+    "+2",
+    "+1"
+   ],
+   "actions": [
+    "Cold spark +4, range 4, 1d6+2 frost."
+   ],
+   "traits": [
+    "As an action, imitate the glow of a nearby light until its next turn. Carrying the real light behind full cover exposes the imitation. It hovers up to 1 square above a surface."
+   ],
+   "morale": "Checks",
+   "weak": "Fire",
+   "resistant": "Frost",
+   "loot": [
+    "Coal from its stone cup",
+    "Glimmer Dust"
+   ],
+   "notes": ""
+  },
+  "old": {
+   "tier": "Minion",
+   "level": 1,
+   "hp": "8",
+   "guard": 12,
+   "move": "5 hovering",
+   "init": "+2",
+   "resists": [
+    "-2",
+    "+2",
+    "+1",
+    "+1",
+    "+2",
+    "+1"
+   ],
+   "actions": [
+    "Cold spark +4, range 4, 1d6+2 frost."
+   ],
+   "traits": [
+    "As an action, imitate the glow of a nearby light until its next turn. Carrying the real light behind full cover exposes the imitation. It hovers up to 1 square above a surface."
+   ],
+   "morale": "Checks",
+   "weak": "Fire",
+   "resistant": "Frost",
+   "loot": [
+    "Coal from its stone cup",
+    "Glimmer Dust"
+   ],
+   "notes": ""
+  }
+ },
+ "thorncrown-stag": {
+  "name": "Thorncrown stag",
+  "tier": "Elite",
+  "changed": true,
+  "gm": {
+   "tier": "Elite",
+   "level": 1,
+   "hp": "39",
+   "guard": 15,
+   "move": "7",
+   "init": "+2",
+   "resists": [
+    "+3",
+    "+2",
+    "+3",
+    "+1",
+    "+3",
+    "+2"
+   ],
+   "actions": [
+    "Antlers +6, 1d8+6."
+   ],
+   "traits": [
+    "Once per fight as an action, raise roots in a visible 2-by-2 patch within 6 squares. Creatures there Resist Might vs 14 or become Pinned until the end of their next turn, with escape Athletics or Acrobatics vs 14. Roots break the surface before closing."
+   ],
+   "morale": "Elite",
+   "weak": "",
+   "resistant": "",
+   "loot": [
+    "Moonpetal",
+    "focus left as an offering in its grove"
+   ],
+   "notes": ""
+  },
+  "old": {
+   "tier": "Elite",
+   "level": 1,
+   "hp": "34",
+   "guard": 14,
+   "move": "7",
+   "init": "+2",
+   "resists": [
+    "+3",
+    "+2",
+    "+3",
+    "+1",
+    "+3",
+    "+2"
+   ],
+   "actions": [
+    "Antlers +5, 1d8+3."
+   ],
+   "traits": [
+    "Once per fight as an action, raise roots in a visible 2-by-2 patch within 6 squares. Creatures there Resist Might vs 13 or become Pinned until the end of their next turn, with escape Athletics or Acrobatics vs 13. Roots break the surface before closing."
+   ],
+   "morale": "Elite",
+   "weak": "",
+   "resistant": "",
+   "loot": [
+    "Moonpetal",
+    "focus left as an offering in its grove"
+   ],
+   "notes": ""
+  }
+ },
+ "bell-swift": {
+  "name": "Bell swift",
+  "tier": "Critter",
+  "changed": false,
+  "gm": {
+   "tier": "Critter",
+   "level": 1,
+   "hp": "2",
+   "guard": 12,
+   "move": "8 flying",
+   "init": "+3",
+   "resists": [
+    "-2",
+    "+3",
+    "0",
+    "0",
+    "+2",
+    "-1"
+   ],
+   "actions": [
+    "Peck +2, 1 damage."
+   ],
+   "traits": [
+    "When startled, the flock wheels back to the nest by the shortest open route. Watch from cover to see which arch they use."
+   ],
+   "morale": "Skittish",
+   "weak": "",
+   "resistant": "",
+   "loot": [
+    "Ashwood Timber from discarded nesting twigs"
+   ],
+   "notes": ""
+  }
+ },
+ "lantern-newt": {
+  "name": "Lantern newt",
+  "tier": "Critter",
+  "changed": false,
+  "gm": {
+   "tier": "Critter",
+   "level": 1,
+   "hp": "3",
+   "guard": 10,
+   "move": "4 swimming",
+   "init": "+1",
+   "resists": [
+    "-2",
+    "+1",
+    "+1",
+    "0",
+    "+1",
+    "-2"
+   ],
+   "actions": [
+    "Tail slap +2, 1 damage."
+   ],
+   "traits": [
+    "Moves 2 on land. Its throat lights up amber when it surfaces to breathe. A string of lights rising in place marks submerged footholds."
+   ],
+   "morale": "Skittish",
+   "weak": "",
+   "resistant": "",
+   "loot": [
+    "Marsh Water"
+   ],
+   "notes": ""
+  }
+ },
+ "cinder-snout": {
+  "name": "Cinder snout",
+  "tier": "Standard",
+  "changed": true,
+  "gm": {
+   "tier": "Standard",
+   "level": 1,
+   "hp": "24",
+   "guard": 13,
+   "move": "6",
+   "init": "+1",
+   "resists": [
+    "+3",
+    "+1",
+    "+2",
+    "-1",
+    "+2",
+    "0"
+   ],
+   "actions": [
+    "Tusk +5, 1d8+3."
+   ],
+   "traits": [
+    "After moving at least 3 squares straight toward its target, a hit also pushes the target 1 square. This boar abandons a chase as soon as it can get back to rooting."
+   ],
+   "morale": "Checks",
+   "weak": "",
+   "resistant": "Fire",
+   "loot": [
+    "Rough Hide",
+    "Ember Root"
+   ],
+   "notes": ""
+  },
+  "old": {
+   "tier": "Standard",
+   "level": 1,
+   "hp": "19",
+   "guard": 12,
+   "move": "6",
+   "init": "+1",
+   "resists": [
+    "+3",
+    "+1",
+    "+2",
+    "-1",
+    "+2",
+    "0"
+   ],
+   "actions": [
+    "Tusk +4, 1d8+2."
+   ],
+   "traits": [
+    "After moving at least 3 squares straight toward its target, a hit also pushes the target 1 square. This boar abandons a chase as soon as it can get back to rooting."
+   ],
+   "morale": "Checks",
+   "weak": "",
+   "resistant": "Fire",
+   "loot": [
+    "Rough Hide",
+    "Ember Root"
+   ],
+   "notes": ""
+  }
+ },
+ "bellwing-bat": {
+  "name": "Bellwing bat",
+  "tier": "Minion",
+  "changed": true,
+  "gm": {
+   "tier": "Minion",
+   "level": 1,
+   "hp": "10",
+   "guard": 14,
+   "move": "7 flying",
+   "init": "+3",
+   "resists": [
+    "-2",
+    "+3",
+    "0",
+    "+1",
+    "+2",
+    "-2"
+   ],
+   "actions": [
+    "Wing buffet +3, 1d6+1."
+   ],
+   "traits": [
+    "It follows the strongest echo. An adventurer can use an action to ring metal against stone within 6 squares. On its next turn the bat spends its movement investigating the sound and its action listening."
+   ],
+   "morale": "Checks",
+   "weak": "",
+   "resistant": "",
+   "loot": [
+    "Iron Ore",
+    "Glimmer Dust"
+   ],
+   "notes": ""
+  },
+  "old": {
+   "tier": "Minion",
+   "level": 1,
+   "hp": "7",
+   "guard": 13,
+   "move": "7 flying",
+   "init": "+3",
+   "resists": [
+    "-2",
+    "+3",
+    "0",
+    "+1",
+    "+2",
+    "-2"
+   ],
+   "actions": [
+    "Wing buffet +3, 1d6+1."
+   ],
+   "traits": [
+    "It follows the strongest echo. An adventurer can use an action to ring metal against stone within 6 squares. On its next turn the bat spends its movement investigating the sound and its action listening."
+   ],
+   "morale": "Checks",
+   "weak": "",
+   "resistant": "",
+   "loot": [
+    "Iron Ore",
+    "Glimmer Dust"
+   ],
+   "notes": ""
+  }
+ },
+ "rimeback-elk": {
+  "name": "Rimeback elk",
+  "tier": "Elite",
+  "changed": true,
+  "gm": {
+   "tier": "Elite",
+   "level": 1,
+   "hp": "40",
+   "guard": 15,
+   "move": "7",
+   "init": "+2",
+   "resists": [
+    "+4",
+    "+2",
+    "+3",
+    "0",
+    "+2",
+    "+1"
+   ],
+   "actions": [
+    "Antlers +6, 1d8+6."
+   ],
+   "traits": [
+    "Once per fight, stamp the ice as an action. Creatures within 2 squares standing on the same ice Resist Grace vs 13 or fall Prone. A low groan from the ice warns of the stamp."
+   ],
+   "morale": "Elite",
+   "weak": "",
+   "resistant": "Frost",
+   "loot": [
+    "Frost Lichen",
+    "a trail-warden's lost shield"
+   ],
+   "notes": ""
+  },
+  "old": {
+   "tier": "Elite",
+   "level": 1,
+   "hp": "35",
+   "guard": 14,
+   "move": "7",
+   "init": "+2",
+   "resists": [
+    "+4",
+    "+2",
+    "+3",
+    "0",
+    "+2",
+    "+1"
+   ],
+   "actions": [
+    "Antlers +5, 1d8+3."
+   ],
+   "traits": [
+    "Once per fight, stamp the ice as an action. Creatures within 2 squares standing on the same ice Resist Grace vs 12 or fall Prone. A low groan from the ice warns of the stamp."
+   ],
+   "morale": "Elite",
+   "weak": "",
+   "resistant": "Frost",
+   "loot": [
+    "Frost Lichen",
+    "a trail-warden's lost shield"
+   ],
+   "notes": ""
+  }
+ },
+ "cave-beetle": {
+  "name": "Cave beetle",
+  "tier": "Critter",
+  "changed": false,
+  "gm": {
+   "tier": "Critter",
+   "level": 1,
+   "hp": "4",
+   "guard": 12,
+   "move": "4",
+   "init": "+1",
+   "resists": [
+    "+1",
+    "+1",
+    "+1",
+    "−2",
+    "0",
+    "−2"
+   ],
+   "actions": [
+    "Nip +2, 1d4."
+   ],
+   "traits": [
+    "Climbs gallery walls at its move. Scraping sounds give its position away in darkness."
+   ],
+   "morale": "Skittish",
+   "weak": "",
+   "resistant": "",
+   "loot": [
+    "Iron Ore from its gravel nest"
+   ],
+   "notes": ""
+  }
+ },
+ "wolf": {
+  "name": "Wolf",
+  "tier": "Minion",
+  "changed": true,
+  "gm": {
+   "tier": "Minion",
+   "level": 1,
+   "hp": "11",
+   "guard": 13,
+   "move": "7",
+   "init": "+2",
+   "resists": [
+    "+1",
+    "+2",
+    "+1",
+    "−2",
+    "+2",
+    "−1"
+   ],
+   "actions": [
+    "Bite +4, 1d6+2."
+   ],
+   "traits": [
+    "Once per turn after hitting a target beside another wolf, shift 1 square without provoking."
+   ],
+   "morale": "Checks",
+   "weak": "",
+   "resistant": "",
+   "loot": [
+    "Rough Hide",
+    "hunter's knife from an abandoned camp"
+   ],
+   "notes": ""
+  },
+  "old": {
+   "tier": "Minion",
+   "level": 1,
+   "hp": "8",
+   "guard": 12,
+   "move": "7",
+   "init": "+2",
+   "resists": [
+    "+1",
+    "+2",
+    "+1",
+    "−2",
+    "+2",
+    "−1"
+   ],
+   "actions": [
+    "Bite +4, 1d6+2."
+   ],
+   "traits": [
+    "Once per turn after hitting a target beside another wolf, shift 1 square without provoking."
+   ],
+   "morale": "Checks",
+   "weak": "",
+   "resistant": "",
+   "loot": [
+    "Rough Hide",
+    "hunter's knife from an abandoned camp"
+   ],
+   "notes": ""
+  }
+ },
+ "sleeper-s-hand-cultist": {
+  "name": "Sleeper's Hand cultist",
+  "tier": "Minion",
+  "changed": true,
+  "gm": {
+   "tier": "Minion",
+   "level": 1,
+   "hp": "12",
+   "guard": 13,
+   "move": "6",
+   "init": "+1",
+   "resists": [
+    "0",
+    "+1",
+    "+1",
+    "+1",
+    "+1",
+    "+2"
+   ],
+   "actions": [
+    "Hooked blade +4, 1d6+2."
+   ],
+   "traits": [
+    "Instead of attacking, Help a visible ally within 1 square carry or conceal the objective."
+   ],
+   "morale": "Checks",
+   "weak": "",
+   "resistant": "",
+   "loot": [
+    "Iron Dagger",
+    "Ember Root"
+   ],
+   "notes": ""
+  },
+  "old": {
+   "tier": "Minion",
+   "level": 1,
+   "hp": "9",
+   "guard": 12,
+   "move": "6",
+   "init": "+1",
+   "resists": [
+    "0",
+    "+1",
+    "+1",
+    "+1",
+    "+1",
+    "+2"
+   ],
+   "actions": [
+    "Hooked blade +4, 1d6+2."
+   ],
+   "traits": [
+    "Instead of attacking, Help a visible ally within 1 square carry or conceal the objective."
+   ],
+   "morale": "Checks",
+   "weak": "",
+   "resistant": "",
+   "loot": [
+    "Iron Dagger",
+    "Ember Root"
+   ],
+   "notes": ""
+  }
+ },
+ "roadside-skeleton": {
+  "name": "Roadside skeleton",
+  "tier": "Standard",
+  "changed": true,
+  "gm": {
+   "tier": "Standard",
+   "level": 1,
+   "hp": "22",
+   "guard": 14,
+   "move": "5",
+   "init": "+1",
+   "resists": [
+    "+2",
+    "+1",
+    "+2",
+    "−2",
+    "0",
+    "−2"
+   ],
+   "actions": [
+    "Rusted spear +5, 1d8+3."
+   ],
+   "traits": [
+    "Rattling joints reveal it within 6 squares even in fog."
+   ],
+   "morale": "Fearless",
+   "weak": "",
+   "resistant": "",
+   "loot": [
+    "Iron Ore",
+    "shield"
+   ],
+   "notes": ""
+  },
+  "old": {
+   "tier": "Standard",
+   "level": 1,
+   "hp": "17",
+   "guard": 13,
+   "move": "5",
+   "init": "+1",
+   "resists": [
+    "+2",
+    "+1",
+    "+2",
+    "−2",
+    "0",
+    "−2"
+   ],
+   "actions": [
+    "Rusted spear +4, 1d8+2."
+   ],
+   "traits": [
+    "Rattling joints reveal it within 6 squares even in fog."
+   ],
+   "morale": "Fearless",
+   "weak": "",
+   "resistant": "",
+   "loot": [
+    "Iron Ore",
+    "shield"
+   ],
+   "notes": ""
+  }
+ },
+ "whisperstone-echo-wraith": {
+  "name": "Whisperstone echo-wraith",
+  "tier": "Standard",
+  "changed": true,
+  "gm": {
+   "tier": "Standard",
+   "level": 1,
+   "hp": "23",
+   "guard": 14,
+   "move": "5",
+   "init": "+2",
+   "resists": [
+    "0",
+    "+2",
+    "+1",
+    "+2",
+    "+2",
+    "+1"
+   ],
+   "actions": [
+    "Echo lash +5, range 6, 1d6+4 sonic."
+   ],
+   "traits": [
+    "Instead, mimic a companion's warning: one listener within 6 Resists Insight vs 13 or becomes Exposed. A listener who identifies the voice's impossible echo is immune to that mimic for the fight."
+   ],
+   "morale": "Checks",
+   "weak": "",
+   "resistant": "",
+   "loot": [
+    "Iron Ore",
+    "Glimmer Dust"
+   ],
+   "notes": ""
+  },
+  "old": {
+   "tier": "Standard",
+   "level": 1,
+   "hp": "18",
+   "guard": 13,
+   "move": "5",
+   "init": "+2",
+   "resists": [
+    "0",
+    "+2",
+    "+1",
+    "+2",
+    "+2",
+    "+1"
+   ],
+   "actions": [
+    "Echo lash +4, range 6, 1d6+3 sonic."
+   ],
+   "traits": [
+    "Instead, mimic a companion's warning: one listener within 6 Resists Insight vs 12 or becomes Exposed. A listener who identifies the voice's impossible echo is immune to that mimic for the fight."
+   ],
+   "morale": "Checks",
+   "weak": "",
+   "resistant": "",
+   "loot": [
+    "Iron Ore",
+    "Glimmer Dust"
+   ],
+   "notes": ""
+  }
+ },
+ "frost-touched-ghoul": {
+  "name": "Frost-touched ghoul",
+  "tier": "Standard",
+  "changed": true,
+  "gm": {
+   "tier": "Standard",
+   "level": 1,
+   "hp": "23",
+   "guard": 14,
+   "move": "5",
+   "init": "+1",
+   "resists": [
+    "+2",
+    "+1",
+    "+3",
+    "−1",
+    "+1",
+    "−1"
+   ],
+   "actions": [
+    "Claws +5, 1d8+3."
+   ],
+   "traits": [
+    "Once per fight on a hit, the target Resists Vigor vs 13 or is Pinned by ice. Use the usual Pinned duration and escape DC 12. Frost visibly gathers around its hands before use."
+   ],
+   "morale": "Fearless",
+   "weak": "Fire",
+   "resistant": "Frost",
+   "loot": [
+    "Iron Ore",
+    "Frost Lichen"
+   ],
+   "notes": ""
+  },
+  "old": {
+   "tier": "Standard",
+   "level": 1,
+   "hp": "18",
+   "guard": 13,
+   "move": "5",
+   "init": "+1",
+   "resists": [
+    "+2",
+    "+1",
+    "+3",
+    "−1",
+    "+1",
+    "−1"
+   ],
+   "actions": [
+    "Claws +4, 1d8+2."
+   ],
+   "traits": [
+    "Once per fight on a hit, the target Resists Vigor vs 12 or is Pinned by ice. Use the usual Pinned duration and escape DC 12. Frost visibly gathers around its hands before use."
+   ],
+   "morale": "Fearless",
+   "weak": "Fire",
+   "resistant": "Frost",
+   "loot": [
+    "Iron Ore",
+    "Frost Lichen"
+   ],
+   "notes": ""
+  }
+ },
+ "gallery-gatekeeper-construct": {
+  "name": "Gallery gatekeeper (construct)",
+  "tier": "Boss",
+  "changed": true,
+  "gm": {
+   "tier": "Boss",
+   "level": 1,
+   "hp": "20 x players",
+   "guard": 15,
+   "move": "4",
+   "init": "0",
+   "resists": [
+    "+4",
+    "0",
+    "+4",
+    "−1",
+    "+1",
+    "−3"
+   ],
+   "actions": [
+    "Hammer +7, 1d10+4. Attacks once per two adventurers each turn (3: one, 4–5: two, 6: three)."
+   ],
+   "traits": [
+    "At half HP, a cracked counterweight swings free. Mark a 2-by-3 area touching it. At the start of its next turn all creatures still there Resist Grace vs 14 for half of 2d6 damage (round down). This happens once. Its hammer still takes its normal action."
+   ],
+   "morale": "Fearless",
+   "weak": "Lightning",
+   "resistant": "",
+   "loot": [
+    "Hammer",
+    "shield"
+   ],
+   "notes": "",
+   "attacks": "half-party"
+  },
+  "old": {
+   "tier": "Boss",
+   "level": 1,
+   "hp": "23 × players",
+   "guard": 14,
+   "move": "4",
+   "init": "0",
+   "resists": [
+    "+4",
+    "0",
+    "+4",
+    "−1",
+    "+1",
+    "−3"
+   ],
+   "actions": [
+    "Hammer +5, 1d10+3."
+   ],
+   "traits": [
+    "At half HP, a cracked counterweight swings free. Mark a 2-by-3 area touching it. At the start of its next turn all creatures still there Resist Grace vs 13 for half of 2d6 damage (round down). This happens once. Its hammer still takes its normal action."
+   ],
+   "morale": "Fearless",
+   "weak": "Lightning",
+   "resistant": "",
+   "loot": [
+    "Hammer",
+    "shield"
+   ],
+   "notes": ""
+  }
+ },
+ "crimson-wyrm": {
+  "name": "Crimson Wyrm",
+  "tier": "Legendary",
+  "changed": false,
+  "gm": {
+   "tier": "Legendary",
+   "level": "Raid",
+   "hp": "24 per attacking raider",
+   "guard": 18,
+   "move": "8",
+   "init": "+3",
+   "resists": [
+    "+8",
+    "+3",
+    "+8",
+    "+4",
+    "+6",
+    "+6"
+   ],
+   "actions": [
+    "Bite +8, reach 2, 2d8+4."
+   ],
+   "traits": [
+    "Its second activation telegraphs or resolves the marked breath lane described below."
+   ],
+   "morale": "Fearless",
+   "weak": "",
+   "resistant": "",
+   "loot": [
+    "Wyrm-themed weapon or focus",
+    "raid catalyst as below"
+   ],
+   "notes": "At round end mark an 8 x 2 lane. Next round end: Grace vs 15, 3d6 fire, half on success. Mark next lane. At half HP defenders choose between two visible lanes before raiders move."
+  }
+ }
+}

@@ -1,0 +1,3436 @@
+[
+[
+"budget",
+"cur",
+1,
+4,
+"gentle 4: 4 minions",
+{
+"rounds": 1.48,
+"r_le2": 0.97,
+"lost": 0.08623333333333333,
+"anydown": 0.0015,
+"fallen": 0.0,
+"tpk": 0.0,
+"kills": {
+"Minion": {
+"hits": 1.6284462296877853,
+"one": 0.39474164688698193
+}
+}
+}
+],
+[
+"budget",
+"cur",
+1,
+4,
+"gentle 4: 2 standards",
+{
+"rounds": 2.257,
+"r_le2": 0.7535,
+"lost": 0.09043888888888889,
+"anydown": 0.003,
+"fallen": 0.0,
+"tpk": 0.0,
+"kills": {
+"Standard": {
+"hits": 2.3795,
+"one": 0.00925
+}
+}
+}
+],
+[
+"budget",
+"cur",
+1,
+4,
+"routine 8: elite + 4 minions",
+{
+"rounds": 3.4795,
+"r_le2": 0.099,
+"lost": 0.25153333333333333,
+"anydown": 0.067,
+"fallen": 0.0005,
+"tpk": 0.0005,
+"kills": {
+"Minion": {
+"hits": 1.7137564432989691,
+"one": 0.31862113402061853
+},
+"Elite": {
+"hits": 4.581290645322661,
+"one": 0.0
+}
+}
+}
+],
+[
+"budget",
+"cur",
+1,
+4,
+"routine 8: 4 standards",
+{
+"rounds": 3.8485,
+"r_le2": 0.0085,
+"lost": 0.25435,
+"anydown": 0.0765,
+"fallen": 0.0025,
+"tpk": 0.0005,
+"kills": {
+"Standard": {
+"hits": 2.7993499187398423,
+"one": 0.002250281285160645
+}
+}
+}
+],
+[
+"budget",
+"cur",
+1,
+4,
+"routine 8: 2 elites",
+{
+"rounds": 3.821,
+"r_le2": 0.0065,
+"lost": 0.19892222222222222,
+"anydown": 0.0315,
+"fallen": 0.0005,
+"tpk": 0.0,
+"kills": {
+"Elite": {
+"hits": 4.27625,
+"one": 0.0
+}
+}
+}
+],
+[
+"budget",
+"cur",
+1,
+4,
+"routine 8: boss alone",
+{
+"rounds": 4.5455,
+"r_le2": 0.0,
+"lost": 0.22145,
+"anydown": 0.036,
+"fallen": 0.0,
+"tpk": 0.0,
+"kills": {
+"Boss": {
+"hits": 10.835,
+"one": 0.0
+}
+}
+}
+],
+[
+"budget",
+"cur",
+1,
+4,
+"hard 10: elite + 3 standards",
+{
+"rounds": 4.049,
+"r_le2": 0.041,
+"lost": 0.2937611111111111,
+"anydown": 0.145,
+"fallen": 0.0045,
+"tpk": 0.0025,
+"kills": {
+"Standard": {
+"hits": 2.8385835824327432,
+"one": 0.0018395033340997931
+},
+"Elite": {
+"hits": 4.641604010025063,
+"one": 0.0
+}
+}
+}
+],
+[
+"budget",
+"cur",
+1,
+4,
+"hard 10: 2 elites + 1 standard",
+{
+"rounds": 4.387,
+"r_le2": 0.0015,
+"lost": 0.26403333333333334,
+"anydown": 0.101,
+"fallen": 0.0035,
+"tpk": 0.0005,
+"kills": {
+"Standard": {
+"hits": 3.0051546391752577,
+"one": 0.0005154639175257732
+},
+"Elite": {
+"hits": 4.8179544886221555,
+"one": 0.0
+}
+}
+}
+],
+[
+"budget",
+"cur",
+1,
+4,
+"hard 10: boss + 1 standard",
+{
+"rounds": 5.647,
+"r_le2": 0.0,
+"lost": 0.28788888888888886,
+"anydown": 0.0915,
+"fallen": 0.0035,
+"tpk": 0.0,
+"kills": {
+"Standard": {
+"hits": 2.5317658829414706,
+"one": 0.0050025012506253125
+},
+"Boss": {
+"hits": 10.8475,
+"one": 0.0
+}
+}
+}
+],
+[
+"budget",
+"cur",
+1,
+4,
+"hard 10: elite + 2 std + 2 minions",
+{
+"rounds": 4.015,
+"r_le2": 0.061,
+"lost": 0.31408888888888886,
+"anydown": 0.1615,
+"fallen": 0.006,
+"tpk": 0.003,
+"kills": {
+"Minion": {
+"hits": 1.6825353645266594,
+"one": 0.34929270946681173
+},
+"Standard": {
+"hits": 2.8549397590361445,
+"one": 0.0014457831325301205
+},
+"Elite": {
+"hits": 4.578736208625878,
+"one": 0.0
+}
+}
+}
+],
+[
+"budget",
+"cur",
+1,
+4,
+"old hard 12: elite + 4 standards",
+{
+"rounds": 5.215,
+"r_le2": 0.0,
+"lost": 0.42594444444444446,
+"anydown": 0.3325,
+"fallen": 0.0375,
+"tpk": 0.0345,
+"kills": {
+"Standard": {
+"hits": 2.7837150127226464,
+"one": 0.002544529262086514
+},
+"Elite": {
+"hits": 4.540235776524859,
+"one": 0.0
+}
+}
+}
+],
+[
+"budget",
+"cur",
+3,
+4,
+"gentle 4: 4 minions",
+{
+"rounds": 1.6945,
+"r_le2": 0.9475,
+"lost": 0.08073239436619718,
+"anydown": 0.0,
+"fallen": 0.0,
+"tpk": 0.0,
+"kills": {
+"Minion": {
+"hits": 1.9267981014968967,
+"one": 0.16484118291347208
+}
+}
+}
+],
+[
+"budget",
+"cur",
+3,
+4,
+"gentle 4: 2 standards",
+{
+"rounds": 2.589,
+"r_le2": 0.462,
+"lost": 0.08452112676056338,
+"anydown": 0.0005,
+"fallen": 0.0,
+"tpk": 0.0,
+"kills": {
+"Standard": {
+"hits": 3.1205,
+"one": 0.0
+}
+}
+}
+],
+[
+"budget",
+"cur",
+3,
+4,
+"routine 8: elite + 4 minions",
+{
+"rounds": 4.012,
+"r_le2": 0.0145,
+"lost": 0.2429718309859155,
+"anydown": 0.016,
+"fallen": 0.0,
+"tpk": 0.0,
+"kills": {
+"Minion": {
+"hits": 1.959956541983548,
+"one": 0.1486884991463604
+},
+"Elite": {
+"hits": 5.716,
+"one": 0.0
+}
+}
+}
+],
+[
+"budget",
+"cur",
+3,
+4,
+"routine 8: 4 standards",
+{
+"rounds": 4.5235,
+"r_le2": 0.0,
+"lost": 0.2566725352112676,
+"anydown": 0.0175,
+"fallen": 0.0005,
+"tpk": 0.0,
+"kills": {
+"Standard": {
+"hits": 3.493625,
+"one": 0.0
+}
+}
+}
+],
+[
+"budget",
+"cur",
+3,
+4,
+"routine 8: 2 elites",
+{
+"rounds": 4.343,
+"r_le2": 0.0,
+"lost": 0.1844049295774648,
+"anydown": 0.003,
+"fallen": 0.0,
+"tpk": 0.0,
+"kills": {
+"Elite": {
+"hits": 5.3935,
+"one": 0.0
+}
+}
+}
+],
+[
+"budget",
+"cur",
+3,
+4,
+"routine 8: boss alone",
+{
+"rounds": 4.9015,
+"r_le2": 0.0,
+"lost": 0.18375352112676055,
+"anydown": 0.0015,
+"fallen": 0.0,
+"tpk": 0.0,
+"kills": {
+"Boss": {
+"hits": 12.689,
+"one": 0.0
+}
+}
+}
+],
+[
+"budget",
+"cur",
+3,
+4,
+"hard 10: elite + 3 standards",
+{
+"rounds": 4.7555,
+"r_le2": 0.002,
+"lost": 0.29670422535211266,
+"anydown": 0.056,
+"fallen": 0.001,
+"tpk": 0.0,
+"kills": {
+"Standard": {
+"hits": 3.5278411684162485,
+"one": 0.0
+},
+"Elite": {
+"hits": 5.7425,
+"one": 0.0
+}
+}
+}
+],
+[
+"budget",
+"cur",
+3,
+4,
+"hard 10: 2 elites + 1 standard",
+{
+"rounds": 5.123,
+"r_le2": 0.0,
+"lost": 0.2613098591549296,
+"anydown": 0.0305,
+"fallen": 0.0,
+"tpk": 0.0,
+"kills": {
+"Standard": {
+"hits": 3.676545733265202,
+"one": 0.0
+},
+"Elite": {
+"hits": 5.95175,
+"one": 0.0
+}
+}
+}
+],
+[
+"budget",
+"cur",
+3,
+4,
+"hard 10: boss + 1 standard",
+{
+"rounds": 6.1455,
+"r_le2": 0.0,
+"lost": 0.25550352112676056,
+"anydown": 0.01,
+"fallen": 0.0,
+"tpk": 0.0,
+"kills": {
+"Standard": {
+"hits": 3.21021021021021,
+"one": 0.0
+},
+"Boss": {
+"hits": 12.7175,
+"one": 0.0
+}
+}
+}
+],
+[
+"budget",
+"cur",
+3,
+4,
+"hard 10: elite + 2 std + 2 minions",
+{
+"rounds": 4.6005,
+"r_le2": 0.017,
+"lost": 0.30765492957746476,
+"anydown": 0.0555,
+"fallen": 0.002,
+"tpk": 0.0005,
+"kills": {
+"Minion": {
+"hits": 1.9201791359325606,
+"one": 0.1804531085353003
+},
+"Standard": {
+"hits": 3.5425425425425425,
+"one": 0.0
+},
+"Elite": {
+"hits": 5.741870935467734,
+"one": 0.0
+}
+}
+}
+],
+[
+"budget",
+"cur",
+3,
+4,
+"old hard 12: elite + 4 standards",
+{
+"rounds": 6.0195,
+"r_le2": 0.0,
+"lost": 0.42236971830985914,
+"anydown": 0.2095,
+"fallen": 0.0235,
+"tpk": 0.0065,
+"kills": {
+"Standard": {
+"hits": 3.480860487187599,
+"one": 0.0
+},
+"Elite": {
+"hits": 5.696787148594377,
+"one": 0.0
+}
+}
+}
+],
+[
+"budget",
+"cur",
+5,
+4,
+"gentle 4: 4 minions",
+{
+"rounds": 1.3915,
+"r_le2": 0.997,
+"lost": 0.0451,
+"anydown": 0.0,
+"fallen": 0.0,
+"tpk": 0.0,
+"kills": {
+"Minion": {
+"hits": 1.707622504537205,
+"one": 0.32087114337568057
+}
+}
+}
+],
+[
+"budget",
+"cur",
+5,
+4,
+"gentle 4: 2 standards",
+{
+"rounds": 2.36,
+"r_le2": 0.6445,
+"lost": 0.05751794871794872,
+"anydown": 0.0,
+"fallen": 0.0,
+"tpk": 0.0,
+"kills": {
+"Standard": {
+"hits": 3.17475,
+"one": 0.0
+}
+}
+}
+],
+[
+"budget",
+"cur",
+5,
+4,
+"routine 8: elite + 4 minions",
+{
+"rounds": 3.3955,
+"r_le2": 0.0435,
+"lost": 0.15462564102564103,
+"anydown": 0.0005,
+"fallen": 0.0,
+"tpk": 0.0,
+"kills": {
+"Minion": {
+"hits": 1.7944139194139195,
+"one": 0.2518315018315018
+},
+"Elite": {
+"hits": 5.6035,
+"one": 0.0
+}
+}
+}
+],
+[
+"budget",
+"cur",
+5,
+4,
+"routine 8: 4 standards",
+{
+"rounds": 3.95,
+"r_le2": 0.0,
+"lost": 0.17542051282051283,
+"anydown": 0.0,
+"fallen": 0.0,
+"tpk": 0.0,
+"kills": {
+"Standard": {
+"hits": 3.40775,
+"one": 0.0
+}
+}
+}
+],
+[
+"budget",
+"cur",
+5,
+4,
+"routine 8: 2 elites",
+{
+"rounds": 3.918,
+"r_le2": 0.0,
+"lost": 0.12924871794871795,
+"anydown": 0.0,
+"fallen": 0.0,
+"tpk": 0.0,
+"kills": {
+"Elite": {
+"hits": 5.43275,
+"one": 0.0
+}
+}
+}
+],
+[
+"budget",
+"cur",
+5,
+4,
+"routine 8: boss alone",
+{
+"rounds": 4.1205,
+"r_le2": 0.0,
+"lost": 0.11755897435897436,
+"anydown": 0.0,
+"fallen": 0.0,
+"tpk": 0.0,
+"kills": {
+"Boss": {
+"hits": 11.86,
+"one": 0.0
+}
+}
+}
+],
+[
+"budget",
+"cur",
+5,
+4,
+"hard 10: elite + 3 standards",
+{
+"rounds": 4.0845,
+"r_le2": 0.011,
+"lost": 0.20339487179487178,
+"anydown": 0.002,
+"fallen": 0.0,
+"tpk": 0.0,
+"kills": {
+"Standard": {
+"hits": 3.4168198529411766,
+"one": 0.0
+},
+"Elite": {
+"hits": 5.6055,
+"one": 0.0
+}
+}
+}
+],
+[
+"budget",
+"cur",
+5,
+4,
+"hard 10: 2 elites + 1 standard",
+{
+"rounds": 4.3935,
+"r_le2": 0.0,
+"lost": 0.17914358974358974,
+"anydown": 0.0005,
+"fallen": 0.0,
+"tpk": 0.0,
+"kills": {
+"Standard": {
+"hits": 3.5446656457376213,
+"one": 0.0
+},
+"Elite": {
+"hits": 5.73025,
+"one": 0.0
+}
+}
+}
+],
+[
+"budget",
+"cur",
+5,
+4,
+"hard 10: boss + 1 standard",
+{
+"rounds": 5.185,
+"r_le2": 0.0,
+"lost": 0.17614871794871795,
+"anydown": 0.0,
+"fallen": 0.0,
+"tpk": 0.0,
+"kills": {
+"Standard": {
+"hits": 3.2651325662831416,
+"one": 0.0
+},
+"Boss": {
+"hits": 11.903,
+"one": 0.0
+}
+}
+}
+],
+[
+"budget",
+"cur",
+5,
+4,
+"hard 10: elite + 2 std + 2 minions",
+{
+"rounds": 3.8985,
+"r_le2": 0.033,
+"lost": 0.20101794871794873,
+"anydown": 0.002,
+"fallen": 0.0,
+"tpk": 0.0,
+"kills": {
+"Minion": {
+"hits": 1.773228346456693,
+"one": 0.268503937007874
+},
+"Standard": {
+"hits": 3.4126357354392893,
+"one": 0.0
+},
+"Elite": {
+"hits": 5.575,
+"one": 0.0
+}
+}
+}
+],
+[
+"budget",
+"cur",
+5,
+4,
+"old hard 12: elite + 4 standards",
+{
+"rounds": 5.104,
+"r_le2": 0.0,
+"lost": 0.2858871794871795,
+"anydown": 0.0095,
+"fallen": 0.0,
+"tpk": 0.0,
+"kills": {
+"Standard": {
+"hits": 3.398289269051322,
+"one": 0.0
+},
+"Elite": {
+"hits": 5.595,
+"one": 0.0
+}
+}
+}
+],
+[
+"budget",
+"cur",
+8,
+4,
+"gentle 4: 4 minions",
+{
+"rounds": 1.6255,
+"r_le2": 0.994,
+"lost": 0.0349029304029304,
+"anydown": 0.0,
+"fallen": 0.0,
+"tpk": 0.0,
+"kills": {
+"Minion": {
+"hits": 2.0928262097533423,
+"one": 0.044436076068537
+}
+}
+}
+],
+[
+"budget",
+"cur",
+8,
+4,
+"gentle 4: 2 standards",
+{
+"rounds": 2.871,
+"r_le2": 0.157,
+"lost": 0.04492673992673993,
+"anydown": 0.0,
+"fallen": 0.0,
+"tpk": 0.0,
+"kills": {
+"Standard": {
+"hits": 3.9985,
+"one": 0.0
+}
+}
+}
+],
+[
+"budget",
+"cur",
+8,
+4,
+"routine 8: elite + 4 minions",
+{
+"rounds": 3.9935,
+"r_le2": 0.002,
+"lost": 0.12159706959706959,
+"anydown": 0.0,
+"fallen": 0.0,
+"tpk": 0.0,
+"kills": {
+"Minion": {
+"hits": 2.135159817351598,
+"one": 0.02968036529680365
+},
+"Elite": {
+"hits": 6.9695,
+"one": 0.0
+}
+}
+}
+],
+[
+"budget",
+"cur",
+8,
+4,
+"routine 8: 4 standards",
+{
+"rounds": 4.6905,
+"r_le2": 0.0,
+"lost": 0.1378974358974359,
+"anydown": 0.0,
+"fallen": 0.0,
+"tpk": 0.0,
+"kills": {
+"Standard": {
+"hits": 4.23525,
+"one": 0.0
+}
+}
+}
+],
+[
+"budget",
+"cur",
+8,
+4,
+"routine 8: 2 elites",
+{
+"rounds": 4.5315,
+"r_le2": 0.0,
+"lost": 0.1015,
+"anydown": 0.0,
+"fallen": 0.0,
+"tpk": 0.0,
+"kills": {
+"Elite": {
+"hits": 6.81775,
+"one": 0.0
+}
+}
+}
+],
+[
+"budget",
+"cur",
+8,
+4,
+"routine 8: boss alone",
+{
+"rounds": 4.598,
+"r_le2": 0.0,
+"lost": 0.08804212454212454,
+"anydown": 0.0,
+"fallen": 0.0,
+"tpk": 0.0,
+"kills": {
+"Boss": {
+"hits": 14.1085,
+"one": 0.0
+}
+}
+}
+],
+[
+"budget",
+"cur",
+8,
+4,
+"hard 10: elite + 3 standards",
+{
+"rounds": 4.895,
+"r_le2": 0.0,
+"lost": 0.1691868131868132,
+"anydown": 0.0,
+"fallen": 0.0,
+"tpk": 0.0,
+"kills": {
+"Standard": {
+"hits": 4.276087446472842,
+"one": 0.0
+},
+"Elite": {
+"hits": 7.0175,
+"one": 0.0
+}
+}
+}
+],
+[
+"budget",
+"cur",
+8,
+4,
+"hard 10: 2 elites + 1 standard",
+{
+"rounds": 5.2325,
+"r_le2": 0.0,
+"lost": 0.14486263736263735,
+"anydown": 0.0,
+"fallen": 0.0,
+"tpk": 0.0,
+"kills": {
+"Standard": {
+"hits": 4.44758064516129,
+"one": 0.0
+},
+"Elite": {
+"hits": 7.13075,
+"one": 0.0
+}
+}
+}
+],
+[
+"budget",
+"cur",
+8,
+4,
+"hard 10: boss + 1 standard",
+{
+"rounds": 5.825,
+"r_le2": 0.0,
+"lost": 0.132510989010989,
+"anydown": 0.0,
+"fallen": 0.0,
+"tpk": 0.0,
+"kills": {
+"Standard": {
+"hits": 4.099148723084627,
+"one": 0.0
+},
+"Boss": {
+"hits": 14.1175,
+"one": 0.0
+}
+}
+}
+],
+[
+"budget",
+"cur",
+8,
+4,
+"hard 10: elite + 2 std + 2 minions",
+{
+"rounds": 4.623,
+"r_le2": 0.0035,
+"lost": 0.16793956043956043,
+"anydown": 0.0,
+"fallen": 0.0,
+"tpk": 0.0,
+"kills": {
+"Minion": {
+"hits": 2.123526396719631,
+"one": 0.03485392106611994
+},
+"Standard": {
+"hits": 4.24750499001996,
+"one": 0.0
+},
+"Elite": {
+"hits": 6.9835,
+"one": 0.0
+}
+}
+}
+],
+[
+"budget",
+"cur",
+8,
+4,
+"old hard 12: elite + 4 standards",
+{
+"rounds": 6.0115,
+"r_le2": 0.0,
+"lost": 0.24151098901098902,
+"anydown": 0.0,
+"fallen": 0.0,
+"tpk": 0.0,
+"kills": {
+"Standard": {
+"hits": 4.253826929084661,
+"one": 0.0
+},
+"Elite": {
+"hits": 6.98,
+"one": 0.0
+}
+}
+}
+],
+[
+"budget",
+"cur",
+10,
+4,
+"gentle 4: 4 minions",
+{
+"rounds": 1.543,
+"r_le2": 0.994,
+"lost": 0.02810769230769231,
+"anydown": 0.0,
+"fallen": 0.0,
+"tpk": 0.0,
+"kills": {
+"Minion": {
+"hits": 2.011651945123097,
+"one": 0.12140575079872204
+}
+}
+}
+],
+[
+"budget",
+"cur",
+10,
+4,
+"gentle 4: 2 standards",
+{
+"rounds": 3.029,
+"r_le2": 0.0175,
+"lost": 0.03966461538461538,
+"anydown": 0.0,
+"fallen": 0.0,
+"tpk": 0.0,
+"kills": {
+"Standard": {
+"hits": 4.53525,
+"one": 0.0
+}
+}
+}
+],
+[
+"budget",
+"cur",
+10,
+4,
+"routine 8: elite + 4 minions",
+{
+"rounds": 4.0625,
+"r_le2": 0.0005,
+"lost": 0.09956615384615385,
+"anydown": 0.0,
+"fallen": 0.0,
+"tpk": 0.0,
+"kills": {
+"Minion": {
+"hits": 2.070267830273849,
+"one": 0.08742100511585917
+},
+"Elite": {
+"hits": 7.733,
+"one": 0.0
+}
+}
+}
+],
+[
+"budget",
+"cur",
+10,
+4,
+"routine 8: 4 standards",
+{
+"rounds": 4.8765,
+"r_le2": 0.0,
+"lost": 0.12471384615384615,
+"anydown": 0.0,
+"fallen": 0.0,
+"tpk": 0.0,
+"kills": {
+"Standard": {
+"hits": 4.5715,
+"one": 0.0
+}
+}
+}
+],
+[
+"budget",
+"cur",
+10,
+4,
+"routine 8: 2 elites",
+{
+"rounds": 4.88,
+"r_le2": 0.0,
+"lost": 0.09118615384615385,
+"anydown": 0.0,
+"fallen": 0.0,
+"tpk": 0.0,
+"kills": {
+"Elite": {
+"hits": 7.747,
+"one": 0.0
+}
+}
+}
+],
+[
+"budget",
+"cur",
+10,
+4,
+"routine 8: boss alone",
+{
+"rounds": 4.8505,
+"r_le2": 0.0,
+"lost": 0.07754,
+"anydown": 0.0,
+"fallen": 0.0,
+"tpk": 0.0,
+"kills": {
+"Boss": {
+"hits": 15.5945,
+"one": 0.0
+}
+}
+}
+],
+[
+"budget",
+"cur",
+10,
+4,
+"hard 10: elite + 3 standards",
+{
+"rounds": 5.151,
+"r_le2": 0.0,
+"lost": 0.1497,
+"anydown": 0.0,
+"fallen": 0.0,
+"tpk": 0.0,
+"kills": {
+"Standard": {
+"hits": 4.555354312882047,
+"one": 0.0
+},
+"Elite": {
+"hits": 7.73,
+"one": 0.0
+}
+}
+}
+],
+[
+"budget",
+"cur",
+10,
+4,
+"hard 10: 2 elites + 1 standard",
+{
+"rounds": 5.4535,
+"r_le2": 0.0,
+"lost": 0.12788153846153846,
+"anydown": 0.0,
+"fallen": 0.0,
+"tpk": 0.0,
+"kills": {
+"Standard": {
+"hits": 4.6412714429868815,
+"one": 0.0
+},
+"Elite": {
+"hits": 7.78,
+"one": 0.0
+}
+}
+}
+],
+[
+"budget",
+"cur",
+10,
+4,
+"hard 10: boss + 1 standard",
+{
+"rounds": 6.1395,
+"r_le2": 0.0,
+"lost": 0.11842923076923077,
+"anydown": 0.0,
+"fallen": 0.0,
+"tpk": 0.0,
+"kills": {
+"Standard": {
+"hits": 4.659829914957479,
+"one": 0.0
+},
+"Boss": {
+"hits": 15.6675,
+"one": 0.0
+}
+}
+}
+],
+[
+"budget",
+"cur",
+10,
+4,
+"hard 10: elite + 2 std + 2 minions",
+{
+"rounds": 4.8955,
+"r_le2": 0.0005,
+"lost": 0.14901846153846154,
+"anydown": 0.0,
+"fallen": 0.0,
+"tpk": 0.0,
+"kills": {
+"Minion": {
+"hits": 2.1053299492385786,
+"one": 0.0616751269035533
+},
+"Standard": {
+"hits": 4.581042654028436,
+"one": 0.0
+},
+"Elite": {
+"hits": 7.729,
+"one": 0.0
+}
+}
+}
+],
+[
+"budget",
+"cur",
+10,
+4,
+"old hard 12: elite + 4 standards",
+{
+"rounds": 6.331,
+"r_le2": 0.0,
+"lost": 0.21847384615384616,
+"anydown": 0.0005,
+"fallen": 0.0,
+"tpk": 0.0,
+"kills": {
+"Standard": {
+"hits": 4.595791457286432,
+"one": 0.0
+},
+"Elite": {
+"hits": 7.755,
+"one": 0.0
+}
+}
+}
+],
+[
+"budget",
+"new",
+1,
+4,
+"gentle 4: 4 minions",
+{
+"rounds": 1.966,
+"r_le2": 0.8355,
+"lost": 0.12327222222222221,
+"anydown": 0.003,
+"fallen": 0.0,
+"tpk": 0.0,
+"kills": {
+"Minion": {
+"hits": 2.070106561974201,
+"one": 0.08225836604972891
+}
+}
+}
+],
+[
+"budget",
+"new",
+1,
+4,
+"gentle 4: 2 standards",
+{
+"rounds": 2.803,
+"r_le2": 0.351,
+"lost": 0.14245,
+"anydown": 0.0125,
+"fallen": 0.0,
+"tpk": 0.0,
+"kills": {
+"Standard": {
+"hits": 2.98275,
+"one": 0.0
+}
+}
+}
+],
+[
+"budget",
+"new",
+1,
+4,
+"routine 8: elite + 4 minions",
+{
+"rounds": 4.6365,
+"r_le2": 0.0155,
+"lost": 0.38521666666666665,
+"anydown": 0.325,
+"fallen": 0.017,
+"tpk": 0.016,
+"kills": {
+"Minion": {
+"hits": 2.079406489483124,
+"one": 0.07696070438610794
+},
+"Elite": {
+"hits": 5.124428643981717,
+"one": 0.0
+}
+}
+}
+],
+[
+"budget",
+"new",
+1,
+4,
+"routine 8: 4 standards",
+{
+"rounds": 5.183,
+"r_le2": 0.0,
+"lost": 0.3955444444444444,
+"anydown": 0.2955,
+"fallen": 0.034,
+"tpk": 0.019,
+"kills": {
+"Standard": {
+"hits": 3.3696640565799445,
+"one": 0.0
+}
+}
+}
+],
+[
+"budget",
+"new",
+1,
+4,
+"routine 8: 2 elites",
+{
+"rounds": 4.8085,
+"r_le2": 0.0005,
+"lost": 0.33173888888888886,
+"anydown": 0.293,
+"fallen": 0.0265,
+"tpk": 0.009,
+"kills": {
+"Elite": {
+"hits": 4.822775263951734,
+"one": 0.0
+}
+}
+}
+],
+[
+"budget",
+"new",
+1,
+4,
+"routine 8: boss alone",
+{
+"rounds": 4.505,
+"r_le2": 0.0025,
+"lost": 0.36649444444444446,
+"anydown": 0.338,
+"fallen": 0.012,
+"tpk": 0.0105,
+"kills": {
+"Boss": {
+"hits": 9.444163719050024,
+"one": 0.0
+}
+}
+}
+],
+[
+"budget",
+"new",
+1,
+4,
+"hard 10: elite + 3 standards",
+{
+"rounds": 5.4305,
+"r_le2": 0.0085,
+"lost": 0.5100166666666667,
+"anydown": 0.5155,
+"fallen": 0.068,
+"tpk": 0.0875,
+"kills": {
+"Standard": {
+"hits": 3.4040796503156874,
+"one": 0.0
+},
+"Elite": {
+"hits": 5.191200434546442,
+"one": 0.0
+}
+}
+}
+],
+[
+"budget",
+"new",
+1,
+4,
+"hard 10: 2 elites + 1 standard",
+{
+"rounds": 5.796,
+"r_le2": 0.0,
+"lost": 0.46923888888888887,
+"anydown": 0.5125,
+"fallen": 0.074,
+"tpk": 0.063,
+"kills": {
+"Standard": {
+"hits": 3.566839378238342,
+"one": 0.0
+},
+"Elite": {
+"hits": 5.366893305439331,
+"one": 0.0
+}
+}
+}
+],
+[
+"budget",
+"new",
+1,
+4,
+"hard 10: boss + 1 standard",
+{
+"rounds": 6.252,
+"r_le2": 0.0,
+"lost": 0.5735,
+"anydown": 0.6335,
+"fallen": 0.0945,
+"tpk": 0.138,
+"kills": {
+"Standard": {
+"hits": 3.0991902834008096,
+"one": 0.0
+},
+"Boss": {
+"hits": 9.435034802784223,
+"one": 0.0
+}
+}
+}
+],
+[
+"budget",
+"new",
+1,
+4,
+"hard 10: elite + 2 std + 2 minions",
+{
+"rounds": 5.321,
+"r_le2": 0.0135,
+"lost": 0.5274055555555556,
+"anydown": 0.56,
+"fallen": 0.0645,
+"tpk": 0.0975,
+"kills": {
+"Minion": {
+"hits": 2.0608480176211454,
+"one": 0.09884361233480177
+},
+"Standard": {
+"hits": 3.394308943089431,
+"one": 0.0
+},
+"Elite": {
+"hits": 5.126240352811466,
+"one": 0.0
+}
+}
+}
+],
+[
+"budget",
+"new",
+1,
+4,
+"old hard 12: elite + 4 standards",
+{
+"rounds": 6.418,
+"r_le2": 0.0,
+"lost": 0.7454333333333333,
+"anydown": 0.7965,
+"fallen": 0.1685,
+"tpk": 0.395,
+"kills": {
+"Standard": {
+"hits": 3.334994807892004,
+"one": 0.0
+},
+"Elite": {
+"hits": 5.009679821295607,
+"one": 0.0
+}
+}
+}
+],
+[
+"budget",
+"new",
+3,
+4,
+"gentle 4: 4 minions",
+{
+"rounds": 2.1815,
+"r_le2": 0.729,
+"lost": 0.12856338028169015,
+"anydown": 0.001,
+"fallen": 0.0,
+"tpk": 0.0,
+"kills": {
+"Minion": {
+"hits": 2.2901486988847584,
+"one": 0.01245353159851301
+}
+}
+}
+],
+[
+"budget",
+"new",
+3,
+4,
+"gentle 4: 2 standards",
+{
+"rounds": 3.1235,
+"r_le2": 0.1645,
+"lost": 0.15334154929577465,
+"anydown": 0.0065,
+"fallen": 0.0,
+"tpk": 0.0,
+"kills": {
+"Standard": {
+"hits": 3.403,
+"one": 0.0
+}
+}
+}
+],
+[
+"budget",
+"new",
+3,
+4,
+"routine 8: elite + 4 minions",
+{
+"rounds": 5.1325,
+"r_le2": 0.0045,
+"lost": 0.4157711267605634,
+"anydown": 0.266,
+"fallen": 0.0225,
+"tpk": 0.015,
+"kills": {
+"Minion": {
+"hits": 2.315079623009425,
+"one": 0.011212219694507638
+},
+"Elite": {
+"hits": 5.804060913705584,
+"one": 0.0
+}
+}
+}
+],
+[
+"budget",
+"new",
+3,
+4,
+"routine 8: 4 standards",
+{
+"rounds": 5.9485,
+"r_le2": 0.0,
+"lost": 0.45213732394366196,
+"anydown": 0.3085,
+"fallen": 0.0435,
+"tpk": 0.024,
+"kills": {
+"Standard": {
+"hits": 3.8167466531952514,
+"one": 0.0
+}
+}
+}
+],
+[
+"budget",
+"new",
+3,
+4,
+"routine 8: 2 elites",
+{
+"rounds": 5.3185,
+"r_le2": 0.0,
+"lost": 0.36822535211267604,
+"anydown": 0.2425,
+"fallen": 0.023,
+"tpk": 0.006,
+"kills": {
+"Elite": {
+"hits": 5.491585028887214,
+"one": 0.0
+}
+}
+}
+],
+[
+"budget",
+"new",
+3,
+4,
+"routine 8: boss alone",
+{
+"rounds": 5.0055,
+"r_le2": 0.0,
+"lost": 0.3678485915492958,
+"anydown": 0.218,
+"fallen": 0.007,
+"tpk": 0.0015,
+"kills": {
+"Boss": {
+"hits": 10.819729594391587,
+"one": 0.0
+}
+}
+}
+],
+[
+"budget",
+"new",
+3,
+4,
+"hard 10: elite + 3 standards",
+{
+"rounds": 6.2685,
+"r_le2": 0.001,
+"lost": 0.5835985915492957,
+"anydown": 0.57,
+"fallen": 0.1005,
+"tpk": 0.12,
+"kills": {
+"Standard": {
+"hits": 3.849660523763337,
+"one": 0.0
+},
+"Elite": {
+"hits": 5.825210084033613,
+"one": 0.0
+}
+}
+}
+],
+[
+"budget",
+"new",
+3,
+4,
+"hard 10: 2 elites + 1 standard",
+{
+"rounds": 6.618,
+"r_le2": 0.0,
+"lost": 0.5401478873239437,
+"anydown": 0.537,
+"fallen": 0.0885,
+"tpk": 0.069,
+"kills": {
+"Standard": {
+"hits": 4.014522821576763,
+"one": 0.0
+},
+"Elite": {
+"hits": 6.104819594416645,
+"one": 0.0
+}
+}
+}
+],
+[
+"budget",
+"new",
+3,
+4,
+"hard 10: boss + 1 standard",
+{
+"rounds": 7.0565,
+"r_le2": 0.0,
+"lost": 0.5932816901408451,
+"anydown": 0.586,
+"fallen": 0.0935,
+"tpk": 0.0935,
+"kills": {
+"Standard": {
+"hits": 3.5496221662468512,
+"one": 0.0
+},
+"Boss": {
+"hits": 10.820187534473249,
+"one": 0.0
+}
+}
+}
+],
+[
+"budget",
+"new",
+3,
+4,
+"hard 10: elite + 2 std + 2 minions",
+{
+"rounds": 6.025,
+"r_le2": 0.0055,
+"lost": 0.5919295774647887,
+"anydown": 0.572,
+"fallen": 0.099,
+"tpk": 0.1175,
+"kills": {
+"Minion": {
+"hits": 2.2929676893836546,
+"one": 0.013575889220743959
+},
+"Standard": {
+"hits": 3.812537313432836,
+"one": 0.0
+},
+"Elite": {
+"hits": 5.755905511811024,
+"one": 0.0
+}
+}
+}
+],
+[
+"budget",
+"new",
+3,
+4,
+"old hard 12: elite + 4 standards",
+{
+"rounds": 7.1695,
+"r_le2": 0.0,
+"lost": 0.8236584507042254,
+"anydown": 0.8505,
+"fallen": 0.198,
+"tpk": 0.496,
+"kills": {
+"Standard": {
+"hits": 3.7638490399470315,
+"one": 0.0
+},
+"Elite": {
+"hits": 5.664109121909633,
+"one": 0.0
+}
+}
+}
+],
+[
+"budget",
+"new",
+5,
+4,
+"gentle 4: 4 minions",
+{
+"rounds": 1.8745,
+"r_le2": 0.8785,
+"lost": 0.10406666666666667,
+"anydown": 0.0,
+"fallen": 0.0,
+"tpk": 0.0,
+"kills": {
+"Minion": {
+"hits": 2.0868656149021096,
+"one": 0.043717924348983084
+}
+}
+}
+],
+[
+"budget",
+"new",
+5,
+4,
+"gentle 4: 2 standards",
+{
+"rounds": 2.73,
+"r_le2": 0.359,
+"lost": 0.13698974358974358,
+"anydown": 0.0,
+"fallen": 0.0,
+"tpk": 0.0,
+"kills": {
+"Standard": {
+"hits": 3.141,
+"one": 0.0
+}
+}
+}
+],
+[
+"budget",
+"new",
+5,
+4,
+"routine 8: elite + 4 minions",
+{
+"rounds": 4.2805,
+"r_le2": 0.0195,
+"lost": 0.35794871794871796,
+"anydown": 0.1395,
+"fallen": 0.0055,
+"tpk": 0.0015,
+"kills": {
+"Minion": {
+"hits": 2.110045513654096,
+"one": 0.040149544863459036
+},
+"Elite": {
+"hits": 5.264764764764765,
+"one": 0.0
+}
+}
+}
+],
+[
+"budget",
+"new",
+5,
+4,
+"routine 8: 4 standards",
+{
+"rounds": 4.7555,
+"r_le2": 0.0,
+"lost": 0.37932564102564104,
+"anydown": 0.144,
+"fallen": 0.0075,
+"tpk": 0.0015,
+"kills": {
+"Standard": {
+"hits": 3.402626641651032,
+"one": 0.0
+}
+}
+}
+],
+[
+"budget",
+"new",
+5,
+4,
+"routine 8: 2 elites",
+{
+"rounds": 4.5785,
+"r_le2": 0.0,
+"lost": 0.32653846153846156,
+"anydown": 0.146,
+"fallen": 0.0065,
+"tpk": 0.0015,
+"kills": {
+"Elite": {
+"hits": 5.110082561921441,
+"one": 0.0
+}
+}
+}
+],
+[
+"budget",
+"new",
+5,
+4,
+"routine 8: boss alone",
+{
+"rounds": 4.202,
+"r_le2": 0.001,
+"lost": 0.2990153846153846,
+"anydown": 0.062,
+"fallen": 0.0005,
+"tpk": 0.0,
+"kills": {
+"Boss": {
+"hits": 9.9665,
+"one": 0.0
+}
+}
+}
+],
+[
+"budget",
+"new",
+5,
+4,
+"hard 10: elite + 3 standards",
+{
+"rounds": 5.004,
+"r_le2": 0.0075,
+"lost": 0.4777948717948718,
+"anydown": 0.3695,
+"fallen": 0.035,
+"tpk": 0.026,
+"kills": {
+"Standard": {
+"hits": 3.455801763164165,
+"one": 0.0
+},
+"Elite": {
+"hits": 5.343542623787647,
+"one": 0.0
+}
+}
+}
+],
+[
+"budget",
+"new",
+5,
+4,
+"hard 10: 2 elites + 1 standard",
+{
+"rounds": 5.367,
+"r_le2": 0.0,
+"lost": 0.4504948717948718,
+"anydown": 0.3335,
+"fallen": 0.027,
+"tpk": 0.014,
+"kills": {
+"Standard": {
+"hits": 3.6207253886010364,
+"one": 0.0
+},
+"Elite": {
+"hits": 5.489656912209889,
+"one": 0.0
+}
+}
+}
+],
+[
+"budget",
+"new",
+5,
+4,
+"hard 10: boss + 1 standard",
+{
+"rounds": 5.7745,
+"r_le2": 0.0,
+"lost": 0.4666666666666667,
+"anydown": 0.295,
+"fallen": 0.0155,
+"tpk": 0.008,
+"kills": {
+"Standard": {
+"hits": 3.2790346907993966,
+"one": 0.0
+},
+"Boss": {
+"hits": 9.963709677419354,
+"one": 0.0
+}
+}
+}
+],
+[
+"budget",
+"new",
+5,
+4,
+"hard 10: elite + 2 std + 2 minions",
+{
+"rounds": 4.9455,
+"r_le2": 0.0255,
+"lost": 0.49695897435897435,
+"anydown": 0.3885,
+"fallen": 0.0355,
+"tpk": 0.033,
+"kills": {
+"Minion": {
+"hits": 2.112250554323725,
+"one": 0.03492239467849224
+},
+"Standard": {
+"hits": 3.4683544303797467,
+"one": 0.0
+},
+"Elite": {
+"hits": 5.269111570247934,
+"one": 0.0
+}
+}
+}
+],
+[
+"budget",
+"new",
+5,
+4,
+"old hard 12: elite + 4 standards",
+{
+"rounds": 6.415,
+"r_le2": 0.0005,
+"lost": 0.7223051282051282,
+"anydown": 0.7155,
+"fallen": 0.137,
+"tpk": 0.2665,
+"kills": {
+"Standard": {
+"hits": 3.3921423276501113,
+"one": 0.0
+},
+"Elite": {
+"hits": 5.246712586098935,
+"one": 0.0
+}
+}
+}
+],
+[
+"budget",
+"new",
+8,
+4,
+"gentle 4: 4 minions",
+{
+"rounds": 2.096,
+"r_le2": 0.7805,
+"lost": 0.11422893772893773,
+"anydown": 0.0,
+"fallen": 0.0,
+"tpk": 0.0,
+"kills": {
+"Minion": {
+"hits": 2.317602996254682,
+"one": 0.006741573033707865
+}
+}
+}
+],
+[
+"budget",
+"new",
+8,
+4,
+"gentle 4: 2 standards",
+{
+"rounds": 3.0295,
+"r_le2": 0.1675,
+"lost": 0.14123626373626375,
+"anydown": 0.001,
+"fallen": 0.0005,
+"tpk": 0.0,
+"kills": {
+"Standard": {
+"hits": 3.58525,
+"one": 0.0
+}
+}
+}
+],
+[
+"budget",
+"new",
+8,
+4,
+"routine 8: elite + 4 minions",
+{
+"rounds": 4.953,
+"r_le2": 0.006,
+"lost": 0.40576190476190477,
+"anydown": 0.2045,
+"fallen": 0.0125,
+"tpk": 0.004,
+"kills": {
+"Minion": {
+"hits": 2.3321622484829128,
+"one": 0.008144362823379112
+},
+"Elite": {
+"hits": 6.193775100401607,
+"one": 0.0
+}
+}
+}
+],
+[
+"budget",
+"new",
+8,
+4,
+"routine 8: 4 standards",
+{
+"rounds": 5.6575,
+"r_le2": 0.0,
+"lost": 0.4386886446886447,
+"anydown": 0.215,
+"fallen": 0.0175,
+"tpk": 0.006,
+"kills": {
+"Standard": {
+"hits": 3.944583751253761,
+"one": 0.0
+}
+}
+}
+],
+[
+"budget",
+"new",
+8,
+4,
+"routine 8: 2 elites",
+{
+"rounds": 5.278,
+"r_le2": 0.0,
+"lost": 0.36784065934065935,
+"anydown": 0.203,
+"fallen": 0.0145,
+"tpk": 0.0035,
+"kills": {
+"Elite": {
+"hits": 5.957654723127036,
+"one": 0.0
+}
+}
+}
+],
+[
+"budget",
+"new",
+8,
+4,
+"routine 8: boss alone",
+{
+"rounds": 4.9085,
+"r_le2": 0.0,
+"lost": 0.325492673992674,
+"anydown": 0.062,
+"fallen": 0.001,
+"tpk": 0.0,
+"kills": {
+"Boss": {
+"hits": 11.8235,
+"one": 0.0
+}
+}
+}
+],
+[
+"budget",
+"new",
+8,
+4,
+"hard 10: elite + 3 standards",
+{
+"rounds": 6.0905,
+"r_le2": 0.0005,
+"lost": 0.5683461538461538,
+"anydown": 0.485,
+"fallen": 0.0725,
+"tpk": 0.064,
+"kills": {
+"Standard": {
+"hits": 3.9463529411764706,
+"one": 0.0
+},
+"Elite": {
+"hits": 6.234391534391534,
+"one": 0.0
+}
+}
+}
+],
+[
+"budget",
+"new",
+8,
+4,
+"hard 10: 2 elites + 1 standard",
+{
+"rounds": 6.3905,
+"r_le2": 0.0,
+"lost": 0.5230622710622711,
+"anydown": 0.45,
+"fallen": 0.066,
+"tpk": 0.0315,
+"kills": {
+"Standard": {
+"hits": 4.095140664961637,
+"one": 0.0
+},
+"Elite": {
+"hits": 6.410367722165475,
+"one": 0.0
+}
+}
+}
+],
+[
+"budget",
+"new",
+8,
+4,
+"hard 10: boss + 1 standard",
+{
+"rounds": 6.8245,
+"r_le2": 0.0,
+"lost": 0.5193553113553113,
+"anydown": 0.3585,
+"fallen": 0.0405,
+"tpk": 0.0135,
+"kills": {
+"Standard": {
+"hits": 3.802308078273959,
+"one": 0.0
+},
+"Boss": {
+"hits": 11.823112012164216,
+"one": 0.0
+}
+}
+}
+],
+[
+"budget",
+"new",
+8,
+4,
+"hard 10: elite + 2 std + 2 minions",
+{
+"rounds": 5.8515,
+"r_le2": 0.006,
+"lost": 0.5774358974358974,
+"anydown": 0.497,
+"fallen": 0.066,
+"tpk": 0.0775,
+"kills": {
+"Minion": {
+"hits": 2.348749663888142,
+"one": 0.006722237160527024
+},
+"Standard": {
+"hits": 3.941466083150985,
+"one": 0.0
+},
+"Elite": {
+"hits": 6.163978494623656,
+"one": 0.0
+}
+}
+}
+],
+[
+"budget",
+"new",
+8,
+4,
+"old hard 12: elite + 4 standards",
+{
+"rounds": 7.3535,
+"r_le2": 0.0,
+"lost": 0.829474358974359,
+"anydown": 0.8455,
+"fallen": 0.1985,
+"tpk": 0.442,
+"kills": {
+"Standard": {
+"hits": 3.8980660757453665,
+"one": 0.0
+},
+"Elite": {
+"hits": 6.122982321291315,
+"one": 0.0
+}
+}
+}
+],
+[
+"budget",
+"new",
+10,
+4,
+"gentle 4: 4 minions",
+{
+"rounds": 2.006,
+"r_le2": 0.806,
+"lost": 0.11561384615384615,
+"anydown": 0.0,
+"fallen": 0.0,
+"tpk": 0.0,
+"kills": {
+"Minion": {
+"hits": 2.2441816100724914,
+"one": 0.030331934376192294
+}
+}
+}
+],
+[
+"budget",
+"new",
+10,
+4,
+"gentle 4: 2 standards",
+{
+"rounds": 3.307,
+"r_le2": 0.056,
+"lost": 0.16695076923076924,
+"anydown": 0.001,
+"fallen": 0.0,
+"tpk": 0.0,
+"kills": {
+"Standard": {
+"hits": 3.97325,
+"one": 0.0
+}
+}
+}
+],
+[
+"budget",
+"new",
+10,
+4,
+"routine 8: elite + 4 minions",
+{
+"rounds": 5.1195,
+"r_le2": 0.002,
+"lost": 0.43425846153846154,
+"anydown": 0.22,
+"fallen": 0.013,
+"tpk": 0.003,
+"kills": {
+"Minion": {
+"hits": 2.31015539161827,
+"one": 0.021032804897190394
+},
+"Elite": {
+"hits": 6.585255767301906,
+"one": 0.0
+}
+}
+}
+],
+[
+"budget",
+"new",
+10,
+4,
+"routine 8: 4 standards",
+{
+"rounds": 5.957,
+"r_le2": 0.0,
+"lost": 0.4881092307692308,
+"anydown": 0.292,
+"fallen": 0.0385,
+"tpk": 0.017,
+"kills": {
+"Standard": {
+"hits": 4.079199194157643,
+"one": 0.0
+}
+}
+}
+],
+[
+"budget",
+"new",
+10,
+4,
+"routine 8: 2 elites",
+{
+"rounds": 5.8325,
+"r_le2": 0.0,
+"lost": 0.4253476923076923,
+"anydown": 0.301,
+"fallen": 0.031,
+"tpk": 0.009,
+"kills": {
+"Elite": {
+"hits": 6.5359477124183005,
+"one": 0.0
+}
+}
+}
+],
+[
+"budget",
+"new",
+10,
+4,
+"routine 8: boss alone",
+{
+"rounds": 5.3445,
+"r_le2": 0.0,
+"lost": 0.35392615384615383,
+"anydown": 0.078,
+"fallen": 0.001,
+"tpk": 0.0,
+"kills": {
+"Boss": {
+"hits": 12.8895,
+"one": 0.0
+}
+}
+}
+],
+[
+"budget",
+"new",
+10,
+4,
+"hard 10: elite + 3 standards",
+{
+"rounds": 6.4385,
+"r_le2": 0.001,
+"lost": 0.63916,
+"anydown": 0.5945,
+"fallen": 0.102,
+"tpk": 0.1225,
+"kills": {
+"Standard": {
+"hits": 4.064879099832416,
+"one": 0.0
+},
+"Elite": {
+"hits": 6.524130190796858,
+"one": 0.0
+}
+}
+}
+],
+[
+"budget",
+"new",
+10,
+4,
+"hard 10: 2 elites + 1 standard",
+{
+"rounds": 6.8,
+"r_le2": 0.0,
+"lost": 0.5913538461538461,
+"anydown": 0.566,
+"fallen": 0.107,
+"tpk": 0.0705,
+"kills": {
+"Standard": {
+"hits": 4.133095359510454,
+"one": 0.0
+},
+"Elite": {
+"hits": 6.674278215223097,
+"one": 0.0
+}
+}
+}
+],
+[
+"budget",
+"new",
+10,
+4,
+"hard 10: boss + 1 standard",
+{
+"rounds": 7.4865,
+"r_le2": 0.0,
+"lost": 0.5801907692307692,
+"anydown": 0.4735,
+"fallen": 0.0545,
+"tpk": 0.0375,
+"kills": {
+"Standard": {
+"hits": 4.188660311088811,
+"one": 0.0
+},
+"Boss": {
+"hits": 12.8987012987013,
+"one": 0.0
+}
+}
+}
+],
+[
+"budget",
+"new",
+10,
+4,
+"hard 10: elite + 2 std + 2 minions",
+{
+"rounds": 6.1635,
+"r_le2": 0.0025,
+"lost": 0.6400953846153846,
+"anydown": 0.5875,
+"fallen": 0.08,
+"tpk": 0.1285,
+"kills": {
+"Minion": {
+"hits": 2.3495847843557462,
+"one": 0.01660862577015805
+},
+"Standard": {
+"hits": 4.085558583106267,
+"one": 0.0
+},
+"Elite": {
+"hits": 6.531818181818182,
+"one": 0.0
+}
+}
+}
+],
+[
+"budget",
+"new",
+10,
+4,
+"old hard 12: elite + 4 standards",
+{
+"rounds": 7.155,
+"r_le2": 0.0,
+"lost": 0.8920246153846154,
+"anydown": 0.9075,
+"fallen": 0.1695,
+"tpk": 0.606,
+"kills": {
+"Standard": {
+"hits": 4.022774327122153,
+"one": 0.0
+},
+"Elite": {
+"hits": 6.350609756097561,
+"one": 0.0
+}
+}
+}
+],
+[
+"size",
+"cur",
+1,
+3,
+"gentle",
+{
+"rounds": 1.904,
+"r_le2": 0.835,
+"lost": 0.11750704225352113,
+"anydown": 0.0035,
+"fallen": 0.0,
+"tpk": 0.0,
+"kills": {
+"Minion": {
+"hits": 1.456054479676527,
+"one": 0.5439455203234731
+}
+}
+}
+],
+[
+"size",
+"cur",
+1,
+3,
+"routine",
+{
+"rounds": 4.0435,
+"r_le2": 0.0235,
+"lost": 0.25597887323943663,
+"anydown": 0.0415,
+"fallen": 0.0005,
+"tpk": 0.0005,
+"kills": {
+"Minion": {
+"hits": 1.4568802379021357,
+"one": 0.5431197620978643
+},
+"Elite": {
+"hits": 4.308654327163582,
+"one": 0.0
+}
+}
+}
+],
+[
+"size",
+"cur",
+1,
+3,
+"hard",
+{
+"rounds": 4.4925,
+"r_le2": 0.024,
+"lost": 0.29972535211267604,
+"anydown": 0.092,
+"fallen": 0.0045,
+"tpk": 0.0025,
+"kills": {
+"Minion": {
+"hits": 1.4713242961418145,
+"one": 0.5286757038581856
+},
+"Standard": {
+"hits": 2.611267605633803,
+"one": 0.0035211267605633804
+},
+"Elite": {
+"hits": 4.325150300601202,
+"one": 0.0
+}
+}
+}
+],
+[
+"size",
+"cur",
+1,
+3,
+"boss",
+{
+"rounds": 4.6775,
+"r_le2": 0.0005,
+"lost": 0.28014788732394363,
+"anydown": 0.0415,
+"fallen": 0.0,
+"tpk": 0.0,
+"kills": {
+"Boss": {
+"hits": 8.2575,
+"one": 0.0
+}
+}
+}
+],
+[
+"size",
+"cur",
+1,
+5,
+"gentle",
+{
+"rounds": 1.84,
+"r_le2": 0.9485,
+"lost": 0.09073423423423424,
+"anydown": 0.001,
+"fallen": 0.0,
+"tpk": 0.0,
+"kills": {
+"Minion": {
+"hits": 1.6324349442379182,
+"one": 0.39079925650557623
+},
+"Standard": {
+"hits": 2.6095,
+"one": 0.012
+}
+}
+}
+],
+[
+"size",
+"cur",
+1,
+5,
+"routine",
+{
+"rounds": 3.052,
+"r_le2": 0.2485,
+"lost": 0.21509009009009009,
+"anydown": 0.074,
+"fallen": 0.001,
+"tpk": 0.0,
+"kills": {
+"Minion": {
+"hits": 1.6352685293625564,
+"one": 0.3893257487033629
+},
+"Standard": {
+"hits": 2.7008426966292136,
+"one": 0.004213483146067416
+},
+"Elite": {
+"hits": 4.418,
+"one": 0.0
+}
+}
+}
+],
+[
+"size",
+"cur",
+1,
+5,
+"hard",
+{
+"rounds": 3.6775,
+"r_le2": 0.071,
+"lost": 0.2666891891891892,
+"anydown": 0.1575,
+"fallen": 0.0035,
+"tpk": 0.0,
+"kills": {
+"Minion": {
+"hits": 1.5794392523364487,
+"one": 0.44180118946474084
+},
+"Standard": {
+"hits": 2.6088611035607503,
+"one": 0.0073389508018483285
+},
+"Elite": {
+"hits": 4.3855,
+"one": 0.0
+}
+}
+}
+],
+[
+"size",
+"cur",
+1,
+5,
+"boss",
+{
+"rounds": 4.2395,
+"r_le2": 0.0,
+"lost": 0.17787387387387388,
+"anydown": 0.0205,
+"fallen": 0.0005,
+"tpk": 0.0,
+"kills": {
+"Boss": {
+"hits": 12.8435,
+"one": 0.0
+}
+}
+}
+],
+[
+"size",
+"cur",
+1,
+6,
+"gentle",
+{
+"rounds": 2.017,
+"r_le2": 0.8735,
+"lost": 0.101706106870229,
+"anydown": 0.0035,
+"fallen": 0.0,
+"tpk": 0.0,
+"kills": {
+"Minion": {
+"hits": 1.7444758265492606,
+"one": 0.3312842664894501
+},
+"Standard": {
+"hits": 2.7835,
+"one": 0.0095
+}
+}
+}
+],
+[
+"size",
+"cur",
+1,
+6,
+"routine",
+{
+"rounds": 3.347,
+"r_le2": 0.149,
+"lost": 0.23285496183206106,
+"anydown": 0.1205,
+"fallen": 0.0015,
+"tpk": 0.0,
+"kills": {
+"Minion": {
+"hits": 1.7229410869234283,
+"one": 0.36139442837570407
+},
+"Standard": {
+"hits": 2.858377659574468,
+"one": 0.0026595744680851063
+},
+"Elite": {
+"hits": 4.7265,
+"one": 0.0
+}
+}
+}
+],
+[
+"size",
+"cur",
+1,
+6,
+"hard",
+{
+"rounds": 4.7105,
+"r_le2": 0.0025,
+"lost": 0.30748091603053435,
+"anydown": 0.277,
+"fallen": 0.0185,
+"tpk": 0.0005,
+"kills": {
+"Minion": {
+"hits": 1.7246225923997918,
+"one": 0.3584938400138817
+},
+"Standard": {
+"hits": 2.936952714535902,
+"one": 0.005253940455341506
+},
+"Elite": {
+"hits": 4.730365182591296,
+"one": 0.0
+}
+}
+}
+],
+[
+"size",
+"cur",
+1,
+6,
+"boss",
+{
+"rounds": 4.669,
+"r_le2": 0.0,
+"lost": 0.13586641221374046,
+"anydown": 0.0105,
+"fallen": 0.0,
+"tpk": 0.0,
+"kills": {
+"Boss": {
+"hits": 17.4875,
+"one": 0.0
+}
+}
+}
+],
+[
+"size",
+"new",
+1,
+3,
+"gentle",
+{
+"rounds": 2.505,
+"r_le2": 0.5545,
+"lost": 0.15843661971830986,
+"anydown": 0.007,
+"fallen": 0.0,
+"tpk": 0.0,
+"kills": {
+"Minion": {
+"hits": 1.857481673134972,
+"one": 0.1763691246226822
+}
+}
+}
+],
+[
+"size",
+"new",
+1,
+3,
+"routine",
+{
+"rounds": 5.326,
+"r_le2": 0.0065,
+"lost": 0.40726056338028166,
+"anydown": 0.2745,
+"fallen": 0.021,
+"tpk": 0.025,
+"kills": {
+"Minion": {
+"hits": 1.8749655742219775,
+"one": 0.16359129716331589
+},
+"Elite": {
+"hits": 4.854871794871795,
+"one": 0.0
+}
+}
+}
+],
+[
+"size",
+"new",
+1,
+3,
+"hard",
+{
+"rounds": 5.819,
+"r_le2": 0.0085,
+"lost": 0.5041760563380282,
+"anydown": 0.4315,
+"fallen": 0.0495,
+"tpk": 0.098,
+"kills": {
+"Minion": {
+"hits": 1.8560250391236306,
+"one": 0.1763171622326552
+},
+"Standard": {
+"hits": 3.1577311577311575,
+"one": 0.0
+},
+"Elite": {
+"hits": 4.836283185840708,
+"one": 0.0
+}
+}
+}
+],
+[
+"size",
+"new",
+1,
+3,
+"boss",
+{
+"rounds": 4.481,
+"r_le2": 0.0025,
+"lost": 0.30622535211267604,
+"anydown": 0.0785,
+"fallen": 0.0015,
+"tpk": 0.0005,
+"kills": {
+"Boss": {
+"hits": 7.248624312156078,
+"one": 0.0
+}
+}
+}
+],
+[
+"size",
+"new",
+1,
+5,
+"gentle",
+{
+"rounds": 2.247,
+"r_le2": 0.7365,
+"lost": 0.1285945945945946,
+"anydown": 0.0075,
+"fallen": 0.0,
+"tpk": 0.0,
+"kills": {
+"Minion": {
+"hits": 2.021311863604073,
+"one": 0.11011129528771016
+},
+"Standard": {
+"hits": 3.1565,
+"one": 0.001
+}
+}
+}
+],
+[
+"size",
+"new",
+1,
+5,
+"routine",
+{
+"rounds": 3.9355,
+"r_le2": 0.067,
+"lost": 0.32345495495495497,
+"anydown": 0.324,
+"fallen": 0.014,
+"tpk": 0.0045,
+"kills": {
+"Minion": {
+"hits": 2.0044719642242863,
+"one": 0.11558307533539731
+},
+"Standard": {
+"hits": 3.2453125,
+"one": 0.0015625
+},
+"Elite": {
+"hits": 4.8900050226017076,
+"one": 0.0
+}
+}
+}
+],
+[
+"size",
+"new",
+1,
+5,
+"hard",
+{
+"rounds": 4.946,
+"r_le2": 0.01,
+"lost": 0.44738288288288286,
+"anydown": 0.5375,
+"fallen": 0.0725,
+"tpk": 0.0415,
+"kills": {
+"Minion": {
+"hits": 1.9712611607142858,
+"one": 0.14118303571428573
+},
+"Standard": {
+"hits": 3.172936716243803,
+"one": 0.00029163021289005544
+},
+"Elite": {
+"hits": 4.870217166494312,
+"one": 0.0
+}
+}
+}
+],
+[
+"size",
+"new",
+1,
+5,
+"boss",
+{
+"rounds": 4.187,
+"r_le2": 0.0035,
+"lost": 0.27813063063063065,
+"anydown": 0.2505,
+"fallen": 0.001,
+"tpk": 0.0015,
+"kills": {
+"Boss": {
+"hits": 11.241362043064598,
+"one": 0.0
+}
+}
+}
+],
+[
+"size",
+"new",
+1,
+6,
+"gentle",
+{
+"rounds": 2.5365,
+"r_le2": 0.5115,
+"lost": 0.14683587786259542,
+"anydown": 0.021,
+"fallen": 0.0,
+"tpk": 0.0,
+"kills": {
+"Minion": {
+"hits": 2.17141893031888,
+"one": 0.09127720600641134
+},
+"Standard": {
+"hits": 3.433,
+"one": 0.002
+}
+}
+}
+],
+[
+"size",
+"new",
+1,
+6,
+"routine",
+{
+"rounds": 4.314,
+"r_le2": 0.05,
+"lost": 0.35882442748091603,
+"anydown": 0.4435,
+"fallen": 0.031,
+"tpk": 0.006,
+"kills": {
+"Minion": {
+"hits": 2.146716348393107,
+"one": 0.11349169383636082
+},
+"Standard": {
+"hits": 3.4302788844621515,
+"one": 0.0015936254980079682
+},
+"Elite": {
+"hits": 5.3199195171026155,
+"one": 0.0
+}
+}
+}
+],
+[
+"size",
+"new",
+1,
+6,
+"hard",
+{
+"rounds": 6.4675,
+"r_le2": 0.0,
+"lost": 0.558736641221374,
+"anydown": 0.7735,
+"fallen": 0.1965,
+"tpk": 0.101,
+"kills": {
+"Minion": {
+"hits": 2.1440293296089385,
+"one": 0.11749301675977654
+},
+"Standard": {
+"hits": 3.5245818550430816,
+"one": 0.0
+},
+"Elite": {
+"hits": 5.315334773218143,
+"one": 0.0
+}
+}
+}
+],
+[
+"size",
+"new",
+1,
+6,
+"boss",
+{
+"rounds": 4.5375,
+"r_le2": 0.0,
+"lost": 0.28119847328244274,
+"anydown": 0.3115,
+"fallen": 0.0105,
+"tpk": 0.0015,
+"kills": {
+"Boss": {
+"hits": 15.359539308963445,
+"one": 0.0
+}
+}
+}
+],
+[
+"script",
+"cur",
+1,
+4,
+"Missing Caravan: burned bridge (gentle, 4 pts)",
+[
+{
+"rounds": 1.4405,
+"r_le2": 0.966,
+"lost": 0.08227222222222222,
+"anydown": 0.0015,
+"fallen": 0.0,
+"tpk": 0.0,
+"kills": {
+"Minion": {
+"hits": 1.5132585869371775,
+"one": 0.5022245951236874
+}
+}
+},
+{
+"rounds": 2.9435,
+"r_le2": 0.292,
+"lost": 0.16787222222222223,
+"anydown": 0.023,
+"fallen": 0.0005,
+"tpk": 0.0,
+"kills": {
+"Minion": {
+"hits": 1.6376558058167505,
+"one": 0.38683577520227425
+},
+"Elite": {
+"hits": 4.6465,
+"one": 0.0
+}
+}
+}
+]
+],
+[
+"script",
+"cur",
+1,
+4,
+"Ash on the Campsites (routine, 5 pts)",
+[
+{
+"rounds": 2.03,
+"r_le2": 0.817,
+"lost": 0.13415,
+"anydown": 0.0065,
+"fallen": 0.0,
+"tpk": 0.0,
+"kills": {
+"Minion": {
+"hits": 1.7165496943626897,
+"one": 0.31559882273036
+},
+"Standard": {
+"hits": 2.8686779059449865,
+"one": 0.001774622892635315
+}
+}
+}
+]
+],
+[
+"script",
+"cur",
+1,
+4,
+"Whispers: the voices (2 bats + wraith)",
+[
+{
+"rounds": 1.741,
+"r_le2": 0.9405,
+"lost": 0.07609444444444445,
+"anydown": 0.0,
+"fallen": 0.0,
+"tpk": 0.0,
+"kills": {
+"Minion": {
+"hits": 1.500141763538418,
+"one": 0.5021264530762688
+},
+"Standard": {
+"hits": 2.6960950764006792,
+"one": 0.004244482173174873
+}
+}
+}
+]
+],
+[
+"script",
+"cur",
+1,
+4,
+"Whispers: optional finale (gatekeeper)",
+[
+{
+"rounds": 4.5455,
+"r_le2": 0.0,
+"lost": 0.22145,
+"anydown": 0.036,
+"fallen": 0.0,
+"tpk": 0.0,
+"kills": {
+"Boss": {
+"hits": 10.835,
+"one": 0.0
+}
+}
+}
+]
+],
+[
+"script",
+"new",
+1,
+4,
+"Missing Caravan: burned bridge (gentle, 4 pts)",
+[
+{
+"rounds": 1.8915,
+"r_le2": 0.851,
+"lost": 0.11851111111111111,
+"anydown": 0.002,
+"fallen": 0.0,
+"tpk": 0.0,
+"kills": {
+"Minion": {
+"hits": 1.9208779048321654,
+"one": 0.17945407598672078
+}
+}
+},
+{
+"rounds": 3.8315,
+"r_le2": 0.0585,
+"lost": 0.2572388888888889,
+"anydown": 0.1945,
+"fallen": 0.005,
+"tpk": 0.0025,
+"kills": {
+"Minion": {
+"hits": 2.0116748989672204,
+"one": 0.13066906151773686
+},
+"Elite": {
+"hits": 5.2114228456913825,
+"one": 0.0
+}
+}
+}
+]
+],
+[
+"script",
+"new",
+1,
+4,
+"Ash on the Campsites (routine, 5 pts)",
+[
+{
+"rounds": 2.569,
+"r_le2": 0.506,
+"lost": 0.18697777777777777,
+"anydown": 0.021,
+"fallen": 0.0,
+"tpk": 0.0,
+"kills": {
+"Minion": {
+"hits": 2.1133177570093458,
+"one": 0.0705607476635514
+},
+"Standard": {
+"hits": 3.410212765957447,
+"one": 0.0
+}
+}
+}
+]
+],
+[
+"script",
+"new",
+1,
+4,
+"Whispers: the voices (2 bats + wraith)",
+[
+{
+"rounds": 2.1815,
+"r_le2": 0.749,
+"lost": 0.11711666666666666,
+"anydown": 0.001,
+"fallen": 0.0,
+"tpk": 0.0,
+"kills": {
+"Minion": {
+"hits": 1.879473232178643,
+"one": 0.20269109647867162
+},
+"Standard": {
+"hits": 3.316326530612245,
+"one": 0.0
+}
+}
+}
+]
+],
+[
+"script",
+"new",
+1,
+4,
+"Whispers: optional finale (gatekeeper)",
+[
+{
+"rounds": 4.505,
+"r_le2": 0.0025,
+"lost": 0.36649444444444446,
+"anydown": 0.338,
+"fallen": 0.012,
+"tpk": 0.0105,
+"kills": {
+"Boss": {
+"hits": 9.444163719050024,
+"one": 0.0
+}
+}
+}
+]
+]
+]
