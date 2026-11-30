@@ -1254,3 +1254,28 @@ Don't edit the migration, `characterTypes.ts`, `characterActions.ts`, or anythin
 - **Not done:** the acts diagram in the atlas doc still shows Act 4 as "The Sealgate" (the doc tool refused the widget update).
 - **Claude:** script Act 1's outline quests ahead of the tables.
 - **ChatGPT:** sync the device folder to `main`; art for the 34 new creature cards.
+
+### 2026-11-30 10:55 CT — Claude (cloud session, via desktop app)
+**Task:** Owner (10:43): "Can we work on adding more creatures and characters? I want the GMs to have some flexibility if players start going 'off-script'. I want it to be similar to the concept of how there are more than just 1-2 monsters in areas like in WOW or RuneScape. After this let's also talk about the crafting element so we can start figuring out mechanics for that as well."
+**Done (draft until approved in EB-12):**
+- **53 more creatures** (`creatures_more.py`): every playable region now has 12-21 kinds across tiers. Each new creature lives in set places (habitats), so contracts and encounters draw neighbours together.
+- **A named rare per region** (a wandering elite with a non-lethal solution and special loot). Rares are kept off the contract board.
+- **10 NPC fight templates:** townsfolk, guard, thug, scout, veteran, hedge mage, priest, duelist, captain, master mage.
+- **53 character cards** (`npcs.py`): every named person in the atlas and quests (except the seven approved NPC cards and named foes), plus new travellers, rivals and traders. Each card has look, manner, wants, secret, fights-as template and quests.
+- Conditions use the official list only (Pinned, Exposed, Staggered, Prone, Frightened).
+- **Off-script encounter table** (`encounters.py`): a d20 per region (creatures, someone, strange sights, signs, the rare one).
+  - The GM Table's Contracts tab has a **Roll an encounter** button that adds rolled foes to the fight.
+  - People are searchable as NPCs.
+- **Docs:** the atlas page shows people and rares; the plan doc has a "When players go off-script" section.
+- **Checks:** the build validates habitats, NPC places, templates and hooks. The site and Python contract generators still match (4,920 draws). The encounter roller was tested over 4,000 rolls with no missing references.
+**Changed (pushed to `main`, 99c28f8):**
+- New: `presentation/world/data/creatures_more.py`, `npcs.py`, `encounters.py`.
+- Changed:
+  - World: `presentation/world/build_world.py`, `README.md`, `world.json`, `world_creatures.json`.
+  - GM Table: `presentation/tools/gm/build_gm_reference.py`, `supabase/functions/gm-reference/reference.json`, `src/lib/contracts.ts`, `src/lib/gmReference.ts`, `src/app/(site)/gm/table/page.tsx`.
+  - `LOG.md`.
+- No database change.
+**Next / open:**
+- **Crafting talk with the owner.** Gear & Crafting §10 (quality roll, essences, push the forge, salvage) is Approved but not built: the site's craft RPC still makes fixed items.
+  - Regional materials named on the new cards (moth-silk, obsidian, deep-glass, coral and others) aren't items yet.
+- **Art:** 87 new creature cards need pictures.
