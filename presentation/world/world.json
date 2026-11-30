@@ -6593,9 +6593,9 @@
     "resistant": "",
     "loot": [
      "Iron Ore",
-     "a road-warden's spear from its barrow"
+     "Spear"
     ],
-    "notes": "Can be laid to rest instead of destroyed: return its stolen grave goods."
+    "notes": "Can be laid to rest instead of destroyed: return its stolen grave goods. Loot detail: a road-warden's spear from its barrow."
    }
   },
   {
@@ -6685,9 +6685,9 @@
     "resistant": "Lightning",
     "loot": [
      "Marsh Water",
-     "a lost punt-pole focus tangled in its weed"
+     "Spell focus"
     ],
-    "notes": ""
+    "notes": "Loot detail: a lost punt-pole focus tangled in its weed."
    }
   },
   {
@@ -6730,10 +6730,10 @@
     "weak": "Lightning",
     "resistant": "Frost",
     "loot": [
-     "a ceremonial focus in the flooded vestry",
+     "Spell focus",
      "Glimmer Dust"
     ],
-    "notes": "A sad boss. Players who learn his story (Abbey records, Mother Wren) can end the fight with words."
+    "notes": "A sad boss. Players who learn his story (Abbey records, Mother Wren) can end the fight with words. Loot detail: a ceremonial focus in the flooded vestry."
    }
   },
   {
@@ -6822,9 +6822,9 @@
     "resistant": "Fire",
     "loot": [
      "Iron Ore",
-     "a foundry shield from its patrol cart"
+     "Shield"
     ],
-    "notes": ""
+    "notes": "Loot detail: a foundry shield from its patrol cart."
    }
   },
   {
@@ -6959,9 +6959,9 @@
     "resistant": "Frost",
     "loot": [
      "Rough Hide",
-     "a hunter's spear with a Thornwood mark"
+     "Spear"
     ],
-    "notes": "The beastkin clans revere it. Killing it angers Packstone; healing it earns their trust."
+    "notes": "The beastkin clans revere it. Killing it angers Packstone; healing it earns their trust. Loot detail: a hunter's spear with a Thornwood mark."
    }
   },
   {
@@ -7005,9 +7005,9 @@
     "resistant": "",
     "loot": [
      "Ashwood Timber",
-     "a crown of black thorns (focus)"
+     "Spell focus"
     ],
-    "notes": "Her bargain is a real choice: the name is true, and the price is a world counter (Thornwood roads)."
+    "notes": "Her bargain is a real choice: the name is true, and the price is a world counter (Thornwood roads). Loot detail: a crown of black thorns (focus)."
    }
   },
   {
@@ -7096,10 +7096,10 @@
     "weak": "Fire",
     "resistant": "Frost",
     "loot": [
-     "a Watch officer's longsword",
+     "Longsword",
      "Frost Lichen"
     ],
-    "notes": "Run her in the captain's quarters in Ashes of the Watchtower (part 2). The Watch Sigil is in her quarters."
+    "notes": "Run her in the captain's quarters in Ashes of the Watchtower (part 2). The Watch Sigil is in her quarters. Loot detail: a Watch officer's longsword."
    }
   },
   {
@@ -7143,9 +7143,9 @@
     "resistant": "",
     "loot": [
      "Light weapon",
-     "a few coins of red gold"
+     "Red Gold"
     ],
-    "notes": ""
+    "notes": "Loot detail: a few coins of red gold."
    }
   },
   {
@@ -7189,9 +7189,9 @@
     "resistant": "Frost",
     "loot": [
      "Rough Hide",
-     "a pearl from its coral spine"
+     "Saltreach Pearl"
     ],
-    "notes": ""
+    "notes": "Loot detail: a pearl from its coral spine."
    }
   },
   {
@@ -7234,10 +7234,10 @@
     "weak": "Lightning",
     "resistant": "",
     "loot": [
-     "a net-and-shell focus",
+     "Spell focus",
      "the Red Gold Ledger (story item)"
     ],
-    "notes": ""
+    "notes": "Loot detail: a net-and-shell focus."
    }
   },
   {
@@ -7280,10 +7280,10 @@
     "weak": "Lightning",
     "resistant": "",
     "loot": [
-     "a ship's shield from its shell",
+     "Shield",
      "Marsh Water"
     ],
-    "notes": "The reef's song woke it. Silencing the singing crystal (a Silverfen shard) can end the fight in the Reefward's favor."
+    "notes": "The reef's song woke it. Silencing the singing crystal (a Silverfen shard) can end the fight in the Reefward's favor. Loot detail: a ship's shield from its shell."
    }
   },
   {
@@ -7372,9 +7372,9 @@
     "resistant": "Fire",
     "loot": [
      "Iron Ore",
-     "volcanic glass (Glimmer Dust)"
+     "Obsidian"
     ],
-    "notes": ""
+    "notes": "Loot detail: volcanic glass (Glimmer Dust)."
    }
   },
   {
@@ -7418,9 +7418,9 @@
     "resistant": "Fire",
     "loot": [
      "Ember Root",
-     "a drake scale (crafting, Rare)"
+     "Drake Scales"
     ],
-    "notes": ""
+    "notes": "The drake's larger scales are prized by armorers."
    }
   },
   {
@@ -7463,10 +7463,10 @@
     "weak": "Frost",
     "resistant": "Fire",
     "loot": [
-     "a drake-heart focus",
-     "Wyrm Scale (15% per adventurer, as raid loot)"
+     "Spell focus",
+     "Wyrm Scale"
     ],
-    "notes": "A rehearsal for the Crimson Wyrm. Smoke-reader Vesh knows what the eggs mean."
+    "notes": "A rehearsal for the Crimson Wyrm. Smoke-reader Vesh knows what the eggs mean. Loot detail: a drake-heart focus; Wyrm Scale (15% per adventurer, as raid loot)."
    }
   },
   {
@@ -7602,10 +7602,10 @@
     "weak": "Frost",
     "resistant": "",
     "loot": [
-     "a clay-mask focus",
-     "a pouch of red gold"
+     "Spell focus",
+     "Red Gold"
     ],
-    "notes": ""
+    "notes": "Loot detail: a clay-mask focus; a pouch of red gold."
    }
   },
   {
@@ -7648,10 +7648,10 @@
     "weak": "Frost",
     "resistant": "",
     "loot": [
-     "The Thorn Sigil (fifth sigil, story item)",
-     "a red-gold focus"
+     "Thorn Sigil (story item)",
+     "Spell focus"
     ],
-    "notes": "Act III finale. Recovering the Thorn Sigil takes the sigil counter to 5 and unlocks the raid."
+    "notes": "Act III finale. Recovering the Thorn Sigil takes the sigil counter to 5 and unlocks the raid. Loot detail: The Thorn Sigil (fifth sigil, story item); a red-gold focus."
    }
   },
   {
@@ -7786,10 +7786,10 @@
     "weak": "",
     "resistant": "",
     "loot": [
-     "paired light blades",
-     "a deep-elf lattice shard focus"
+     "Light weapon",
+     "Spell focus"
     ],
-    "notes": ""
+    "notes": "Loot detail: paired light blades; a deep-elf lattice shard focus."
    }
   },
   {
@@ -7833,9 +7833,9 @@
     "resistant": "Lightning",
     "loot": [
      "Glimmer Dust",
-     "a lattice-heart crystal (Epic crafting catalyst)"
+     "Pale Lattice Core"
     ],
-    "notes": "Breaking the lattice weakens the Wyrm: lower Seal pressure by 2."
+    "notes": "Breaking the lattice weakens the Wyrm: lower Seal pressure by 2. Loot detail: a lattice-heart crystal (Epic crafting catalyst)."
    }
   },
   {
@@ -7878,10 +7878,10 @@
     "weak": "",
     "resistant": "",
     "loot": [
-     "Rough Cloth",
-     "a red-hand charm"
+     "Linen",
+     "Trinket"
     ],
-    "notes": ""
+    "notes": "Loot detail: Rough Cloth; a red-hand charm."
    }
   },
   {
@@ -7926,9 +7926,9 @@
     "resistant": "Fire",
     "loot": [
      "Iron Ore",
-     "blackened plate (salvage)"
+     "Heavy armor"
     ],
-    "notes": ""
+    "notes": "Loot detail: blackened plate (salvage)."
    }
   },
   {
@@ -7971,11 +7971,11 @@
     "weak": "",
     "resistant": "",
     "loot": [
-     "a drake-horn war horn",
+     "Drake-horn war horn (story item)",
      "Red Gold",
-     "battle orders for the Hand's host"
+     "Battle orders for the Hand's host (story item)"
     ],
-    "notes": ""
+    "notes": "Loot detail: a drake-horn war horn; battle orders for the Hand's host."
    }
   },
   {
@@ -8020,9 +8020,9 @@
     "resistant": "Fire",
     "loot": [
      "Ember Shard",
-     "a wyrmblood vial (Epic alchemy reagent)"
+     "Wyrmblood vial (story item)"
     ],
-    "notes": "A tragedy as much as a monster. Cinderhold will hold a funeral if his body is brought home."
+    "notes": "A tragedy as much as a monster. Cinderhold will hold a funeral if his body is brought home. Loot detail: a wyrmblood vial (Epic alchemy reagent)."
    }
   },
   {
@@ -8112,10 +8112,10 @@
     "weak": "Lightning",
     "resistant": "",
     "loot": [
-     "Bronze plating (Rare crafting)",
-     "a socket stone"
+     "Iron Ingot",
+     "Sealgate Warden's Socket"
     ],
-    "notes": "Not evil: built to keep the Wyrm in and everyone else out. A Lorekeeper's command phrase (Whitethorn's records) makes it kneel for one round."
+    "notes": "Not evil: built to keep the Wyrm in and everyone else out. A Lorekeeper's command phrase (Whitethorn's records) makes it kneel for one round. Loot detail: Bronze plating (Rare crafting); a socket stone."
    }
   },
   {
@@ -8160,9 +8160,9 @@
     "loot": [
      "Rough Hide",
      "Wild Game",
-     "boar tusks (Uncommon trophy)"
+     "Boar Tusk"
     ],
-    "notes": ""
+    "notes": "Loot detail: boar tusks (Uncommon trophy)."
    },
    "habitat": [
     "tumblehill",
@@ -8210,10 +8210,10 @@
     "weak": "",
     "resistant": "",
     "loot": [
-     "turtle shell (Uncommon crafting)",
+     "Turtle Shell",
      "Wild Game"
     ],
-    "notes": ""
+    "notes": "Loot detail: turtle shell (Uncommon crafting)."
    },
    "habitat": [
     "bellwater-ford"
@@ -8261,10 +8261,10 @@
     "weak": "Fire",
     "resistant": "",
     "loot": [
-     "a scarecrow's lucky button (Rare trinket: once per session, reroll a failed Resist)",
+     "Lucky button (story item)",
      "Moonpetal"
     ],
-    "notes": "Rare. Farmers swear it's Margery Hobb's late husband guarding the harvest. Gerta Hobb will pay to have it put to rest kindly."
+    "notes": "Rare. Farmers swear it's Margery Hobb's late husband guarding the harvest. Gerta Hobb will pay to have it put to rest kindly. Loot detail: a scarecrow's lucky button (Rare trinket: once per session, reroll a failed Resist)."
    },
    "habitat": [
     "emberfall",
@@ -8313,9 +8313,9 @@
     "resistant": "",
     "loot": [
      "Marsh Water",
-     "leech oil (Common alchemy)"
+     "Leech Oil"
     ],
-    "notes": ""
+    "notes": "Render the oil from the leech for alchemy."
    },
    "habitat": [
     "reedholm",
@@ -8364,10 +8364,10 @@
     "weak": "Fire",
     "resistant": "",
     "loot": [
-     "a pilgrim's token",
+     "Pilgrim's token (story item)",
      "Marsh Water"
     ],
-    "notes": ""
+    "notes": "Loot detail: a pilgrim's token."
    },
    "habitat": [
     "sunken-abbey",
@@ -8415,10 +8415,10 @@
     "weak": "",
     "resistant": "",
     "loot": [
-     "heron plumes (Uncommon crafting)",
+     "Heron Plume",
      "Wild Game"
     ],
-    "notes": ""
+    "notes": "Loot detail: heron plumes (Uncommon crafting)."
    },
    "habitat": [
     "glasswater-pools",
@@ -8467,10 +8467,10 @@
     "weak": "Fire",
     "resistant": "",
     "loot": [
-     "bog oak (Rare crafting)",
-     "peat bricks"
+     "Bog Oak",
+     "Peat bricks (story item)"
     ],
-    "notes": ""
+    "notes": "Loot detail: bog oak (Rare crafting); peat bricks."
    },
    "habitat": [
     "reedholm",
@@ -8519,10 +8519,10 @@
     "weak": "",
     "resistant": "",
     "loot": [
-     "a lost item from her belly",
-     "toad-skin (Rare alchemy)"
+     "Lost item from her belly (story item)",
+     "Rough Hide"
     ],
-    "notes": "Rare. Reeve Grusha Mudfoot thinks she's a marsh spirit and would rather she was moved than killed."
+    "notes": "Rare. Reeve Grusha Mudfoot thinks she's a marsh spirit and would rather she was moved than killed. Loot detail: a lost item from her belly; toad-skin (Rare alchemy)."
    },
    "habitat": [
     "reedholm",
@@ -8571,7 +8571,7 @@
     "resistant": "",
     "loot": [
      "Wild Game",
-     "goat wool"
+     "Goat Wool"
     ],
     "notes": ""
    },
@@ -8622,9 +8622,9 @@
     "resistant": "Fire",
     "loot": [
      "Ember Shard",
-     "whatever it stole"
+     "Stolen item (story item)"
     ],
-    "notes": ""
+    "notes": "Loot detail: whatever it stole."
    },
    "habitat": [
     "the-forgeworks",
@@ -8674,9 +8674,9 @@
     "resistant": "",
     "loot": [
      "Iron Ore",
-     "a lantern-heart (Rare crafting)"
+     "Lantern-heart"
     ],
-    "notes": ""
+    "notes": "Loot detail: a lantern-heart (Rare crafting)."
    },
    "habitat": [
     "the-forgeworks",
@@ -8726,10 +8726,10 @@
     "resistant": "",
     "loot": [
      "Iron Ore",
-     "copper",
-     "a scavenged curiosity (roll on the Greyridge loot)"
+     "Copper Ore",
+     "Scavenged curiosity (story item)"
     ],
-    "notes": ""
+    "notes": "Loot detail: copper; a scavenged curiosity (roll on the Greyridge loot)."
    },
    "habitat": [
     "greyridge-spoil-heaps"
@@ -8777,10 +8777,10 @@
     "weak": "Lightning",
     "resistant": "",
     "loot": [
-     "a master-forged gear (Rare crafting)",
+     "Master-forged Gear",
      "Iron Ore"
     ],
-    "notes": "Rare. Foreman Dagna has a standing bounty on it, and Tinker Brassjaw wants it captured, not scrapped."
+    "notes": "Rare. Foreman Dagna has a standing bounty on it, and Tinker Brassjaw wants it captured, not scrapped. Loot detail: a master-forged gear (Rare crafting)."
    },
    "habitat": [
     "whisperstone-mines",
@@ -8828,10 +8828,10 @@
     "weak": "",
     "resistant": "",
     "loot": [
-     "moth-silk",
-     "a pixie's thimble"
+     "Moth-silk",
+     "Pixie's thimble (story item)"
     ],
-    "notes": ""
+    "notes": "Loot detail: a pixie's thimble."
    },
    "habitat": [
     "mothlight-glades",
@@ -8879,7 +8879,7 @@
     "weak": "Fire",
     "resistant": "",
     "loot": [
-     "living-wood bark"
+     "Living-wood Bark"
     ],
     "notes": ""
    },
@@ -8930,10 +8930,10 @@
     "weak": "Fire",
     "resistant": "",
     "loot": [
-     "moth-silk",
-     "spider venom (Uncommon alchemy)"
+     "Moth-silk",
+     "Spider Venom"
     ],
-    "notes": ""
+    "notes": "Loot detail: spider venom (Uncommon alchemy)."
    },
    "habitat": [
     "mothlight-glades",
@@ -8982,10 +8982,10 @@
     "weak": "Fire",
     "resistant": "",
     "loot": [
-     "living-wood bark",
-     "a carved bark mask"
+     "Living-wood Bark",
+     "Carved bark mask (story item)"
     ],
-    "notes": ""
+    "notes": "Loot detail: a carved bark mask."
    },
    "habitat": [
     "rootdeep-barrow",
@@ -9034,10 +9034,10 @@
     "resistant": "",
     "loot": [
      "Rough Hide",
-     "barkskin plate (Rare crafting)",
+     "Barkskin Plate",
      "Wild Game"
     ],
-    "notes": ""
+    "notes": "Loot detail: barkskin plate (Rare crafting)."
    },
    "habitat": [
     "briarwatch",
@@ -9086,10 +9086,10 @@
     "weak": "",
     "resistant": "",
     "loot": [
-     "the Huntsman's arrow (Rare: once, an automatic hit)",
-     "a horn of living wood"
+     "Huntsman's arrow (story item)",
+     "Living-wood Bark"
     ],
-    "notes": "Rare. The Court's old master of the hunt. The Thornwood clans fear him and would never let you kill him."
+    "notes": "Rare. The Court's old master of the hunt. The Thornwood clans fear him and would never let you kill him. Loot detail: the Huntsman's arrow (Rare: once, an automatic hit); a horn of living wood."
    },
    "habitat": [
     "mothlight-glades",
@@ -9138,10 +9138,10 @@
     "weak": "Fire",
     "resistant": "Frost",
     "loot": [
-     "frost-lichen",
+     "Frost Lichen",
      "Glimmer Dust"
     ],
-    "notes": ""
+    "notes": "Loot detail: frost-lichen."
    },
    "habitat": [
     "the-cairnfields",
@@ -9189,11 +9189,9 @@
     "weak": "",
     "resistant": "",
     "loot": [
-     "Rough Hide",
-     "furs",
-     "a few silver"
+     "Rough Hide"
     ],
-    "notes": ""
+    "notes": "Loot detail: furs; a few silver."
    },
    "habitat": [
     "old-kings-road",
@@ -9241,10 +9239,10 @@
     "weak": "Fire",
     "resistant": "Frost",
     "loot": [
-     "crawler chitin (Uncommon crafting)",
-     "frost-lichen"
+     "Crawler Chitin",
+     "Frost Lichen"
     ],
-    "notes": ""
+    "notes": "Loot detail: crawler chitin (Uncommon crafting); frost-lichen."
    },
    "habitat": [
     "rimeford",
@@ -9292,10 +9290,10 @@
     "weak": "",
     "resistant": "Frost",
     "loot": [
-     "white bear pelt (Rare crafting)",
+     "White Bear Pelt",
      "Wild Game"
     ],
-    "notes": ""
+    "notes": "Loot detail: white bear pelt (Rare crafting)."
    },
    "habitat": [
     "the-cairnfields",
@@ -9344,10 +9342,10 @@
     "weak": "Fire",
     "resistant": "Frost",
     "loot": [
-     "the Cairn-Queen's iron ring (Rare: +1 to Resist frost)",
+     "Cairn-Queen's iron ring (story item)",
      "Glimmer Dust"
     ],
-    "notes": "Rare. The frostlanders' ancestor-queen. Ice-speaker Gorrak would rather she was appeased than destroyed."
+    "notes": "Rare. The frostlanders' ancestor-queen. Ice-speaker Gorrak would rather she was appeased than destroyed. Loot detail: the Cairn-Queen's iron ring (Rare: +1 to Resist frost)."
    },
    "habitat": [
     "the-cairnfields"
@@ -9395,10 +9393,9 @@
     "weak": "",
     "resistant": "",
     "loot": [
-     "a few silver",
-     "smuggled goods"
+     "Smuggled goods (story item)"
     ],
-    "notes": ""
+    "notes": "Loot detail: a few silver; smuggled goods."
    },
    "habitat": [
     "port-saltmere",
@@ -9446,10 +9443,10 @@
     "weak": "Fire",
     "resistant": "",
     "loot": [
-     "a sailor's keepsake",
-     "sea-glass"
+     "Sailor's keepsake (story item)",
+     "Sea-glass"
     ],
-    "notes": ""
+    "notes": "Loot detail: a sailor's keepsake."
    },
    "habitat": [
     "wreckers-cove",
@@ -9499,9 +9496,9 @@
     "resistant": "",
     "loot": [
      "Red Gold",
-     "a wrecker's lantern"
+     "Wrecker's lantern (story item)"
     ],
-    "notes": ""
+    "notes": "Loot detail: a wrecker's lantern."
    },
    "habitat": [
     "wreckers-cove"
@@ -9548,7 +9545,7 @@
     "weak": "Fire",
     "resistant": "Frost",
     "loot": [
-     "coral",
+     "Coral",
      "Marsh Water"
     ],
     "notes": ""
@@ -9600,10 +9597,10 @@
     "weak": "",
     "resistant": "Frost",
     "loot": [
-     "octopus ink (Uncommon alchemy)",
+     "Octopus Ink",
      "Wild Game"
     ],
-    "notes": ""
+    "notes": "Loot detail: octopus ink (Uncommon alchemy)."
    },
    "habitat": [
     "the-reefward",
@@ -9652,10 +9649,10 @@
     "weak": "Fire",
     "resistant": "Frost",
     "loot": [
-     "Blackwake's compass (Rare: always points to the nearest wreck)",
-     "a chest of old coins"
+     "Blackwake's compass (story item)",
+     "Chest of old coins (story item)"
     ],
-    "notes": "Rare. Sallow Jack knows exactly who Blackwake is, and is terrified of him."
+    "notes": "Rare. Sallow Jack knows exactly who Blackwake is, and is terrified of him. Loot detail: Blackwake's compass (Rare: always points to the nearest wreck); a chest of old coins."
    },
    "habitat": [
     "wreckers-cove",
@@ -9704,10 +9701,10 @@
     "weak": "",
     "resistant": "Fire",
     "loot": [
-     "vulture feathers",
+     "Ash vulture feathers (story item)",
      "Ember Shard"
     ],
-    "notes": ""
+    "notes": "Loot detail: vulture feathers."
    },
    "habitat": [
     "glass-flats",
@@ -9756,10 +9753,10 @@
     "weak": "Frost",
     "resistant": "Fire",
     "loot": [
-     "beetle shell (Uncommon crafting)",
-     "fire salts"
+     "Beetle Shell",
+     "Fire Salts"
     ],
-    "notes": ""
+    "notes": "Loot detail: beetle shell (Uncommon crafting)."
    },
    "habitat": [
     "glass-flats",
@@ -9807,10 +9804,9 @@
     "weak": "",
     "resistant": "",
     "loot": [
-     "a few silver",
-     "obsidian"
+     "Obsidian"
     ],
-    "notes": ""
+    "notes": "Loot detail: a few silver."
    },
    "habitat": [
     "smokeveil",
@@ -9859,10 +9855,10 @@
     "weak": "Frost",
     "resistant": "Fire",
     "loot": [
-     "salamander scales (Rare crafting)",
+     "Salamander Scales",
      "Ember Shard"
     ],
-    "notes": ""
+    "notes": "Loot detail: salamander scales (Rare crafting)."
    },
    "habitat": [
     "mount-kharrow",
@@ -9910,10 +9906,10 @@
     "weak": "Frost",
     "resistant": "Fire",
     "loot": [
-     "obsidian",
-     "a perfect glass core (Rare crafting)"
+     "Obsidian",
+     "Perfect Glass Core"
     ],
-    "notes": ""
+    "notes": "Loot detail: a perfect glass core (Rare crafting)."
    },
    "habitat": [
     "glass-flats",
@@ -9962,10 +9958,10 @@
     "weak": "Frost",
     "resistant": "Fire",
     "loot": [
-     "a coal from its shell's fire (Rare: never goes out)",
-     "obsidian"
+     "Undying coal (story item)",
+     "Obsidian"
     ],
-    "notes": "Rare. War-chief Askra will reward anyone who brings proof they rode it."
+    "notes": "Rare. War-chief Askra will reward anyone who brings proof they rode it. Loot detail: a coal from its shell's fire (Rare: never goes out)."
    },
    "habitat": [
     "mount-kharrow",
@@ -10013,7 +10009,7 @@
     "weak": "",
     "resistant": "",
     "loot": [
-     "grave-moss"
+     "Grave-moss"
     ],
     "notes": ""
    },
@@ -10063,10 +10059,10 @@
     "weak": "Fire",
     "resistant": "",
     "loot": [
-     "grave-moss",
-     "a corroded ring"
+     "Grave-moss",
+     "Corroded ring (story item)"
     ],
-    "notes": ""
+    "notes": "Loot detail: a corroded ring."
    },
    "habitat": [
     "kingsfall",
@@ -10116,9 +10112,9 @@
     "resistant": "",
     "loot": [
      "Iron Ore",
-     "a king's guard tabard"
+     "King's guard tabard (story item)"
     ],
-    "notes": ""
+    "notes": "Loot detail: a king's guard tabard."
    },
    "habitat": [
     "kingsfall",
@@ -10167,8 +10163,8 @@
     "weak": "Fire",
     "resistant": "",
     "loot": [
-     "grave-moss",
-     "crow feathers"
+     "Grave-moss",
+     "Crow Feathers"
     ],
     "notes": ""
    },
@@ -10219,10 +10215,10 @@
     "weak": "Fire",
     "resistant": "",
     "loot": [
-     "dragon bone (Epic crafting)",
-     "ash-glass"
+     "Dragon Bone",
+     "Ash-glass"
     ],
-    "notes": ""
+    "notes": "Loot detail: dragon bone (Epic crafting)."
    },
    "habitat": [
     "black-hollow"
@@ -10270,10 +10266,10 @@
     "weak": "Fire",
     "resistant": "",
     "loot": [
-     "Aldous's sword (Rare: +1 to hit, a famous blade)",
-     "the king's champion's cloak"
+     "Aldous's sword (story item)",
+     "King's champion's cloak (story item)"
     ],
-    "notes": "Rare. A favorite of Lorekeeper Aelith Snowmere's histories. Duelists in the Guild will want to try."
+    "notes": "Rare. A favorite of Lorekeeper Aelith Snowmere's histories. Duelists in the Guild will want to try. Loot detail: Aldous's sword (Rare: +1 to hit, a famous blade); the king's champion's cloak."
    },
    "habitat": [
     "kingsfall",
@@ -10321,10 +10317,10 @@
     "weak": "",
     "resistant": "",
     "loot": [
-     "cave moss",
-     "crawler hide"
+     "Cave Moss",
+     "Rough Hide"
     ],
-    "notes": ""
+    "notes": "Loot detail: crawler hide."
    },
    "habitat": [
     "gloomcap-warrens",
@@ -10372,10 +10368,10 @@
     "weak": "",
     "resistant": "",
     "loot": [
-     "a lattice shard (dangerous)",
-     "deep-glass"
+     "Lattice shard (story item)",
+     "Deep-glass"
     ],
-    "notes": ""
+    "notes": "Loot detail: a lattice shard (dangerous)."
    },
    "habitat": [
     "pale-lattice",
@@ -10423,8 +10419,8 @@
     "weak": "Fire",
     "resistant": "",
     "loot": [
-     "spore-silk",
-     "cave moss"
+     "Spore-silk",
+     "Cave Moss"
     ],
     "notes": ""
    },
@@ -10474,10 +10470,10 @@
     "weak": "Lightning",
     "resistant": "",
     "loot": [
-     "deep-glass",
-     "living quartz (Rare crafting)"
+     "Deep-glass",
+     "Living Quartz"
     ],
-    "notes": ""
+    "notes": "Loot detail: living quartz (Rare crafting)."
    },
    "habitat": [
     "pale-lattice",
@@ -10526,10 +10522,10 @@
     "weak": "",
     "resistant": "",
     "loot": [
-     "lizard eye (Epic alchemy)",
+     "Lizard Eye",
      "Rough Hide"
     ],
-    "notes": ""
+    "notes": "Loot detail: lizard eye (Epic alchemy)."
    },
    "habitat": [
     "gloomcap-warrens",
@@ -10578,10 +10574,10 @@
     "weak": "",
     "resistant": "",
     "loot": [
-     "wurm hide (Rare crafting)",
+     "Wurm Hide",
      "Iron Ore"
     ],
-    "notes": ""
+    "notes": "Loot detail: wurm hide (Rare crafting)."
    },
    "habitat": [
     "gloomcap-warrens",
@@ -10630,10 +10626,10 @@
     "weak": "Lightning",
     "resistant": "",
     "loot": [
-     "a crown stalactite (Rare: speak in anyone's voice once)",
-     "deep-glass"
+     "Crown stalactite (story item)",
+     "Deep-glass"
     ],
-    "notes": "Rare. Speaker Nyx Veyl collects stories about it, and pays for new ones."
+    "notes": "Rare. Speaker Nyx Veyl collects stories about it, and pays for new ones. Loot detail: a crown stalactite (Rare: speak in anyone's voice once)."
    },
    "habitat": [
     "lanternfall",
@@ -10683,7 +10679,7 @@
     "resistant": "",
     "loot": [
      "Wild Game",
-     "goat wool"
+     "Goat Wool"
     ],
     "notes": ""
    },
@@ -10733,9 +10729,9 @@
     "resistant": "Fire",
     "loot": [
      "Ember Shard",
-     "drake scales (Uncommon crafting)"
+     "Drake Scales"
     ],
-    "notes": ""
+    "notes": "Loot detail: drake scales (Uncommon crafting)."
    },
    "habitat": [
     "crimson-peaks",
@@ -10784,9 +10780,9 @@
     "weak": "",
     "resistant": "Fire",
     "loot": [
-     "red feathers (Uncommon crafting)"
+     "Red Feathers"
     ],
-    "notes": ""
+    "notes": "Loot detail: red feathers (Uncommon crafting)."
    },
    "habitat": [
     "crimson-peaks"
@@ -10834,10 +10830,10 @@
     "weak": "",
     "resistant": "Fire",
     "loot": [
-     "Vhar's greataxe (Rare: +1 damage, cleaves like his)",
+     "Vhar's greataxe (story item)",
      "Red Gold"
     ],
-    "notes": "Rare. Could be turned back to Cinderhold's side if Askra talks to him before raid night."
+    "notes": "Rare. Could be turned back to Cinderhold's side if Askra talks to him before raid night. Loot detail: Vhar's greataxe (Rare: +1 damage, cleaves like his)."
    },
    "habitat": [
     "crimson-peaks",
@@ -10852,7 +10848,7 @@
    "region": null,
    "draft": true,
    "player": {
-    "art": "art/tpl-townsfolk.jpg",
+    "art": "",
     "subtitle": "",
     "description": "An ordinary person: a farmer, a clerk, a sailor, a shopkeeper.",
     "danger": 1,
@@ -10884,10 +10880,8 @@
     "morale": "Skittish",
     "weak": "",
     "resistant": "",
-    "loot": [
-     "a few coppers"
-    ],
-    "notes": ""
+    "loot": [],
+    "notes": "Loot detail: a few coppers."
    },
    "habitat": [],
    "rare": false
@@ -10899,7 +10893,7 @@
    "region": null,
    "draft": true,
    "player": {
-    "art": "art/tpl-town-guard.jpg",
+    "art": "",
     "subtitle": "",
     "description": "A guard in a padded jacket with a spear and a whistle.",
     "danger": 2,
@@ -10932,10 +10926,9 @@
     "weak": "",
     "resistant": "",
     "loot": [
-     "a few silver",
-     "a whistle"
+     "Whistle (story item)"
     ],
-    "notes": ""
+    "notes": "Loot detail: a few silver; a whistle."
    },
    "habitat": [],
    "rare": false
@@ -10947,7 +10940,7 @@
    "region": null,
    "draft": true,
    "player": {
-    "art": "art/tpl-thug.jpg",
+    "art": "",
     "subtitle": "",
     "description": "A hired bruiser with a cudgel and no interest in why.",
     "danger": 2,
@@ -10979,10 +10972,8 @@
     "morale": "Checks",
     "weak": "",
     "resistant": "",
-    "loot": [
-     "a few silver"
-    ],
-    "notes": ""
+    "loot": [],
+    "notes": "Loot detail: a few silver."
    },
    "habitat": [],
    "rare": false
@@ -10994,7 +10985,7 @@
    "region": null,
    "draft": true,
    "player": {
-    "art": "art/tpl-scout.jpg",
+    "art": "",
     "subtitle": "",
     "description": "A ranger or hunter, light on their feet, with a bow and a good knife.",
     "danger": 3,
@@ -11028,10 +11019,10 @@
     "weak": "",
     "resistant": "",
     "loot": [
-     "arrows",
-     "trail rations"
+     "Arrows (story item)",
+     "Trail Rations"
     ],
-    "notes": ""
+    "notes": "Loot detail: arrows."
    },
    "habitat": [],
    "rare": false
@@ -11043,7 +11034,7 @@
    "region": null,
    "draft": true,
    "player": {
-    "art": "art/tpl-veteran.jpg",
+    "art": "",
     "subtitle": "",
     "description": "An old soldier with a scarred shield and a steady hand.",
     "danger": 3,
@@ -11077,10 +11068,9 @@
     "weak": "",
     "resistant": "",
     "loot": [
-     "a few silver",
-     "a campaign medal"
+     "Campaign medal (story item)"
     ],
-    "notes": ""
+    "notes": "Loot detail: a few silver; a campaign medal."
    },
    "habitat": [],
    "rare": false
@@ -11092,7 +11082,7 @@
    "region": null,
    "draft": true,
    "player": {
-    "art": "art/tpl-hedge-mage.jpg",
+    "art": "",
     "subtitle": "",
     "description": "A spellcaster with ink-stained fingers and a satchel of reagents.",
     "danger": 3,
@@ -11127,9 +11117,9 @@
     "resistant": "",
     "loot": [
      "Glimmer Dust",
-     "a spell scroll (Uncommon)"
+     "Scroll of Sending"
     ],
-    "notes": ""
+    "notes": "Loot detail: a spell scroll (Uncommon)."
    },
    "habitat": [],
    "rare": false
@@ -11141,7 +11131,7 @@
    "region": null,
    "draft": true,
    "player": {
-    "art": "art/tpl-priest.jpg",
+    "art": "",
     "subtitle": "",
     "description": "A priest with a holy symbol and a mace, kinder than they look.",
     "danger": 3,
@@ -11175,10 +11165,10 @@
     "weak": "",
     "resistant": "",
     "loot": [
-     "a holy symbol",
-     "a healing draught"
+     "Holy Symbol",
+     "Healing Draught"
     ],
-    "notes": ""
+    "notes": "Loot detail: a holy symbol; a healing draught."
    },
    "habitat": [],
    "rare": false
@@ -11190,7 +11180,7 @@
    "region": null,
    "draft": true,
    "player": {
-    "art": "art/tpl-duelist.jpg",
+    "art": "",
     "subtitle": "",
     "description": "A fencer in good clothes, who has killed men over insults.",
     "danger": 4,
@@ -11224,11 +11214,10 @@
     "weak": "",
     "resistant": "",
     "loot": [
-     "a fine rapier",
-     "good clothes",
-     "gold"
+     "Light weapon",
+     "Traveler's Cloak"
     ],
-    "notes": ""
+    "notes": "Loot detail: a fine rapier; good clothes; gold."
    },
    "habitat": [],
    "rare": false
@@ -11240,7 +11229,7 @@
    "region": null,
    "draft": true,
    "player": {
-    "art": "art/tpl-captain.jpg",
+    "art": "",
     "subtitle": "",
     "description": "A commander in good armor, with a loud voice and soldiers who listen to it.",
     "danger": 4,
@@ -11274,10 +11263,9 @@
     "weak": "",
     "resistant": "",
     "loot": [
-     "gold",
-     "a signet"
+     "Signet (story item)"
     ],
-    "notes": ""
+    "notes": "Loot detail: gold; a signet."
    },
    "habitat": [],
    "rare": false
@@ -11289,7 +11277,7 @@
    "region": null,
    "draft": true,
    "player": {
-    "art": "art/tpl-archmage.jpg",
+    "art": "",
     "subtitle": "",
     "description": "A mage of real power, calm and dangerous.",
     "danger": 5,
@@ -11324,9 +11312,9 @@
     "resistant": "",
     "loot": [
      "Glimmer Dust",
-     "a spellbook (Rare)"
+     "Spellbook (story item)"
     ],
-    "notes": ""
+    "notes": "Loot detail: a spellbook (Rare)."
    },
    "habitat": [],
    "rare": false

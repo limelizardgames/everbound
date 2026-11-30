@@ -1,0 +1,581 @@
+<!doctype html><html><head><meta charset='utf-8'><title>Everbound Cards · The Brinecoast</title><style>
+@page { size: letter; margin: 0.35in 0.125in; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: "Liberation Sans", "DejaVu Sans", Arial, sans-serif; color: #231a2b; }
+.help { max-width: 7.8in; margin: 0 auto 12pt; font-size: 10pt; border: 1px solid #d9d2c7; padding: 8pt 12pt; background: #fbf8f2; }
+@media print { .help { display: none; } }
+.sheet { display: grid; grid-template-columns: repeat(3, 2.75in); grid-auto-rows: 4.75in; gap: 0; width: 8.25in; margin: 0 auto; page-break-after: always; }
+.card { position: relative; width: 2.75in; height: 4.75in; padding: 0.16in; border: 1px dashed #c9bfb2; overflow: hidden; }
+.front { background: linear-gradient(#fbf8f2, #f1e9dc); display: flex; flex-direction: column; }
+.front.npc { background: linear-gradient(#f6f8fb, #e6ebf2); }
+.kind { font-size: 6.5pt; letter-spacing: .25em; color: #9a7420; font-weight: 700; }
+.art { height: 1.9in; margin: 5pt 0 6pt; border: 1px solid #d9d2c7; border-radius: 4pt; overflow: hidden; background: #efe8df; display: flex; align-items: center; justify-content: center; }
+.art img { width: 100%; height: 100%; object-fit: cover; }
+.emblem { width: 1.1in; height: 1.1in; border-radius: 50%; border: 2px solid #9a7420; display: flex; align-items: center; justify-content: center; background: radial-gradient(#fff9ee, #e8dcc8); }
+.emblem span { font-family: "Liberation Serif", Georgia, serif; font-size: 40pt; color: #4a1d3f; }
+.front h2 { font-family: "Liberation Serif", Georgia, serif; font-size: 15pt; color: #4a1d3f; margin: 0; line-height: 1.1; }
+.subtitle { font-size: 8pt; font-style: italic; color: #6a6170; margin-bottom: 3pt; }
+.danger { font-size: 9pt; color: #8a2b2b; letter-spacing: 1pt; margin-bottom: 3pt; }
+.pips .off { color: #c9bfb2; }
+.desc { font-family: "Liberation Serif", Georgia, serif; font-size: 9pt; line-height: 1.3; margin: 2pt 0 4pt; }
+.tell { font-size: 7.6pt; color: #3b3040; border-left: 2px solid #9a7420; padding-left: 5pt; margin: 2pt 0; font-style: italic; }
+.where { margin-top: auto; font-size: 7pt; color: #6a6170; }
+.brand { position: absolute; bottom: 0.08in; right: 0.16in; font-size: 5.5pt; letter-spacing: .3em; color: #b8ad9e; }
+.back { background: #fff; font-size: 7.8pt; line-height: 1.3; }
+.gmhead { display: flex; justify-content: space-between; align-items: baseline; border-bottom: 1.5px solid #4a1d3f; margin-bottom: 4pt; }
+.gmhead h3 { margin: 0; font-size: 11pt; color: #4a1d3f; }
+.tier { font-size: 6.5pt; font-weight: 700; padding: 1pt 4pt; border-radius: 3pt; color: #fff; background: #6a6170; }
+.tier.t0 { background: #8d8478; } .tier.t1 { background: #4f7a4f; } .tier.t2 { background: #3d6a8f; }
+.tier.t3 { background: #6b3f8f; } .tier.t4 { background: #a3631d; } .tier.t5 { background: #8a2b2b; } .tier.npc { background: #4a1d3f; }
+table { width: 100%; border-collapse: collapse; margin: 0 0 4pt; text-align: center; }
+th { font-size: 5.8pt; color: #6a6170; font-weight: 700; } td { font-size: 8.5pt; font-weight: 700; border-top: 1px solid #e3dcd2; }
+.res td { font-size: 7.5pt; }
+.blk { margin: 0 0 3.5pt; } .blk b { color: #4a1d3f; }
+.blk ul { margin: 1pt 0 0 10pt; padding: 0; } .blk li { margin: 0 0 1pt; }
+.hint { color: #8d8478; font-size: 6pt; }
+.note { margin-top: 3pt; padding: 3pt 5pt; background: #fbf8f2; border-left: 2px solid #9a7420; font-style: italic; }
+
+.regional .front.npc .art { height: 1.58in; flex-shrink: 0; }
+.regional .back { font-size: 7.8pt; line-height: 1.25; }
+.regional .brand { bottom: 0.06in; }
+.regional .ref { background: linear-gradient(#faf7ed, #f0e8d7); }
+.regional .ref h2 { font: bold 14pt Georgia, serif; color: #4a1d3f; margin: 4pt 0 7pt; }
+.regional .ref h3 { font: bold 8.7pt Arial, sans-serif; color: #4a1d3f; margin: 5pt 0 2pt;
+  padding-bottom: 1.5pt; border-bottom: 1px solid #c7a970; }
+.regional .ref p { font-size: 8.2pt; line-height: 1.23; margin: 0 0 3pt; }
+.regional .ref strong { color: #4a1d3f; }
+</style></head><body class="regional"><div class="help"><b>Everbound cards · The Brinecoast</b> · 46 cards. Print on US Letter at <b>100% scale</b>, <b>double-sided, flip on long edge</b>. Pages alternate: player sides, then the matching GM sides (already mirrored). Cut on the dashed lines. Crafting references include player rules; GM sides stay behind the screen.</div><div class="sheet"><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/drowned-sailor.jpg" alt=""></div>
+  <h2>Drowned sailor</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆<span class="off">◇◇◇◇</span></span></div><p class="desc">A sailor lost at sea, swollen and blue, still wearing the ship&#x27;s colors, with seaweed for hair.</p><p class="tell">Wet footprints walking up out of the sea.</p><div class="where">Wrecks on the outer rocks</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/gullwing-raider.jpg" alt=""></div>
+  <h2>Gullwing raider</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆<span class="off">◇◇◇◇</span></span></div><p class="desc">A wrecker in a gull-feather cloak, cutlass in hand, a lantern on a pole at their back.</p><p class="tell">A second light appears on the cliffs, just where a lighthouse should be.</p><div class="where">Wreckers&#x27; Cove and the outer rocks</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/reed-crab.jpg" alt=""></div>
+  <h2>Reed crab</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆<span class="off">◇◇◇◇</span></span></div><p class="desc">A tuft of living reeds lifts out of the mud on a crab&#x27;s back. Its claw is wrapped around the ferry chain.</p><div class="where">Silverfen jetties</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/saltmere-smuggler.jpg" alt=""></div>
+  <h2>Saltmere smuggler</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆<span class="off">◇◇◇◇</span></span></div><p class="desc">A sun-browned sailor with a cutlass, a gap-toothed grin and three pockets you shouldn&#x27;t look in.</p><p class="tell">A bird-whistle answered from somewhere else.</p><div class="where">Back alleys and sea caves of the Brinecoast</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/sleeper-s-hand-cultist.jpg" alt=""></div>
+  <h2>Sleeper&#x27;s Hand cultist</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆<span class="off">◇◇◇◇</span></span></div><p class="desc">A hooded figure weighs a hooked blade in one hand, watching the path behind you.</p><div class="where">Ashen Road</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/hoarfrost-owl.jpg" alt=""></div>
+  <h2>Hoarfrost owl</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆<span class="off">◇◇◇</span></span></div><p class="desc">An owl drops from the pine. Its translucent feathers make a sound like tiny chimes as it banks.</p><p class="tell">Its feather edges melt near a brazier.</p><div class="where">Old King&#x27;s Road pine stands</div>
+  <div class="brand">EVERBOUND</div></div></div>
+<div class="sheet"><div class="card back">
+  <div class="gmhead"><h3>Reed crab</h3><span class="tier t1">Minion · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>9</td><td>13</td><td>4, swim 4</td><td>0</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+2</td><td>0</td><td>+2</td><td>-2</td><td>+1</td><td>-1</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Pincer +4, 1d6+2.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Instead of attacking, clamp an adjacent loose object and hold it. An adjacent creature can use an action and Might vs 12 to free the object. The crab releases it when offered fish.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b> Marsh Water, light weapon from a snagged tackle bag <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Gullwing raider</h3><span class="tier t1">Minion · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>11</td><td>13</td><td>6, swim 4</td><td>+2</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+1</td><td>+2</td><td>+1</td><td>0</td><td>0</td><td>0</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Cutlass +4, 1d6+3.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Wreckers fight dirty: Edge against a creature that is Prone or in water.</li><li>They surrender quickly once their captain falls or flees.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b> Light weapon, Red Gold <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: a few coins of red gold.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Drowned sailor</h3><span class="tier t1">Minion · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>11</td><td>12</td><td>4, swim 6</td><td>-1</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+2</td><td>-1</td><td>+2</td><td>-2</td><td>0</td><td>-2</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Drag under +4, 1d6+3. In water, the target Resists Might vs 12 or is pulled under (can&#x27;t breathe until it escapes).</li></ul></div><div class="blk"><b>Traits</b><ul><li>Wrecked by lights: drowned sailors attack wreckers first, if any are near.</li><li>Its ship&#x27;s name, spoken aloud, makes it stop and listen for a round.</li></ul></div>
+  <div class="blk"><b>Morale</b> Fearless (bound) · <b>Weak</b> Fire</div>
+  <div class="blk"><b>Loot</b> Sailor&#x27;s keepsake (story item), Sea-glass <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: a sailor&#x27;s keepsake.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Hoarfrost owl</h3><span class="tier t2">Standard · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>16</td><td>13</td><td>2, fly 8</td><td>+3</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>0</td><td>+3</td><td>+1</td><td>0</td><td>+3</td><td>+1</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Talons +4, 1d6+3.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Instead, shed frost at a target within 4 squares. The target Resists Vigor vs 12 or loses 2 move until the end of its next turn. The owl&#x27;s feathers chime as it gathers frost.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks · <b>Weak</b> Fire · <b>Resistant</b> Frost</div>
+  <div class="blk"><b>Loot</b> Frost Lichen, bow dropped below its roost <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Sleeper&#x27;s Hand cultist</h3><span class="tier t1">Minion · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>9</td><td>12</td><td>6</td><td>+1</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>0</td><td>+1</td><td>+1</td><td>+1</td><td>+1</td><td>+2</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Hooked blade +4, 1d6+2.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Instead of attacking, Help a visible ally within 1 square carry or conceal the objective.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b> Iron Dagger, Ember Root <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Saltmere smuggler</h3><span class="tier t1">Minion · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>11</td><td>13</td><td>5</td><td>+3</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+1</td><td>+3</td><td>+1</td><td>0</td><td>+1</td><td>+1</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Cutlass +4, 1d6+3.</li><li>Dirty trick (instead of attacking): sand in the eyes; the target Resists Grace vs 12 or has Strain on its next attack.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Bought loyalty: a bribe of more than they&#x27;re paid (about 10 gold each) turns them.</li><li>They always know a back way out.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b> Smuggled goods (story item) <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: a few silver; smuggled goods.</div><div class="brand">GM ONLY</div></div></div>
+<div class="sheet"><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/kelp-horror.jpg" alt=""></div>
+  <h2>Kelp horror</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆<span class="off">◇◇◇</span></span></div><p class="desc">A mass of kelp and driftwood with a crab&#x27;s claws inside it, moving like a drowned man.</p><p class="tell">The kelp moves against the current.</p><div class="where">Kelp forests off the Reefward</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/reefstalker.jpg" alt=""></div>
+  <h2>Reefstalker</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆<span class="off">◇◇◇</span></span></div><p class="desc">A blue-grey shark with a reef of coral grown along its spine, gliding through water no deeper than your waist.</p><p class="tell">The fish around you scatter in one silver flash.</p><div class="where">The Reefward shallows</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/wrecker-bruiser.jpg" alt=""></div>
+  <h2>Wrecker bruiser</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆<span class="off">◇◇◇</span></span></div><p class="desc">A huge wrecker with a boathook and a lantern on a pole, the kind that lures ships onto rocks.</p><p class="tell">A lantern swinging on the cliffs where no lighthouse should be.</p><div class="where">Wreckers&#x27; Cove</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/captain-blackwake.jpg" alt=""></div>
+  <h2>Captain Blackwake&#x27;s Ghost</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆◆<span class="off">◇◇</span></span></div><p class="desc">A ghostly captain in a rotted coat, his cutlass of green light, his ship made of fog and old timbers.</p><p class="tell">Fog rolls in against the wind, and a ship&#x27;s bell rings eight times.</p><div class="where">Aboard a ship that wasn&#x27;t there yesterday</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/reef-grappler.jpg" alt=""></div>
+  <h2>Reef grappler</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆◆<span class="off">◇◇</span></span></div><p class="desc">A red octopus as big as a longboat, clever enough to unpick knots and pull sailors off decks.</p><p class="tell">A tentacle tastes the gunwale.</p><div class="where">Deep channels between the isles</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/tide-witch.jpg" alt=""></div>
+  <h2>The Tide-witch</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆◆<span class="off">◇◇</span></span></div><p class="desc">A woman in a coat of fishing nets, her hair full of shells, singing to the lanterns.</p><p class="tell">Every lantern in the cove dims when she breathes in.</p><div class="where">Wreckers&#x27; Cove</div>
+  <div class="brand">EVERBOUND</div></div></div>
+<div class="sheet"><div class="card back">
+  <div class="gmhead"><h3>Wrecker bruiser</h3><span class="tier t2">Standard · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>28</td><td>14</td><td>5</td><td>+1</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+3</td><td>+1</td><td>+3</td><td>-1</td><td>+1</td><td>0</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Boathook +5, 1d8+4, reach 2. On a hit the target is pulled 1 square.</li></ul></div><div class="blk"><b>Traits</b><ul><li>False light (quick action): it raises its lantern; one creature that can see it Resists Insight vs 12 or moves 2 squares toward it.</li><li>Knock the lantern into the sea and the cove&#x27;s other wreckers lose heart: they check morale.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b> Red Gold, Wrecker&#x27;s lantern (story item) <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: a wrecker&#x27;s lantern.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Reefstalker</h3><span class="tier t2">Standard · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>27</td><td>14</td><td>2, swim 8</td><td>+3</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+3</td><td>+2</td><td>+2</td><td>-2</td><td>+2</td><td>-1</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Bite +5, 1d8+4.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Blood in the water: Edge on attacks against a creature below half HP.</li><li>On land or in very shallow water it has Strain on attacks.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks · <b>Resistant</b> Frost</div>
+  <div class="blk"><b>Loot</b> Rough Hide, Saltreach Pearl <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: a pearl from its coral spine.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Kelp horror</h3><span class="tier t2">Standard · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>26</td><td>14</td><td>3, swim 6</td><td>+0</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+3</td><td>0</td><td>+3</td><td>-3</td><td>+1</td><td>-3</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Claws +5, 1d8+4. On a hit the target is Pinned (escape vs 13).</li></ul></div><div class="blk"><b>Traits</b><ul><li>Tangle: squares within 1 of it are difficult terrain.</li><li>Fire makes it let go of anyone it holds.</li></ul></div>
+  <div class="blk"><b>Morale</b> Fearless (mindless) · <b>Weak</b> Fire · <b>Resistant</b> Frost</div>
+  <div class="blk"><b>Loot</b> Coral, Marsh Water <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>The Tide-witch</h3><span class="tier t3">Elite · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>43</td><td>14</td><td>5, swim 6</td><td>+2</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+1</td><td>+2</td><td>+2</td><td>+2</td><td>+3</td><td>+3</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Brine bolt +6, 1d8+8 frost, range 8.</li></ul></div><div class="blk"><b>Traits</b><ul><li>False light (once per fight, action): one creature within 8 squares Resists Insight vs 14 or uses its next move walking toward the nearest water.</li><li>She is the wreckers&#x27; captain&#x27;s paymaster and carries the Hand&#x27;s red gold ledger.</li></ul></div>
+  <div class="blk"><b>Morale</b> Elite · <b>Weak</b> Lightning</div>
+  <div class="blk"><b>Loot</b> Spell focus, the Red Gold Ledger (story item) <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: a net-and-shell focus.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Reef grappler</h3><span class="tier t3">Elite · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>44</td><td>15</td><td>3, swim 8</td><td>+3</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+3</td><td>+3</td><td>+2</td><td>+1</td><td>+2</td><td>-1</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Tentacles: two attacks +6, reach 3, 1d8+5. On a hit the target is Pinned (escape vs 14); it can hold two.</li><li>Ink (recharge 5-6): until its next turn, attacks into or out of the squares within 3 of it have Strain.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Clever: if it drops below half HP it lets go of everyone and flees with one item it grabbed.</li><li>Pearl-speaker Ommu can ask it to leave, for a price: something shiny.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks · <b>Resistant</b> Frost</div>
+  <div class="blk"><b>Loot</b> Octopus Ink, Wild Game <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: octopus ink (Uncommon alchemy).</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Captain Blackwake&#x27;s Ghost</h3><span class="tier t3">Elite · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>44</td><td>15</td><td>6, fly 6 (ship only)</td><td>+3</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+2</td><td>+3</td><td>+2</td><td>+1</td><td>+2</td><td>+4</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Ghost cutlass +7, 1d10+6 frost.</li><li>All hands (recharge 5-6): three drowned sailors climb over the rail.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Unfinished business: he wants the wreckers who sank him. Bring him Captain Sallow Jack&#x27;s lantern and he sails away for good.</li><li>At dawn he and his ship are gone, whatever is happening.</li></ul></div>
+  <div class="blk"><b>Morale</b> Fearless (bound) · <b>Weak</b> Fire · <b>Resistant</b> Frost</div>
+  <div class="blk"><b>Loot</b> Blackwake&#x27;s compass (story item), Chest of old coins (story item) <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Rare. Sallow Jack knows exactly who Blackwake is, and is terrified of him. Loot detail: Blackwake&#x27;s compass (Rare: always points to the nearest wreck); a chest of old coins.</div><div class="brand">GM ONLY</div></div></div>
+<div class="sheet"><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/brinemaw.jpg" alt=""></div>
+  <h2>The Brinemaw</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆◆◆<span class="off">◇</span></span></div><p class="desc">A crab the size of a house, its shell grown into the reef, a mouth full of broken masts.</p><p class="tell">The tide goes out much too fast.</p><div class="where">Beneath the Reefward</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>H</span></div></div>
+  <h2>Harbormistress Ysolde Brine</h2><div class="subtitle">Runs Port Saltmere&#x27;s harbor</div>
+  <p class="desc">Weather-beaten, short grey hair, a captain&#x27;s coat with the buttons cut off, a brass spyglass.</p><p class="tell">Sharp and practical. Has no time for people who waste hers.</p><div class="where">Port Saltmere</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>C</span></div></div>
+  <h2>Captain Mara Quell</h2><div class="subtitle">Captain of the Gull Company</div>
+  <p class="desc">Young, bold, a gull feather in her hat and a cutlass with a broken tip.</p><p class="tell">Reckless, funny, loyal to her crew above all.</p><div class="where">Port Saltmere</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>P</span></div></div>
+  <h2>Pearl-speaker Ommu</h2><div class="subtitle">Voice of the reefkin</div>
+  <p class="desc">A reefkin with pearl-grey skin, gills at the neck, and a crown of shells.</p><p class="tell">Gentle and formal. Always asks after the sea&#x27;s health first.</p><div class="where">The Reefward</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>E</span></div></div>
+  <h2>Eyrie-mother Kesska</h2><div class="subtitle">Leader of the eaglekin</div>
+  <p class="desc">A tall eaglekin with golden eyes and grey wing-arms, a bead for each fledgling she has raised.</p><p class="tell">Fierce, protective, proud. Never forgets a debt or a slight.</p><div class="where">Gullcry Aerie</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>C</span></div></div>
+  <h2>Captain Sallow Jack</h2><div class="subtitle">Captain of the wreckers</div>
+  <p class="desc">Gaunt, yellow-toothed, a coat made from a dozen ships&#x27; flags.</p><p class="tell">Charming, cowardly, always negotiating.</p><div class="where">Wreckers&#x27; Cove</div>
+  <div class="brand">EVERBOUND</div></div></div>
+<div class="sheet"><div class="card back">
+  <div class="gmhead"><h3>Captain Mara Quell</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Captain of the Gull Company</div>
+  <div class="blk"><b>Wants</b> To sail past the edge of every map.</div>
+  <div class="blk"><b>Knows</b><ul><li>Oakes is building a ship for the west.</li><li>Blackwake&#x27;s ghost ship was seen in the fog.</li><li>Thresh wants to kill it.</li></ul></div>
+  <div class="blk"><b>Appears in</b> The Saltmere Blockade (Act 4), Sails to the West (Act 4)</div>
+  <div class="blk"><b>Stats</b> Fights as Duelist (template)</div>
+  <div class="note">Secret: The Saltreach charts are her life&#x27;s dream, and she&#x27;ll pay almost anything for them.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Harbormistress Ysolde Brine</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Runs Port Saltmere&#x27;s harbor</div>
+  <div class="blk"><b>Wants</b> A safe harbor, and the wreckers hanged.</div>
+  <div class="blk"><b>Knows</b><ul><li>Pearls from the Brinemaw&#x27;s lair are sold here.</li><li>Barnaby buys stolen gull eggs.</li><li>Anchors are breaking the reef faster than Lumi can heal it.</li></ul></div>
+  <div class="blk"><b>Appears in</b> The Drowned Bell of Saltmere (Act 2)</div>
+  <div class="blk"><b>Stats</b> Fights as Captain (template)</div>
+  <div class="note">Secret: Her own brother runs with the wreckers.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>The Brinemaw</h3><span class="tier t4">Boss · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>20 x players</td><td>15</td><td>4, swim 6</td><td>0</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+4</td><td>0</td><td>+4</td><td>-2</td><td>+1</td><td>-1</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Claw +7, 1d10+5, reach 2. Attacks once per two adventurers each turn (3: one, 4-5: two, 6: three).</li></ul></div><div class="blk"><b>Traits</b><ul><li>The tide returns: at half HP it pulls back and a wave crashes over a 3-by-3 area. At the start of its next turn creatures there Resist Might vs 14 or take 2d6 and are knocked Prone (half and not Prone on a success). This happens once.</li><li>Lightning across its shell leaves it Staggered, once per fight.</li></ul></div>
+  <div class="blk"><b>Morale</b> Fearless · <b>Weak</b> Lightning</div>
+  <div class="blk"><b>Loot</b> Shield, Marsh Water <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">The reef&#x27;s song woke it. Silencing the singing crystal (a Silverfen shard) can end the fight in the Reefward&#x27;s favor. Loot detail: a ship&#x27;s shield from its shell.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Captain Sallow Jack</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Captain of the wreckers</div>
+  <div class="blk"><b>Wants</b> To get out of the Hand&#x27;s debt alive, with his crew.</div>
+  <div class="blk"><b>Knows</b><ul><li>Gilly keeps the Hand&#x27;s ledger.</li><li>Mr. Red has a brother in Highmere.</li><li>The coral sang back to a scholar.</li></ul></div>
+  <div class="blk"><b>Appears in</b> The Wreckers&#x27; Bargain (Act 2)</div>
+  <div class="blk"><b>Stats</b> Fights as Captain (template)</div>
+  <div class="note">Secret: He wrecked Captain Blackwake&#x27;s ship forty years ago, and the ghost has been looking for him since.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Eyrie-mother Kesska</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Leader of the eaglekin</div>
+  <div class="blk"><b>Wants</b> Her clutch safe, and the raiders who took her eggs punished.</div>
+  <div class="blk"><b>Knows</b><ul><li>A chef in Saltmere buys eggs.</li><li>The aerie could see the whole coast for the Guild.</li><li>The harbormistress&#x27;s brother runs with the wreckers.</li></ul></div>
+  <div class="blk"><b>Appears in</b> The Gullcry Eggs (Act 2)</div>
+  <div class="blk"><b>Stats</b> Fights as Scout (template)</div>
+  <div class="note">Secret: Her sky-watch has already seen the Hand&#x27;s ships, and she&#x27;s been waiting to be asked.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Pearl-speaker Ommu</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Voice of the reefkin</div>
+  <div class="blk"><b>Wants</b> To keep the Reefward&#x27;s waters clean and its creatures unharmed.</div>
+  <div class="blk"><b>Knows</b><ul><li>Lumi can sing it calm.</li><li>Bess trades with the wreckers.</li><li>Calloway trained at the Tide shrine.</li></ul></div>
+  <div class="blk"><b>Appears in</b> The Drowned Bell of Saltmere (Act 2)</div>
+  <div class="blk"><b>Stats</b> Fights as Temple priest (template)</div>
+  <div class="note">Secret: The Brinemaw is an old friend of the reefkin, and Ommu has been feeding it.</div><div class="brand">GM ONLY</div></div></div>
+<div class="sheet"><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>B</span></div></div>
+  <h2>Barnaby Gills</h2><div class="subtitle">Chef of the Saltmere Arms</div>
+  <p class="desc">A big, sweating man in a stained apron, with a cleaver he waves when he talks.</p><p class="tell">Passionate about food, rude about everyone else&#x27;s cooking.</p><div class="where">Port Saltmere</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>F</span></div></div>
+  <h2>Factor Imra Dass</h2><div class="subtitle">Agent of the Saltreach Traders</div>
+  <p class="desc">Elegant, dark-skinned, rings on every finger, a parasol even on a ship.</p><p class="tell">Polite, patient, always making a deal.</p><div class="where">The Saltreach Isles</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>C</span></div></div>
+  <h2>Customs-master Fennimore Slate</h2><div class="subtitle">Collects the harbor duties</div>
+  <p class="desc">A grey, thin man in a grey coat with a grey ledger.</p><p class="tell">Pedantic, incorruptible, utterly humorless.</p><div class="where">Port Saltmere</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>M</span></div></div>
+  <h2>Madam Coralie</h2><div class="subtitle">Keeper of the Drowned Rat tavern</div>
+  <p class="desc">A big laughing woman with a parrot and a peg leg.</p><p class="tell">Bawdy, generous, protective of her regulars.</p><div class="where">Port Saltmere</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>B</span></div></div>
+  <h2>Bastian Oakes</h2><div class="subtitle">Shipwright</div>
+  <p class="desc">A big man with sawdust in his beard and a carpenter&#x27;s pencil behind his ear.</p><p class="tell">Slow, careful, proud of every hull.</p><div class="where">Port Saltmere</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>O</span></div></div>
+  <h2>Old Salt Mungo</h2><div class="subtitle">Beggar on the harbor steps</div>
+  <p class="desc">A ragged old sailor with one eye, a wooden cup and a hundred tattoos.</p><p class="tell">Rambling, funny, sharper than he lets on.</p><div class="where">Port Saltmere</div>
+  <div class="brand">EVERBOUND</div></div></div>
+<div class="sheet"><div class="card back">
+  <div class="gmhead"><h3>Customs-master Fennimore Slate</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Collects the harbor duties</div>
+  <div class="blk"><b>Wants</b> Every barrel counted.</div>
+  <div class="blk"><b>Knows</b><ul><li>Blackwake&#x27;s ghost ship was seen in the fog.</li><li>Calloway trained at the Tide shrine.</li><li>The coral sang back to a scholar.</li></ul></div>
+  <div class="blk"><b>Stats</b> Fights as Townsfolk (template)</div>
+  <div class="note">Secret: He&#x27;s the only official the wreckers can&#x27;t bribe, and they&#x27;ve tried to kill him twice.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Factor Imra Dass</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Agent of the Saltreach Traders</div>
+  <div class="blk"><b>Wants</b> Safe charts through the isles, and the Saltreach&#x27;s share of every cargo.</div>
+  <div class="blk"><b>Knows</b><ul><li>Blackwake&#x27;s ghost is looking for Jack.</li><li>Pip wants to go home.</li><li>Bess trades with the wreckers.</li></ul></div>
+  <div class="blk"><b>Appears in</b> The Saltreach Charts (Act 2)</div>
+  <div class="blk"><b>Stats</b> Fights as Duelist (template)</div>
+  <div class="note">Secret: The Saltreach Traders have been trading with lands to the west for years, and keep it quiet.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Barnaby Gills</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Chef of the Saltmere Arms</div>
+  <div class="blk"><b>Wants</b> Gull eggs, eel, kraken: anything rare for his menu.</div>
+  <div class="blk"><b>Knows</b><ul><li>Pearls from the Brinemaw&#x27;s lair are sold here.</li><li>The harbormistress&#x27;s brother runs with the wreckers.</li><li>Ommu feeds the Brinemaw.</li></ul></div>
+  <div class="blk"><b>Appears in</b> The Gullcry Eggs (Act 2)</div>
+  <div class="blk"><b>Stats</b> Fights as Thug (template)</div>
+  <div class="blk"><b>Teaches: Cooking to Master. Test piece: Saltmere Grand Platter.</b></div><div class="note">Secret: He&#x27;s the buyer for the stolen Gullcry eggs.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Old Salt Mungo</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Beggar on the harbor steps</div>
+  <div class="blk"><b>Wants</b> A coin, a drink, and someone to listen.</div>
+  <div class="blk"><b>Knows</b><ul><li>Blackwake&#x27;s ghost ship was seen in the fog.</li><li>Calloway trained at the Tide shrine.</li><li>Anchors are breaking the reef faster than Lumi can heal it.</li></ul></div>
+  <div class="blk"><b>Stats</b> Fights as Townsfolk (template)</div>
+  <div class="note">Secret: He was Captain Blackwake&#x27;s cabin boy, the only survivor of the wreck.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Bastian Oakes</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Shipwright</div>
+  <div class="blk"><b>Wants</b> To build Captain Quell&#x27;s ship for the west.</div>
+  <div class="blk"><b>Knows</b><ul><li>Pearls from the Brinemaw&#x27;s lair are sold here.</li><li>The harbormistress&#x27;s brother runs with the wreckers.</li><li>Ommu feeds the Brinemaw.</li></ul></div>
+  <div class="blk"><b>Appears in</b> Sails to the West (Act 4)</div>
+  <div class="blk"><b>Stats</b> Fights as Veteran (template)</div>
+  <div class="note">Secret: He&#x27;s building it already, in secret, with Saltreach money.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Madam Coralie</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Keeper of the Drowned Rat tavern</div>
+  <div class="blk"><b>Wants</b> Paying customers, and no fights she didn&#x27;t start.</div>
+  <div class="blk"><b>Knows</b><ul><li>Oakes is building a ship for the west.</li><li>Barnaby buys stolen gull eggs.</li><li>Lumi can sing it calm.</li></ul></div>
+  <div class="blk"><b>Stats</b> Fights as Thug (template)</div>
+  <div class="note">Secret: She was a wrecker once, and still owes Sallow Jack a favor.</div><div class="brand">GM ONLY</div></div></div>
+<div class="sheet"><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>M</span></div></div>
+  <h2>Mother Pelagia</h2><div class="subtitle">High priestess of the Tide shrine</div>
+  <p class="desc">A stately old woman in sea-green robes with a crown of shells.</p><p class="tell">Serene, formal, troubled.</p><div class="where">Port Saltmere</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>S</span></div></div>
+  <h2>Siva Danesh</h2><div class="subtitle">Pearl-broker</div>
+  <p class="desc">A slender woman with pearl-drop earrings and a jeweller&#x27;s loupe on a chain.</p><p class="tell">Polite, calculating, fond of riddles.</p><div class="where">Port Saltmere</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>S</span></div></div>
+  <h2>Shark-captain Thresh</h2><div class="subtitle">Captain of the reef guard</div>
+  <p class="desc">A huge sharkkin with three rows of teeth and a coral-tipped trident.</p><p class="tell">Gruff, territorial, fiercely fair.</p><div class="where">The Reefward</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>C</span></div></div>
+  <h2>Coral-singer Lumi</h2><div class="subtitle">Healer</div>
+  <p class="desc">A graceful raykin with wide fin-sleeves and glowing spots.</p><p class="tell">Gentle, sings when she works.</p><div class="where">The Reefward</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>B</span></div></div>
+  <h2>Barnacle Bess</h2><div class="subtitle">Trader</div>
+  <p class="desc">A squat tidekin covered in barnacles, with a shell-backed market stall.</p><p class="tell">Grumpy, honest, haggles hard.</p><div class="where">The Reefward</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>S</span></div></div>
+  <h2>Skywatch Kett</h2><div class="subtitle">Young eaglekin scout</div>
+  <p class="desc">A young eaglekin with half-grown flight feathers and a spyglass.</p><p class="tell">Brave, show-off, desperate to be useful.</p><div class="where">Gullcry Aerie</div>
+  <div class="brand">EVERBOUND</div></div></div>
+<div class="sheet"><div class="card back">
+  <div class="gmhead"><h3>Shark-captain Thresh</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Captain of the reef guard (sharkkin)</div>
+  <div class="blk"><b>Wants</b> No more wreckers&#x27; ships on the reef.</div>
+  <div class="blk"><b>Knows</b><ul><li>Ommu feeds the Brinemaw.</li><li>Lumi can sing it calm.</li><li>Barnaby buys stolen gull eggs.</li></ul></div>
+  <div class="blk"><b>Stats</b> Fights as Captain (template)</div>
+  <div class="note">Secret: He wants to kill the Brinemaw, and Ommu won&#x27;t let him.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Siva Danesh</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Pearl-broker</div>
+  <div class="blk"><b>Wants</b> The Reefward&#x27;s finest pearls before anyone else gets them.</div>
+  <div class="blk"><b>Knows</b><ul><li>Blackwake&#x27;s ghost ship was seen in the fog.</li><li>Calloway trained at the Tide shrine.</li><li>Bess trades with the wreckers.</li></ul></div>
+  <div class="blk"><b>Stats</b> Fights as Townsfolk (template)</div>
+  <div class="note">Secret: Some of her pearls come from the Brinemaw&#x27;s lair, through Pearl-speaker Ommu.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Mother Pelagia</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> High priestess of the Tide shrine</div>
+  <div class="blk"><b>Wants</b> To cleanse her order&#x27;s name after Calloway.</div>
+  <div class="blk"><b>Knows</b><ul><li>Barnaby buys stolen gull eggs.</li><li>Oakes is building a ship for the west.</li><li>Thresh wants to kill it.</li></ul></div>
+  <div class="blk"><b>Appears in</b> The False Priest (Act 1)</div>
+  <div class="blk"><b>Stats</b> Fights as Temple priest (template)</div>
+  <div class="note">Secret: She trained Calloway herself, and suspects there are others like him in the order.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Skywatch Kett</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Young eaglekin scout</div>
+  <div class="blk"><b>Wants</b> To fly with the adults on the long patrol.</div>
+  <div class="blk"><b>Knows</b><ul><li>Storms are coming earlier this year.</li><li>Eggs have been stolen from the cliffs.</li><li>The harbormistress&#x27;s brother runs with the wreckers.</li></ul></div>
+  <div class="blk"><b>Stats</b> Fights as Scout (template)</div>
+  <div class="note">Secret: She saw the Hand&#x27;s ships first and nobody believed her.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Barnacle Bess</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Trader (tidekin)</div>
+  <div class="blk"><b>Wants</b> Iron tools from the surface, which rust too fast underwater.</div>
+  <div class="blk"><b>Knows</b><ul><li>Anchors are breaking the reef faster than Lumi can heal it.</li><li>The coral sang back to a scholar.</li><li>Pearls from the Brinemaw&#x27;s lair are sold here.</li></ul></div>
+  <div class="blk"><b>Stats</b> Fights as Townsfolk (template)</div>
+  <div class="note">Secret: She trades with Wreckers&#x27; Cove too, because they pay best.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Coral-singer Lumi</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Healer (raykin)</div>
+  <div class="blk"><b>Wants</b> To heal the coral the wreckers&#x27; anchors broke.</div>
+  <div class="blk"><b>Knows</b><ul><li>The coral sang back to a scholar.</li><li>Thresh wants to kill it.</li><li>Oakes is building a ship for the west.</li></ul></div>
+  <div class="blk"><b>Stats</b> Fights as Temple priest (template)</div>
+  <div class="note">Secret: Her songs can calm the Brinemaw, and she&#x27;s the only one who knows it.</div><div class="brand">GM ONLY</div></div></div>
+<div class="sheet"><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>O</span></div></div>
+  <h2>Old Feathers</h2><div class="subtitle">Keeper of the rope ladders</div>
+  <p class="desc">An ancient falconkin who can&#x27;t fly any more, with a rope over each shoulder.</p><p class="tell">Grumpy, superstitious, kind to climbers.</p><div class="where">Gullcry Aerie</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>G</span></div></div>
+  <h2>Gilly Nine-Fingers</h2><div class="subtitle">The wreckers&#x27; quartermaster</div>
+  <p class="desc">A wiry woman missing a finger, a ring of keys and a cutlass.</p><p class="tell">Hard, practical, loyal to Jack and nobody else.</p><div class="where">Wreckers&#x27; Cove</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>P</span></div></div>
+  <h2>Pip</h2><div class="subtitle">The lamp-boy</div>
+  <p class="desc">A thin boy with a lantern bigger than his head and soot on his face.</p><p class="tell">Silent, watchful, flinches at shouting.</p><div class="where">Wreckers&#x27; Cove</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>&#x27;</span></div></div>
+  <h2>&#x27;Mr. Red&#x27;</h2><div class="subtitle">A well-dressed man</div>
+  <p class="desc">A soft-spoken man in a fine coat with red-stained fingers.</p><p class="tell">Polite, patient, never threatens anyone directly.</p><div class="where">Wreckers&#x27; Cove</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">FIGHT TEMPLATE</div>
+  <div class="art"><div class="emblem"><span>T</span></div></div>
+  <h2>Townsfolk (template)</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆<span class="off">◇◇◇◇◇</span></span></div><p class="desc">An ordinary person: a farmer, a clerk, a sailor, a shopkeeper.</p><p class="tell">They hesitate before they swing.</p><div class="where">Any town or village</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">FIGHT TEMPLATE</div>
+  <div class="art"><div class="emblem"><span>T</span></div></div>
+  <h2>Town guard (template)</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆<span class="off">◇◇◇◇</span></span></div><p class="desc">A guard in a padded jacket with a spear and a whistle.</p><p class="tell">A whistle, answered by another.</p><div class="where">Any town or village</div>
+  <div class="brand">EVERBOUND</div></div></div>
+<div class="sheet"><div class="card back">
+  <div class="gmhead"><h3>Pip</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> The lamp-boy</div>
+  <div class="blk"><b>Wants</b> To go home to his mother in Emberfall.</div>
+  <div class="blk"><b>Knows</b><ul><li>Jack owes the Hand more than he can pay.</li><li>Gilly keeps the Hand&#x27;s ledger.</li><li>Bess trades with the wreckers.</li></ul></div>
+  <div class="blk"><b>Appears in</b> The False Lights (Act 2)</div>
+  <div class="blk"><b>Stats</b> Fights as Townsfolk (template)</div>
+  <div class="note">Secret: He&#x27;s the one who swings the false lights. He hates it.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Gilly Nine-Fingers</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> The wreckers&#x27; quartermaster</div>
+  <div class="blk"><b>Wants</b> Her share, and a way out of the cove.</div>
+  <div class="blk"><b>Knows</b><ul><li>The cove has a sea-tunnel the Guild doesn&#x27;t know about.</li><li>Jack owes the Hand more than he can pay.</li><li>Lumi can sing it calm.</li></ul></div>
+  <div class="blk"><b>Appears in</b> The Wreckers&#x27; Bargain (Act 2)</div>
+  <div class="blk"><b>Stats</b> Fights as Duelist (template)</div>
+  <div class="note">Secret: She keeps the Hand&#x27;s payment ledger, and would trade it for a pardon.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Old Feathers</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Keeper of the rope ladders (falconkin)</div>
+  <div class="blk"><b>Wants</b> Everyone up and down the cliff safely.</div>
+  <div class="blk"><b>Knows</b><ul><li>Kett saw the Hand&#x27;s ships first.</li><li>Storms are coming earlier this year.</li><li>Oakes is building a ship for the west.</li></ul></div>
+  <div class="blk"><b>Stats</b> Fights as Townsfolk (template)</div>
+  <div class="note">Secret: He cuts the ladders for anyone Kesska doesn&#x27;t trust.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Town guard (template)</h3><span class="tier t1">Minion · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>11</td><td>14</td><td>5</td><td>+1</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+2</td><td>+1</td><td>+1</td><td>0</td><td>+1</td><td>0</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Spear +4, reach 2, 1d6+3.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Calls for help: each round the fight lasts in town, roll d6; on a 6 two more guards arrive.</li><li>Use for watchmen, militia and gate guards.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b> Whistle (story item) <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: a few silver; a whistle.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Townsfolk (template)</h3><span class="tier t1">Minion · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>8</td><td>11</td><td>5</td><td>+0</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Improvised weapon +2, 1d4+1.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Not a fighter: they flee or surrender after the first hit.</li><li>Use for commoners, servants and bystanders.</li></ul></div>
+  <div class="blk"><b>Morale</b> Skittish</div>
+  <div class="blk"><b>Loot</b>  <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: a few coppers.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>&#x27;Mr. Red&#x27;</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> The Hand&#x27;s paymaster</div>
+  <div class="blk"><b>Wants</b> Ships wrecked on schedule and the relics shipped north.</div>
+  <div class="blk"><b>Knows</b><ul><li>Mr. Red has a brother in Highmere.</li><li>Blackwake&#x27;s ghost is looking for Jack.</li><li>Thresh wants to kill it.</li></ul></div>
+  <div class="blk"><b>Appears in</b> The Wreckers&#x27; Bargain (Act 2)</div>
+  <div class="blk"><b>Stats</b> Fights as Hedge mage (template)</div>
+  <div class="note">Secret: He is Councillor Dellacourt&#x27;s younger brother.</div><div class="brand">GM ONLY</div></div></div>
+<div class="sheet"><div class="card front creature">
+  <div class="kind">FIGHT TEMPLATE</div>
+  <div class="art"><div class="emblem"><span>T</span></div></div>
+  <h2>Thug (template)</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆<span class="off">◇◇◇◇</span></span></div><p class="desc">A hired bruiser with a cudgel and no interest in why.</p><p class="tell">Knuckles cracking.</p><div class="where">Back alleys and roads</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">FIGHT TEMPLATE</div>
+  <div class="art"><div class="emblem"><span>S</span></div></div>
+  <h2>Scout (template)</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆<span class="off">◇◇◇</span></span></div><p class="desc">A ranger or hunter, light on their feet, with a bow and a good knife.</p><p class="tell">You never see them until they want you to.</p><div class="where">Anywhere wild</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">FIGHT TEMPLATE</div>
+  <div class="art"><div class="emblem"><span>V</span></div></div>
+  <h2>Veteran (template)</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆<span class="off">◇◇◇</span></span></div><p class="desc">An old soldier with a scarred shield and a steady hand.</p><p class="tell">They square up to you without hurrying.</p><div class="where">Guild halls, garrisons and taverns</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">FIGHT TEMPLATE</div>
+  <div class="art"><div class="emblem"><span>H</span></div></div>
+  <h2>Hedge mage (template)</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆<span class="off">◇◇◇</span></span></div><p class="desc">A spellcaster with ink-stained fingers and a satchel of reagents.</p><p class="tell">The air smells of ozone.</p><div class="where">Towers, libraries, back rooms</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">FIGHT TEMPLATE</div>
+  <div class="art"><div class="emblem"><span>T</span></div></div>
+  <h2>Temple priest (template)</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆<span class="off">◇◇◇</span></span></div><p class="desc">A priest with a holy symbol and a mace, kinder than they look.</p><p class="tell">A prayer under the breath.</p><div class="where">Temples and shrines</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">FIGHT TEMPLATE</div>
+  <div class="art"><div class="emblem"><span>D</span></div></div>
+  <h2>Duelist (template)</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆◆<span class="off">◇◇</span></span></div><p class="desc">A fencer in good clothes, who has killed men over insults.</p><p class="tell">A slight bow, and a hand on the hilt.</p><div class="where">Noble houses and duelling rings</div>
+  <div class="brand">EVERBOUND</div></div></div>
+<div class="sheet"><div class="card back">
+  <div class="gmhead"><h3>Veteran (template)</h3><span class="tier t2">Standard · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>28</td><td>16</td><td>5</td><td>+1</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+3</td><td>+1</td><td>+3</td><td>0</td><td>+2</td><td>+1</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Longsword +5, 1d8+4.</li><li>Shield bash (quick action, recharge 5-6): the target Resists Might vs 13 or falls Prone.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Steady: can&#x27;t be made Frightened.</li><li>Use for sergeants, knights&#x27; squires, mercenaries and retired adventurers.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b> Campaign medal (story item) <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: a few silver; a campaign medal.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Scout (template)</h3><span class="tier t2">Standard · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>24</td><td>14</td><td>7</td><td>+4</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+1</td><td>+4</td><td>+1</td><td>+1</td><td>+3</td><td>0</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Bow +5, range 16, 1d8+4.</li><li>Knife +5, 1d6+4.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Skirmisher: after attacking, may move 2 squares without provoking.</li><li>Use for rangers, hunters, spies and outriders.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b> Arrows (story item), Trail Rations <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: arrows.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Thug (template)</h3><span class="tier t1">Minion · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>12</td><td>12</td><td>5</td><td>+1</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+2</td><td>+1</td><td>+2</td><td>-1</td><td>0</td><td>0</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Cudgel +4, 1d6+3.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Paid by the job: offering more coin works (Persuasion vs 12).</li><li>Use for bandits, toughs and hired muscle.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b>  <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: a few silver.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Duelist (template)</h3><span class="tier t3">Elite · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>40</td><td>17</td><td>6</td><td>+4</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+2</td><td>+4</td><td>+2</td><td>+1</td><td>+3</td><td>+3</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Rapier: two attacks +7, 1d8+5.</li><li>Parry (reaction): +3 Guard against one melee attack.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Duelling rules: fights one opponent at a time if it can.</li><li>Use for noble champions, Hand assassins and rival adventurers.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b> Light weapon, Traveler&#x27;s Cloak <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: a fine rapier; good clothes; gold.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Temple priest (template)</h3><span class="tier t2">Standard · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>24</td><td>15</td><td>5</td><td>+0</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+1</td><td>0</td><td>+2</td><td>+1</td><td>+3</td><td>+2</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Mace +5, 1d8+3.</li><li>Mend (action, twice per fight): an ally within 6 squares heals 2d6+2.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Sanctuary: it won&#x27;t fight inside its own temple unless attacked first.</li><li>Use for priests, healers and Hand chaplains.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b> Holy Symbol, Healing Draught <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: a holy symbol; a healing draught.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Hedge mage (template)</h3><span class="tier t2">Standard · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>22</td><td>13</td><td>5</td><td>+2</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>-1</td><td>+2</td><td>0</td><td>+3</td><td>+2</td><td>+1</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Bolt +5, range 12, 1d8+4 (fire, frost or lightning).</li><li>Ward (quick action, once per fight): +3 Guard until its next turn.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Fragile: it surrenders if it drops below half HP and can&#x27;t flee.</li><li>Use for scholars, cultist casters and travelling magicians.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b> Glimmer Dust, Scroll of Sending <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: a spell scroll (Uncommon).</div><div class="brand">GM ONLY</div></div></div>
+<div class="sheet"><div class="card front creature">
+  <div class="kind">FIGHT TEMPLATE</div>
+  <div class="art"><div class="emblem"><span>C</span></div></div>
+  <h2>Captain (template)</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆◆<span class="off">◇◇</span></span></div><p class="desc">A commander in good armor, with a loud voice and soldiers who listen to it.</p><p class="tell">Orders shouted, and people move.</p><div class="where">Garrisons, ships and war camps</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">FIGHT TEMPLATE</div>
+  <div class="art"><div class="emblem"><span>M</span></div></div>
+  <h2>Master mage (template)</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆◆◆<span class="off">◇</span></span></div><p class="desc">A mage of real power, calm and dangerous.</p><p class="tell">Your torches gutter, all at once.</p><div class="where">Towers and great houses</div>
+  <div class="brand">EVERBOUND</div></div><div class="card ref player"><div class="kind">CRAFTING REFERENCE</div><h2>Gathering &amp; harvest</h2><h3>Checks</h3><p><strong>Mining</strong> Craft</p><p><strong>Herbalism</strong> Medicine or Survival</p><p><strong>Skinning</strong> Survival</p><p><strong>Fishing</strong> Survival</p><p><strong>Salvaging</strong> Investigation</p><h3>Spots and gathering tiers</h3><p><strong>Spot DC</strong> Set by the material: Common 10 · Uncommon 13 · Rare 16.</p><p><strong>Your skill 1–3</strong> +1 to the check. Best material: Common.</p><p><strong>Your skill 4–6</strong> +2 to the check. Best material: Uncommon.</p><p><strong>Your skill 7–10</strong> +3 to the check. Best material: Rare.</p><h3>After a fight</h3><p><strong></strong> At wrap-up, each adventurer can take one eligible material from the loot list of one creature. Use the material&#x27;s gathering role and your tier in it. Each creature can be harvested once. Harvest adds to the usual loot. Epic and Legendary materials drop only.</p><div class="brand">EVERBOUND</div></div><div class="card ref player"><div class="kind">CRAFTING REFERENCE</div><h2>Quick crafts &amp; quality</h2><h3>One per adventurer per Breather</h3><p><strong></strong> Roll Craft against the listed DC. Specialists get +2. Quick crafts are Common, with no quality roll or profession XP.</p><h3>Quick crafts</h3><p><strong>Camp meal · Cooking 10</strong> 1 Wild Game + 1 other food material. Well Fed for up to 4.</p><p><strong>Field draught · Alchemy 12</strong> 3 Moonpetal + 1 Marsh Water. Healing Draught. Failure costs 1 Moonpetal.</p><p><strong>Field remedy · Alchemy 12</strong> 2 of any herb. Antidote.</p><p><strong>Field repair · matching craft 12</strong> 1 Iron Ingot, Cured Leather or Glimmer Dust. Restore 1 durability, or 2 on 17+. A Broken piece returns to 1. Once per item per session.</p><p><strong>Quick snare · Leatherworking 10</strong> 1 Cured Leather. One Snare Kit (one use).</p><p><strong>Hone the edge · Blacksmithing 10</strong> 1 Coal. One ally&#x27;s weapon deals +1 damage next fight.</p><p><strong>Tune a focus · Artificing 12</strong> 1 Glimmer Dust. One ally gets Edge on their first spell attack next fight.</p><div class="brand">EVERBOUND</div></div><div class="card"></div><div class="card"></div></div>
+<div class="sheet"><div class="card ref gm"><div class="kind">CRAFTING REFERENCE</div><h2>Gathering &amp; harvest</h2><h3>Resolving a spot</h3><p><strong>Haul</strong> Success gives 1d3, plus one per 5 over DC. Failure gives one.</p><p><strong>Specialization tie</strong> +2 to check, +1 per haul and ×1.5 gathering XP.</p><p><strong>Limits</strong> One spot per adventurer per scene. A spot runs dry after three hauls.</p><p><strong>Natural 1</strong> Roll the region&#x27;s encounter table for the noise.</p><h3>Who can harvest</h3><p><strong>Skinning</strong> Beasts.</p><p><strong>Mining</strong> Stone creatures.</p><p><strong>Herbalism</strong> Plants and fungus.</p><p><strong>Salvaging</strong> Constructs, undead gear and Hand fighters&#x27; kit.</p><h3>Wrap-up</h3><p><strong></strong> At wrap-up, each adventurer can take one eligible material from the loot list of one creature. Use the material&#x27;s gathering role and your tier in it. Each creature can be harvested once. Harvest adds to the usual loot. Epic and Legendary materials drop only.</p><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Master mage (template)</h3><span class="tier t3">Elite · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>40</td><td>15</td><td>5</td><td>+3</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>-1</td><td>+2</td><td>+1</td><td>+4</td><td>+3</td><td>+2</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Arcane blast +7, range 12, 2d8+4 (fire, frost or lightning).</li><li>Blink (quick action, recharge 5-6): teleport 6 squares.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Countermagic (reaction, once per fight): cancel one spell cast within 12 squares.</li><li>Use for lorekeepers, court mages and the Hand&#x27;s sorcerers. Rarely fights to the death.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b> Glimmer Dust, Spellbook (story item) <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: a spellbook (Rare).</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Captain (template)</h3><span class="tier t3">Elite · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>44</td><td>16</td><td>5</td><td>+2</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+3</td><td>+2</td><td>+3</td><td>+1</td><td>+2</td><td>+3</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Sword +6, 1d10+6.</li><li>Command (quick action): one ally within 6 squares moves 2 squares or makes an attack.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Leader: while the captain stands, its allies check morale at -2.</li><li>Use for ship captains, guard captains, outlaw chiefs and war leaders.</li></ul></div>
+  <div class="blk"><b>Morale</b> Fearless near its soldiers</div>
+  <div class="blk"><b>Loot</b> Signet (story item) <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: gold; a signet.</div><div class="brand">GM ONLY</div></div><div class="card"></div><div class="card"></div><div class="card ref gm"><div class="kind">CRAFTING REFERENCE</div><h2>Quick crafts &amp; quality</h2><h3>Quick craft at the table</h3><p><strong></strong> Spend ingredients from the Pack. For field repair, use Blacksmithing with Iron Ingot, Leatherworking with Cured Leather, or Artificing with Glimmer Dust, matching the item. A failed field draught still spends 1 Moonpetal.</p><h3>Website gear quality</h3><p><strong>Total</strong> d100 + 5 per skill level above the recipe. Skill bonus capped at +25.</p><p><strong>One optional catalyst</strong> Essence: +5 Uncommon, +10 Rare, +15 Epic. A Wyrm Scale adds +30.</p><p><strong>Rarity bands</strong> 1–75 Common · 76–95 Uncommon · 96–110 Rare · 111–125 Epic · 126+ Legendary.</p><p><strong>Ceiling</strong> Novice: Rare. Journeyman: Epic. Master: Epic, or Legendary with a Legendary catalyst.</p><p><strong>Push the forge</strong> One reroll at +10. Keep the new result. A raw 1–15 ruins the craft.</p><div class="brand">GM ONLY</div></div></div></body></html>

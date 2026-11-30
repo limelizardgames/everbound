@@ -1,0 +1,476 @@
+<!doctype html><html><head><meta charset='utf-8'><title>Everbound Cards · The Thornwood</title><style>
+@page { size: letter; margin: 0.35in 0.125in; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: "Liberation Sans", "DejaVu Sans", Arial, sans-serif; color: #231a2b; }
+.help { max-width: 7.8in; margin: 0 auto 12pt; font-size: 10pt; border: 1px solid #d9d2c7; padding: 8pt 12pt; background: #fbf8f2; }
+@media print { .help { display: none; } }
+.sheet { display: grid; grid-template-columns: repeat(3, 2.75in); grid-auto-rows: 4.75in; gap: 0; width: 8.25in; margin: 0 auto; page-break-after: always; }
+.card { position: relative; width: 2.75in; height: 4.75in; padding: 0.16in; border: 1px dashed #c9bfb2; overflow: hidden; }
+.front { background: linear-gradient(#fbf8f2, #f1e9dc); display: flex; flex-direction: column; }
+.front.npc { background: linear-gradient(#f6f8fb, #e6ebf2); }
+.kind { font-size: 6.5pt; letter-spacing: .25em; color: #9a7420; font-weight: 700; }
+.art { height: 1.9in; margin: 5pt 0 6pt; border: 1px solid #d9d2c7; border-radius: 4pt; overflow: hidden; background: #efe8df; display: flex; align-items: center; justify-content: center; }
+.art img { width: 100%; height: 100%; object-fit: cover; }
+.emblem { width: 1.1in; height: 1.1in; border-radius: 50%; border: 2px solid #9a7420; display: flex; align-items: center; justify-content: center; background: radial-gradient(#fff9ee, #e8dcc8); }
+.emblem span { font-family: "Liberation Serif", Georgia, serif; font-size: 40pt; color: #4a1d3f; }
+.front h2 { font-family: "Liberation Serif", Georgia, serif; font-size: 15pt; color: #4a1d3f; margin: 0; line-height: 1.1; }
+.subtitle { font-size: 8pt; font-style: italic; color: #6a6170; margin-bottom: 3pt; }
+.danger { font-size: 9pt; color: #8a2b2b; letter-spacing: 1pt; margin-bottom: 3pt; }
+.pips .off { color: #c9bfb2; }
+.desc { font-family: "Liberation Serif", Georgia, serif; font-size: 9pt; line-height: 1.3; margin: 2pt 0 4pt; }
+.tell { font-size: 7.6pt; color: #3b3040; border-left: 2px solid #9a7420; padding-left: 5pt; margin: 2pt 0; font-style: italic; }
+.where { margin-top: auto; font-size: 7pt; color: #6a6170; }
+.brand { position: absolute; bottom: 0.08in; right: 0.16in; font-size: 5.5pt; letter-spacing: .3em; color: #b8ad9e; }
+.back { background: #fff; font-size: 7.8pt; line-height: 1.3; }
+.gmhead { display: flex; justify-content: space-between; align-items: baseline; border-bottom: 1.5px solid #4a1d3f; margin-bottom: 4pt; }
+.gmhead h3 { margin: 0; font-size: 11pt; color: #4a1d3f; }
+.tier { font-size: 6.5pt; font-weight: 700; padding: 1pt 4pt; border-radius: 3pt; color: #fff; background: #6a6170; }
+.tier.t0 { background: #8d8478; } .tier.t1 { background: #4f7a4f; } .tier.t2 { background: #3d6a8f; }
+.tier.t3 { background: #6b3f8f; } .tier.t4 { background: #a3631d; } .tier.t5 { background: #8a2b2b; } .tier.npc { background: #4a1d3f; }
+table { width: 100%; border-collapse: collapse; margin: 0 0 4pt; text-align: center; }
+th { font-size: 5.8pt; color: #6a6170; font-weight: 700; } td { font-size: 8.5pt; font-weight: 700; border-top: 1px solid #e3dcd2; }
+.res td { font-size: 7.5pt; }
+.blk { margin: 0 0 3.5pt; } .blk b { color: #4a1d3f; }
+.blk ul { margin: 1pt 0 0 10pt; padding: 0; } .blk li { margin: 0 0 1pt; }
+.hint { color: #8d8478; font-size: 6pt; }
+.note { margin-top: 3pt; padding: 3pt 5pt; background: #fbf8f2; border-left: 2px solid #9a7420; font-style: italic; }
+
+.regional .front.npc .art { height: 1.58in; flex-shrink: 0; }
+.regional .back { font-size: 7.8pt; line-height: 1.25; }
+.regional .brand { bottom: 0.06in; }
+.regional .ref { background: linear-gradient(#faf7ed, #f0e8d7); }
+.regional .ref h2 { font: bold 14pt Georgia, serif; color: #4a1d3f; margin: 4pt 0 7pt; }
+.regional .ref h3 { font: bold 8.7pt Arial, sans-serif; color: #4a1d3f; margin: 5pt 0 2pt;
+  padding-bottom: 1.5pt; border-bottom: 1px solid #c7a970; }
+.regional .ref p { font-size: 8.2pt; line-height: 1.23; margin: 0 0 3pt; }
+.regional .ref strong { color: #4a1d3f; }
+</style></head><body class="regional"><div class="help"><b>Everbound cards · The Thornwood</b> · 37 cards. Print on US Letter at <b>100% scale</b>, <b>double-sided, flip on long edge</b>. Pages alternate: player sides, then the matching GM sides (already mirrored). Cut on the dashed lines. Crafting references include player rules; GM sides stay behind the screen.</div><div class="sheet"><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/orchard-sprig.jpg" alt=""></div>
+  <h2>Orchard sprig</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆<span class="off">◇◇◇◇◇</span></span></div><p class="desc">A muddy seedling totters on its roots. When you crouch beside it, its little branches fold into the same shape.</p><div class="where">Emberfall orchards</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/pixie-pranksters.jpg" alt=""></div>
+  <h2>Pixie pranksters</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆<span class="off">◇◇◇◇◇</span></span></div><p class="desc">A handful of finger-sized pixies with dragonfly wings, giggling as they tie bootlaces together.</p><p class="tell">Your bootlaces are tied together.</p><div class="where">Sunny clearings of the Thornwood</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/bramble-hound.jpg" alt=""></div>
+  <h2>Bramble hound</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆<span class="off">◇◇◇◇</span></span></div><p class="desc">A lean dog woven from thorny vines, with a green glow where its eyes should be.</p><p class="tell">Leaves rustle in a line toward you, with no wind.</p><div class="where">The bramble walls and Court hunting trails</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/thimble-fox.jpg" alt=""></div>
+  <h2>Thimble fox</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆<span class="off">◇◇◇◇</span></span></div><p class="desc">A silver-tipped fox pauses at a drain, a tailor&#x27;s thimble held neatly between its teeth.</p><div class="where">Highmere gardens and mill banks</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/thornling.jpg" alt=""></div>
+  <h2>Thornling</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆<span class="off">◇◇◇◇</span></span></div><p class="desc">A child-sized bundle of thorns and bark with seed-pod eyes, quick and spiteful.</p><p class="tell">Brambles lean toward you a moment before they attack.</p><div class="where">Thornwood bramble walls</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/wolf.jpg" alt=""></div>
+  <h2>Wolf</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆<span class="off">◇◇◇◇</span></span></div><p class="desc">A grey muzzle appears between the trunks. Further along the trail, another pair of ears turns toward it.</p><div class="where">Woodland trails</div>
+  <div class="brand">EVERBOUND</div></div></div>
+<div class="sheet"><div class="card back">
+  <div class="gmhead"><h3>Bramble hound</h3><span class="tier t1">Minion · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>11</td><td>13</td><td>7</td><td>+3</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+1</td><td>+3</td><td>+1</td><td>-2</td><td>+2</td><td>-2</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Thorn bite +4, 1d6+3. On a hit the target leaves a trail of sap: Edge for other hounds to track it.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Pack hunter: +1 to hit if another bramble hound is next to the target.</li><li>Court hounds obey anyone wearing leaf-and-thorn.</li></ul></div>
+  <div class="blk"><b>Morale</b> Fearless near a Court guardian, otherwise Checks · <b>Weak</b> Fire</div>
+  <div class="blk"><b>Loot</b> Living-wood Bark <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Pixie pranksters</h3><span class="tier t0">Critter · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>3</td><td>14</td><td>1, fly 8</td><td>+4</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>-3</td><td>+4</td><td>-1</td><td>+1</td><td>+2</td><td>+1</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Prank: one creature Resists Grace vs 11 or falls Prone, drops a held item, or gets turned around.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Critter pack: they vanish after a round.</li><li>A shiny gift or a good joke makes them helpful for the rest of the day.</li></ul></div>
+  <div class="blk"><b>Morale</b> Skittish</div>
+  <div class="blk"><b>Loot</b> Moth-silk, Pixie&#x27;s thimble (story item) <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: a pixie&#x27;s thimble.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Orchard sprig</h3><span class="tier t0">Critter · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>3</td><td>10</td><td>4</td><td>+1</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>-2</td><td>+1</td><td>+1</td><td>0</td><td>+1</td><td>-2</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Twig scratch +2, 1 damage.</li></ul></div><div class="blk"><b>Traits</b><ul><li>This walking seedling mimics the last pose it saw. Holding still lets it settle and root beside you.</li></ul></div>
+  <div class="blk"><b>Morale</b> Skittish</div>
+  <div class="blk"><b>Loot</b> Moonpetal from its flower patch <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Wolf</h3><span class="tier t1">Minion · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>8</td><td>12</td><td>7</td><td>+2</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+1</td><td>+2</td><td>+1</td><td>−2</td><td>+2</td><td>−1</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Bite +4, 1d6+2.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Once per turn after hitting a target beside another wolf, shift 1 square without provoking.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b> Rough Hide, hunter&#x27;s knife from an abandoned camp <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Thornling</h3><span class="tier t1">Minion · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>11</td><td>14</td><td>6</td><td>+2</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>0</td><td>+2</td><td>+1</td><td>-1</td><td>+1</td><td>-1</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Thorn rake +4, 1d6+3.</li></ul></div><div class="blk"><b>Traits</b><ul><li>When it drops, it leaves a 1-square patch of difficult brambles.</li><li>Thornlings obey the Thornwood Court&#x27;s horn; Warden Ilsevel&#x27;s people can call them off.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks · <b>Weak</b> Fire</div>
+  <div class="blk"><b>Loot</b> Ashwood Timber <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Thimble fox</h3><span class="tier t1">Minion · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>7</td><td>13</td><td>7</td><td>+3</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>-1</td><td>+3</td><td>0</td><td>+1</td><td>+2</td><td>0</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Nip +4, 1d6+1.</li></ul></div><div class="blk"><b>Traits</b><ul><li>As an action, snatch one unattended palm-sized object within reach. It carries the object to its den and exchanges it for food placed outside.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b> Rough Hide, light weapon from its hoard <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="brand">GM ONLY</div></div></div>
+<div class="sheet"><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/briarback-badger.jpg" alt=""></div>
+  <h2>Briarback badger</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆<span class="off">◇◇◇</span></span></div><p class="desc">A broad badger shoulders through the hedge. The thorns along its back rasp like a rake on stone.</p><div class="where">Heartlands hedgerows</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/grove-spider.jpg" alt=""></div>
+  <h2>Grove spider</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆<span class="off">◇◇◇</span></span></div><p class="desc">A moss-green spider the size of a wolf, its web strung with dew and the bones of birds.</p><p class="tell">A single silk thread across the path, at neck height.</p><div class="where">High branches over the forest trails</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/mothlight-swarm.jpg" alt=""></div>
+  <h2>Mothlight swarm</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆<span class="off">◇◇◇</span></span></div><p class="desc">A cloud of hand-sized moths whose wings glow like embers, swirling into the shape of a face.</p><p class="tell">The glade goes silent, then every moth turns toward you at once.</p><div class="where">The Mothlight Glades</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/rootling-sentinel.jpg" alt=""></div>
+  <h2>Rootling sentinel</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆<span class="off">◇◇◇</span></span></div><p class="desc">A tall guardian of living roots wearing a mask of bark, carved by the old Court to keep its places.</p><p class="tell">Roots in the ground shift to point at you.</p><div class="where">The Hollow Oak and the Court&#x27;s old holdings</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/barkskin-bear.jpg" alt=""></div>
+  <h2>Barkskin bear</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆◆<span class="off">◇◇</span></span></div><p class="desc">A brown bear with bark growing over its shoulders like armor and moss on its back.</p><p class="tell">Claw marks on a tree, higher than you can reach.</p><div class="where">The deep Thornwood</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/old-mossjaw.jpg" alt=""></div>
+  <h2>Old Mossjaw</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆◆<span class="off">◇◇</span></span></div><p class="desc">A bear the size of a cart, moss growing in its fur and three broken spears in its back.</p><p class="tell">Saplings near its den are clawed bare to the height of a rider.</p><div class="where">Packstone Moot and the deep Thornwood</div>
+  <div class="brand">EVERBOUND</div></div></div>
+<div class="sheet"><div class="card back">
+  <div class="gmhead"><h3>Mothlight swarm</h3><span class="tier t2">Standard · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>24</td><td>14</td><td>6 flying</td><td>+3</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>-2</td><td>+3</td><td>0</td><td>0</td><td>+3</td><td>+1</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Wing storm +5, 1d6+5, hits up to two adjacent creatures.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Dream dust (once per fight, action): creatures within 2 squares Resist Insight vs 13 or are Staggered, seeing visions of fire.</li><li>Takes half damage from weapons that target one creature; area effects deal full damage.</li></ul></div>
+  <div class="blk"><b>Morale</b> Skittish (scatters at half HP) · <b>Weak</b> Fire</div>
+  <div class="blk"><b>Loot</b> Glimmer Dust, Moonpetal <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">A sylph can try to read the swarm&#x27;s dream (Insight vs 13) and learn where the Thorn Sigil was taken.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Grove spider</h3><span class="tier t2">Standard · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>25</td><td>15</td><td>5, climb 5</td><td>+3</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+1</td><td>+3</td><td>+1</td><td>-1</td><td>+2</td><td>-2</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Bite +5, 1d8+4.</li><li>Web (recharge 5-6) range 6: the target Resists Grace vs 13 or is Pinned (escape vs 13, or 5 fire damage burns it off).</li></ul></div><div class="blk"><b>Traits</b><ul><li>Ambusher: Edge on its first attack if the party didn&#x27;t spot it.</li><li>Its web is valuable: a whole web carefully gathered (Survival vs 13) is moth-silk worth crafting with.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks · <b>Weak</b> Fire</div>
+  <div class="blk"><b>Loot</b> Moth-silk, Spider Venom <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: spider venom (Uncommon alchemy).</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Briarback badger</h3><span class="tier t2">Standard · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>20</td><td>13</td><td>4</td><td>0</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+3</td><td>0</td><td>+3</td><td>-1</td><td>+1</td><td>0</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Claw +4, 1d8+2.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Its thorny coat catches close blows. Once per round as a reaction after a melee hit, deal 2 damage to the attacker. It scrapes the thorns against rocks before charging.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b> Rough Hide, standard weapon beside an abandoned trap <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Old Mossjaw</h3><span class="tier t3">Elite · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>46</td><td>14</td><td>6</td><td>+1</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+4</td><td>+1</td><td>+4</td><td>-1</td><td>+2</td><td>+1</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Maul +6, 1d8+8.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Rearing roar (once per fight, quick action): creatures within 3 squares Resist Presence vs 14 or are Frightened of it until the end of their next turn.</li><li>It is in pain, not hungry. A healer who pulls one spear (Medicine vs 14, adjacent, action) makes it check morale.</li></ul></div>
+  <div class="blk"><b>Morale</b> Elite · <b>Resistant</b> Frost</div>
+  <div class="blk"><b>Loot</b> Rough Hide, Spear <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">The beastkin clans revere it. Killing it angers Packstone; healing it earns their trust. Loot detail: a hunter&#x27;s spear with a Thornwood mark.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Barkskin bear</h3><span class="tier t3">Elite · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>48</td><td>15</td><td>6</td><td>+1</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+4</td><td>0</td><td>+4</td><td>-2</td><td>+2</td><td>0</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Maul +6, 1d10+7. If both of its attacks this round hit one target, that target is Pinned (escape vs 14).</li></ul></div><div class="blk"><b>Traits</b><ul><li>Two attacks: it attacks twice each turn, the second at -2.</li><li>A mother with cubs: if the party backs away from the cubs, she stops at once.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b> Rough Hide, Barkskin Plate, Wild Game <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: barkskin plate (Rare crafting).</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Rootling sentinel</h3><span class="tier t2">Standard · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>28</td><td>15</td><td>4</td><td>+0</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+3</td><td>0</td><td>+3</td><td>-1</td><td>+2</td><td>0</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Root lash +5, 1d8+4, reach 2.</li><li>Rooted (quick action): until it moves, it can&#x27;t be pushed or knocked Prone, and gets +2 Guard.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Keeps the old law: it won&#x27;t attack anyone who brings it water from the Moot spring.</li><li>Fire makes it retreat 2 squares instead of attacking on its next turn.</li></ul></div>
+  <div class="blk"><b>Morale</b> Fearless (bound) · <b>Weak</b> Fire</div>
+  <div class="blk"><b>Loot</b> Living-wood Bark, Carved bark mask (story item) <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: a carved bark mask.</div><div class="brand">GM ONLY</div></div></div>
+<div class="sheet"><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/antlered-huntsman.jpg" alt=""></div>
+  <h2>The Antlered Huntsman</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆◆<span class="off">◇◇</span></span></div><p class="desc">A tall figure in green, wearing a stag&#x27;s skull as a helm, with a longbow made of a single bent sapling.</p><p class="tell">A hunting horn sounds three times, very far away, then very near.</p><div class="where">Wherever a horn is heard at dusk</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/briar-queen.jpg" alt=""></div>
+  <h2>The Briar Queen</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆◆◆<span class="off">◇</span></span></div><p class="desc">A tall figure of living root and black thorn on a throne of coffin wood, crowned with dead flowers.</p><p class="tell">Roots in the walls tighten whenever someone speaks her name.</p><div class="where">Beneath the Hollow Oak</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>W</span></div></div>
+  <h2>Warden Ilsevel</h2><div class="subtitle">Keeper of Briarwatch</div>
+  <p class="desc">Tall and still, in green and grey leathers, a bow of living wood that still grows leaves.</p><p class="tell">Patient, quiet, judges people by how they treat the forest.</p><div class="where">Briarwatch</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>P</span></div></div>
+  <h2>Packmother Hrenna</h2><div class="subtitle">Leader of the wolfkin clans</div>
+  <p class="desc">A grey wolfkin with a torn ear and a necklace of teeth from every clan she&#x27;s beaten.</p><p class="tell">Blunt, teasing, tests everyone. Loves a wager.</p><div class="where">Packstone Moot</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>M</span></div></div>
+  <h2>Moot-caller Fenn Lacewing</h2><div class="subtitle">Voice of the sylphs</div>
+  <p class="desc">A sylph no taller than a hand, with moth wings dusted in light.</p><p class="tell">Speaks in a sing-song, bargains for songs and stories, never gives anything free.</p><div class="where">The Mothlight Glades</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>E</span></div></div>
+  <h2>Elder Thistledown</h2><div class="subtitle">Rabbitkin elder and keeper of riddles</div>
+  <p class="desc">An old rabbitkin with long white ears, spectacles and a walking stick carved with riddles.</p><p class="tell">Mild, mischievous, answers questions with questions.</p><div class="where">Packstone Moot</div>
+  <div class="brand">EVERBOUND</div></div></div>
+<div class="sheet"><div class="card back">
+  <div class="gmhead"><h3>Warden Ilsevel</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Keeper of Briarwatch (wood elf)</div>
+  <div class="blk"><b>Wants</b> To keep outsiders on the paths and the Court&#x27;s secrets safe.</div>
+  <div class="blk"><b>Knows</b><ul><li>The Antlered Huntsman rode at the last new moon.</li><li>The sleeping queen will wake if the Wyrm does.</li><li>Thistledown&#x27;s stick is a map.</li></ul></div>
+  <div class="blk"><b>Appears in</b> Thornlings in the Orchard (Act 2)</div>
+  <div class="blk"><b>Stats</b> Fights as Scout (template)</div>
+  <div class="note">Secret: She knows who cut the Thorn Sigil from the Hollow Oak: her own brother.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>The Briar Queen</h3><span class="tier t4">Boss · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>20 x players</td><td>15</td><td>4</td><td>+2</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+2</td><td>+2</td><td>+3</td><td>+2</td><td>+4</td><td>+4</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Thorn lash +7, 1d10+5, reach 2. Attacks once per two adventurers each turn (3: one, 4-5: two, 6: three).</li></ul></div><div class="blk"><b>Traits</b><ul><li>Grasping court: at half HP, roots erupt in a 3-by-3 area of her choice. At the start of her next turn creatures there Resist Might vs 14 or take 2d6 and are Pinned until the end of their next turn (half and not Pinned on a success). This happens once.</li><li>She knows who stole the Thorn Sigil and will trade the name for a promise to burn the Thornwood&#x27;s roads.</li></ul></div>
+  <div class="blk"><b>Morale</b> Fearless · <b>Weak</b> Fire</div>
+  <div class="blk"><b>Loot</b> Ashwood Timber, Spell focus <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Her bargain is a real choice: the name is true, and the price is a world counter (Thornwood roads). Loot detail: a crown of black thorns (focus).</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>The Antlered Huntsman</h3><span class="tier t3">Elite · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>44</td><td>16</td><td>7</td><td>+4</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+2</td><td>+4</td><td>+2</td><td>+1</td><td>+4</td><td>+2</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Longbow +7, range 20, 1d10+6.</li><li>The hunt begins (once per fight): he names one quarry. He has Edge on attacks against it, and it can&#x27;t hide from him.</li></ul></div><div class="blk"><b>Traits</b><ul><li>The hunt&#x27;s rules: if the quarry reaches the Moot&#x27;s standing stones before the hunt ends, he bows and leaves.</li><li>He never harms anyone who isn&#x27;t hunting in the Thornwood without leave.</li></ul></div>
+  <div class="blk"><b>Morale</b> Fearless</div>
+  <div class="blk"><b>Loot</b> Huntsman&#x27;s arrow (story item), Living-wood Bark <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Rare. The Court&#x27;s old master of the hunt. The Thornwood clans fear him and would never let you kill him. Loot detail: the Huntsman&#x27;s arrow (Rare: once, an automatic hit); a horn of living wood.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Elder Thistledown</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Rabbitkin elder and keeper of riddles</div>
+  <div class="blk"><b>Wants</b> To find someone clever enough to inherit the riddle-stick.</div>
+  <div class="blk"><b>Knows</b><ul><li>Grath started the clan feud as a cub.</li><li>A wolfkin pack has been seen with red handprints.</li><li>Ilsevel&#x27;s brother is missing.</li></ul></div>
+  <div class="blk"><b>Appears in</b> The Packstone Wager (Act 2)</div>
+  <div class="blk"><b>Stats</b> Fights as Townsfolk (template)</div>
+  <div class="note">Secret: The riddles carved on the stick are a map to the Court&#x27;s hidden vault.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Moot-caller Fenn Lacewing</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Voice of the sylphs</div>
+  <div class="blk"><b>Wants</b> New songs. Sylphs feed on them.</div>
+  <div class="blk"><b>Knows</b><ul><li>A poacher wears a stolen Guild cloak.</li><li>The Regent let the Thorn Sigil be stolen.</li><li>Whisper favours the wolfkin.</li></ul></div>
+  <div class="blk"><b>Appears in</b> The Moth Queen&#x27;s Price (Act 2)</div>
+  <div class="blk"><b>Stats</b> Fights as Hedge mage (template)</div>
+  <div class="blk"><b>Teaches: Tailoring to Journeyman. Test piece: Mothlight Shawl.</b></div><div class="note">Secret: The moths remember everyone who has passed through the Glades, including the Hand&#x27;s agents.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Packmother Hrenna</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Leader of the wolfkin clans</div>
+  <div class="blk"><b>Wants</b> Respect for the clans, and a seat at the Guild&#x27;s table.</div>
+  <div class="blk"><b>Knows</b><ul><li>The spring Moot will choose whether to join the war.</li><li>The wolfkin are split over the Hand.</li><li>Couriers read the messages they carry.</li></ul></div>
+  <div class="blk"><b>Appears in</b> The Packstone Wager (Act 2), Oaths of the Court (Act 4)</div>
+  <div class="blk"><b>Stats</b> Fights as Veteran (template)</div>
+  <div class="blk"><b>Teaches: Leatherworking to Journeyman. Test piece: Wolfrunner Wraps.</b></div><div class="note">Secret: Her own pack is split: some want to join the Hand, who promise them the whole forest.</div><div class="brand">GM ONLY</div></div></div>
+<div class="sheet"><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>M</span></div></div>
+  <h2>Moss</h2><div class="subtitle">A wolfkin cub who follows adventurers</div>
+  <p class="desc">A scruffy wolfkin child with a stick-sword and a crown of daisies.</p><p class="tell">Fearless, loud, asks a hundred questions.</p><div class="where">Briarwatch</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>O</span></div></div>
+  <h2>Oren Vale</h2><div class="subtitle">Poacher from Highmere</div>
+  <p class="desc">A wiry man in a stolen Guild cloak, with a crossbow and a bag that drips.</p><p class="tell">Smooth and jokey. Gets nervous around elves.</p><div class="where">Briarwatch</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>T</span></div></div>
+  <h2>The Thorn Regent, Aubrel</h2><div class="subtitle">Regent of the Thornwood Court</div>
+  <p class="desc">Tall, ageless, a crown of living thorns that slowly blooms and fades.</p><p class="tell">Courtly, cold, speaks of centuries as others speak of weeks.</p><div class="where">Briarwatch</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>B</span></div></div>
+  <h2>Bramblewick</h2><div class="subtitle">Keeper of the Nest, the canopy lodge</div>
+  <p class="desc">A wiry old woodfoot halfling with acorn buttons and a rope bridge for a hallway.</p><p class="tell">Hospitable, gossipy, terrified of fire.</p><div class="where">Briarwatch</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>S</span></div></div>
+  <h2>Sorrel Quickpaw</h2><div class="subtitle">Court courier</div>
+  <p class="desc">A lean foxkin with a message satchel and a ribbon for each delivery.</p><p class="tell">Fast-talking, cheeky, always in a hurry.</p><div class="where">Briarwatch</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>C</span></div></div>
+  <h2>Clan-chief Grath Ironhide</h2><div class="subtitle">Chief of the bearkin</div>
+  <p class="desc">A huge bearkin with a grey muzzle and a cloak of oak leaves.</p><p class="tell">Slow to speak, slower to anger, terrifying once angry.</p><div class="where">Packstone Moot</div>
+  <div class="brand">EVERBOUND</div></div></div>
+<div class="sheet"><div class="card back">
+  <div class="gmhead"><h3>The Thorn Regent, Aubrel</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Regent of the Thornwood Court (wood elf)</div>
+  <div class="blk"><b>Wants</b> To keep the Court&#x27;s secrets and the forest whole until the sleeping queen wakes.</div>
+  <div class="blk"><b>Knows</b><ul><li>The Antlered Huntsman rode at the last new moon.</li><li>The sleeping queen will wake if the Wyrm does.</li><li>Grath started the clan feud as a cub.</li></ul></div>
+  <div class="blk"><b>Appears in</b> Oaths of the Court (Act 4)</div>
+  <div class="blk"><b>Stats</b> Fights as Master mage (template)</div>
+  <div class="note">Secret: Aubrel let the Thorn Sigil be taken, to keep the Court out of the war.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Oren Vale</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Poacher from Highmere</div>
+  <div class="blk"><b>Wants</b> To sell a barkskin bear&#x27;s hide in Highmere for a fortune.</div>
+  <div class="blk"><b>Knows</b><ul><li>Ilsevel&#x27;s brother is missing.</li><li>A poacher wears a stolen Guild cloak.</li><li>The wolfkin are split over the Hand.</li></ul></div>
+  <div class="blk"><b>Attitude</b> Smooth, jokey, lies easily. Gets nervous around elves.</div>
+  <div class="blk"><b>Stats</b> Fights as Scout (template)</div>
+  <div class="note">Secret: He&#x27;s been hunting under a forged Guild licence, with the Guild&#x27;s seal stolen from the vault.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Moss</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> A wolfkin cub who follows adventurers</div>
+  <div class="blk"><b>Wants</b> To be an adventurer. Today.</div>
+  <div class="blk"><b>Knows</b><ul><li>Couriers read the messages they carry.</li><li>The Regent let the Thorn Sigil be stolen.</li><li>The spring Moot will choose whether to join the war.</li></ul></div>
+  <div class="blk"><b>Stats</b> Fights as Townsfolk (template)</div>
+  <div class="note">Secret: Moss is Packmother Hrenna&#x27;s granddaughter, and has run away again.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Clan-chief Grath Ironhide</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Chief of the bearkin</div>
+  <div class="blk"><b>Wants</b> Peace between the clans, and honey.</div>
+  <div class="blk"><b>Knows</b><ul><li>A wolfkin pack has been seen with red handprints.</li><li>The spring Moot will choose whether to join the war.</li><li>Ilsevel&#x27;s brother is missing.</li></ul></div>
+  <div class="blk"><b>Appears in</b> Oaths of the Court (Act 4)</div>
+  <div class="blk"><b>Stats</b> Fights as Captain (template)</div>
+  <div class="note">Secret: His clan&#x27;s feud with the wolfkin started over a theft he committed as a cub.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Sorrel Quickpaw</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Court courier (foxkin)</div>
+  <div class="blk"><b>Wants</b> To be first everywhere.</div>
+  <div class="blk"><b>Knows</b><ul><li>Couriers read the messages they carry.</li><li>The Regent let the Thorn Sigil be stolen.</li><li>Thistledown&#x27;s stick is a map.</li></ul></div>
+  <div class="blk"><b>Stats</b> Fights as Scout (template)</div>
+  <div class="note">Secret: She reads every message she carries, and sells the interesting ones.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Bramblewick</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Keeper of the Nest, the canopy lodge</div>
+  <div class="blk"><b>Wants</b> Guests who don&#x27;t bring torches up the trees.</div>
+  <div class="blk"><b>Knows</b><ul><li>The Antlered Huntsman rode at the last new moon.</li><li>The sleeping queen will wake if the Wyrm does.</li><li>Whisper favours the wolfkin.</li></ul></div>
+  <div class="blk"><b>Stats</b> Fights as Townsfolk (template)</div>
+  <div class="note">Secret: He hides Oren Vale&#x27;s poached hides in the lodge&#x27;s attic for a cut.</div><div class="brand">GM ONLY</div></div></div>
+<div class="sheet"><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>W</span></div></div>
+  <h2>Whisper</h2><div class="subtitle">Moot-judge</div>
+  <p class="desc">A small grey owlkin who sits on the tallest stone and blinks very slowly.</p><p class="tell">Silent until a judgment is needed, then exact.</p><div class="where">Packstone Moot</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">FIGHT TEMPLATE</div>
+  <div class="art"><div class="emblem"><span>T</span></div></div>
+  <h2>Townsfolk (template)</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆<span class="off">◇◇◇◇◇</span></span></div><p class="desc">An ordinary person: a farmer, a clerk, a sailor, a shopkeeper.</p><p class="tell">They hesitate before they swing.</p><div class="where">Any town or village</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">FIGHT TEMPLATE</div>
+  <div class="art"><div class="emblem"><span>T</span></div></div>
+  <h2>Town guard (template)</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆<span class="off">◇◇◇◇</span></span></div><p class="desc">A guard in a padded jacket with a spear and a whistle.</p><p class="tell">A whistle, answered by another.</p><div class="where">Any town or village</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">FIGHT TEMPLATE</div>
+  <div class="art"><div class="emblem"><span>T</span></div></div>
+  <h2>Thug (template)</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆<span class="off">◇◇◇◇</span></span></div><p class="desc">A hired bruiser with a cudgel and no interest in why.</p><p class="tell">Knuckles cracking.</p><div class="where">Back alleys and roads</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">FIGHT TEMPLATE</div>
+  <div class="art"><div class="emblem"><span>S</span></div></div>
+  <h2>Scout (template)</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆<span class="off">◇◇◇</span></span></div><p class="desc">A ranger or hunter, light on their feet, with a bow and a good knife.</p><p class="tell">You never see them until they want you to.</p><div class="where">Anywhere wild</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">FIGHT TEMPLATE</div>
+  <div class="art"><div class="emblem"><span>V</span></div></div>
+  <h2>Veteran (template)</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆<span class="off">◇◇◇</span></span></div><p class="desc">An old soldier with a scarred shield and a steady hand.</p><p class="tell">They square up to you without hurrying.</p><div class="where">Guild halls, garrisons and taverns</div>
+  <div class="brand">EVERBOUND</div></div></div>
+<div class="sheet"><div class="card back">
+  <div class="gmhead"><h3>Town guard (template)</h3><span class="tier t1">Minion · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>11</td><td>14</td><td>5</td><td>+1</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+2</td><td>+1</td><td>+1</td><td>0</td><td>+1</td><td>0</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Spear +4, reach 2, 1d6+3.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Calls for help: each round the fight lasts in town, roll d6; on a 6 two more guards arrive.</li><li>Use for watchmen, militia and gate guards.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b> Whistle (story item) <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: a few silver; a whistle.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Townsfolk (template)</h3><span class="tier t1">Minion · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>8</td><td>11</td><td>5</td><td>+0</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Improvised weapon +2, 1d4+1.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Not a fighter: they flee or surrender after the first hit.</li><li>Use for commoners, servants and bystanders.</li></ul></div>
+  <div class="blk"><b>Morale</b> Skittish</div>
+  <div class="blk"><b>Loot</b>  <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: a few coppers.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Whisper</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Moot-judge (owlkin)</div>
+  <div class="blk"><b>Wants</b> The Moot&#x27;s law kept.</div>
+  <div class="blk"><b>Knows</b><ul><li>The wolfkin are split over the Hand.</li><li>Grath started the clan feud as a cub.</li><li>A poacher wears a stolen Guild cloak.</li></ul></div>
+  <div class="blk"><b>Stats</b> Fights as Hedge mage (template)</div>
+  <div class="note">Secret: Whisper has never ruled against the wolfkin, and the bearkin know it.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Veteran (template)</h3><span class="tier t2">Standard · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>28</td><td>16</td><td>5</td><td>+1</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+3</td><td>+1</td><td>+3</td><td>0</td><td>+2</td><td>+1</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Longsword +5, 1d8+4.</li><li>Shield bash (quick action, recharge 5-6): the target Resists Might vs 13 or falls Prone.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Steady: can&#x27;t be made Frightened.</li><li>Use for sergeants, knights&#x27; squires, mercenaries and retired adventurers.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b> Campaign medal (story item) <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: a few silver; a campaign medal.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Scout (template)</h3><span class="tier t2">Standard · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>24</td><td>14</td><td>7</td><td>+4</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+1</td><td>+4</td><td>+1</td><td>+1</td><td>+3</td><td>0</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Bow +5, range 16, 1d8+4.</li><li>Knife +5, 1d6+4.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Skirmisher: after attacking, may move 2 squares without provoking.</li><li>Use for rangers, hunters, spies and outriders.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b> Arrows (story item), Trail Rations <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: arrows.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Thug (template)</h3><span class="tier t1">Minion · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>12</td><td>12</td><td>5</td><td>+1</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+2</td><td>+1</td><td>+2</td><td>-1</td><td>0</td><td>0</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Cudgel +4, 1d6+3.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Paid by the job: offering more coin works (Persuasion vs 12).</li><li>Use for bandits, toughs and hired muscle.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b>  <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: a few silver.</div><div class="brand">GM ONLY</div></div></div>
+<div class="sheet"><div class="card front creature">
+  <div class="kind">FIGHT TEMPLATE</div>
+  <div class="art"><div class="emblem"><span>H</span></div></div>
+  <h2>Hedge mage (template)</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆<span class="off">◇◇◇</span></span></div><p class="desc">A spellcaster with ink-stained fingers and a satchel of reagents.</p><p class="tell">The air smells of ozone.</p><div class="where">Towers, libraries, back rooms</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">FIGHT TEMPLATE</div>
+  <div class="art"><div class="emblem"><span>T</span></div></div>
+  <h2>Temple priest (template)</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆<span class="off">◇◇◇</span></span></div><p class="desc">A priest with a holy symbol and a mace, kinder than they look.</p><p class="tell">A prayer under the breath.</p><div class="where">Temples and shrines</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">FIGHT TEMPLATE</div>
+  <div class="art"><div class="emblem"><span>D</span></div></div>
+  <h2>Duelist (template)</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆◆<span class="off">◇◇</span></span></div><p class="desc">A fencer in good clothes, who has killed men over insults.</p><p class="tell">A slight bow, and a hand on the hilt.</p><div class="where">Noble houses and duelling rings</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">FIGHT TEMPLATE</div>
+  <div class="art"><div class="emblem"><span>C</span></div></div>
+  <h2>Captain (template)</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆◆<span class="off">◇◇</span></span></div><p class="desc">A commander in good armor, with a loud voice and soldiers who listen to it.</p><p class="tell">Orders shouted, and people move.</p><div class="where">Garrisons, ships and war camps</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">FIGHT TEMPLATE</div>
+  <div class="art"><div class="emblem"><span>M</span></div></div>
+  <h2>Master mage (template)</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆◆◆<span class="off">◇</span></span></div><p class="desc">A mage of real power, calm and dangerous.</p><p class="tell">Your torches gutter, all at once.</p><div class="where">Towers and great houses</div>
+  <div class="brand">EVERBOUND</div></div><div class="card ref player"><div class="kind">CRAFTING REFERENCE</div><h2>Gathering &amp; harvest</h2><h3>Checks</h3><p><strong>Mining</strong> Craft</p><p><strong>Herbalism</strong> Medicine or Survival</p><p><strong>Skinning</strong> Survival</p><p><strong>Fishing</strong> Survival</p><p><strong>Salvaging</strong> Investigation</p><h3>Spots and gathering tiers</h3><p><strong>Spot DC</strong> Set by the material: Common 10 · Uncommon 13 · Rare 16.</p><p><strong>Your skill 1–3</strong> +1 to the check. Best material: Common.</p><p><strong>Your skill 4–6</strong> +2 to the check. Best material: Uncommon.</p><p><strong>Your skill 7–10</strong> +3 to the check. Best material: Rare.</p><h3>After a fight</h3><p><strong></strong> At wrap-up, each adventurer can take one eligible material from the loot list of one creature. Use the material&#x27;s gathering role and your tier in it. Each creature can be harvested once. Harvest adds to the usual loot. Epic and Legendary materials drop only.</p><div class="brand">EVERBOUND</div></div></div>
+<div class="sheet"><div class="card back">
+  <div class="gmhead"><h3>Duelist (template)</h3><span class="tier t3">Elite · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>40</td><td>17</td><td>6</td><td>+4</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+2</td><td>+4</td><td>+2</td><td>+1</td><td>+3</td><td>+3</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Rapier: two attacks +7, 1d8+5.</li><li>Parry (reaction): +3 Guard against one melee attack.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Duelling rules: fights one opponent at a time if it can.</li><li>Use for noble champions, Hand assassins and rival adventurers.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b> Light weapon, Traveler&#x27;s Cloak <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: a fine rapier; good clothes; gold.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Temple priest (template)</h3><span class="tier t2">Standard · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>24</td><td>15</td><td>5</td><td>+0</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+1</td><td>0</td><td>+2</td><td>+1</td><td>+3</td><td>+2</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Mace +5, 1d8+3.</li><li>Mend (action, twice per fight): an ally within 6 squares heals 2d6+2.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Sanctuary: it won&#x27;t fight inside its own temple unless attacked first.</li><li>Use for priests, healers and Hand chaplains.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b> Holy Symbol, Healing Draught <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: a holy symbol; a healing draught.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Hedge mage (template)</h3><span class="tier t2">Standard · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>22</td><td>13</td><td>5</td><td>+2</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>-1</td><td>+2</td><td>0</td><td>+3</td><td>+2</td><td>+1</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Bolt +5, range 12, 1d8+4 (fire, frost or lightning).</li><li>Ward (quick action, once per fight): +3 Guard until its next turn.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Fragile: it surrenders if it drops below half HP and can&#x27;t flee.</li><li>Use for scholars, cultist casters and travelling magicians.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b> Glimmer Dust, Scroll of Sending <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: a spell scroll (Uncommon).</div><div class="brand">GM ONLY</div></div><div class="card ref gm"><div class="kind">CRAFTING REFERENCE</div><h2>Gathering &amp; harvest</h2><h3>Resolving a spot</h3><p><strong>Haul</strong> Success gives 1d3, plus one per 5 over DC. Failure gives one.</p><p><strong>Specialization tie</strong> +2 to check, +1 per haul and ×1.5 gathering XP.</p><p><strong>Limits</strong> One spot per adventurer per scene. A spot runs dry after three hauls.</p><p><strong>Natural 1</strong> Roll the region&#x27;s encounter table for the noise.</p><h3>Who can harvest</h3><p><strong>Skinning</strong> Beasts.</p><p><strong>Mining</strong> Stone creatures.</p><p><strong>Herbalism</strong> Plants and fungus.</p><p><strong>Salvaging</strong> Constructs, undead gear and Hand fighters&#x27; kit.</p><h3>Wrap-up</h3><p><strong></strong> At wrap-up, each adventurer can take one eligible material from the loot list of one creature. Use the material&#x27;s gathering role and your tier in it. Each creature can be harvested once. Harvest adds to the usual loot. Epic and Legendary materials drop only.</p><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Master mage (template)</h3><span class="tier t3">Elite · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>40</td><td>15</td><td>5</td><td>+3</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>-1</td><td>+2</td><td>+1</td><td>+4</td><td>+3</td><td>+2</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Arcane blast +7, range 12, 2d8+4 (fire, frost or lightning).</li><li>Blink (quick action, recharge 5-6): teleport 6 squares.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Countermagic (reaction, once per fight): cancel one spell cast within 12 squares.</li><li>Use for lorekeepers, court mages and the Hand&#x27;s sorcerers. Rarely fights to the death.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b> Glimmer Dust, Spellbook (story item) <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: a spellbook (Rare).</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Captain (template)</h3><span class="tier t3">Elite · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>44</td><td>16</td><td>5</td><td>+2</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+3</td><td>+2</td><td>+3</td><td>+1</td><td>+2</td><td>+3</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Sword +6, 1d10+6.</li><li>Command (quick action): one ally within 6 squares moves 2 squares or makes an attack.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Leader: while the captain stands, its allies check morale at -2.</li><li>Use for ship captains, guard captains, outlaw chiefs and war leaders.</li></ul></div>
+  <div class="blk"><b>Morale</b> Fearless near its soldiers</div>
+  <div class="blk"><b>Loot</b> Signet (story item) <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: gold; a signet.</div><div class="brand">GM ONLY</div></div></div>
+<div class="sheet"><div class="card ref player"><div class="kind">CRAFTING REFERENCE</div><h2>Quick crafts &amp; quality</h2><h3>One per adventurer per Breather</h3><p><strong></strong> Roll Craft against the listed DC. Specialists get +2. Quick crafts are Common, with no quality roll or profession XP.</p><h3>Quick crafts</h3><p><strong>Camp meal · Cooking 10</strong> 1 Wild Game + 1 other food material. Well Fed for up to 4.</p><p><strong>Field draught · Alchemy 12</strong> 3 Moonpetal + 1 Marsh Water. Healing Draught. Failure costs 1 Moonpetal.</p><p><strong>Field remedy · Alchemy 12</strong> 2 of any herb. Antidote.</p><p><strong>Field repair · matching craft 12</strong> 1 Iron Ingot, Cured Leather or Glimmer Dust. Restore 1 durability, or 2 on 17+. A Broken piece returns to 1. Once per item per session.</p><p><strong>Quick snare · Leatherworking 10</strong> 1 Cured Leather. One Snare Kit (one use).</p><p><strong>Hone the edge · Blacksmithing 10</strong> 1 Coal. One ally&#x27;s weapon deals +1 damage next fight.</p><p><strong>Tune a focus · Artificing 12</strong> 1 Glimmer Dust. One ally gets Edge on their first spell attack next fight.</p><div class="brand">EVERBOUND</div></div><div class="card"></div><div class="card"></div><div class="card"></div><div class="card"></div><div class="card"></div></div>
+<div class="sheet"><div class="card"></div><div class="card"></div><div class="card ref gm"><div class="kind">CRAFTING REFERENCE</div><h2>Quick crafts &amp; quality</h2><h3>Quick craft at the table</h3><p><strong></strong> Spend ingredients from the Pack. For field repair, use Blacksmithing with Iron Ingot, Leatherworking with Cured Leather, or Artificing with Glimmer Dust, matching the item. A failed field draught still spends 1 Moonpetal.</p><h3>Website gear quality</h3><p><strong>Total</strong> d100 + 5 per skill level above the recipe. Skill bonus capped at +25.</p><p><strong>One optional catalyst</strong> Essence: +5 Uncommon, +10 Rare, +15 Epic. A Wyrm Scale adds +30.</p><p><strong>Rarity bands</strong> 1–75 Common · 76–95 Uncommon · 96–110 Rare · 111–125 Epic · 126+ Legendary.</p><p><strong>Ceiling</strong> Novice: Rare. Journeyman: Epic. Master: Epic, or Legendary with a Legendary catalyst.</p><p><strong>Push the forge</strong> One reroll at +10. Keep the new result. A raw 1–15 ruins the craft.</p><div class="brand">GM ONLY</div></div><div class="card"></div><div class="card"></div><div class="card"></div></div></body></html>

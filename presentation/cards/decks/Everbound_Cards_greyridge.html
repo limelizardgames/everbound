@@ -1,0 +1,554 @@
+<!doctype html><html><head><meta charset='utf-8'><title>Everbound Cards · The Greyridge</title><style>
+@page { size: letter; margin: 0.35in 0.125in; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: "Liberation Sans", "DejaVu Sans", Arial, sans-serif; color: #231a2b; }
+.help { max-width: 7.8in; margin: 0 auto 12pt; font-size: 10pt; border: 1px solid #d9d2c7; padding: 8pt 12pt; background: #fbf8f2; }
+@media print { .help { display: none; } }
+.sheet { display: grid; grid-template-columns: repeat(3, 2.75in); grid-auto-rows: 4.75in; gap: 0; width: 8.25in; margin: 0 auto; page-break-after: always; }
+.card { position: relative; width: 2.75in; height: 4.75in; padding: 0.16in; border: 1px dashed #c9bfb2; overflow: hidden; }
+.front { background: linear-gradient(#fbf8f2, #f1e9dc); display: flex; flex-direction: column; }
+.front.npc { background: linear-gradient(#f6f8fb, #e6ebf2); }
+.kind { font-size: 6.5pt; letter-spacing: .25em; color: #9a7420; font-weight: 700; }
+.art { height: 1.9in; margin: 5pt 0 6pt; border: 1px solid #d9d2c7; border-radius: 4pt; overflow: hidden; background: #efe8df; display: flex; align-items: center; justify-content: center; }
+.art img { width: 100%; height: 100%; object-fit: cover; }
+.emblem { width: 1.1in; height: 1.1in; border-radius: 50%; border: 2px solid #9a7420; display: flex; align-items: center; justify-content: center; background: radial-gradient(#fff9ee, #e8dcc8); }
+.emblem span { font-family: "Liberation Serif", Georgia, serif; font-size: 40pt; color: #4a1d3f; }
+.front h2 { font-family: "Liberation Serif", Georgia, serif; font-size: 15pt; color: #4a1d3f; margin: 0; line-height: 1.1; }
+.subtitle { font-size: 8pt; font-style: italic; color: #6a6170; margin-bottom: 3pt; }
+.danger { font-size: 9pt; color: #8a2b2b; letter-spacing: 1pt; margin-bottom: 3pt; }
+.pips .off { color: #c9bfb2; }
+.desc { font-family: "Liberation Serif", Georgia, serif; font-size: 9pt; line-height: 1.3; margin: 2pt 0 4pt; }
+.tell { font-size: 7.6pt; color: #3b3040; border-left: 2px solid #9a7420; padding-left: 5pt; margin: 2pt 0; font-style: italic; }
+.where { margin-top: auto; font-size: 7pt; color: #6a6170; }
+.brand { position: absolute; bottom: 0.08in; right: 0.16in; font-size: 5.5pt; letter-spacing: .3em; color: #b8ad9e; }
+.back { background: #fff; font-size: 7.8pt; line-height: 1.3; }
+.gmhead { display: flex; justify-content: space-between; align-items: baseline; border-bottom: 1.5px solid #4a1d3f; margin-bottom: 4pt; }
+.gmhead h3 { margin: 0; font-size: 11pt; color: #4a1d3f; }
+.tier { font-size: 6.5pt; font-weight: 700; padding: 1pt 4pt; border-radius: 3pt; color: #fff; background: #6a6170; }
+.tier.t0 { background: #8d8478; } .tier.t1 { background: #4f7a4f; } .tier.t2 { background: #3d6a8f; }
+.tier.t3 { background: #6b3f8f; } .tier.t4 { background: #a3631d; } .tier.t5 { background: #8a2b2b; } .tier.npc { background: #4a1d3f; }
+table { width: 100%; border-collapse: collapse; margin: 0 0 4pt; text-align: center; }
+th { font-size: 5.8pt; color: #6a6170; font-weight: 700; } td { font-size: 8.5pt; font-weight: 700; border-top: 1px solid #e3dcd2; }
+.res td { font-size: 7.5pt; }
+.blk { margin: 0 0 3.5pt; } .blk b { color: #4a1d3f; }
+.blk ul { margin: 1pt 0 0 10pt; padding: 0; } .blk li { margin: 0 0 1pt; }
+.hint { color: #8d8478; font-size: 6pt; }
+.note { margin-top: 3pt; padding: 3pt 5pt; background: #fbf8f2; border-left: 2px solid #9a7420; font-style: italic; }
+
+.regional .front.npc .art { height: 1.58in; flex-shrink: 0; }
+.regional .back { font-size: 7.8pt; line-height: 1.25; }
+.regional .brand { bottom: 0.06in; }
+.regional .ref { background: linear-gradient(#faf7ed, #f0e8d7); }
+.regional .ref h2 { font: bold 14pt Georgia, serif; color: #4a1d3f; margin: 4pt 0 7pt; }
+.regional .ref h3 { font: bold 8.7pt Arial, sans-serif; color: #4a1d3f; margin: 5pt 0 2pt;
+  padding-bottom: 1.5pt; border-bottom: 1px solid #c7a970; }
+.regional .ref p { font-size: 8.2pt; line-height: 1.23; margin: 0 0 3pt; }
+.regional .ref strong { color: #4a1d3f; }
+</style></head><body class="regional"><div class="help"><b>Everbound cards · The Greyridge</b> · 44 cards. Print on US Letter at <b>100% scale</b>, <b>double-sided, flip on long edge</b>. Pages alternate: player sides, then the matching GM sides (already mirrored). Cut on the dashed lines. Crafting references include player rules; GM sides stay behind the screen.</div><div class="sheet"><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/cave-beetle.jpg" alt=""></div>
+  <h2>Cave beetle</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆<span class="off">◇◇◇◇◇</span></span></div><p class="desc">A heavy beetle works its way across the roof of the gallery. Grit patters down where its feet scrape.</p><div class="where">Whisperstone Mines</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/orelick-gecko.jpg" alt=""></div>
+  <h2>Orelick gecko</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆<span class="off">◇◇◇◇◇</span></span></div><p class="desc">Copper scales shine along the tunnel wall. A tiny gecko tests the rock with the tip of its orange tongue.</p><div class="where">Whisperstone mine entrances</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/ridge-goat.jpg" alt=""></div>
+  <h2>Ridge goats</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆<span class="off">◇◇◇◇◇</span></span></div><p class="desc">A herd of shaggy grey goats that climb sheer rock as if it were a staircase.</p><p class="tell">Pebbles patter down from above.</p><div class="where">Cliffs and spoil heaps of the Greyridge</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/bellwing-bat.jpg" alt=""></div>
+  <h2>Bellwing bat</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆<span class="off">◇◇◇◇</span></span></div><p class="desc">A bat hangs over a fork in the tunnel. Its ears swivel toward the sound of boots on stone.</p><div class="where">Whisperstone upper galleries</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/gloomcap-sporeling.jpg" alt=""></div>
+  <h2>Gloomcap sporeling</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆<span class="off">◇◇◇◇</span></span></div><p class="desc">A waddling mushroom on root legs, cap glowing a faint violet.</p><p class="tell">A puff of violet spores drifts by against the draft.</p><div class="where">The Gloomcap Warrens</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/knocker.jpg" alt=""></div>
+  <h2>Knocker</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆<span class="off">◇◇◇◇</span></span></div><p class="desc">A grey, knob-knuckled little creature with a miner&#x27;s hammer and a grin full of gravel.</p><p class="tell">Three knocks on the wall, then silence. Then three more, closer.</p><div class="where">Whisperstone and the Deepgate</div>
+  <div class="brand">EVERBOUND</div></div></div>
+<div class="sheet"><div class="card back">
+  <div class="gmhead"><h3>Ridge goats</h3><span class="tier t0">Critter · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>3</td><td>11</td><td>6, climb 6</td><td>+2</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+1</td><td>+3</td><td>+1</td><td>-2</td><td>+1</td><td>-2</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Headbutt +3, 1d4, and the target Resists Might vs 11 or is pushed 1 square.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Critter pack: they scatter after a round.</li><li>A handful of salt makes them follow you anywhere.</li></ul></div>
+  <div class="blk"><b>Morale</b> Skittish</div>
+  <div class="blk"><b>Loot</b> Wild Game, Goat Wool <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Orelick gecko</h3><span class="tier t0">Critter · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>3</td><td>12</td><td>5, climb 5</td><td>+2</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>-2</td><td>+2</td><td>+1</td><td>0</td><td>+1</td><td>-2</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Tail flick +2, 1 damage.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Coppery scales brighten after licking mineral seams. It pauses to shed worn scales on flat ledges.</li></ul></div>
+  <div class="blk"><b>Morale</b> Skittish</div>
+  <div class="blk"><b>Loot</b> Iron Ore scraped loose from its feeding seam <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Cave beetle</h3><span class="tier t0">Critter · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>4</td><td>12</td><td>4</td><td>+1</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+1</td><td>+1</td><td>+1</td><td>−2</td><td>0</td><td>−2</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Nip +2, 1d4.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Climbs gallery walls at its move. Scraping sounds give its position away in darkness.</li></ul></div>
+  <div class="blk"><b>Morale</b> Skittish</div>
+  <div class="blk"><b>Loot</b> Iron Ore from its gravel nest <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Knocker</h3><span class="tier t1">Minion · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>11</td><td>13</td><td>5, climb 4</td><td>+3</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+1</td><td>+2</td><td>+1</td><td>0</td><td>+1</td><td>-1</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Hammer +4, 1d6+3.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Tunnel rap: once per fight, every knocker within earshot knocks; the party Resists Insight vs 12 or can&#x27;t tell which tunnel the knocks come from (no surprise round for them, Edge for the knockers&#x27; first attack).</li><li>A gift of food left on a rail cart buys safe passage for an hour.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b> Iron Ore <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Gloomcap sporeling</h3><span class="tier t1">Minion · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>12</td><td>13</td><td>4</td><td>+1</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+1</td><td>0</td><td>+3</td><td>-3</td><td>+1</td><td>-2</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Spore slam +3, 1d6+3.</li></ul></div><div class="blk"><b>Traits</b><ul><li>When it drops, spores burst: adjacent creatures Resist Vigor vs 12 or have Strain on their next attack.</li><li>Light from the surface (sunstone, daylight) makes it freeze in place.</li></ul></div>
+  <div class="blk"><b>Morale</b> Fearless (mindless) · <b>Weak</b> Fire</div>
+  <div class="blk"><b>Loot</b> Glimmer Dust, Moonpetal <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Bellwing bat</h3><span class="tier t1">Minion · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>7</td><td>13</td><td>7 flying</td><td>+3</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>-2</td><td>+3</td><td>0</td><td>+1</td><td>+2</td><td>-2</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Wing buffet +3, 1d6+1.</li></ul></div><div class="blk"><b>Traits</b><ul><li>It follows the strongest echo. An adventurer can use an action to ring metal against stone within 6 squares. On its next turn the bat spends its movement investigating the sound and its action listening.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b> Iron Ore, Glimmer Dust <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="brand">GM ONLY</div></div></div>
+<div class="sheet"><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/slag-imp.jpg" alt=""></div>
+  <h2>Slag imp</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆<span class="off">◇◇◇◇</span></span></div><p class="desc">A knee-high creature of cooling slag with glowing cracks for eyes, giggling like a kettle.</p><p class="tell">Sparks dance in the air for no reason.</p><div class="where">Furnaces and slag pits of the Forgeworks</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/bronze-hound.jpg" alt=""></div>
+  <h2>Bronze hound</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆<span class="off">◇◇◇</span></span></div><p class="desc">A hound of riveted bronze with a lantern for a heart, built by the Compact to guard its halls.</p><p class="tell">A whistle-and-click, like a kettle coming to boil.</p><div class="where">Guard posts of the Forgeworks and the Deepgate</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/rustbound-sentry.jpg" alt=""></div>
+  <h2>Rustbound sentry</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆<span class="off">◇◇◇</span></span></div><p class="desc">A foundry guard construct with a cracked boiler for a chest, still patrolling a gate that was moved a century ago.</p><p class="tell">Steam whistles from its joints as it turns.</p><div class="where">The Forgeworks slag pits</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/threadglass-spider.jpg" alt=""></div>
+  <h2>Threadglass spider</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆<span class="off">◇◇◇</span></span></div><p class="desc">A lantern hangs above the tracks. Its light catches a spider easing down a thread almost too fine to see.</p><div class="where">Whisperstone abandoned winches</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/whisperstone-echo-wraith.jpg" alt=""></div>
+  <h2>Whisperstone echo-wraith</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆<span class="off">◇◇◇</span></span></div><p class="desc">A wavering outline hangs beside the track. A familiar voice calls from the wrong end of the gallery.</p><div class="where">Whisperstone Mines</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/old-clank.jpg" alt=""></div>
+  <h2>Old Clank</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆◆<span class="off">◇◇</span></span></div><p class="desc">A runaway dwarven drill-engine, ninety years past its last repair, still digging the tunnel it was ordered to dig.</p><p class="tell">The floor shakes in a steady rhythm: chunk, chunk, chunk.</p><div class="where">Whatever tunnel it is digging this week</div>
+  <div class="brand">EVERBOUND</div></div></div>
+<div class="sheet"><div class="card back">
+  <div class="gmhead"><h3>Rustbound sentry</h3><span class="tier t2">Standard · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>28</td><td>15</td><td>4</td><td>0</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+3</td><td>-1</td><td>+3</td><td>-1</td><td>0</td><td>-2</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Piston fist +5, 1d8+4.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Scald vent (once per fight, quick action): creatures adjacent to it Resist Grace vs 13 or take 1d6 fire.</li><li>Shows the Forgeworks&#x27; old pass-sigil and it stands aside. A Forgeborn can try Persuasion vs 13 to give it new orders.</li></ul></div>
+  <div class="blk"><b>Morale</b> Fearless (construct) · <b>Weak</b> Lightning · <b>Resistant</b> Fire</div>
+  <div class="blk"><b>Loot</b> Iron Ore, Shield <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: a foundry shield from its patrol cart.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Bronze hound</h3><span class="tier t2">Standard · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>26</td><td>16</td><td>7</td><td>+2</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+2</td><td>+2</td><td>+3</td><td>-2</td><td>+1</td><td>-2</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Bite +5, 1d8+4.</li><li>Alarm howl (quick action, once per fight): every guard in the area hears it.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Obeys a Compact token: anyone showing one can order it to sit (Persuasion vs 12).</li><li>Lightning makes it seize up: after lightning damage it loses its next move.</li></ul></div>
+  <div class="blk"><b>Morale</b> Fearless (construct) · <b>Weak</b> Lightning</div>
+  <div class="blk"><b>Loot</b> Iron Ore, Lantern-heart <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: a lantern-heart (Rare crafting).</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Slag imp</h3><span class="tier t1">Minion · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>10</td><td>13</td><td>5</td><td>+3</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>-1</td><td>+3</td><td>+1</td><td>0</td><td>0</td><td>+1</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Spit slag +4, range 6, 1d6+3 fire.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Mischief: on a hit it also steals something small (a coin pouch, a torch, an arrow).</li><li>Water puts it out for a round: it can&#x27;t attack.</li></ul></div>
+  <div class="blk"><b>Morale</b> Skittish · <b>Weak</b> Frost · <b>Resistant</b> Fire</div>
+  <div class="blk"><b>Loot</b> Ember Shard, Stolen item (story item) <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: whatever it stole.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Old Clank</h3><span class="tier t3">Elite · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>50</td><td>16</td><td>4, burrow 2</td><td>-1</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+4</td><td>-1</td><td>+4</td><td>-3</td><td>0</td><td>-3</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Drill arm +6, 1d10+7.</li><li>Rockfall (recharge 5-6): it shakes the tunnel; everyone within 3 squares Resists Grace vs 14 or takes 2d6 and falls Prone.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Orders are orders: Tinker Brassjaw&#x27;s old command words (Lore vs 15 to work out) stop it for a round.</li><li>Its boiler (Guard 14, 12 HP, on its back) bursts and ends it: 2d6 fire to anyone next to it.</li></ul></div>
+  <div class="blk"><b>Morale</b> Fearless (construct) · <b>Weak</b> Lightning</div>
+  <div class="blk"><b>Loot</b> Master-forged Gear, Iron Ore <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Rare. Foreman Dagna has a standing bounty on it, and Tinker Brassjaw wants it captured, not scrapped. Loot detail: a master-forged gear (Rare crafting).</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Whisperstone echo-wraith</h3><span class="tier t2">Standard · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>18</td><td>13</td><td>5</td><td>+2</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>0</td><td>+2</td><td>+1</td><td>+2</td><td>+2</td><td>+1</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Echo lash +4, range 6, 1d6+3 sonic.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Instead, mimic a companion&#x27;s warning: one listener within 6 Resists Insight vs 12 or becomes Exposed. A listener who identifies the voice&#x27;s impossible echo is immune to that mimic for the fight.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b> Iron Ore, Glimmer Dust <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Threadglass spider</h3><span class="tier t2">Standard · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>16</td><td>13</td><td>5, climb 5</td><td>+2</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>0</td><td>+2</td><td>+1</td><td>+1</td><td>+2</td><td>-1</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Bite +4, 1d6+3.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Once per fight as an action, cast a glittering thread at a target within 4 squares. Grace Resist vs 12 or Pinned until the end of its next turn. Escape uses Athletics or Acrobatics vs 12. Lantern light reveals the thread before the spider pulls it taut.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b> Iron Ore, Glimmer Dust caught in its web <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="brand">GM ONLY</div></div></div>
+<div class="sheet"><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/rubblemaw-mole.jpg" alt=""></div>
+  <h2>Rubblemaw mole</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆◆<span class="off">◇◇</span></span></div><p class="desc">A mound of loose rock heaves upward. A blunt muzzle appears between broad claws powdered white with dust.</p><div class="where">Greyridge spoil heaps</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/spoil-troll.jpg" alt=""></div>
+  <h2>Spoil-heap troll</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆◆<span class="off">◇◇</span></span></div><p class="desc">A troll with skin like wet slate, scavenging iron from the spoil heaps and eating whatever else it finds.</p><p class="tell">A tower of junk on top of a heap is its nest.</p><div class="where">The Greyridge spoil heaps</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/gallery-gatekeeper-construct.jpg" alt=""></div>
+  <h2>Gallery gatekeeper (construct)</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆◆◆<span class="off">◇</span></span></div><p class="desc">An iron figure blocks the gallery gate. A great hammer swings from its arm beneath a stone counterweight.</p><p class="tell">Wet seams spark between its metal plates.</p><div class="where">Whisperstone Mines</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><img src="../art/foreman-dagna.jpg" alt=""></div>
+  <h2>Foreman Dagna</h2><div class="subtitle">Mine foreman</div>
+  <p class="desc">A lamp-blackened foreman holds up a hand for quiet and tilts her head toward the lower tunnel.</p><div class="where">Whisperstone Mines</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>T</span></div></div>
+  <h2>Thane Borga Ironsworn</h2><div class="subtitle">Ruler of Hammerdeep and the Compact</div>
+  <p class="desc">Stout and grey-braided, in a mail coat polished to a mirror, with a hammer she has never needed to lift.</p><p class="tell">Formal, proud, fair. Every promise is written down.</p><div class="where">Hammerdeep Hold</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>R</span></div></div>
+  <h2>Runesmith Kell Ashgrip</h2><div class="subtitle">Runesmith</div>
+  <p class="desc">Red-bearded, burn-scarred arms, a leather apron covered in chalk runes.</p><p class="tell">Grumpy, honest, a perfectionist. Calls good work &#x27;adequate&#x27;.</p><div class="where">Hammerdeep Hold</div>
+  <div class="brand">EVERBOUND</div></div></div>
+<div class="sheet"><div class="card back">
+  <div class="gmhead"><h3>Gallery gatekeeper (construct)</h3><span class="tier t4">Boss · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>23 × players</td><td>14</td><td>4</td><td>0</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+4</td><td>0</td><td>+4</td><td>−1</td><td>+1</td><td>−3</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Hammer +5, 1d10+3.</li></ul></div><div class="blk"><b>Traits</b><ul><li>At half HP, a cracked counterweight swings free. Mark a 2-by-3 area touching it. At the start of its next turn all creatures still there Resist Grace vs 13 for half of 2d6 damage (round down). This happens once. Its hammer still takes its normal action.</li></ul></div>
+  <div class="blk"><b>Morale</b> Fearless · <b>Weak</b> Lightning</div>
+  <div class="blk"><b>Loot</b> Hammer, shield <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Spoil-heap troll</h3><span class="tier t3">Elite · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>46</td><td>14</td><td>5</td><td>+0</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+4</td><td>0</td><td>+4</td><td>-2</td><td>+1</td><td>-1</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Club of scrap +6, 1d10+7.</li><li>Throw junk (recharge 5-6) +6, range 8, 2d6 to the target and 1d6 to anyone next to it.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Regrows: at the start of its turn it heals 5 HP unless it took fire or acid damage since its last turn.</li><li>It will trade: give it something made of iron and it leaves you alone for a day.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks · <b>Weak</b> Fire</div>
+  <div class="blk"><b>Loot</b> Iron Ore, Copper Ore, Scavenged curiosity (story item) <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: copper; a scavenged curiosity (roll on the Greyridge loot).</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Rubblemaw mole</h3><span class="tier t3">Elite · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>36</td><td>13</td><td>4, burrow 3</td><td>0</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+4</td><td>0</td><td>+3</td><td>-1</td><td>+1</td><td>0</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Shovel claw +5, 1d8+3.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Burrows through loose earth only. Once per fight as an action, loosen a 2-by-2 patch of floor within 3 squares. Mark the cracks immediately. At the start of its next turn creatures still there Resist Grace vs 13 or fall Prone. The patch becomes difficult terrain for the fight.</li></ul></div>
+  <div class="blk"><b>Morale</b> Elite</div>
+  <div class="blk"><b>Loot</b> Iron Ore, a miner&#x27;s shield uncovered in its tunnel <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Runesmith Kell Ashgrip</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Runesmith (ember dwarf exile)</div>
+  <div class="blk"><b>Wants</b> To go home to Cinderhold one day without shame.</div>
+  <div class="blk"><b>Knows</b><ul><li>The Guild still owes for the Deep Sigil.</li><li>Ottla is hiding Whisperstone miners.</li><li>The small gate opens at night.</li></ul></div>
+  <div class="blk"><b>Appears in</b> The Compact&#x27;s Hammer (Act 4)</div>
+  <div class="blk"><b>Stats</b> Fights as Veteran (template)</div>
+  <div class="blk"><b>Teaches: Runescribing to Journeyman. Test piece: Ashgrip&#x27;s Mending Rune.</b></div><div class="note">Secret: He was exiled for a rune-forging accident that killed his apprentice. Forge-thane Ruuk was the judge.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Thane Borga Ironsworn</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Ruler of Hammerdeep and the Compact</div>
+  <div class="blk"><b>Wants</b> Respect for the Compact, and a fair price for the Deep Sigil the Guild still owes her for.</div>
+  <div class="blk"><b>Knows</b><ul><li>Old Clank was seen in the lower galleries.</li><li>The Thane-heir wants his mother&#x27;s throne.</li><li>The Compact may open the gate for the Guild.</li></ul></div>
+  <div class="blk"><b>Appears in</b> The Compact&#x27;s Price (Act 3), The Thane&#x27;s Due (Act 1)</div>
+  <div class="blk"><b>Stats</b> Fights as Captain (template)</div>
+  <div class="note">Secret: She&#x27;s not sure the Compact&#x27;s oath binds her if the Guild breaks its own.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Foreman Dagna</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Mine foreman</div>
+  <div class="blk"><b>Wants</b> Bring the miners back safely.</div>
+  <div class="blk"><b>Knows</b><ul><li>Voices carry up from the lower galleries. Ask her to distinguish a real call from an echo.</li></ul></div>
+  <div class="blk"><b>Attitude</b> Practical and alert.</div>
+  
+  <div class="brand">GM ONLY</div></div></div>
+<div class="sheet"><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>M</span></div></div>
+  <h2>Mother-Forge Unit Seven</h2><div class="subtitle">Overseer of the Forgeworks</div>
+  <p class="desc">A tall ironforged woman of black iron and brass, her chest a glowing furnace.</p><p class="tell">Precise and polite, with a dry sense of humor nobody notices.</p><div class="where">The Forgeworks</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>T</span></div></div>
+  <h2>Tinker Brassjaw</h2><div class="subtitle">Inventor</div>
+  <p class="desc">Small and squat, bronze body covered in add-ons, a magnifying lens for one eye.</p><p class="tell">Excitable, easily distracted, talks to machines like pets.</p><div class="where">The Forgeworks</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>G</span></div></div>
+  <h2>Gate-sergeant Hulda Brake</h2><div class="subtitle">Keeper of the Deepgate</div>
+  <p class="desc">A broad dwarf in full plate, with a lantern on her helmet and a ledger under one arm.</p><p class="tell">By the book. Nobody passes without a token. Softens for children and dogs.</p><div class="where">The Deepgate</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>P</span></div></div>
+  <h2>Pike Coppercup</h2><div class="subtitle">Ore-buyer and moneylender</div>
+  <p class="desc">A sleek, well-dressed halfling with copper rings and a set of jeweler&#x27;s scales.</p><p class="tell">Friendly, fair-seeming, always counting.</p><div class="where">Whisperstone Mines</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>G</span></div></div>
+  <h2>Gatewarden Haldis Ironsworn</h2><div class="subtitle">Keeper of the Nine Gates</div>
+  <p class="desc">A broad dwarf woman in gate-plate, a ring of nine keys at her belt.</p><p class="tell">Formal and suspicious. Every visitor is written down.</p><div class="where">Hammerdeep Hold</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>T</span></div></div>
+  <h2>Thane-heir Bruni Ironsworn</h2><div class="subtitle">Borga&#x27;s son and heir</div>
+  <p class="desc">Young, handsome, gold-braided beard, a ceremonial axe he has never used.</p><p class="tell">Proud, impatient, charming when he wants something.</p><div class="where">Hammerdeep Hold</div>
+  <div class="brand">EVERBOUND</div></div></div>
+<div class="sheet"><div class="card back">
+  <div class="gmhead"><h3>Gate-sergeant Hulda Brake</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Keeper of the Deepgate</div>
+  <div class="blk"><b>Wants</b> To keep what&#x27;s below the Deepgate below the Deepgate.</div>
+  <div class="blk"><b>Knows</b><ul><li>Food goes down and red gold comes up.</li><li>Stalkers hunt the deep road.</li><li>Someone sells Compact iron to the Hand.</li></ul></div>
+  <div class="blk"><b>Appears in</b> The Compact&#x27;s Price (Act 3)</div>
+  <div class="blk"><b>Stats</b> Fights as Veteran (template)</div>
+  <div class="note">Secret: She&#x27;s heard the Echo King call her name in her dead husband&#x27;s voice.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Tinker Brassjaw</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Inventor (bronzeforged)</div>
+  <div class="blk"><b>Wants</b> To catch Old Clank alive and fix him.</div>
+  <div class="blk"><b>Knows</b><ul><li>The Forgeworks are building something big for the Sealgate.</li><li>The sentries have been attacking smiths.</li><li>The Echo King calls guards by name.</li></ul></div>
+  <div class="blk"><b>Stats</b> Fights as Hedge mage (template)</div>
+  <div class="blk"><b>Teaches: Artificing to Journeyman. Test piece: Clockwork Sparrow.</b></div><div class="note">Secret: Old Clank was his first invention, and the reason he was banned from the deep mines.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Mother-Forge Unit Seven</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Overseer of the Forgeworks (ironforged)</div>
+  <div class="blk"><b>Wants</b> To finish the Forgeworks&#x27; great work: a gate strong enough to hold the Wyrm.</div>
+  <div class="blk"><b>Knows</b><ul><li>Ladle can hear Old Clank.</li><li>Brassjaw built Old Clank.</li><li>Something knocks on the gate from below.</li></ul></div>
+  <div class="blk"><b>Stats</b> Fights as Captain (template)</div>
+  <div class="note">Secret: She has a list of every Compact construct that ever went rogue, Old Clank included.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Thane-heir Bruni Ironsworn</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Borga&#x27;s son and heir</div>
+  <div class="blk"><b>Wants</b> To rule, and to break the Compact&#x27;s oath to the Guild.</div>
+  <div class="blk"><b>Knows</b><ul><li>The Deepgate guard opens the small door at night.</li><li>Old Clank was seen in the lower galleries.</li><li>Stalkers hunt the deep road.</li></ul></div>
+  <div class="blk"><b>Stats</b> Fights as Duelist (template)</div>
+  <div class="note">Secret: The Hand has offered him his mother&#x27;s throne.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Gatewarden Haldis Ironsworn</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Keeper of the Nine Gates</div>
+  <div class="blk"><b>Wants</b> No one through the gates who shouldn&#x27;t be.</div>
+  <div class="blk"><b>Knows</b><ul><li>The Deepgate guard opens the small door at night.</li><li>Someone sells Compact iron to the Hand.</li><li>Something knocks on the gate from below.</li></ul></div>
+  <div class="blk"><b>Stats</b> Fights as Captain (template)</div>
+  <div class="note">Secret: She is Borga&#x27;s sister and thinks Borga is too soft on the Guild.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Pike Coppercup</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Ore-buyer and moneylender</div>
+  <div class="blk"><b>Wants</b> To buy the Whisperstone claim cheap when the miners give up.</div>
+  <div class="blk"><b>Knows</b><ul><li>The small gate opens at night.</li><li>Food goes down and red gold comes up.</li><li>Hekla is planning a strike.</li></ul></div>
+  <div class="blk"><b>Stats</b> Fights as Townsfolk (template)</div>
+  <div class="note">Secret: He&#x27;s paying someone to make the mine&#x27;s echoes worse.</div><div class="brand">GM ONLY</div></div></div>
+<div class="sheet"><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>L</span></div></div>
+  <h2>Lorekeeper Grimmet Deepdelve</h2><div class="subtitle">Archivist of the Compact</div>
+  <p class="desc">Ancient, white-bearded, spectacles as thick as coins.</p><p class="tell">Slow, precise, delighted by questions.</p><div class="where">Hammerdeep Hold</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>O</span></div></div>
+  <h2>Ottla Barrelbreaker</h2><div class="subtitle">Brewmistress of the Ninth Gate alehall</div>
+  <p class="desc">Huge, red-cheeked, braids tied with copper wire.</p><p class="tell">Loud, loves a drinking contest, never loses one.</p><div class="where">Hammerdeep Hold</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>F</span></div></div>
+  <h2>Factor Sten Coalbright</h2><div class="subtitle">Compact metal-trader</div>
+  <p class="desc">Neat, ink-stained, a ledger chained to his wrist.</p><p class="tell">Courteous, exact, never gives credit.</p><div class="where">Hammerdeep Hold</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>M</span></div></div>
+  <h2>Mother Agna</h2><div class="subtitle">Healer of the hold</div>
+  <p class="desc">A stooped old dwarf with a basket of cave moss and a stone hearing-horn.</p><p class="tell">Kind, deaf, shouts everything.</p><div class="where">Hammerdeep Hold</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>F</span></div></div>
+  <h2>Foundry-boss Gauge</h2><div class="subtitle">Shift boss of the great furnaces</div>
+  <p class="desc">A heavy ironforged with a pressure gauge for an eye.</p><p class="tell">Barks orders and counts everything.</p><div class="where">The Forgeworks</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>L</span></div></div>
+  <h2>Ladle</h2><div class="subtitle">Apprentice</div>
+  <p class="desc">A small new forgeborn with a copper shell still shiny.</p><p class="tell">Curious about everything, asks what food tastes like.</p><div class="where">The Forgeworks</div>
+  <div class="brand">EVERBOUND</div></div></div>
+<div class="sheet"><div class="card back">
+  <div class="gmhead"><h3>Factor Sten Coalbright</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Compact metal-trader</div>
+  <div class="blk"><b>Wants</b> A contract to arm the Guild for the war.</div>
+  <div class="blk"><b>Knows</b><ul><li>Ottla is hiding Whisperstone miners.</li><li>The Thane-heir wants his mother&#x27;s throne.</li><li>The Echo King calls guards by name.</li></ul></div>
+  <div class="blk"><b>Stats</b> Fights as Townsfolk (template)</div>
+  <div class="note">Secret: He sold iron to the Hand through a Highmere middleman (Councillor Dellacourt).</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Ottla Barrelbreaker</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Brewmistress of the Ninth Gate alehall</div>
+  <div class="blk"><b>Wants</b> A worthy opponent at the table.</div>
+  <div class="blk"><b>Knows</b><ul><li>Someone sells Compact iron to the Hand.</li><li>The Deepgate guard opens the small door at night.</li><li>The Echo King calls guards by name.</li></ul></div>
+  <div class="blk"><b>Stats</b> Fights as Thug (template)</div>
+  <div class="note">Secret: She&#x27;s Foreman Dagna&#x27;s cousin and is hiding Whisperstone miners who fled the voices.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Lorekeeper Grimmet Deepdelve</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Archivist of the Compact</div>
+  <div class="blk"><b>Wants</b> To finish his history of the Deep Sigil.</div>
+  <div class="blk"><b>Knows</b><ul><li>The Thane-heir wants his mother&#x27;s throne.</li><li>The Guild still owes for the Deep Sigil.</li><li>The Compact may open the gate for the Guild.</li></ul></div>
+  <div class="blk"><b>Stats</b> Fights as Hedge mage (template)</div>
+  <div class="blk"><b>Teaches: Runescribing to Journeyman. Test piece: Compact Survey Map.</b></div><div class="note">Secret: He knows the Guild never fully paid for the Deep Sigil, and has the receipts.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Ladle</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Apprentice (a young forgeborn)</div>
+  <div class="blk"><b>Wants</b> To see the sea.</div>
+  <div class="blk"><b>Knows</b><ul><li>Gauge covered up an accident.</li><li>The Forgeworks are building something big for the Sealgate.</li><li>Stalkers hunt the deep road.</li></ul></div>
+  <div class="blk"><b>Stats</b> Fights as Townsfolk (template)</div>
+  <div class="note">Secret: Ladle was built from Old Clank&#x27;s spare parts and can hear him from miles away.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Foundry-boss Gauge</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Shift boss of the great furnaces (ironforged)</div>
+  <div class="blk"><b>Wants</b> Quotas met and nobody hurt.</div>
+  <div class="blk"><b>Knows</b><ul><li>The sentries have been attacking smiths.</li><li>Hekla is planning a strike.</li><li>The small gate opens at night.</li></ul></div>
+  <div class="blk"><b>Attitude</b> Barks orders, counts everything, secretly sentimental.</div>
+  <div class="blk"><b>Stats</b> Fights as Veteran (template)</div>
+  <div class="note">Secret: He covered up the sentries turning on the smiths, to protect the Forgeworks.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Mother Agna</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Healer of the hold</div>
+  <div class="blk"><b>Wants</b> Moss from the Underdeep, which only grows past the Deepgate.</div>
+  <div class="blk"><b>Knows</b><ul><li>Old Clank was seen in the lower galleries.</li><li>The Guild still owes for the Deep Sigil.</li><li>Something knocks on the gate from below.</li></ul></div>
+  <div class="blk"><b>Stats</b> Fights as Temple priest (template)</div>
+  <div class="note">Secret: She delivered Borga, Haldis and Bruni, and knows which one was born first.</div><div class="brand">GM ONLY</div></div></div>
+<div class="sheet"><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>H</span></div></div>
+  <h2>Hekla Cinderbraid</h2><div class="subtitle">Smelter and workers&#x27; spokeswoman</div>
+  <p class="desc">A soot-black human woman with a scarred jaw and arms like cables.</p><p class="tell">Angry, brave, funny when she&#x27;s had a drink.</p><div class="where">The Forgeworks</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>C</span></div></div>
+  <h2>Corporal Pim Ashlock</h2><div class="subtitle">Young guard at the Deepgate</div>
+  <p class="desc">A wide-eyed dwarf lad in armour too big for him.</p><p class="tell">Nervous, chatty, very proud of his post.</p><div class="where">The Deepgate</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">FIGHT TEMPLATE</div>
+  <div class="art"><div class="emblem"><span>T</span></div></div>
+  <h2>Townsfolk (template)</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆<span class="off">◇◇◇◇◇</span></span></div><p class="desc">An ordinary person: a farmer, a clerk, a sailor, a shopkeeper.</p><p class="tell">They hesitate before they swing.</p><div class="where">Any town or village</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">FIGHT TEMPLATE</div>
+  <div class="art"><div class="emblem"><span>T</span></div></div>
+  <h2>Town guard (template)</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆<span class="off">◇◇◇◇</span></span></div><p class="desc">A guard in a padded jacket with a spear and a whistle.</p><p class="tell">A whistle, answered by another.</p><div class="where">Any town or village</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">FIGHT TEMPLATE</div>
+  <div class="art"><div class="emblem"><span>T</span></div></div>
+  <h2>Thug (template)</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆<span class="off">◇◇◇◇</span></span></div><p class="desc">A hired bruiser with a cudgel and no interest in why.</p><p class="tell">Knuckles cracking.</p><div class="where">Back alleys and roads</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">FIGHT TEMPLATE</div>
+  <div class="art"><div class="emblem"><span>S</span></div></div>
+  <h2>Scout (template)</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆<span class="off">◇◇◇</span></span></div><p class="desc">A ranger or hunter, light on their feet, with a bow and a good knife.</p><p class="tell">You never see them until they want you to.</p><div class="where">Anywhere wild</div>
+  <div class="brand">EVERBOUND</div></div></div>
+<div class="sheet"><div class="card back">
+  <div class="gmhead"><h3>Townsfolk (template)</h3><span class="tier t1">Minion · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>8</td><td>11</td><td>5</td><td>+0</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Improvised weapon +2, 1d4+1.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Not a fighter: they flee or surrender after the first hit.</li><li>Use for commoners, servants and bystanders.</li></ul></div>
+  <div class="blk"><b>Morale</b> Skittish</div>
+  <div class="blk"><b>Loot</b>  <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: a few coppers.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Corporal Pim Ashlock</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Young guard at the Deepgate</div>
+  <div class="blk"><b>Wants</b> To hear the Echo King&#x27;s stories, which he thinks are a test of courage.</div>
+  <div class="blk"><b>Knows</b><ul><li>The Compact may open the gate for the Guild.</li><li>Food goes down and red gold comes up.</li><li>Ottla is hiding Whisperstone miners.</li></ul></div>
+  <div class="blk"><b>Stats</b> Fights as Town guard (template)</div>
+  <div class="note">Secret: He opens the small gate at night for Deepwarden Holt&#x27;s food smugglers.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Hekla Cinderbraid</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Smelter and workers&#x27; spokeswoman</div>
+  <div class="blk"><b>Wants</b> Fair pay and safe furnaces for the workers.</div>
+  <div class="blk"><b>Knows</b><ul><li>Gauge covered up an accident.</li><li>Ladle can hear Old Clank.</li><li>Food goes down and red gold comes up.</li></ul></div>
+  <div class="blk"><b>Stats</b> Fights as Thug (template)</div>
+  <div class="note">Secret: She is organising a strike and needs the Guild on her side.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Scout (template)</h3><span class="tier t2">Standard · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>24</td><td>14</td><td>7</td><td>+4</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+1</td><td>+4</td><td>+1</td><td>+1</td><td>+3</td><td>0</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Bow +5, range 16, 1d8+4.</li><li>Knife +5, 1d6+4.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Skirmisher: after attacking, may move 2 squares without provoking.</li><li>Use for rangers, hunters, spies and outriders.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b> Arrows (story item), Trail Rations <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: arrows.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Thug (template)</h3><span class="tier t1">Minion · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>12</td><td>12</td><td>5</td><td>+1</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+2</td><td>+1</td><td>+2</td><td>-1</td><td>0</td><td>0</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Cudgel +4, 1d6+3.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Paid by the job: offering more coin works (Persuasion vs 12).</li><li>Use for bandits, toughs and hired muscle.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b>  <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: a few silver.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Town guard (template)</h3><span class="tier t1">Minion · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>11</td><td>14</td><td>5</td><td>+1</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+2</td><td>+1</td><td>+1</td><td>0</td><td>+1</td><td>0</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Spear +4, reach 2, 1d6+3.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Calls for help: each round the fight lasts in town, roll d6; on a 6 two more guards arrive.</li><li>Use for watchmen, militia and gate guards.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b> Whistle (story item) <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: a few silver; a whistle.</div><div class="brand">GM ONLY</div></div></div>
+<div class="sheet"><div class="card front creature">
+  <div class="kind">FIGHT TEMPLATE</div>
+  <div class="art"><div class="emblem"><span>V</span></div></div>
+  <h2>Veteran (template)</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆<span class="off">◇◇◇</span></span></div><p class="desc">An old soldier with a scarred shield and a steady hand.</p><p class="tell">They square up to you without hurrying.</p><div class="where">Guild halls, garrisons and taverns</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">FIGHT TEMPLATE</div>
+  <div class="art"><div class="emblem"><span>H</span></div></div>
+  <h2>Hedge mage (template)</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆<span class="off">◇◇◇</span></span></div><p class="desc">A spellcaster with ink-stained fingers and a satchel of reagents.</p><p class="tell">The air smells of ozone.</p><div class="where">Towers, libraries, back rooms</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">FIGHT TEMPLATE</div>
+  <div class="art"><div class="emblem"><span>T</span></div></div>
+  <h2>Temple priest (template)</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆<span class="off">◇◇◇</span></span></div><p class="desc">A priest with a holy symbol and a mace, kinder than they look.</p><p class="tell">A prayer under the breath.</p><div class="where">Temples and shrines</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">FIGHT TEMPLATE</div>
+  <div class="art"><div class="emblem"><span>D</span></div></div>
+  <h2>Duelist (template)</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆◆<span class="off">◇◇</span></span></div><p class="desc">A fencer in good clothes, who has killed men over insults.</p><p class="tell">A slight bow, and a hand on the hilt.</p><div class="where">Noble houses and duelling rings</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">FIGHT TEMPLATE</div>
+  <div class="art"><div class="emblem"><span>C</span></div></div>
+  <h2>Captain (template)</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆◆<span class="off">◇◇</span></span></div><p class="desc">A commander in good armor, with a loud voice and soldiers who listen to it.</p><p class="tell">Orders shouted, and people move.</p><div class="where">Garrisons, ships and war camps</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">FIGHT TEMPLATE</div>
+  <div class="art"><div class="emblem"><span>M</span></div></div>
+  <h2>Master mage (template)</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆◆◆<span class="off">◇</span></span></div><p class="desc">A mage of real power, calm and dangerous.</p><p class="tell">Your torches gutter, all at once.</p><div class="where">Towers and great houses</div>
+  <div class="brand">EVERBOUND</div></div></div>
+<div class="sheet"><div class="card back">
+  <div class="gmhead"><h3>Temple priest (template)</h3><span class="tier t2">Standard · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>24</td><td>15</td><td>5</td><td>+0</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+1</td><td>0</td><td>+2</td><td>+1</td><td>+3</td><td>+2</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Mace +5, 1d8+3.</li><li>Mend (action, twice per fight): an ally within 6 squares heals 2d6+2.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Sanctuary: it won&#x27;t fight inside its own temple unless attacked first.</li><li>Use for priests, healers and Hand chaplains.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b> Holy Symbol, Healing Draught <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: a holy symbol; a healing draught.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Hedge mage (template)</h3><span class="tier t2">Standard · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>22</td><td>13</td><td>5</td><td>+2</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>-1</td><td>+2</td><td>0</td><td>+3</td><td>+2</td><td>+1</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Bolt +5, range 12, 1d8+4 (fire, frost or lightning).</li><li>Ward (quick action, once per fight): +3 Guard until its next turn.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Fragile: it surrenders if it drops below half HP and can&#x27;t flee.</li><li>Use for scholars, cultist casters and travelling magicians.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b> Glimmer Dust, Scroll of Sending <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: a spell scroll (Uncommon).</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Veteran (template)</h3><span class="tier t2">Standard · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>28</td><td>16</td><td>5</td><td>+1</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+3</td><td>+1</td><td>+3</td><td>0</td><td>+2</td><td>+1</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Longsword +5, 1d8+4.</li><li>Shield bash (quick action, recharge 5-6): the target Resists Might vs 13 or falls Prone.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Steady: can&#x27;t be made Frightened.</li><li>Use for sergeants, knights&#x27; squires, mercenaries and retired adventurers.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b> Campaign medal (story item) <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: a few silver; a campaign medal.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Master mage (template)</h3><span class="tier t3">Elite · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>40</td><td>15</td><td>5</td><td>+3</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>-1</td><td>+2</td><td>+1</td><td>+4</td><td>+3</td><td>+2</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Arcane blast +7, range 12, 2d8+4 (fire, frost or lightning).</li><li>Blink (quick action, recharge 5-6): teleport 6 squares.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Countermagic (reaction, once per fight): cancel one spell cast within 12 squares.</li><li>Use for lorekeepers, court mages and the Hand&#x27;s sorcerers. Rarely fights to the death.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b> Glimmer Dust, Spellbook (story item) <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: a spellbook (Rare).</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Captain (template)</h3><span class="tier t3">Elite · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>44</td><td>16</td><td>5</td><td>+2</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+3</td><td>+2</td><td>+3</td><td>+1</td><td>+2</td><td>+3</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Sword +6, 1d10+6.</li><li>Command (quick action): one ally within 6 squares moves 2 squares or makes an attack.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Leader: while the captain stands, its allies check morale at -2.</li><li>Use for ship captains, guard captains, outlaw chiefs and war leaders.</li></ul></div>
+  <div class="blk"><b>Morale</b> Fearless near its soldiers</div>
+  <div class="blk"><b>Loot</b> Signet (story item) <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: gold; a signet.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Duelist (template)</h3><span class="tier t3">Elite · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>40</td><td>17</td><td>6</td><td>+4</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+2</td><td>+4</td><td>+2</td><td>+1</td><td>+3</td><td>+3</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Rapier: two attacks +7, 1d8+5.</li><li>Parry (reaction): +3 Guard against one melee attack.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Duelling rules: fights one opponent at a time if it can.</li><li>Use for noble champions, Hand assassins and rival adventurers.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b> Light weapon, Traveler&#x27;s Cloak <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: a fine rapier; good clothes; gold.</div><div class="brand">GM ONLY</div></div></div>
+<div class="sheet"><div class="card ref player"><div class="kind">CRAFTING REFERENCE</div><h2>Gathering &amp; harvest</h2><h3>Checks</h3><p><strong>Mining</strong> Craft</p><p><strong>Herbalism</strong> Medicine or Survival</p><p><strong>Skinning</strong> Survival</p><p><strong>Fishing</strong> Survival</p><p><strong>Salvaging</strong> Investigation</p><h3>Spots and gathering tiers</h3><p><strong>Spot DC</strong> Set by the material: Common 10 · Uncommon 13 · Rare 16.</p><p><strong>Your skill 1–3</strong> +1 to the check. Best material: Common.</p><p><strong>Your skill 4–6</strong> +2 to the check. Best material: Uncommon.</p><p><strong>Your skill 7–10</strong> +3 to the check. Best material: Rare.</p><h3>After a fight</h3><p><strong></strong> At wrap-up, each adventurer can take one eligible material from the loot list of one creature. Use the material&#x27;s gathering role and your tier in it. Each creature can be harvested once. Harvest adds to the usual loot. Epic and Legendary materials drop only.</p><div class="brand">EVERBOUND</div></div><div class="card ref player"><div class="kind">CRAFTING REFERENCE</div><h2>Quick crafts &amp; quality</h2><h3>One per adventurer per Breather</h3><p><strong></strong> Roll Craft against the listed DC. Specialists get +2. Quick crafts are Common, with no quality roll or profession XP.</p><h3>Quick crafts</h3><p><strong>Camp meal · Cooking 10</strong> 1 Wild Game + 1 other food material. Well Fed for up to 4.</p><p><strong>Field draught · Alchemy 12</strong> 3 Moonpetal + 1 Marsh Water. Healing Draught. Failure costs 1 Moonpetal.</p><p><strong>Field remedy · Alchemy 12</strong> 2 of any herb. Antidote.</p><p><strong>Field repair · matching craft 12</strong> 1 Iron Ingot, Cured Leather or Glimmer Dust. Restore 1 durability, or 2 on 17+. A Broken piece returns to 1. Once per item per session.</p><p><strong>Quick snare · Leatherworking 10</strong> 1 Cured Leather. One Snare Kit (one use).</p><p><strong>Hone the edge · Blacksmithing 10</strong> 1 Coal. One ally&#x27;s weapon deals +1 damage next fight.</p><p><strong>Tune a focus · Artificing 12</strong> 1 Glimmer Dust. One ally gets Edge on their first spell attack next fight.</p><div class="brand">EVERBOUND</div></div><div class="card"></div><div class="card"></div><div class="card"></div><div class="card"></div></div>
+<div class="sheet"><div class="card"></div><div class="card ref gm"><div class="kind">CRAFTING REFERENCE</div><h2>Quick crafts &amp; quality</h2><h3>Quick craft at the table</h3><p><strong></strong> Spend ingredients from the Pack. For field repair, use Blacksmithing with Iron Ingot, Leatherworking with Cured Leather, or Artificing with Glimmer Dust, matching the item. A failed field draught still spends 1 Moonpetal.</p><h3>Website gear quality</h3><p><strong>Total</strong> d100 + 5 per skill level above the recipe. Skill bonus capped at +25.</p><p><strong>One optional catalyst</strong> Essence: +5 Uncommon, +10 Rare, +15 Epic. A Wyrm Scale adds +30.</p><p><strong>Rarity bands</strong> 1–75 Common · 76–95 Uncommon · 96–110 Rare · 111–125 Epic · 126+ Legendary.</p><p><strong>Ceiling</strong> Novice: Rare. Journeyman: Epic. Master: Epic, or Legendary with a Legendary catalyst.</p><p><strong>Push the forge</strong> One reroll at +10. Keep the new result. A raw 1–15 ruins the craft.</p><div class="brand">GM ONLY</div></div><div class="card ref gm"><div class="kind">CRAFTING REFERENCE</div><h2>Gathering &amp; harvest</h2><h3>Resolving a spot</h3><p><strong>Haul</strong> Success gives 1d3, plus one per 5 over DC. Failure gives one.</p><p><strong>Specialization tie</strong> +2 to check, +1 per haul and ×1.5 gathering XP.</p><p><strong>Limits</strong> One spot per adventurer per scene. A spot runs dry after three hauls.</p><p><strong>Natural 1</strong> Roll the region&#x27;s encounter table for the noise.</p><h3>Who can harvest</h3><p><strong>Skinning</strong> Beasts.</p><p><strong>Mining</strong> Stone creatures.</p><p><strong>Herbalism</strong> Plants and fungus.</p><p><strong>Salvaging</strong> Constructs, undead gear and Hand fighters&#x27; kit.</p><h3>Wrap-up</h3><p><strong></strong> At wrap-up, each adventurer can take one eligible material from the loot list of one creature. Use the material&#x27;s gathering role and your tier in it. Each creature can be harvested once. Harvest adds to the usual loot. Epic and Legendary materials drop only.</p><div class="brand">GM ONLY</div></div><div class="card"></div><div class="card"></div><div class="card"></div></div></body></html>

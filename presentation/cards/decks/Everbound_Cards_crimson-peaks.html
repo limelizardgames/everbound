@@ -1,0 +1,367 @@
+<!doctype html><html><head><meta charset='utf-8'><title>Everbound Cards · The Crimson Peaks</title><style>
+@page { size: letter; margin: 0.35in 0.125in; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: "Liberation Sans", "DejaVu Sans", Arial, sans-serif; color: #231a2b; }
+.help { max-width: 7.8in; margin: 0 auto 12pt; font-size: 10pt; border: 1px solid #d9d2c7; padding: 8pt 12pt; background: #fbf8f2; }
+@media print { .help { display: none; } }
+.sheet { display: grid; grid-template-columns: repeat(3, 2.75in); grid-auto-rows: 4.75in; gap: 0; width: 8.25in; margin: 0 auto; page-break-after: always; }
+.card { position: relative; width: 2.75in; height: 4.75in; padding: 0.16in; border: 1px dashed #c9bfb2; overflow: hidden; }
+.front { background: linear-gradient(#fbf8f2, #f1e9dc); display: flex; flex-direction: column; }
+.front.npc { background: linear-gradient(#f6f8fb, #e6ebf2); }
+.kind { font-size: 6.5pt; letter-spacing: .25em; color: #9a7420; font-weight: 700; }
+.art { height: 1.9in; margin: 5pt 0 6pt; border: 1px solid #d9d2c7; border-radius: 4pt; overflow: hidden; background: #efe8df; display: flex; align-items: center; justify-content: center; }
+.art img { width: 100%; height: 100%; object-fit: cover; }
+.emblem { width: 1.1in; height: 1.1in; border-radius: 50%; border: 2px solid #9a7420; display: flex; align-items: center; justify-content: center; background: radial-gradient(#fff9ee, #e8dcc8); }
+.emblem span { font-family: "Liberation Serif", Georgia, serif; font-size: 40pt; color: #4a1d3f; }
+.front h2 { font-family: "Liberation Serif", Georgia, serif; font-size: 15pt; color: #4a1d3f; margin: 0; line-height: 1.1; }
+.subtitle { font-size: 8pt; font-style: italic; color: #6a6170; margin-bottom: 3pt; }
+.danger { font-size: 9pt; color: #8a2b2b; letter-spacing: 1pt; margin-bottom: 3pt; }
+.pips .off { color: #c9bfb2; }
+.desc { font-family: "Liberation Serif", Georgia, serif; font-size: 9pt; line-height: 1.3; margin: 2pt 0 4pt; }
+.tell { font-size: 7.6pt; color: #3b3040; border-left: 2px solid #9a7420; padding-left: 5pt; margin: 2pt 0; font-style: italic; }
+.where { margin-top: auto; font-size: 7pt; color: #6a6170; }
+.brand { position: absolute; bottom: 0.08in; right: 0.16in; font-size: 5.5pt; letter-spacing: .3em; color: #b8ad9e; }
+.back { background: #fff; font-size: 7.8pt; line-height: 1.3; }
+.gmhead { display: flex; justify-content: space-between; align-items: baseline; border-bottom: 1.5px solid #4a1d3f; margin-bottom: 4pt; }
+.gmhead h3 { margin: 0; font-size: 11pt; color: #4a1d3f; }
+.tier { font-size: 6.5pt; font-weight: 700; padding: 1pt 4pt; border-radius: 3pt; color: #fff; background: #6a6170; }
+.tier.t0 { background: #8d8478; } .tier.t1 { background: #4f7a4f; } .tier.t2 { background: #3d6a8f; }
+.tier.t3 { background: #6b3f8f; } .tier.t4 { background: #a3631d; } .tier.t5 { background: #8a2b2b; } .tier.npc { background: #4a1d3f; }
+table { width: 100%; border-collapse: collapse; margin: 0 0 4pt; text-align: center; }
+th { font-size: 5.8pt; color: #6a6170; font-weight: 700; } td { font-size: 8.5pt; font-weight: 700; border-top: 1px solid #e3dcd2; }
+.res td { font-size: 7.5pt; }
+.blk { margin: 0 0 3.5pt; } .blk b { color: #4a1d3f; }
+.blk ul { margin: 1pt 0 0 10pt; padding: 0; } .blk li { margin: 0 0 1pt; }
+.hint { color: #8d8478; font-size: 6pt; }
+.note { margin-top: 3pt; padding: 3pt 5pt; background: #fbf8f2; border-left: 2px solid #9a7420; font-style: italic; }
+
+.regional .front.npc .art { height: 1.58in; flex-shrink: 0; }
+.regional .back { font-size: 7.8pt; line-height: 1.25; }
+.regional .brand { bottom: 0.06in; }
+.regional .ref { background: linear-gradient(#faf7ed, #f0e8d7); }
+.regional .ref h2 { font: bold 14pt Georgia, serif; color: #4a1d3f; margin: 4pt 0 7pt; }
+.regional .ref h3 { font: bold 8.7pt Arial, sans-serif; color: #4a1d3f; margin: 5pt 0 2pt;
+  padding-bottom: 1.5pt; border-bottom: 1px solid #c7a970; }
+.regional .ref p { font-size: 8.2pt; line-height: 1.23; margin: 0 0 3pt; }
+.regional .ref strong { color: #4a1d3f; }
+</style></head><body class="regional"><div class="help"><b>Everbound cards · The Crimson Peaks</b> · 28 cards. Print on US Letter at <b>100% scale</b>, <b>double-sided, flip on long edge</b>. Pages alternate: player sides, then the matching GM sides (already mirrored). Cut on the dashed lines. Crafting references include player rules; GM sides stay behind the screen.</div><div class="sheet"><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/scree-goats.jpg" alt=""></div>
+  <h2>Scree goats</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆<span class="off">◇◇◇◇◇</span></span></div><p class="desc">Red-coated goats with spiral horns, surefooted on slopes that slide underfoot.</p><p class="tell">A trickle of red stones rolling down from above.</p><div class="where">Red scree slopes</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/cinder-drakeling.jpg" alt=""></div>
+  <h2>Cinder drakeling</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆<span class="off">◇◇◇◇</span></span></div><p class="desc">A dog-sized drake with soot-black scales and a temper far bigger than it is.</p><p class="tell">Small scorch marks on every rock.</p><div class="where">Ledges below the Sealgate</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/hand-zealot.jpg" alt=""></div>
+  <h2>Hand zealot</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆<span class="off">◇◇◇◇</span></span></div><p class="desc">A cultist in soot-grey with a red hand painted over the mouth, carrying a hooked spear and no fear at all.</p><p class="tell">They chant the same three words, and the chant gets faster as they close in.</p><div class="where">The Sleeper&#x27;s Hand war host</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/sleeper-s-hand-cultist.jpg" alt=""></div>
+  <h2>Sleeper&#x27;s Hand cultist</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆<span class="off">◇◇◇◇</span></span></div><p class="desc">A hooded figure weighs a hooked blade in one hand, watching the path behind you.</p><div class="where">Ashen Road</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/ashbound-knight.jpg" alt=""></div>
+  <h2>Ashbound knight</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆<span class="off">◇◇◇</span></span></div><p class="desc">A knight in blackened plate filled with ash, visor glowing faintly, who fights without a word.</p><p class="tell">Ash trickles from the joints of its armor when it raises its shield.</p><div class="where">The Sleeper&#x27;s Hand war host</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/ember-wraith.jpg" alt=""></div>
+  <h2>Ember wraith</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆<span class="off">◇◇◇</span></span></div><p class="desc">A shape of drifting sparks in the outline of someone the watcher once lost.</p><p class="tell">It wears the face of someone you remember, and says your name in their voice.</p><div class="where">The Antechamber and the roads to the Sealgate</div>
+  <div class="brand">EVERBOUND</div></div></div>
+<div class="sheet"><div class="card back">
+  <div class="gmhead"><h3>Hand zealot</h3><span class="tier t1">Minion · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>11</td><td>14</td><td>6</td><td>+2</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+1</td><td>+2</td><td>+1</td><td>0</td><td>+1</td><td>+1</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Hooked spear +4, 1d6+3, reach 2.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Swarm: +1 to hit for each other zealot adjacent to the same target (maximum +2).</li><li>Zealots don&#x27;t flee while a warcaller can see them.</li></ul></div>
+  <div class="blk"><b>Morale</b> Fearless near a warcaller, otherwise Checks</div>
+  <div class="blk"><b>Loot</b> Linen, Trinket <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: Rough Cloth; a red-hand charm.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Cinder drakeling</h3><span class="tier t1">Minion · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>11</td><td>14</td><td>5, fly 6</td><td>+3</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+1</td><td>+3</td><td>+1</td><td>-2</td><td>+1</td><td>0</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Bite +4, 1d6+3 fire.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Spitfire: once per fight, a drakeling can spit fire at range 4 instead of biting.</li><li>Drakelings flee if an ashfang drake nearby falls.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks · <b>Weak</b> Frost · <b>Resistant</b> Fire</div>
+  <div class="blk"><b>Loot</b> Ember Shard, Drake Scales <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: drake scales (Uncommon crafting).</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Scree goats</h3><span class="tier t0">Critter · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>3</td><td>11</td><td>6, climb 6</td><td>+2</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+1</td><td>+3</td><td>+1</td><td>-2</td><td>+1</td><td>-2</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Butt +3, 1d4, and a small rockslide: the target Resists Grace vs 11 or slides 1 square downhill.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Critter pack: they scatter after a round.</li><li>Where the goats go, the path is safe.</li></ul></div>
+  <div class="blk"><b>Morale</b> Skittish</div>
+  <div class="blk"><b>Loot</b> Wild Game, Goat Wool <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Ember wraith</h3><span class="tier t2">Standard · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>25</td><td>15</td><td>6 flying</td><td>+3</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>-2</td><td>+3</td><td>+1</td><td>+1</td><td>+3</td><td>+2</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Searing touch +5, 1d8+4 fire.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Dream-shape: the first creature it attacks each fight Resists Insight vs 13 or has Strain on attacks against it until the end of its next turn.</li><li>Wind or water scatters it: a blast or a bucket of water makes it lose its next move.</li></ul></div>
+  <div class="blk"><b>Morale</b> Fearless (a dream) · <b>Weak</b> Frost · <b>Resistant</b> Fire</div>
+  <div class="blk"><b>Loot</b> Glimmer Dust, Ember Shard <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Ashbound knight</h3><span class="tier t2">Standard · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>27</td><td>16</td><td>5</td><td>0</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+3</td><td>0</td><td>+3</td><td>0</td><td>+2</td><td>+1</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Greatsword +5, 1d10+4.</li><li>Shield wall (quick action): until its next turn, adjacent allies get +1 Guard.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Ash-filled: the first time it would drop, it stays standing at 1 HP and its next attack has Strain.</li><li>Cold water poured through the visor (an action next to it) puts it down for good.</li></ul></div>
+  <div class="blk"><b>Morale</b> Fearless (bound) · <b>Weak</b> Frost · <b>Resistant</b> Fire</div>
+  <div class="blk"><b>Loot</b> Iron Ore, Heavy armor <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: blackened plate (salvage).</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Sleeper&#x27;s Hand cultist</h3><span class="tier t1">Minion · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>9</td><td>12</td><td>6</td><td>+1</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>0</td><td>+1</td><td>+1</td><td>+1</td><td>+1</td><td>+2</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Hooked blade +4, 1d6+2.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Instead of attacking, Help a visible ally within 1 square carry or conceal the objective.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b> Iron Dagger, Ember Root <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="brand">GM ONLY</div></div></div>
+<div class="sheet"><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/red-harpy.jpg" alt=""></div>
+  <h2>Red harpy</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆<span class="off">◇◇◇</span></span></div><p class="desc">A harpy with rust-red feathers and a woman&#x27;s face, singing in the Wyrm&#x27;s language.</p><p class="tell">A beautiful song from the cliffs, in a language you almost understand.</p><div class="where">Crags of the Crimson Peaks</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/wyrmspawn.jpg" alt=""></div>
+  <h2>Wyrmspawn</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆◆<span class="off">◇◇</span></span></div><p class="desc">A red, wingless thing of scales and claws that crawled out of a crack in the Sealgate.</p><p class="tell">The ground near it is warm and cracked like a dry riverbed.</p><div class="where">The Sealgate and the Crimson Peaks</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/hand-warcaller.jpg" alt=""></div>
+  <h2>Hand warcaller</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆◆<span class="off">◇◇</span></span></div><p class="desc">A broad cultist captain with a war horn made from a drake&#x27;s horn and a voice that carries across a valley.</p><p class="tell">Before every charge it blows two short notes and one long.</p><div class="where">The Sleeper&#x27;s Hand war host</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/vhar-ashen-champion.jpg" alt=""></div>
+  <h2>Vhar, the Ashen Champion</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆◆<span class="off">◇◇</span></span></div><p class="desc">The Hand&#x27;s champion, an ash orc in blackened plate who walked out of Cinderhold to serve the Wyrm, and has never lost a fight.</p><p class="tell">A ring of stones on the road, and a warrior sitting in the middle, waiting.</p><div class="where">The red road below the Sealgate</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/sealgate-warden.jpg" alt=""></div>
+  <h2>The Sealgate Warden</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆◆◆<span class="off">◇</span></span></div><p class="desc">A titan of red stone and bronze set into the gate itself, carved by the old kingdom to keep everyone out, forever.</p><p class="tell">The five sigil-sockets on its chest light one by one as it wakes.</p><div class="where">The Sealgate</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/crimson-wyrm.jpg" alt=""></div>
+  <h2>Crimson Wyrm</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆◆◆◆<span class="off"></span></span></div><p class="desc">Red stone shifts behind the gate. A vast scaled throat draws in air, pulling dust into a narrow line.</p><div class="where">Crimson Peaks</div>
+  <div class="brand">EVERBOUND</div></div></div>
+<div class="sheet"><div class="card back">
+  <div class="gmhead"><h3>Hand warcaller</h3><span class="tier t3">Elite · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>44</td><td>15</td><td>5</td><td>+1</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+3</td><td>+1</td><td>+2</td><td>+1</td><td>+2</td><td>+4</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Drake-horn mace +6, 1d8+8.</li></ul></div><div class="blk"><b>Traits</b><ul><li>War horn (once per round, quick action): every Hand ally that can hear it moves 2 squares and gets +1 to hit until the end of its next turn.</li><li>Take the horn (Sleight of Hand vs 15, or drop it to half HP and grab it) and the zealots lose heart: they check morale at once.</li></ul></div>
+  <div class="blk"><b>Morale</b> Elite</div>
+  <div class="blk"><b>Loot</b> Drake-horn war horn (story item), Red Gold, Battle orders for the Hand&#x27;s host (story item) <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: a drake-horn war horn; battle orders for the Hand&#x27;s host.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Wyrmspawn</h3><span class="tier t2">Standard · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>29</td><td>15</td><td>6, climb 4</td><td>+2</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+3</td><td>+2</td><td>+3</td><td>-1</td><td>+1</td><td>0</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Claw +5, 1d8+4 fire.</li></ul></div><div class="blk"><b>Traits</b><ul><li>When it drops, it bursts: adjacent creatures Resist Grace vs 13 or take 1d6 fire.</li><li>Each wyrmspawn seen at the Sealgate raises the Seal pressure counter by 1 (GM&#x27;s call).</li></ul></div>
+  <div class="blk"><b>Morale</b> Fearless · <b>Weak</b> Frost · <b>Resistant</b> Fire</div>
+  <div class="blk"><b>Loot</b> Ember Root, Wyrm Scale fragment (story item) <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Red harpy</h3><span class="tier t2">Standard · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>25</td><td>14</td><td>3, fly 8</td><td>+3</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+1</td><td>+3</td><td>+1</td><td>0</td><td>+2</td><td>+3</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Talons +5, 1d8+4.</li><li>Wyrm song (recharge 5-6): every creature within 6 squares that can hear it Resists Presence vs 13 or moves 2 squares toward the cliff edge.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Flyer: it attacks and flies away in the same turn without provoking.</li><li>Wax in the ears protects you from the song (and gives Strain on Perception).</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks · <b>Resistant</b> Fire</div>
+  <div class="blk"><b>Loot</b> Red Feathers <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: red feathers (Uncommon crafting).</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Crimson Wyrm</h3><span class="tier t5">Legendary · LRaid</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>24 per attacking raider</td><td>18</td><td>8</td><td>+3</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+8</td><td>+3</td><td>+8</td><td>+4</td><td>+6</td><td>+6</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Bite +8, reach 2, 2d8+4.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Its second activation telegraphs or resolves the marked breath lane described below.</li></ul></div>
+  <div class="blk"><b>Morale</b> Fearless</div>
+  <div class="blk"><b>Loot</b> Wyrm-themed weapon or focus, raid catalyst as below <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">At round end mark an 8 x 2 lane. Next round end: Grace vs 15, 3d6 fire, half on success. Mark next lane. At half HP defenders choose between two visible lanes before raiders move.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>The Sealgate Warden</h3><span class="tier t4">Boss · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>20 x players</td><td>16</td><td>4</td><td>0</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+5</td><td>-1</td><td>+5</td><td>+1</td><td>+3</td><td>+2</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Gate fist +7, 1d10+5, reach 2. Attacks once per two adventurers each turn (3: one, 4-5: two, 6: three).</li></ul></div><div class="blk"><b>Traits</b><ul><li>Old orders: it attacks the nearest creature that carries a sigil-touched item first.</li><li>At half HP, the gate behind it cracks: every creature within 3 squares Resists Grace vs 14 or is knocked Prone and takes 2d6. This happens once.</li><li>Its five sockets (Guard 14, 8 HP each) can be broken from beside it. Each one broken gives every attacker +1 damage against it.</li></ul></div>
+  <div class="blk"><b>Morale</b> Fearless (construct) · <b>Weak</b> Lightning</div>
+  <div class="blk"><b>Loot</b> Iron Ingot, Sealgate Warden&#x27;s Socket <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Not evil: built to keep the Wyrm in and everyone else out. A Lorekeeper&#x27;s command phrase (Whitethorn&#x27;s records) makes it kneel for one round. Loot detail: Bronze plating (Rare crafting); a socket stone.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Vhar, the Ashen Champion</h3><span class="tier t3">Elite · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>48</td><td>17</td><td>5</td><td>+2</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+4</td><td>+1</td><td>+4</td><td>0</td><td>+2</td><td>+3</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Greataxe +7, 1d12+7.</li><li>Cleave: when he drops a creature, he may make another attack against a different creature next to him.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Champion&#x27;s pride: if challenged to single combat, he accepts and his allies stand back.</li><li>War-chief Askra is his sister. If she is present, he has Strain on his first attack against her party.</li></ul></div>
+  <div class="blk"><b>Morale</b> Fearless · <b>Resistant</b> Fire</div>
+  <div class="blk"><b>Loot</b> Vhar&#x27;s greataxe (story item), Red Gold <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Rare. Could be turned back to Cinderhold&#x27;s side if Askra talks to him before raid night. Loot detail: Vhar&#x27;s greataxe (Rare: +1 damage, cleaves like his).</div><div class="brand">GM ONLY</div></div></div>
+<div class="sheet"><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>C</span></div></div>
+  <h2>Captain Hollis Grey</h2><div class="subtitle">Commander of the Free Companies</div>
+  <p class="desc">A tall, scarred mercenary in mismatched armor from a dozen campaigns.</p><p class="tell">Cynical, honest about money, respects courage.</p><div class="where">The Crimson Peaks</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>S</span></div></div>
+  <h2>Sister Marigold</h2><div class="subtitle">Healer of the war camp</div>
+  <p class="desc">A small, tough old woman in a blood-spattered apron with a sack of bandages.</p><p class="tell">Brisk, bossy, kind. Calls everyone &#x27;dearie&#x27;.</p><div class="where">The Crimson Peaks</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>M</span></div></div>
+  <h2>Marshal Odessa Graymantle</h2><div class="subtitle">The Guild&#x27;s field commander for the war</div>
+  <p class="desc">A tall, grey-braided woman in battered plate with a map case on her back.</p><p class="tell">Calm, decisive, remembers the name of every soldier.</p><div class="where">The Crimson Peaks</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>P</span></div></div>
+  <h2>Pockets</h2><div class="subtitle">Camp trader</div>
+  <p class="desc">A small, cheerful gnome in a coat of a hundred pockets, pulling a cart of everything.</p><p class="tell">Always selling, always cheerful, always has one more thing.</p><div class="where">The Crimson Peaks</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">FIGHT TEMPLATE</div>
+  <div class="art"><div class="emblem"><span>T</span></div></div>
+  <h2>Townsfolk (template)</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆<span class="off">◇◇◇◇◇</span></span></div><p class="desc">An ordinary person: a farmer, a clerk, a sailor, a shopkeeper.</p><p class="tell">They hesitate before they swing.</p><div class="where">Any town or village</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">FIGHT TEMPLATE</div>
+  <div class="art"><div class="emblem"><span>T</span></div></div>
+  <h2>Town guard (template)</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆<span class="off">◇◇◇◇</span></span></div><p class="desc">A guard in a padded jacket with a spear and a whistle.</p><p class="tell">A whistle, answered by another.</p><div class="where">Any town or village</div>
+  <div class="brand">EVERBOUND</div></div></div>
+<div class="sheet"><div class="card back">
+  <div class="gmhead"><h3>Marshal Odessa Graymantle</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> The Guild&#x27;s field commander for the war</div>
+  <div class="blk"><b>Wants</b> Every company in its place on raid night.</div>
+  <div class="blk"><b>Knows</b><ul><li>The Free Companies took Hand coin too.</li><li>Pockets is Ozzie&#x27;s cousin.</li></ul></div>
+  <div class="blk"><b>Appears in</b> The Muster (Act 4), The Sealgate Breach (Act 4)</div>
+  <div class="blk"><b>Stats</b> Fights as Captain (template)</div>
+  <div class="note">Secret: She was High Warden Venn&#x27;s rival for the Guild&#x27;s leadership, and still thinks she&#x27;d do it better.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Sister Marigold</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Healer of the war camp</div>
+  <div class="blk"><b>Wants</b> Fewer bodies on her tables.</div>
+  <div class="blk"><b>Knows</b><ul><li>The Wyrm breathes slower at night.</li><li>A deserter knows the Sealgate&#x27;s weak stone.</li></ul></div>
+  <div class="blk"><b>Appears in</b> Ash and Remembrance (Act 4)</div>
+  <div class="blk"><b>Stats</b> Fights as Temple priest (template)</div>
+  <div class="note">Secret: She was a Hand priestess forty years ago, and knows their rites.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Captain Hollis Grey</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Commander of the Free Companies</div>
+  <div class="blk"><b>Wants</b> To be paid, and to bring his people home.</div>
+  <div class="blk"><b>Knows</b><ul><li>Marigold was a Hand priestess.</li><li>The marshal wants Venn&#x27;s job.</li></ul></div>
+  <div class="blk"><b>Appears in</b> The Free Companies Choose (Act 4)</div>
+  <div class="blk"><b>Stats</b> Fights as Captain (template)</div>
+  <div class="note">Secret: He&#x27;s taken the Hand&#x27;s coin too, and will fight for whoever wins the tourney.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Town guard (template)</h3><span class="tier t1">Minion · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>11</td><td>14</td><td>5</td><td>+1</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+2</td><td>+1</td><td>+1</td><td>0</td><td>+1</td><td>0</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Spear +4, reach 2, 1d6+3.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Calls for help: each round the fight lasts in town, roll d6; on a 6 two more guards arrive.</li><li>Use for watchmen, militia and gate guards.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b> Whistle (story item) <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: a few silver; a whistle.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Townsfolk (template)</h3><span class="tier t1">Minion · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>8</td><td>11</td><td>5</td><td>+0</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Improvised weapon +2, 1d4+1.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Not a fighter: they flee or surrender after the first hit.</li><li>Use for commoners, servants and bystanders.</li></ul></div>
+  <div class="blk"><b>Morale</b> Skittish</div>
+  <div class="blk"><b>Loot</b>  <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: a few coppers.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Pockets</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Camp trader (sutler)</div>
+  <div class="blk"><b>Wants</b> To survive the war rich.</div>
+  <div class="blk"><b>Knows</b><ul><li>The marshal wants Venn&#x27;s job.</li><li>The Wyrm breathes slower at night.</li></ul></div>
+  <div class="blk"><b>Stats</b> Fights as Townsfolk (template)</div>
+  <div class="note">Secret: He&#x27;s Ozzie Pennywhistle&#x27;s cousin, and sells the same &#x27;magic&#x27; teapots.</div><div class="brand">GM ONLY</div></div></div>
+<div class="sheet"><div class="card front creature">
+  <div class="kind">FIGHT TEMPLATE</div>
+  <div class="art"><div class="emblem"><span>T</span></div></div>
+  <h2>Thug (template)</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆<span class="off">◇◇◇◇</span></span></div><p class="desc">A hired bruiser with a cudgel and no interest in why.</p><p class="tell">Knuckles cracking.</p><div class="where">Back alleys and roads</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">FIGHT TEMPLATE</div>
+  <div class="art"><div class="emblem"><span>S</span></div></div>
+  <h2>Scout (template)</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆<span class="off">◇◇◇</span></span></div><p class="desc">A ranger or hunter, light on their feet, with a bow and a good knife.</p><p class="tell">You never see them until they want you to.</p><div class="where">Anywhere wild</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">FIGHT TEMPLATE</div>
+  <div class="art"><div class="emblem"><span>V</span></div></div>
+  <h2>Veteran (template)</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆<span class="off">◇◇◇</span></span></div><p class="desc">An old soldier with a scarred shield and a steady hand.</p><p class="tell">They square up to you without hurrying.</p><div class="where">Guild halls, garrisons and taverns</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">FIGHT TEMPLATE</div>
+  <div class="art"><div class="emblem"><span>H</span></div></div>
+  <h2>Hedge mage (template)</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆<span class="off">◇◇◇</span></span></div><p class="desc">A spellcaster with ink-stained fingers and a satchel of reagents.</p><p class="tell">The air smells of ozone.</p><div class="where">Towers, libraries, back rooms</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">FIGHT TEMPLATE</div>
+  <div class="art"><div class="emblem"><span>T</span></div></div>
+  <h2>Temple priest (template)</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆<span class="off">◇◇◇</span></span></div><p class="desc">A priest with a holy symbol and a mace, kinder than they look.</p><p class="tell">A prayer under the breath.</p><div class="where">Temples and shrines</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">FIGHT TEMPLATE</div>
+  <div class="art"><div class="emblem"><span>D</span></div></div>
+  <h2>Duelist (template)</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆◆<span class="off">◇◇</span></span></div><p class="desc">A fencer in good clothes, who has killed men over insults.</p><p class="tell">A slight bow, and a hand on the hilt.</p><div class="where">Noble houses and duelling rings</div>
+  <div class="brand">EVERBOUND</div></div></div>
+<div class="sheet"><div class="card back">
+  <div class="gmhead"><h3>Veteran (template)</h3><span class="tier t2">Standard · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>28</td><td>16</td><td>5</td><td>+1</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+3</td><td>+1</td><td>+3</td><td>0</td><td>+2</td><td>+1</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Longsword +5, 1d8+4.</li><li>Shield bash (quick action, recharge 5-6): the target Resists Might vs 13 or falls Prone.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Steady: can&#x27;t be made Frightened.</li><li>Use for sergeants, knights&#x27; squires, mercenaries and retired adventurers.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b> Campaign medal (story item) <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: a few silver; a campaign medal.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Scout (template)</h3><span class="tier t2">Standard · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>24</td><td>14</td><td>7</td><td>+4</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+1</td><td>+4</td><td>+1</td><td>+1</td><td>+3</td><td>0</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Bow +5, range 16, 1d8+4.</li><li>Knife +5, 1d6+4.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Skirmisher: after attacking, may move 2 squares without provoking.</li><li>Use for rangers, hunters, spies and outriders.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b> Arrows (story item), Trail Rations <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: arrows.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Thug (template)</h3><span class="tier t1">Minion · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>12</td><td>12</td><td>5</td><td>+1</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+2</td><td>+1</td><td>+2</td><td>-1</td><td>0</td><td>0</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Cudgel +4, 1d6+3.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Paid by the job: offering more coin works (Persuasion vs 12).</li><li>Use for bandits, toughs and hired muscle.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b>  <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: a few silver.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Duelist (template)</h3><span class="tier t3">Elite · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>40</td><td>17</td><td>6</td><td>+4</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+2</td><td>+4</td><td>+2</td><td>+1</td><td>+3</td><td>+3</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Rapier: two attacks +7, 1d8+5.</li><li>Parry (reaction): +3 Guard against one melee attack.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Duelling rules: fights one opponent at a time if it can.</li><li>Use for noble champions, Hand assassins and rival adventurers.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b> Light weapon, Traveler&#x27;s Cloak <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: a fine rapier; good clothes; gold.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Temple priest (template)</h3><span class="tier t2">Standard · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>24</td><td>15</td><td>5</td><td>+0</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+1</td><td>0</td><td>+2</td><td>+1</td><td>+3</td><td>+2</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Mace +5, 1d8+3.</li><li>Mend (action, twice per fight): an ally within 6 squares heals 2d6+2.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Sanctuary: it won&#x27;t fight inside its own temple unless attacked first.</li><li>Use for priests, healers and Hand chaplains.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b> Holy Symbol, Healing Draught <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: a holy symbol; a healing draught.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Hedge mage (template)</h3><span class="tier t2">Standard · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>22</td><td>13</td><td>5</td><td>+2</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>-1</td><td>+2</td><td>0</td><td>+3</td><td>+2</td><td>+1</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Bolt +5, range 12, 1d8+4 (fire, frost or lightning).</li><li>Ward (quick action, once per fight): +3 Guard until its next turn.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Fragile: it surrenders if it drops below half HP and can&#x27;t flee.</li><li>Use for scholars, cultist casters and travelling magicians.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b> Glimmer Dust, Scroll of Sending <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: a spell scroll (Uncommon).</div><div class="brand">GM ONLY</div></div></div>
+<div class="sheet"><div class="card front creature">
+  <div class="kind">FIGHT TEMPLATE</div>
+  <div class="art"><div class="emblem"><span>C</span></div></div>
+  <h2>Captain (template)</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆◆<span class="off">◇◇</span></span></div><p class="desc">A commander in good armor, with a loud voice and soldiers who listen to it.</p><p class="tell">Orders shouted, and people move.</p><div class="where">Garrisons, ships and war camps</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">FIGHT TEMPLATE</div>
+  <div class="art"><div class="emblem"><span>M</span></div></div>
+  <h2>Master mage (template)</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆◆◆<span class="off">◇</span></span></div><p class="desc">A mage of real power, calm and dangerous.</p><p class="tell">Your torches gutter, all at once.</p><div class="where">Towers and great houses</div>
+  <div class="brand">EVERBOUND</div></div><div class="card ref player"><div class="kind">CRAFTING REFERENCE</div><h2>Gathering &amp; harvest</h2><h3>Checks</h3><p><strong>Mining</strong> Craft</p><p><strong>Herbalism</strong> Medicine or Survival</p><p><strong>Skinning</strong> Survival</p><p><strong>Fishing</strong> Survival</p><p><strong>Salvaging</strong> Investigation</p><h3>Spots and gathering tiers</h3><p><strong>Spot DC</strong> Set by the material: Common 10 · Uncommon 13 · Rare 16.</p><p><strong>Your skill 1–3</strong> +1 to the check. Best material: Common.</p><p><strong>Your skill 4–6</strong> +2 to the check. Best material: Uncommon.</p><p><strong>Your skill 7–10</strong> +3 to the check. Best material: Rare.</p><h3>After a fight</h3><p><strong></strong> At wrap-up, each adventurer can take one eligible material from the loot list of one creature. Use the material&#x27;s gathering role and your tier in it. Each creature can be harvested once. Harvest adds to the usual loot. Epic and Legendary materials drop only.</p><div class="brand">EVERBOUND</div></div><div class="card ref player"><div class="kind">CRAFTING REFERENCE</div><h2>Quick crafts &amp; quality</h2><h3>One per adventurer per Breather</h3><p><strong></strong> Roll Craft against the listed DC. Specialists get +2. Quick crafts are Common, with no quality roll or profession XP.</p><h3>Quick crafts</h3><p><strong>Camp meal · Cooking 10</strong> 1 Wild Game + 1 other food material. Well Fed for up to 4.</p><p><strong>Field draught · Alchemy 12</strong> 3 Moonpetal + 1 Marsh Water. Healing Draught. Failure costs 1 Moonpetal.</p><p><strong>Field remedy · Alchemy 12</strong> 2 of any herb. Antidote.</p><p><strong>Field repair · matching craft 12</strong> 1 Iron Ingot, Cured Leather or Glimmer Dust. Restore 1 durability, or 2 on 17+. A Broken piece returns to 1. Once per item per session.</p><p><strong>Quick snare · Leatherworking 10</strong> 1 Cured Leather. One Snare Kit (one use).</p><p><strong>Hone the edge · Blacksmithing 10</strong> 1 Coal. One ally&#x27;s weapon deals +1 damage next fight.</p><p><strong>Tune a focus · Artificing 12</strong> 1 Glimmer Dust. One ally gets Edge on their first spell attack next fight.</p><div class="brand">EVERBOUND</div></div><div class="card"></div><div class="card"></div></div>
+<div class="sheet"><div class="card ref gm"><div class="kind">CRAFTING REFERENCE</div><h2>Gathering &amp; harvest</h2><h3>Resolving a spot</h3><p><strong>Haul</strong> Success gives 1d3, plus one per 5 over DC. Failure gives one.</p><p><strong>Specialization tie</strong> +2 to check, +1 per haul and ×1.5 gathering XP.</p><p><strong>Limits</strong> One spot per adventurer per scene. A spot runs dry after three hauls.</p><p><strong>Natural 1</strong> Roll the region&#x27;s encounter table for the noise.</p><h3>Who can harvest</h3><p><strong>Skinning</strong> Beasts.</p><p><strong>Mining</strong> Stone creatures.</p><p><strong>Herbalism</strong> Plants and fungus.</p><p><strong>Salvaging</strong> Constructs, undead gear and Hand fighters&#x27; kit.</p><h3>Wrap-up</h3><p><strong></strong> At wrap-up, each adventurer can take one eligible material from the loot list of one creature. Use the material&#x27;s gathering role and your tier in it. Each creature can be harvested once. Harvest adds to the usual loot. Epic and Legendary materials drop only.</p><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Master mage (template)</h3><span class="tier t3">Elite · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>40</td><td>15</td><td>5</td><td>+3</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>-1</td><td>+2</td><td>+1</td><td>+4</td><td>+3</td><td>+2</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Arcane blast +7, range 12, 2d8+4 (fire, frost or lightning).</li><li>Blink (quick action, recharge 5-6): teleport 6 squares.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Countermagic (reaction, once per fight): cancel one spell cast within 12 squares.</li><li>Use for lorekeepers, court mages and the Hand&#x27;s sorcerers. Rarely fights to the death.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b> Glimmer Dust, Spellbook (story item) <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: a spellbook (Rare).</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Captain (template)</h3><span class="tier t3">Elite · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>44</td><td>16</td><td>5</td><td>+2</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+3</td><td>+2</td><td>+3</td><td>+1</td><td>+2</td><td>+3</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Sword +6, 1d10+6.</li><li>Command (quick action): one ally within 6 squares moves 2 squares or makes an attack.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Leader: while the captain stands, its allies check morale at -2.</li><li>Use for ship captains, guard captains, outlaw chiefs and war leaders.</li></ul></div>
+  <div class="blk"><b>Morale</b> Fearless near its soldiers</div>
+  <div class="blk"><b>Loot</b> Signet (story item) <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: gold; a signet.</div><div class="brand">GM ONLY</div></div><div class="card"></div><div class="card"></div><div class="card ref gm"><div class="kind">CRAFTING REFERENCE</div><h2>Quick crafts &amp; quality</h2><h3>Quick craft at the table</h3><p><strong></strong> Spend ingredients from the Pack. For field repair, use Blacksmithing with Iron Ingot, Leatherworking with Cured Leather, or Artificing with Glimmer Dust, matching the item. A failed field draught still spends 1 Moonpetal.</p><h3>Website gear quality</h3><p><strong>Total</strong> d100 + 5 per skill level above the recipe. Skill bonus capped at +25.</p><p><strong>One optional catalyst</strong> Essence: +5 Uncommon, +10 Rare, +15 Epic. A Wyrm Scale adds +30.</p><p><strong>Rarity bands</strong> 1–75 Common · 76–95 Uncommon · 96–110 Rare · 111–125 Epic · 126+ Legendary.</p><p><strong>Ceiling</strong> Novice: Rare. Journeyman: Epic. Master: Epic, or Legendary with a Legendary catalyst.</p><p><strong>Push the forge</strong> One reroll at +10. Keep the new result. A raw 1–15 ruins the craft.</p><div class="brand">GM ONLY</div></div></div></body></html>

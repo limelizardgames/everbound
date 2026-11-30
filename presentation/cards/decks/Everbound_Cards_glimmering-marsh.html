@@ -1,0 +1,484 @@
+<!doctype html><html><head><meta charset='utf-8'><title>Everbound Cards · The Glimmering Marsh</title><style>
+@page { size: letter; margin: 0.35in 0.125in; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: "Liberation Sans", "DejaVu Sans", Arial, sans-serif; color: #231a2b; }
+.help { max-width: 7.8in; margin: 0 auto 12pt; font-size: 10pt; border: 1px solid #d9d2c7; padding: 8pt 12pt; background: #fbf8f2; }
+@media print { .help { display: none; } }
+.sheet { display: grid; grid-template-columns: repeat(3, 2.75in); grid-auto-rows: 4.75in; gap: 0; width: 8.25in; margin: 0 auto; page-break-after: always; }
+.card { position: relative; width: 2.75in; height: 4.75in; padding: 0.16in; border: 1px dashed #c9bfb2; overflow: hidden; }
+.front { background: linear-gradient(#fbf8f2, #f1e9dc); display: flex; flex-direction: column; }
+.front.npc { background: linear-gradient(#f6f8fb, #e6ebf2); }
+.kind { font-size: 6.5pt; letter-spacing: .25em; color: #9a7420; font-weight: 700; }
+.art { height: 1.9in; margin: 5pt 0 6pt; border: 1px solid #d9d2c7; border-radius: 4pt; overflow: hidden; background: #efe8df; display: flex; align-items: center; justify-content: center; }
+.art img { width: 100%; height: 100%; object-fit: cover; }
+.emblem { width: 1.1in; height: 1.1in; border-radius: 50%; border: 2px solid #9a7420; display: flex; align-items: center; justify-content: center; background: radial-gradient(#fff9ee, #e8dcc8); }
+.emblem span { font-family: "Liberation Serif", Georgia, serif; font-size: 40pt; color: #4a1d3f; }
+.front h2 { font-family: "Liberation Serif", Georgia, serif; font-size: 15pt; color: #4a1d3f; margin: 0; line-height: 1.1; }
+.subtitle { font-size: 8pt; font-style: italic; color: #6a6170; margin-bottom: 3pt; }
+.danger { font-size: 9pt; color: #8a2b2b; letter-spacing: 1pt; margin-bottom: 3pt; }
+.pips .off { color: #c9bfb2; }
+.desc { font-family: "Liberation Serif", Georgia, serif; font-size: 9pt; line-height: 1.3; margin: 2pt 0 4pt; }
+.tell { font-size: 7.6pt; color: #3b3040; border-left: 2px solid #9a7420; padding-left: 5pt; margin: 2pt 0; font-style: italic; }
+.where { margin-top: auto; font-size: 7pt; color: #6a6170; }
+.brand { position: absolute; bottom: 0.08in; right: 0.16in; font-size: 5.5pt; letter-spacing: .3em; color: #b8ad9e; }
+.back { background: #fff; font-size: 7.8pt; line-height: 1.3; }
+.gmhead { display: flex; justify-content: space-between; align-items: baseline; border-bottom: 1.5px solid #4a1d3f; margin-bottom: 4pt; }
+.gmhead h3 { margin: 0; font-size: 11pt; color: #4a1d3f; }
+.tier { font-size: 6.5pt; font-weight: 700; padding: 1pt 4pt; border-radius: 3pt; color: #fff; background: #6a6170; }
+.tier.t0 { background: #8d8478; } .tier.t1 { background: #4f7a4f; } .tier.t2 { background: #3d6a8f; }
+.tier.t3 { background: #6b3f8f; } .tier.t4 { background: #a3631d; } .tier.t5 { background: #8a2b2b; } .tier.npc { background: #4a1d3f; }
+table { width: 100%; border-collapse: collapse; margin: 0 0 4pt; text-align: center; }
+th { font-size: 5.8pt; color: #6a6170; font-weight: 700; } td { font-size: 8.5pt; font-weight: 700; border-top: 1px solid #e3dcd2; }
+.res td { font-size: 7.5pt; }
+.blk { margin: 0 0 3.5pt; } .blk b { color: #4a1d3f; }
+.blk ul { margin: 1pt 0 0 10pt; padding: 0; } .blk li { margin: 0 0 1pt; }
+.hint { color: #8d8478; font-size: 6pt; }
+.note { margin-top: 3pt; padding: 3pt 5pt; background: #fbf8f2; border-left: 2px solid #9a7420; font-style: italic; }
+
+.regional .front.npc .art { height: 1.58in; flex-shrink: 0; }
+.regional .back { font-size: 7.8pt; line-height: 1.25; }
+.regional .brand { bottom: 0.06in; }
+.regional .ref { background: linear-gradient(#faf7ed, #f0e8d7); }
+.regional .ref h2 { font: bold 14pt Georgia, serif; color: #4a1d3f; margin: 4pt 0 7pt; }
+.regional .ref h3 { font: bold 8.7pt Arial, sans-serif; color: #4a1d3f; margin: 5pt 0 2pt;
+  padding-bottom: 1.5pt; border-bottom: 1px solid #c7a970; }
+.regional .ref p { font-size: 8.2pt; line-height: 1.23; margin: 0 0 3pt; }
+.regional .ref strong { color: #4a1d3f; }
+</style></head><body class="regional"><div class="help"><b>Everbound cards · The Glimmering Marsh</b> · 38 cards. Print on US Letter at <b>100% scale</b>, <b>double-sided, flip on long edge</b>. Pages alternate: player sides, then the matching GM sides (already mirrored). Cut on the dashed lines. Crafting references include player rules; GM sides stay behind the screen.</div><div class="sheet"><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/giant-rabbit.jpg" alt=""></div>
+  <h2>Giant Rabbit</h2><div class="subtitle">Herb-bed raider</div>
+  <div class="danger"><span class="pips" title="Danger">◆<span class="off">◇◇◇◇◇</span></span></div><p class="desc">A rabbit the size of a sheepdog, nose twitching, sitting in the middle of the moonpetal patch as if it owns it.</p><p class="tell">It keeps sniffing toward your pack. Whatever you&#x27;re carrying smells like grain.</p><div class="where">Edge of Silverfen</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/lantern-newt.jpg" alt=""></div>
+  <h2>Lantern newt</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆<span class="off">◇◇◇◇◇</span></span></div><p class="desc">Amber lights rise and fall among the reeds. Look closely and each light is the throat of a calling newt.</p><div class="where">Silverfen reed beds</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/silverfen-slime.jpg" alt=""></div>
+  <h2>Silverfen Slime</h2><div class="subtitle">Marsh ooze</div>
+  <div class="danger"><span class="pips" title="Danger">◆<span class="off">◇◇◇◇◇</span></span></div><p class="desc">A puddle that isn&#x27;t quite a puddle, faintly silver, sliding uphill toward the warmth of your boots.</p><p class="tell">Sour-smelling runoff slides through it without leaving a mark.</p><div class="where">The Glimmering Marsh</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/bog-leech.jpg" alt=""></div>
+  <h2>Bog leech</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆<span class="off">◇◇◇◇</span></span></div><p class="desc">A leech as long as a forearm, striped like a wasp.</p><p class="tell">The water around your boots goes still.</p><div class="where">Every warm, shallow pool in the marsh</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/drowned-pilgrim.jpg" alt=""></div>
+  <h2>Drowned pilgrim</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆<span class="off">◇◇◇◇</span></span></div><p class="desc">A pilgrim in a waterlogged habit, still walking toward a shrine that sank a century ago.</p><p class="tell">It hums the same three notes of a hymn.</p><div class="where">The flooded road to the Sunken Abbey</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/fenwisp.jpg" alt=""></div>
+  <h2>Fenwisp</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆<span class="off">◇◇◇◇</span></span></div><p class="desc">A pale light over dark water, swinging like a lantern in an invisible hand.</p><p class="tell">It always stops above the deepest water.</p><div class="where">Deep pools of the Glimmering Marsh</div>
+  <div class="brand">EVERBOUND</div></div></div>
+<div class="sheet"><div class="card back">
+  <div class="gmhead"><h3>Silverfen Slime</h3><span class="tier t0">Critter · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>3</td><td>9</td><td>2</td><td>−2</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>0</td><td>−2</td><td>+2</td><td>−3</td><td>−2</td><td>−3</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Splash +2, 1 acid.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Seeps through gaps as narrow as a finger.</li><li>Its puddle ripples just before it moves.</li></ul></div>
+  <div class="blk"><b>Morale</b> Fearless (mindless) · <b>Resistant</b> Acid (proposed)</div>
+  <div class="blk"><b>Loot</b> Marsh Water <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">A gentle first fight: it&#x27;s slow and almost harmless.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Lantern newt</h3><span class="tier t0">Critter · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>3</td><td>10</td><td>4 swimming</td><td>+1</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>-2</td><td>+1</td><td>+1</td><td>0</td><td>+1</td><td>-2</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Tail slap +2, 1 damage.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Moves 2 on land. Its throat lights up amber when it surfaces to breathe. A string of lights rising in place marks submerged footholds.</li></ul></div>
+  <div class="blk"><b>Morale</b> Skittish</div>
+  <div class="blk"><b>Loot</b> Marsh Water <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Giant Rabbit</h3><span class="tier t0">Critter · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>3</td><td>12</td><td>7</td><td>+3</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>0</td><td>+3</td><td>0</td><td>−2</td><td>+1</td><td>−2</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Kick +3, 1d4.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Bounds across one square of mud at normal cost.</li><li>A dropped handful of grain draws it clear of the herb bed.</li></ul></div>
+  <div class="blk"><b>Morale</b> Skittish</div>
+  <div class="blk"><b>Loot</b> Wild Game <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Critter pack: one quick round, then it scatters. Luring it off is as good as a fight.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Fenwisp</h3><span class="tier t1">Minion · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>10</td><td>14</td><td>6 flying</td><td>+3</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>-2</td><td>+3</td><td>0</td><td>+1</td><td>+2</td><td>0</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Cold touch +4, 1d6+3 frost.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Lure: a creature that starts its turn within 3 squares and can see the wisp Resists Insight vs 12 or moves 2 squares toward it, even into water.</li><li>Covering every light source nearby makes it lose interest.</li></ul></div>
+  <div class="blk"><b>Morale</b> Skittish · <b>Resistant</b> Frost</div>
+  <div class="blk"><b>Loot</b> Marsh Water, Glimmer Dust <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Drowned pilgrim</h3><span class="tier t1">Minion · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>11</td><td>13</td><td>4</td><td>-1</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+1</td><td>-1</td><td>+2</td><td>-2</td><td>+1</td><td>0</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Grasping hands +4, 1d6+3.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Lost: it only fights if you stand between it and the Abbey. Step aside and it walks on.</li><li>Finishing its hymn (Performance vs 12) lays it to rest.</li></ul></div>
+  <div class="blk"><b>Morale</b> Fearless (bound) · <b>Weak</b> Fire</div>
+  <div class="blk"><b>Loot</b> Pilgrim&#x27;s token (story item), Marsh Water <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: a pilgrim&#x27;s token.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Bog leech</h3><span class="tier t1">Minion · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>10</td><td>13</td><td>2, swim 5</td><td>+1</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>0</td><td>+1</td><td>+2</td><td>-3</td><td>0</td><td>-3</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Latch +4, 1d6+3. On a hit it stays attached: the target loses 2 HP at the start of each of its turns until someone uses an action to pull it off.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Salt or fire on it makes it drop off at once.</li><li>Leeches find the creature with the lowest HP first.</li></ul></div>
+  <div class="blk"><b>Morale</b> Fearless (mindless)</div>
+  <div class="blk"><b>Loot</b> Marsh Water, Leech Oil <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Render the oil from the leech for alchemy.</div><div class="brand">GM ONLY</div></div></div>
+<div class="sheet"><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/reed-crab.jpg" alt=""></div>
+  <h2>Reed crab</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆<span class="off">◇◇◇◇</span></span></div><p class="desc">A tuft of living reeds lifts out of the mud on a crab&#x27;s back. Its claw is wrapped around the ferry chain.</p><div class="where">Silverfen jetties</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/abbey-bellshade.jpg" alt=""></div>
+  <h2>Abbey bellshade</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆<span class="off">◇◇◇</span></span></div><p class="desc">A translucent attendant raises a handbell. The bell casts a dark shadow across the drowned stair.</p><div class="where">Sunken Abbey galleries after discovery</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/mirrorfin-eel.jpg" alt=""></div>
+  <h2>Mirrorfin eel</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆<span class="off">◇◇◇</span></span></div><p class="desc">A long silver shape slips beneath the reflected sky. As it turns, your reflection seems to lag behind.</p><p class="tell">Sparks travel along its fins without burning them.</p><div class="where">Silverfen crystal pools</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/spearbill-heron.jpg" alt=""></div>
+  <h2>Spearbill heron</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆<span class="off">◇◇◇</span></span></div><p class="desc">A grey heron taller than a man, with a beak like a fishing spear.</p><p class="tell">It stands so still you take it for a dead tree.</p><div class="where">The reed beds and crystal pools</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/grandmother-gulp.jpg" alt=""></div>
+  <h2>Grandmother Gulp</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆◆<span class="off">◇◇</span></span></div><p class="desc">A toad as big as a cottage, warty and ancient, with one milky eye and a stomach full of other people&#x27;s belongings.</p><p class="tell">Somewhere in the reeds, something croaks a note so low you feel it in your teeth.</p><div class="where">Anywhere wet, usually where something went missing</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/mire-lurker.jpg" alt=""></div>
+  <h2>Mire lurker</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆◆<span class="off">◇◇</span></span></div><p class="desc">A heap of weed and black mud that rises from the causeway, ribs of old boats sticking out of its back.</p><p class="tell">Bubbles rise in a straight line toward you before it surfaces.</p><div class="where">Sunken causeways of the Glimmering Marsh</div>
+  <div class="brand">EVERBOUND</div></div></div>
+<div class="sheet"><div class="card back">
+  <div class="gmhead"><h3>Mirrorfin eel</h3><span class="tier t2">Standard · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>17</td><td>13</td><td>2, swim 7</td><td>+3</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+1</td><td>+3</td><td>+1</td><td>0</td><td>+2</td><td>0</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Shock bite +4, 1d6+3 lightning.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Once per fight as an action, pulse through the water. Creatures in the same pool within 2 squares Resist Vigor vs 12 for half of 1d6 lightning, rounded down. Its mirrored fins flash before the pulse.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks · <b>Resistant</b> Lightning</div>
+  <div class="blk"><b>Loot</b> Marsh Water, Glimmer Dust <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Abbey bellshade</h3><span class="tier t2">Standard · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>18</td><td>12</td><td>5 hovering</td><td>+1</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>0</td><td>+1</td><td>+1</td><td>+2</td><td>+2</td><td>+2</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Toll +4, range 6, 1d6+3 sonic.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Instead, ring a warning at a listener within 6 squares. Insight Resist vs 12 or Frightened, repeating the same Resist at each turn&#x27;s end. Restoring its fallen handbell to the altar ends its hostility.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b> Glimmer Dust, a ceremonial focus in the flooded vestry <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Reed crab</h3><span class="tier t1">Minion · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>9</td><td>13</td><td>4, swim 4</td><td>0</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+2</td><td>0</td><td>+2</td><td>-2</td><td>+1</td><td>-1</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Pincer +4, 1d6+2.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Instead of attacking, clamp an adjacent loose object and hold it. An adjacent creature can use an action and Might vs 12 to free the object. The crab releases it when offered fish.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b> Marsh Water, light weapon from a snagged tackle bag <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Mire lurker</h3><span class="tier t3">Elite · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>45</td><td>14</td><td>4, swim 6</td><td>0</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+4</td><td>0</td><td>+4</td><td>-2</td><td>+1</td><td>0</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Mud fist +6, 1d8+8.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Drag under (once per fight, action): a creature it hit this turn Resists Might vs 14 or is Pinned and pulled 2 squares into deep water, taking 1d6 at the start of each of its turns until it escapes (Athletics vs 14).</li><li>Fire makes it pull back into the water for a turn.</li></ul></div>
+  <div class="blk"><b>Morale</b> Elite · <b>Weak</b> Fire · <b>Resistant</b> Lightning</div>
+  <div class="blk"><b>Loot</b> Marsh Water, Spell focus <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: a lost punt-pole focus tangled in its weed.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Grandmother Gulp</h3><span class="tier t3">Elite · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>48</td><td>14</td><td>5, swim 6</td><td>+0</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+3</td><td>0</td><td>+4</td><td>-1</td><td>+2</td><td>0</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Tongue +6, reach 4, 1d8+6, and the target is pulled next to her.</li><li>Gulp (action): a Pinned creature next to her is swallowed: Pinned and Exposed, 2d6 at the start of its turns. 10 damage from inside makes her spit them out.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Belly of treasures: when she drops, roll twice on the marsh loot and add one lost item from a recent quest.</li><li>Reedholm&#x27;s children leave her honey cakes; she has never eaten one of them.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b> Lost item from her belly (story item), Rough Hide <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Rare. Reeve Grusha Mudfoot thinks she&#x27;s a marsh spirit and would rather she was moved than killed. Loot detail: a lost item from her belly; toad-skin (Rare alchemy).</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Spearbill heron</h3><span class="tier t2">Standard · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>24</td><td>15</td><td>4, fly 8</td><td>+3</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+1</td><td>+3</td><td>+1</td><td>-2</td><td>+3</td><td>-1</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Spear-beak +5, 1d8+4, reach 2.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Strike and lift: after it hits, it may fly 4 squares without provoking.</li><li>Throwing it a fish gives Edge on the next Animal Handling check with it.</li></ul></div>
+  <div class="blk"><b>Morale</b> Skittish</div>
+  <div class="blk"><b>Loot</b> Heron Plume, Wild Game <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: heron plumes (Uncommon crafting).</div><div class="brand">GM ONLY</div></div></div>
+<div class="sheet"><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/peat-golem.jpg" alt=""></div>
+  <h2>Peat golem</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆◆<span class="off">◇◇</span></span></div><p class="desc">A heap of black peat and bog-oak roots in the shape of a giant, steaming gently.</p><p class="tell">The ground smells of smoke before it rises.</p><div class="where">The old peat cuttings east of Reedholm</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/mossback-ferry-beast.jpg" alt=""></div>
+  <h2>Mossback ferry beast</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆◆◆<span class="off">◇</span></span></div><p class="desc">The island beside the punt blinks. Beneath a broad shelf of moss, a turtle&#x27;s foreleg pulls against a rusty chain.</p><div class="where">Wide channels outside Silverfen</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/drowned-abbot.jpg" alt=""></div>
+  <h2>The Drowned Abbot</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆◆◆<span class="off">◇</span></span></div><p class="desc">The last abbot of the Tide in waterlogged vestments, a bell in one hand and the drowned stair at his back.</p><p class="tell">Every bell in the Abbey rings once before he moves.</p><div class="where">The Sunken Abbey</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><img src="../art/mother-wren.jpg" alt=""></div>
+  <h2>Mother Wren</h2><div class="subtitle">Village apothecary</div>
+  <p class="desc">A woman with damp cuffs folds clean cloth into a gathering basket.</p><div class="where">Silverfen</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>S</span></div></div>
+  <h2>Scholar Ines Varo</h2><div class="subtitle">Crystal scholar from Highmere</div>
+  <p class="desc">Young, sunburned, hair tied up with a pencil, waders and a satchel of instruments.</p><p class="tell">Brilliant, impatient, forgets to eat. Talks fast when excited.</p><div class="where">The Glasswater Pools</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>R</span></div></div>
+  <h2>Reeve Grusha Mudfoot</h2><div class="subtitle">Head of Reedholm</div>
+  <p class="desc">Huge, slow-moving, tusks capped with copper, a reed crown she pretends is a joke.</p><p class="tell">Calm and dry-witted. Makes visitors wait, then gives them her full attention.</p><div class="where">Reedholm</div>
+  <div class="brand">EVERBOUND</div></div></div>
+<div class="sheet"><div class="card back">
+  <div class="gmhead"><h3>The Drowned Abbot</h3><span class="tier t4">Boss · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>20 x players</td><td>15</td><td>4, swim 6</td><td>+1</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+2</td><td>0</td><td>+4</td><td>+2</td><td>+4</td><td>+3</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Bell staff +7, 1d10+5. Attacks once per two adventurers each turn (3: one, 4-5: two, 6: three).</li></ul></div><div class="blk"><b>Traits</b><ul><li>Low tide, high tide: at half HP, the Abbey floods. Mark the lowest third of the map. At the start of his next turn everyone there Resists Vigor vs 14 or takes 2d6 frost and has their move halved until the end of their next turn (half damage and full move on a success). This happens once.</li><li>He will stop fighting if someone shows him the Tide Sigil is safe in Highmere (a Guild letter or a sketch of the vault will do).</li></ul></div>
+  <div class="blk"><b>Morale</b> Fearless · <b>Weak</b> Lightning · <b>Resistant</b> Frost</div>
+  <div class="blk"><b>Loot</b> Spell focus, Glimmer Dust <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">A sad boss. Players who learn his story (Abbey records, Mother Wren) can end the fight with words. Loot detail: a ceremonial focus in the flooded vestry.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Mossback ferry beast</h3><span class="tier t4">Boss · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>23 x players</td><td>13</td><td>4, swim 6</td><td>0</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+4</td><td>0</td><td>+4</td><td>-2</td><td>+2</td><td>+1</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Shell shove +5, 1d10+3, reach 1.</li></ul></div><div class="blk"><b>Traits</b><ul><li>At half HP, this enormous turtle sinks its shell and marks a 2-by-3 area beside it. At the start of its next regular turn a surge strikes that area for 2d6 damage, Grace Resist vs 13 for half, rounded down. This happens once. It then takes its normal action. Use the Boss crowd rule.</li></ul></div>
+  <div class="blk"><b>Morale</b> Fearless</div>
+  <div class="blk"><b>Loot</b> Recovered shield, spell focus from the wreck beneath its resting place <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Peat golem</h3><span class="tier t3">Elite · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>46</td><td>14</td><td>4</td><td>-2</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+4</td><td>-2</td><td>+4</td><td>-3</td><td>0</td><td>-2</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Slam +6, 1d10+7.</li><li>Swallow (recharge 6): one Prone creature within reach is pulled inside: Pinned and Exposed, takes 2d6 at the start of its turns, escape vs 14.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Smoulders: fire damage against it is doubled, but if it drops to 0 HP while burning it bursts (2d6 fire to everyone within 2 squares).</li><li>Cutting its bog-oak heart-root (Guard 13, 10 HP, on its back) ends it at once.</li></ul></div>
+  <div class="blk"><b>Morale</b> Fearless (construct) · <b>Weak</b> Fire</div>
+  <div class="blk"><b>Loot</b> Bog Oak, Peat bricks (story item) <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: bog oak (Rare crafting); peat bricks.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Reeve Grusha Mudfoot</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Head of Reedholm (marsh orc)</div>
+  <div class="blk"><b>Wants</b> To keep Reedholm out of the Guild&#x27;s and the Hand&#x27;s business.</div>
+  <div class="blk"><b>Knows</b><ul><li>Urza is the real power in Reedholm.</li><li>A drifting punt has a Hand mark carved inside.</li><li>The Abbey bells rang twice last week.</li></ul></div>
+  <div class="blk"><b>Stats</b> Fights as Veteran (template)</div>
+  <div class="note">Secret: She pays Grandmother Gulp in honey cakes, and believes the toad keeps the flood away.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Scholar Ines Varo</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Crystal scholar from Highmere</div>
+  <div class="blk"><b>Wants</b> To prove the crystals can hold back the Wyrm&#x27;s fire.</div>
+  <div class="blk"><b>Knows</b><ul><li>A Hand messenger drowned in Mags&#x27;s traps.</li><li>The bog lights take a different route this year.</li><li>Peat golems walk in the old cuttings.</li></ul></div>
+  <div class="blk"><b>Appears in</b> The Crystal Ward (Act 3)</div>
+  <div class="blk"><b>Stats</b> Fights as Hedge mage (template)</div>
+  <div class="note">Secret: She&#x27;s been testing on herself, and her fingertips glow faintly at night.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Mother Wren</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Village apothecary</div>
+  <div class="blk"><b>Wants</b> Bring in moonpetal before the frost.</div>
+  <div class="blk"><b>Knows</b><ul><li>Moonpetal grows at the marsh edge. The lights take a different route.</li></ul></div>
+  <div class="blk"><b>Attitude</b> Patient with first-time gatherers.</div>
+  
+  <div class="blk"><b>Teaches: Alchemy to Journeyman. Test piece: Wren&#x27;s Marsh Remedy.</b></div><div class="brand">GM ONLY</div></div></div>
+<div class="sheet"><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>O</span></div></div>
+  <h2>Old Fennick Weedwhistle</h2><div class="subtitle">Marshfoot elder and punt-pilot</div>
+  <p class="desc">Tiny, ancient, a hat made of a woven eel-trap, a long pole always in hand.</p><p class="tell">Speaks in riddles he thinks are obvious. Laughs at his own jokes.</p><div class="where">Reedholm</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>B</span></div></div>
+  <h2>Brother Abel</h2><div class="subtitle">The last monk of the Abbey of the Tide, a hermit</div>
+  <p class="desc">A grey-bearded hermit in a patched habit, living in the Abbey&#x27;s dry bell tower.</p><p class="tell">Quiet, sad, polite. Prays aloud for the drowned every evening.</p><div class="where">The Sunken Abbey</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>M</span></div></div>
+  <h2>Mags the eel-wife</h2><div class="subtitle">Eel-fisher and Silverfen&#x27;s best guide</div>
+  <p class="desc">Weathered, missing two fingers, eel-skin boots, a pipe that&#x27;s never lit.</p><p class="tell">Blunt. Prices everything in eels. Trusts no one with clean boots.</p><div class="where">Silverfen</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>T</span></div></div>
+  <h2>Thessaly Moorcroft</h2><div class="subtitle">Keeper of the Crooked Heron inn</div>
+  <p class="desc">A tall, bony woman with a heron feather in her bun.</p><p class="tell">Dry humor, says less than she knows.</p><div class="where">Silverfen</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>D</span></div></div>
+  <h2>Dunstan Reed</h2><div class="subtitle">Apprentice scholar to Ines Varo</div>
+  <p class="desc">A nervous, gangly young man with ink on his nose.</p><p class="tell">Eager to please, terrified of eels.</p><div class="where">Silverfen</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>O</span></div></div>
+  <h2>Ollo Fenbuck</h2><div class="subtitle">Boatwright</div>
+  <p class="desc">Tiny, sawdust in his beard, a pencil behind each ear.</p><p class="tell">Cheerful, chatty, insults every boat he didn&#x27;t build.</p><div class="where">Reedholm</div>
+  <div class="brand">EVERBOUND</div></div></div>
+<div class="sheet"><div class="card back">
+  <div class="gmhead"><h3>Mags the eel-wife</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Eel-fisher and Silverfen&#x27;s best guide</div>
+  <div class="blk"><b>Wants</b> Someone to deal with the bog leeches eating her catch.</div>
+  <div class="blk"><b>Knows</b><ul><li>Ines Varo&#x27;s fingers glow at night.</li><li>The bog lights take a different route this year.</li><li>Grandmother Gulp ate a boat last month.</li></ul></div>
+  <div class="blk"><b>Stats</b> Fights as Scout (template)</div>
+  <div class="note">Secret: She found a Hand messenger drowned in her traps last month, and kept his letters.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Brother Abel</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> The last monk of the Abbey of the Tide, a hermit</div>
+  <div class="blk"><b>Wants</b> To lay the Drowned Abbot to rest without destroying him.</div>
+  <div class="blk"><b>Knows</b><ul><li>Ines Varo&#x27;s fingers glow at night.</li><li>Someone is stealing shards from the works.</li><li>The Sunken Abbey&#x27;s bells rang at high tide.</li></ul></div>
+  <div class="blk"><b>Appears in</b> The Drowned Abbot (Act 1)</div>
+  <div class="blk"><b>Stats</b> Fights as Temple priest (template)</div>
+  <div class="note">Secret: He gave the Tide Sigil to the Guild, and has regretted it ever since he heard the Hand wants it.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Old Fennick Weedwhistle</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Marshfoot elder and punt-pilot</div>
+  <div class="blk"><b>Wants</b> To see the Sunken Abbey&#x27;s bells ring once more before he dies.</div>
+  <div class="blk"><b>Knows</b><ul><li>Grandmother Gulp ate a boat last month.</li><li>Tipple sells crystal shards that aren&#x27;t his.</li><li>The crystals hum louder every month.</li></ul></div>
+  <div class="blk"><b>Stats</b> Fights as Townsfolk (template)</div>
+  <div class="note">Secret: He was a novice at the Abbey as a boy and fled the night it sank.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Ollo Fenbuck</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Boatwright (marshfoot halfling)</div>
+  <div class="blk"><b>Wants</b> To build the fastest punt in the marsh.</div>
+  <div class="blk"><b>Knows</b><ul><li>A drifting punt has a Hand mark carved inside.</li><li>Urza is the real power in Reedholm.</li><li>Someone is stealing shards from the works.</li></ul></div>
+  <div class="blk"><b>Stats</b> Fights as Townsfolk (template)</div>
+  <div class="note">Secret: He built the empty punt drifting in the reeds, for a Hand courier who paid in red gold.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Dunstan Reed</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Apprentice scholar to Ines Varo</div>
+  <div class="blk"><b>Wants</b> For Ines to notice his work.</div>
+  <div class="blk"><b>Knows</b><ul><li>Someone is stealing shards from the works.</li><li>The crystals hum louder every month.</li><li>The Sunken Abbey&#x27;s bells rang at high tide.</li></ul></div>
+  <div class="blk"><b>Stats</b> Fights as Hedge mage (template)</div>
+  <div class="note">Secret: He&#x27;s noticed her fingertips glow, and is trying to find a cure in secret.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Thessaly Moorcroft</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Keeper of the Crooked Heron inn</div>
+  <div class="blk"><b>Wants</b> Scholars who pay their bills.</div>
+  <div class="blk"><b>Knows</b><ul><li>A Hand messenger drowned in Mags&#x27;s traps.</li><li>The Abbey bells rang twice last week.</li><li>Tipple sells crystal shards that aren&#x27;t his.</li></ul></div>
+  <div class="blk"><b>Stats</b> Fights as Veteran (template)</div>
+  <div class="note">Secret: She used to be a Guild adventurer and left after a party died in the Sunken Abbey.</div><div class="brand">GM ONLY</div></div></div>
+<div class="sheet"><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>U</span></div></div>
+  <h2>Urza Bogtooth</h2><div class="subtitle">Marsh orc shaman</div>
+  <p class="desc">An old marsh orc woman with green-painted tusks and a staff hung with fish bones.</p><p class="tell">Cryptic, kind, speaks to the water before she speaks to you.</p><div class="where">Reedholm</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>T</span></div></div>
+  <h2>Tipple</h2><div class="subtitle">Trader at the floating market</div>
+  <p class="desc">A sharp-eyed marsh orc boy poling a raft piled with goods.</p><p class="tell">Haggles like his life depends on it.</p><div class="where">Reedholm</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">FIGHT TEMPLATE</div>
+  <div class="art"><div class="emblem"><span>T</span></div></div>
+  <h2>Townsfolk (template)</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆<span class="off">◇◇◇◇◇</span></span></div><p class="desc">An ordinary person: a farmer, a clerk, a sailor, a shopkeeper.</p><p class="tell">They hesitate before they swing.</p><div class="where">Any town or village</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">FIGHT TEMPLATE</div>
+  <div class="art"><div class="emblem"><span>T</span></div></div>
+  <h2>Town guard (template)</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆<span class="off">◇◇◇◇</span></span></div><p class="desc">A guard in a padded jacket with a spear and a whistle.</p><p class="tell">A whistle, answered by another.</p><div class="where">Any town or village</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">FIGHT TEMPLATE</div>
+  <div class="art"><div class="emblem"><span>T</span></div></div>
+  <h2>Thug (template)</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆<span class="off">◇◇◇◇</span></span></div><p class="desc">A hired bruiser with a cudgel and no interest in why.</p><p class="tell">Knuckles cracking.</p><div class="where">Back alleys and roads</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">FIGHT TEMPLATE</div>
+  <div class="art"><div class="emblem"><span>S</span></div></div>
+  <h2>Scout (template)</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆<span class="off">◇◇◇</span></span></div><p class="desc">A ranger or hunter, light on their feet, with a bow and a good knife.</p><p class="tell">You never see them until they want you to.</p><div class="where">Anywhere wild</div>
+  <div class="brand">EVERBOUND</div></div></div>
+<div class="sheet"><div class="card back">
+  <div class="gmhead"><h3>Townsfolk (template)</h3><span class="tier t1">Minion · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>8</td><td>11</td><td>5</td><td>+0</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Improvised weapon +2, 1d4+1.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Not a fighter: they flee or surrender after the first hit.</li><li>Use for commoners, servants and bystanders.</li></ul></div>
+  <div class="blk"><b>Morale</b> Skittish</div>
+  <div class="blk"><b>Loot</b>  <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: a few coppers.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Tipple</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Trader at the floating market</div>
+  <div class="blk"><b>Wants</b> To own two rafts, then three.</div>
+  <div class="blk"><b>Knows</b><ul><li>The Sunken Abbey&#x27;s bells rang at high tide.</li><li>Urza is the real power in Reedholm.</li><li>A Hand messenger drowned in Mags&#x27;s traps.</li></ul></div>
+  <div class="blk"><b>Stats</b> Fights as Townsfolk (template)</div>
+  <div class="note">Secret: He sells crystal shards stolen from Silverfen.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Urza Bogtooth</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Marsh orc shaman</div>
+  <div class="blk"><b>Wants</b> To keep the old marsh spirits fed and Grandmother Gulp happy.</div>
+  <div class="blk"><b>Knows</b><ul><li>Peat golems walk in the old cuttings.</li><li>Grandmother Gulp ate a boat last month.</li><li>The bog lights take a different route this year.</li></ul></div>
+  <div class="blk"><b>Stats</b> Fights as Temple priest (template)</div>
+  <div class="note">Secret: She is Reeve Grusha&#x27;s mother, and the real power in Reedholm.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Scout (template)</h3><span class="tier t2">Standard · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>24</td><td>14</td><td>7</td><td>+4</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+1</td><td>+4</td><td>+1</td><td>+1</td><td>+3</td><td>0</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Bow +5, range 16, 1d8+4.</li><li>Knife +5, 1d6+4.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Skirmisher: after attacking, may move 2 squares without provoking.</li><li>Use for rangers, hunters, spies and outriders.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b> Arrows (story item), Trail Rations <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: arrows.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Thug (template)</h3><span class="tier t1">Minion · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>12</td><td>12</td><td>5</td><td>+1</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+2</td><td>+1</td><td>+2</td><td>-1</td><td>0</td><td>0</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Cudgel +4, 1d6+3.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Paid by the job: offering more coin works (Persuasion vs 12).</li><li>Use for bandits, toughs and hired muscle.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b>  <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: a few silver.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Town guard (template)</h3><span class="tier t1">Minion · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>11</td><td>14</td><td>5</td><td>+1</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+2</td><td>+1</td><td>+1</td><td>0</td><td>+1</td><td>0</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Spear +4, reach 2, 1d6+3.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Calls for help: each round the fight lasts in town, roll d6; on a 6 two more guards arrive.</li><li>Use for watchmen, militia and gate guards.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b> Whistle (story item) <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: a few silver; a whistle.</div><div class="brand">GM ONLY</div></div></div>
+<div class="sheet"><div class="card front creature">
+  <div class="kind">FIGHT TEMPLATE</div>
+  <div class="art"><div class="emblem"><span>V</span></div></div>
+  <h2>Veteran (template)</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆<span class="off">◇◇◇</span></span></div><p class="desc">An old soldier with a scarred shield and a steady hand.</p><p class="tell">They square up to you without hurrying.</p><div class="where">Guild halls, garrisons and taverns</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">FIGHT TEMPLATE</div>
+  <div class="art"><div class="emblem"><span>H</span></div></div>
+  <h2>Hedge mage (template)</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆<span class="off">◇◇◇</span></span></div><p class="desc">A spellcaster with ink-stained fingers and a satchel of reagents.</p><p class="tell">The air smells of ozone.</p><div class="where">Towers, libraries, back rooms</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">FIGHT TEMPLATE</div>
+  <div class="art"><div class="emblem"><span>T</span></div></div>
+  <h2>Temple priest (template)</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆<span class="off">◇◇◇</span></span></div><p class="desc">A priest with a holy symbol and a mace, kinder than they look.</p><p class="tell">A prayer under the breath.</p><div class="where">Temples and shrines</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">FIGHT TEMPLATE</div>
+  <div class="art"><div class="emblem"><span>D</span></div></div>
+  <h2>Duelist (template)</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆◆<span class="off">◇◇</span></span></div><p class="desc">A fencer in good clothes, who has killed men over insults.</p><p class="tell">A slight bow, and a hand on the hilt.</p><div class="where">Noble houses and duelling rings</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">FIGHT TEMPLATE</div>
+  <div class="art"><div class="emblem"><span>C</span></div></div>
+  <h2>Captain (template)</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆◆<span class="off">◇◇</span></span></div><p class="desc">A commander in good armor, with a loud voice and soldiers who listen to it.</p><p class="tell">Orders shouted, and people move.</p><div class="where">Garrisons, ships and war camps</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">FIGHT TEMPLATE</div>
+  <div class="art"><div class="emblem"><span>M</span></div></div>
+  <h2>Master mage (template)</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆◆◆<span class="off">◇</span></span></div><p class="desc">A mage of real power, calm and dangerous.</p><p class="tell">Your torches gutter, all at once.</p><div class="where">Towers and great houses</div>
+  <div class="brand">EVERBOUND</div></div></div>
+<div class="sheet"><div class="card back">
+  <div class="gmhead"><h3>Temple priest (template)</h3><span class="tier t2">Standard · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>24</td><td>15</td><td>5</td><td>+0</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+1</td><td>0</td><td>+2</td><td>+1</td><td>+3</td><td>+2</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Mace +5, 1d8+3.</li><li>Mend (action, twice per fight): an ally within 6 squares heals 2d6+2.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Sanctuary: it won&#x27;t fight inside its own temple unless attacked first.</li><li>Use for priests, healers and Hand chaplains.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b> Holy Symbol, Healing Draught <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: a holy symbol; a healing draught.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Hedge mage (template)</h3><span class="tier t2">Standard · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>22</td><td>13</td><td>5</td><td>+2</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>-1</td><td>+2</td><td>0</td><td>+3</td><td>+2</td><td>+1</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Bolt +5, range 12, 1d8+4 (fire, frost or lightning).</li><li>Ward (quick action, once per fight): +3 Guard until its next turn.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Fragile: it surrenders if it drops below half HP and can&#x27;t flee.</li><li>Use for scholars, cultist casters and travelling magicians.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b> Glimmer Dust, Scroll of Sending <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: a spell scroll (Uncommon).</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Veteran (template)</h3><span class="tier t2">Standard · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>28</td><td>16</td><td>5</td><td>+1</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+3</td><td>+1</td><td>+3</td><td>0</td><td>+2</td><td>+1</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Longsword +5, 1d8+4.</li><li>Shield bash (quick action, recharge 5-6): the target Resists Might vs 13 or falls Prone.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Steady: can&#x27;t be made Frightened.</li><li>Use for sergeants, knights&#x27; squires, mercenaries and retired adventurers.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b> Campaign medal (story item) <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: a few silver; a campaign medal.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Master mage (template)</h3><span class="tier t3">Elite · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>40</td><td>15</td><td>5</td><td>+3</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>-1</td><td>+2</td><td>+1</td><td>+4</td><td>+3</td><td>+2</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Arcane blast +7, range 12, 2d8+4 (fire, frost or lightning).</li><li>Blink (quick action, recharge 5-6): teleport 6 squares.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Countermagic (reaction, once per fight): cancel one spell cast within 12 squares.</li><li>Use for lorekeepers, court mages and the Hand&#x27;s sorcerers. Rarely fights to the death.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b> Glimmer Dust, Spellbook (story item) <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: a spellbook (Rare).</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Captain (template)</h3><span class="tier t3">Elite · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>44</td><td>16</td><td>5</td><td>+2</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+3</td><td>+2</td><td>+3</td><td>+1</td><td>+2</td><td>+3</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Sword +6, 1d10+6.</li><li>Command (quick action): one ally within 6 squares moves 2 squares or makes an attack.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Leader: while the captain stands, its allies check morale at -2.</li><li>Use for ship captains, guard captains, outlaw chiefs and war leaders.</li></ul></div>
+  <div class="blk"><b>Morale</b> Fearless near its soldiers</div>
+  <div class="blk"><b>Loot</b> Signet (story item) <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: gold; a signet.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Duelist (template)</h3><span class="tier t3">Elite · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>40</td><td>17</td><td>6</td><td>+4</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+2</td><td>+4</td><td>+2</td><td>+1</td><td>+3</td><td>+3</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Rapier: two attacks +7, 1d8+5.</li><li>Parry (reaction): +3 Guard against one melee attack.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Duelling rules: fights one opponent at a time if it can.</li><li>Use for noble champions, Hand assassins and rival adventurers.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b> Light weapon, Traveler&#x27;s Cloak <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: a fine rapier; good clothes; gold.</div><div class="brand">GM ONLY</div></div></div>
+<div class="sheet"><div class="card ref player"><div class="kind">CRAFTING REFERENCE</div><h2>Gathering &amp; harvest</h2><h3>Checks</h3><p><strong>Mining</strong> Craft</p><p><strong>Herbalism</strong> Medicine or Survival</p><p><strong>Skinning</strong> Survival</p><p><strong>Fishing</strong> Survival</p><p><strong>Salvaging</strong> Investigation</p><h3>Spots and gathering tiers</h3><p><strong>Spot DC</strong> Set by the material: Common 10 · Uncommon 13 · Rare 16.</p><p><strong>Your skill 1–3</strong> +1 to the check. Best material: Common.</p><p><strong>Your skill 4–6</strong> +2 to the check. Best material: Uncommon.</p><p><strong>Your skill 7–10</strong> +3 to the check. Best material: Rare.</p><h3>After a fight</h3><p><strong></strong> At wrap-up, each adventurer can take one eligible material from the loot list of one creature. Use the material&#x27;s gathering role and your tier in it. Each creature can be harvested once. Harvest adds to the usual loot. Epic and Legendary materials drop only.</p><div class="brand">EVERBOUND</div></div><div class="card ref player"><div class="kind">CRAFTING REFERENCE</div><h2>Quick crafts &amp; quality</h2><h3>One per adventurer per Breather</h3><p><strong></strong> Roll Craft against the listed DC. Specialists get +2. Quick crafts are Common, with no quality roll or profession XP.</p><h3>Quick crafts</h3><p><strong>Camp meal · Cooking 10</strong> 1 Wild Game + 1 other food material. Well Fed for up to 4.</p><p><strong>Field draught · Alchemy 12</strong> 3 Moonpetal + 1 Marsh Water. Healing Draught. Failure costs 1 Moonpetal.</p><p><strong>Field remedy · Alchemy 12</strong> 2 of any herb. Antidote.</p><p><strong>Field repair · matching craft 12</strong> 1 Iron Ingot, Cured Leather or Glimmer Dust. Restore 1 durability, or 2 on 17+. A Broken piece returns to 1. Once per item per session.</p><p><strong>Quick snare · Leatherworking 10</strong> 1 Cured Leather. One Snare Kit (one use).</p><p><strong>Hone the edge · Blacksmithing 10</strong> 1 Coal. One ally&#x27;s weapon deals +1 damage next fight.</p><p><strong>Tune a focus · Artificing 12</strong> 1 Glimmer Dust. One ally gets Edge on their first spell attack next fight.</p><div class="brand">EVERBOUND</div></div><div class="card"></div><div class="card"></div><div class="card"></div><div class="card"></div></div>
+<div class="sheet"><div class="card"></div><div class="card ref gm"><div class="kind">CRAFTING REFERENCE</div><h2>Quick crafts &amp; quality</h2><h3>Quick craft at the table</h3><p><strong></strong> Spend ingredients from the Pack. For field repair, use Blacksmithing with Iron Ingot, Leatherworking with Cured Leather, or Artificing with Glimmer Dust, matching the item. A failed field draught still spends 1 Moonpetal.</p><h3>Website gear quality</h3><p><strong>Total</strong> d100 + 5 per skill level above the recipe. Skill bonus capped at +25.</p><p><strong>One optional catalyst</strong> Essence: +5 Uncommon, +10 Rare, +15 Epic. A Wyrm Scale adds +30.</p><p><strong>Rarity bands</strong> 1–75 Common · 76–95 Uncommon · 96–110 Rare · 111–125 Epic · 126+ Legendary.</p><p><strong>Ceiling</strong> Novice: Rare. Journeyman: Epic. Master: Epic, or Legendary with a Legendary catalyst.</p><p><strong>Push the forge</strong> One reroll at +10. Keep the new result. A raw 1–15 ruins the craft.</p><div class="brand">GM ONLY</div></div><div class="card ref gm"><div class="kind">CRAFTING REFERENCE</div><h2>Gathering &amp; harvest</h2><h3>Resolving a spot</h3><p><strong>Haul</strong> Success gives 1d3, plus one per 5 over DC. Failure gives one.</p><p><strong>Specialization tie</strong> +2 to check, +1 per haul and ×1.5 gathering XP.</p><p><strong>Limits</strong> One spot per adventurer per scene. A spot runs dry after three hauls.</p><p><strong>Natural 1</strong> Roll the region&#x27;s encounter table for the noise.</p><h3>Who can harvest</h3><p><strong>Skinning</strong> Beasts.</p><p><strong>Mining</strong> Stone creatures.</p><p><strong>Herbalism</strong> Plants and fungus.</p><p><strong>Salvaging</strong> Constructs, undead gear and Hand fighters&#x27; kit.</p><h3>Wrap-up</h3><p><strong></strong> At wrap-up, each adventurer can take one eligible material from the loot list of one creature. Use the material&#x27;s gathering role and your tier in it. Each creature can be harvested once. Harvest adds to the usual loot. Epic and Legendary materials drop only.</p><div class="brand">GM ONLY</div></div><div class="card"></div><div class="card"></div><div class="card"></div></div></body></html>

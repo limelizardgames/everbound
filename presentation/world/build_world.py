@@ -39,7 +39,7 @@ BUDGET = {"gentle": 4, "moderate": 8, "hard": 10, "deadly": 12}
 
 
 def load_cards():
-    cards = json.loads((ROOT / "presentation" / "cards" / "cards.json").read_text())["cards"]
+    cards = json.loads((ROOT / "presentation" / "cards" / "cards.json").read_text(encoding="utf-8"))["cards"]
     return {c["id"]: c for c in cards}
 
 
@@ -180,9 +180,9 @@ def main():
              "acts": ACTS, "flags": WORLD_FLAGS, "regions": regions_out, "places": PLACES, "quests": QUESTS,
              "creatures": CREATURES, "events": EVENTS, "board": board, "npcs": NPCS,
              "encounters": {"sights": SIGHTS, "rares": rares}, "settlements": SETTLEMENTS}
-    (HERE / "world.json").write_text(json.dumps(world, indent=1, ensure_ascii=False))
-    (HERE / "world_creatures.json").write_text(json.dumps({"_format": "Same card format as presentation/cards/cards.json. Draft, v0.3 level-1 numbers.", "cards": CREATURES}, indent=1, ensure_ascii=False))
-    (ROOT / "supabase" / "world_season1.sql").write_text(sql(world))
+    (HERE / "world.json").write_text(json.dumps(world, indent=1, ensure_ascii=False), encoding="utf-8")
+    (HERE / "world_creatures.json").write_text(json.dumps({"_format": "Same card format as presentation/cards/cards.json. Draft, v0.3 level-1 numbers.", "cards": CREATURES}, indent=1, ensure_ascii=False), encoding="utf-8")
+    (ROOT / "supabase" / "world_season1.sql").write_text(sql(world), encoding="utf-8")
 
     print(f"{len(REGIONS)} regions · {len(PLACES)} places ({sum(not p['existing'] for p in PLACES)} new) · "
           f"{len(QUESTS)} quests ({sum(q['status'] == 'scripted' for q in QUESTS)} scripted, {sum(q['sessions'] for q in QUESTS)} sessions) · "

@@ -1,0 +1,883 @@
+<!doctype html><html><head><meta charset='utf-8'><title>Everbound Cards · The Heartlands</title><style>
+@page { size: letter; margin: 0.35in 0.125in; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: "Liberation Sans", "DejaVu Sans", Arial, sans-serif; color: #231a2b; }
+.help { max-width: 7.8in; margin: 0 auto 12pt; font-size: 10pt; border: 1px solid #d9d2c7; padding: 8pt 12pt; background: #fbf8f2; }
+@media print { .help { display: none; } }
+.sheet { display: grid; grid-template-columns: repeat(3, 2.75in); grid-auto-rows: 4.75in; gap: 0; width: 8.25in; margin: 0 auto; page-break-after: always; }
+.card { position: relative; width: 2.75in; height: 4.75in; padding: 0.16in; border: 1px dashed #c9bfb2; overflow: hidden; }
+.front { background: linear-gradient(#fbf8f2, #f1e9dc); display: flex; flex-direction: column; }
+.front.npc { background: linear-gradient(#f6f8fb, #e6ebf2); }
+.kind { font-size: 6.5pt; letter-spacing: .25em; color: #9a7420; font-weight: 700; }
+.art { height: 1.9in; margin: 5pt 0 6pt; border: 1px solid #d9d2c7; border-radius: 4pt; overflow: hidden; background: #efe8df; display: flex; align-items: center; justify-content: center; }
+.art img { width: 100%; height: 100%; object-fit: cover; }
+.emblem { width: 1.1in; height: 1.1in; border-radius: 50%; border: 2px solid #9a7420; display: flex; align-items: center; justify-content: center; background: radial-gradient(#fff9ee, #e8dcc8); }
+.emblem span { font-family: "Liberation Serif", Georgia, serif; font-size: 40pt; color: #4a1d3f; }
+.front h2 { font-family: "Liberation Serif", Georgia, serif; font-size: 15pt; color: #4a1d3f; margin: 0; line-height: 1.1; }
+.subtitle { font-size: 8pt; font-style: italic; color: #6a6170; margin-bottom: 3pt; }
+.danger { font-size: 9pt; color: #8a2b2b; letter-spacing: 1pt; margin-bottom: 3pt; }
+.pips .off { color: #c9bfb2; }
+.desc { font-family: "Liberation Serif", Georgia, serif; font-size: 9pt; line-height: 1.3; margin: 2pt 0 4pt; }
+.tell { font-size: 7.6pt; color: #3b3040; border-left: 2px solid #9a7420; padding-left: 5pt; margin: 2pt 0; font-style: italic; }
+.where { margin-top: auto; font-size: 7pt; color: #6a6170; }
+.brand { position: absolute; bottom: 0.08in; right: 0.16in; font-size: 5.5pt; letter-spacing: .3em; color: #b8ad9e; }
+.back { background: #fff; font-size: 7.8pt; line-height: 1.3; }
+.gmhead { display: flex; justify-content: space-between; align-items: baseline; border-bottom: 1.5px solid #4a1d3f; margin-bottom: 4pt; }
+.gmhead h3 { margin: 0; font-size: 11pt; color: #4a1d3f; }
+.tier { font-size: 6.5pt; font-weight: 700; padding: 1pt 4pt; border-radius: 3pt; color: #fff; background: #6a6170; }
+.tier.t0 { background: #8d8478; } .tier.t1 { background: #4f7a4f; } .tier.t2 { background: #3d6a8f; }
+.tier.t3 { background: #6b3f8f; } .tier.t4 { background: #a3631d; } .tier.t5 { background: #8a2b2b; } .tier.npc { background: #4a1d3f; }
+table { width: 100%; border-collapse: collapse; margin: 0 0 4pt; text-align: center; }
+th { font-size: 5.8pt; color: #6a6170; font-weight: 700; } td { font-size: 8.5pt; font-weight: 700; border-top: 1px solid #e3dcd2; }
+.res td { font-size: 7.5pt; }
+.blk { margin: 0 0 3.5pt; } .blk b { color: #4a1d3f; }
+.blk ul { margin: 1pt 0 0 10pt; padding: 0; } .blk li { margin: 0 0 1pt; }
+.hint { color: #8d8478; font-size: 6pt; }
+.note { margin-top: 3pt; padding: 3pt 5pt; background: #fbf8f2; border-left: 2px solid #9a7420; font-style: italic; }
+
+.regional .front.npc .art { height: 1.58in; flex-shrink: 0; }
+.regional .back { font-size: 7.8pt; line-height: 1.25; }
+.regional .brand { bottom: 0.06in; }
+.regional .ref { background: linear-gradient(#faf7ed, #f0e8d7); }
+.regional .ref h2 { font: bold 14pt Georgia, serif; color: #4a1d3f; margin: 4pt 0 7pt; }
+.regional .ref h3 { font: bold 8.7pt Arial, sans-serif; color: #4a1d3f; margin: 5pt 0 2pt;
+  padding-bottom: 1.5pt; border-bottom: 1px solid #c7a970; }
+.regional .ref p { font-size: 8.2pt; line-height: 1.23; margin: 0 0 3pt; }
+.regional .ref strong { color: #4a1d3f; }
+</style></head><body class="regional"><div class="help"><b>Everbound cards · The Heartlands</b> · 72 cards. Print on US Letter at <b>100% scale</b>, <b>double-sided, flip on long edge</b>. Pages alternate: player sides, then the matching GM sides (already mirrored). Cut on the dashed lines. Crafting references include player rules; GM sides stay behind the screen.</div><div class="sheet"><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/ash-moth.jpg" alt=""></div>
+  <h2>Ash moth</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆<span class="off">◇◇◇◇◇</span></span></div><p class="desc">Pale wings rise from the ruin in a silent cloud. The moths settle together on a single warm stone.</p><div class="where">Burned groves along the Ashen Road</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/bell-swift.jpg" alt=""></div>
+  <h2>Bell swift</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆<span class="off">◇◇◇◇◇</span></span></div><p class="desc">A swift flashes beneath the eaves with a strip of blue ribbon trailing from its beak.</p><div class="where">Highmere rooftops</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/cave-beetle.jpg" alt=""></div>
+  <h2>Cave beetle</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆<span class="off">◇◇◇◇◇</span></span></div><p class="desc">A heavy beetle works its way across the roof of the gallery. Grit patters down where its feet scrape.</p><div class="where">Whisperstone Mines</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/giant-rabbit.jpg" alt=""></div>
+  <h2>Giant Rabbit</h2><div class="subtitle">Herb-bed raider</div>
+  <div class="danger"><span class="pips" title="Danger">◆<span class="off">◇◇◇◇◇</span></span></div><p class="desc">A rabbit the size of a sheepdog, nose twitching, sitting in the middle of the moonpetal patch as if it owns it.</p><p class="tell">It keeps sniffing toward your pack. Whatever you&#x27;re carrying smells like grain.</p><div class="where">Edge of Silverfen</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/orchard-sprig.jpg" alt=""></div>
+  <h2>Orchard sprig</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆<span class="off">◇◇◇◇◇</span></span></div><p class="desc">A muddy seedling totters on its roots. When you crouch beside it, its little branches fold into the same shape.</p><div class="where">Emberfall orchards</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/bandit.jpg" alt=""></div>
+  <h2>Bandit</h2><div class="subtitle">Ashen Road highwayman</div>
+  <div class="danger"><span class="pips" title="Danger">◆◆<span class="off">◇◇◇◇</span></span></div><p class="desc">A soot-streaked thug in a patched cloak, cudgel in hand, eyeing your purse more than your blade.</p><p class="tell">Keeps glancing back toward whoever gives the orders.</p><div class="where">The Ashen Road</div>
+  <div class="brand">EVERBOUND</div></div></div>
+<div class="sheet"><div class="card back">
+  <div class="gmhead"><h3>Cave beetle</h3><span class="tier t0">Critter · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>4</td><td>12</td><td>4</td><td>+1</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+1</td><td>+1</td><td>+1</td><td>−2</td><td>0</td><td>−2</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Nip +2, 1d4.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Climbs gallery walls at its move. Scraping sounds give its position away in darkness.</li></ul></div>
+  <div class="blk"><b>Morale</b> Skittish</div>
+  <div class="blk"><b>Loot</b> Iron Ore from its gravel nest <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Bell swift</h3><span class="tier t0">Critter · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>2</td><td>12</td><td>8 flying</td><td>+3</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>-2</td><td>+3</td><td>0</td><td>0</td><td>+2</td><td>-1</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Peck +2, 1 damage.</li></ul></div><div class="blk"><b>Traits</b><ul><li>When startled, the flock wheels back to the nest by the shortest open route. Watch from cover to see which arch they use.</li></ul></div>
+  <div class="blk"><b>Morale</b> Skittish</div>
+  <div class="blk"><b>Loot</b> Ashwood Timber from discarded nesting twigs <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Ash moth</h3><span class="tier t0">Critter · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>2</td><td>11</td><td>6 flying</td><td>+2</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>-3</td><td>+2</td><td>0</td><td>0</td><td>+1</td><td>-2</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Dust flutter +2, 1 damage.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Cold ash clings to its wings. The moths gather around warm stone after sunset and disperse when bright light approaches.</li></ul></div>
+  <div class="blk"><b>Morale</b> Skittish</div>
+  <div class="blk"><b>Loot</b> Ashwood Timber beneath a nesting hollow <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Bandit</h3><span class="tier t1">Minion · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>9</td><td>12</td><td>6</td><td>+1</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+2</td><td>+1</td><td>+1</td><td>0</td><td>0</td><td>−1</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Cudgel +4, 1d6+2.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Wants tolls and live witnesses, not corpses.</li><li>On a failed morale check, surrenders and hands over its weapon.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b> Ashwood Timber, Light weapon <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Works in pairs. Breaks fast once its captain falls.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Orchard sprig</h3><span class="tier t0">Critter · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>3</td><td>10</td><td>4</td><td>+1</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>-2</td><td>+1</td><td>+1</td><td>0</td><td>+1</td><td>-2</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Twig scratch +2, 1 damage.</li></ul></div><div class="blk"><b>Traits</b><ul><li>This walking seedling mimics the last pose it saw. Holding still lets it settle and root beside you.</li></ul></div>
+  <div class="blk"><b>Morale</b> Skittish</div>
+  <div class="blk"><b>Loot</b> Moonpetal from its flower patch <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Giant Rabbit</h3><span class="tier t0">Critter · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>3</td><td>12</td><td>7</td><td>+3</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>0</td><td>+3</td><td>0</td><td>−2</td><td>+1</td><td>−2</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Kick +3, 1d4.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Bounds across one square of mud at normal cost.</li><li>A dropped handful of grain draws it clear of the herb bed.</li></ul></div>
+  <div class="blk"><b>Morale</b> Skittish</div>
+  <div class="blk"><b>Loot</b> Wild Game <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Critter pack: one quick round, then it scatters. Luring it off is as good as a fight.</div><div class="brand">GM ONLY</div></div></div>
+<div class="sheet"><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/bandit-archer.jpg" alt=""></div>
+  <h2>Bandit Archer</h2><div class="subtitle">Lookout with a shortbow</div>
+  <div class="danger"><span class="pips" title="Danger">◆◆<span class="off">◇◇◇◇</span></span></div><p class="desc">A wiry figure crouched behind a broken cart wheel, arrow already on the string.</p><p class="tell">Never leaves the cover of the wreckage unless someone gets around the side.</p><div class="where">The Ashen Road</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/reed-crab.jpg" alt=""></div>
+  <h2>Reed crab</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆<span class="off">◇◇◇◇</span></span></div><p class="desc">A tuft of living reeds lifts out of the mud on a crab&#x27;s back. Its claw is wrapped around the ferry chain.</p><div class="where">Silverfen jetties</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/sleeper-s-hand-cultist.jpg" alt=""></div>
+  <h2>Sleeper&#x27;s Hand cultist</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆<span class="off">◇◇◇◇</span></span></div><p class="desc">A hooded figure weighs a hooked blade in one hand, watching the path behind you.</p><div class="where">Ashen Road</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/soot-jackal.jpg" alt=""></div>
+  <h2>Soot jackal</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆<span class="off">◇◇◇◇</span></span></div><p class="desc">Black paw prints surround the cooking pot. A lean jackal noses the lid aside and listens for footsteps.</p><div class="where">Ashen Road campsites</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/thimble-fox.jpg" alt=""></div>
+  <h2>Thimble fox</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆<span class="off">◇◇◇◇</span></span></div><p class="desc">A silver-tipped fox pauses at a drain, a tailor&#x27;s thimble held neatly between its teeth.</p><div class="where">Highmere gardens and mill banks</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/wolf.jpg" alt=""></div>
+  <h2>Wolf</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆<span class="off">◇◇◇◇</span></span></div><p class="desc">A grey muzzle appears between the trunks. Further along the trail, another pair of ears turns toward it.</p><div class="where">Woodland trails</div>
+  <div class="brand">EVERBOUND</div></div></div>
+<div class="sheet"><div class="card back">
+  <div class="gmhead"><h3>Sleeper&#x27;s Hand cultist</h3><span class="tier t1">Minion · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>9</td><td>12</td><td>6</td><td>+1</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>0</td><td>+1</td><td>+1</td><td>+1</td><td>+1</td><td>+2</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Hooked blade +4, 1d6+2.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Instead of attacking, Help a visible ally within 1 square carry or conceal the objective.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b> Iron Dagger, Ember Root <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Reed crab</h3><span class="tier t1">Minion · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>9</td><td>13</td><td>4, swim 4</td><td>0</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+2</td><td>0</td><td>+2</td><td>-2</td><td>+1</td><td>-1</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Pincer +4, 1d6+2.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Instead of attacking, clamp an adjacent loose object and hold it. An adjacent creature can use an action and Might vs 12 to free the object. The crab releases it when offered fish.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b> Marsh Water, light weapon from a snagged tackle bag <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Bandit Archer</h3><span class="tier t1">Minion · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>7</td><td>13</td><td>6</td><td>+2</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>0</td><td>+2</td><td>+1</td><td>0</td><td>+1</td><td>−1</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Shortbow +4, range 16/32, 1d6+2.</li><li>Knife +3, 1d4+1.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Uses broken cart wheels for half cover (+2 Guard) until flanked.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b> Ashwood Timber, Bow <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Shoots whoever is closest to the captain.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Wolf</h3><span class="tier t1">Minion · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>8</td><td>12</td><td>7</td><td>+2</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+1</td><td>+2</td><td>+1</td><td>−2</td><td>+2</td><td>−1</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Bite +4, 1d6+2.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Once per turn after hitting a target beside another wolf, shift 1 square without provoking.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b> Rough Hide, hunter&#x27;s knife from an abandoned camp <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Thimble fox</h3><span class="tier t1">Minion · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>7</td><td>13</td><td>7</td><td>+3</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>-1</td><td>+3</td><td>0</td><td>+1</td><td>+2</td><td>0</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Nip +4, 1d6+1.</li></ul></div><div class="blk"><b>Traits</b><ul><li>As an action, snatch one unattended palm-sized object within reach. It carries the object to its den and exchanges it for food placed outside.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b> Rough Hide, light weapon from its hoard <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Soot jackal</h3><span class="tier t1">Minion · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>9</td><td>12</td><td>7</td><td>+2</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+1</td><td>+2</td><td>+1</td><td>-1</td><td>+2</td><td>0</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Bite +4, 1d6+2.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Once per fight as a quick action, kick ash into an adjacent creature&#x27;s face. The target Resists Grace vs 12 or has Strain on its next attack before the end of its next turn.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b> Rough Hide, light weapon from a scavenged campsite <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="brand">GM ONLY</div></div></div>
+<div class="sheet"><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/briarback-badger.jpg" alt=""></div>
+  <h2>Briarback badger</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆<span class="off">◇◇◇</span></span></div><p class="desc">A broad badger shoulders through the hedge. The thorns along its back rasp like a rake on stone.</p><div class="where">Heartlands hedgerows</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/bristleback-boar.jpg" alt=""></div>
+  <h2>Bristleback boar</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆<span class="off">◇◇◇</span></span></div><p class="desc">A boar as tall as a pony, its back a ridge of black bristles, tusks yellow with age.</p><p class="tell">It scrapes the ground twice before it charges.</p><div class="where">Tumblehill&#x27;s woods and the Emberfall fields</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/cinder-snout.jpg" alt=""></div>
+  <h2>Cinder snout</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆<span class="off">◇◇◇</span></span></div><p class="desc">A tusked boar turns the black earth red with its snout. It flicks a root aside and starts digging again.</p><p class="tell">It roots comfortably beside glowing cinders.</p><div class="where">The Ashen Road</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/ford-snapper.jpg" alt=""></div>
+  <h2>Ford snapper</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆<span class="off">◇◇◇</span></span></div><p class="desc">A river turtle the size of a cart wheel, shell green with weed, jaws like a mantrap.</p><p class="tell">A &#x27;rock&#x27; in the ford has eyes.</p><div class="where">Bellwater Ford and the slow river bends</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/roadside-skeleton.jpg" alt=""></div>
+  <h2>Roadside skeleton</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆<span class="off">◇◇◇</span></span></div><p class="desc">A travel-worn belt sags around bare bones. Rust flakes from its spear as it turns at your approach.</p><div class="where">Old King’s Road</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/barrow-warden.jpg" alt=""></div>
+  <h2>Barrow warden</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆◆<span class="off">◇◇</span></span></div><p class="desc">A road-warden of the old kingdom in rusted scale, still walking the mile it swore to keep.</p><p class="tell">It stops at every milestone and taps it twice with its spear.</p><div class="where">The Kingsmile Barrows</div>
+  <div class="brand">EVERBOUND</div></div></div>
+<div class="sheet"><div class="card back">
+  <div class="gmhead"><h3>Cinder snout</h3><span class="tier t2">Standard · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>19</td><td>12</td><td>6</td><td>+1</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+3</td><td>+1</td><td>+2</td><td>-1</td><td>+2</td><td>0</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Tusk +4, 1d8+2.</li></ul></div><div class="blk"><b>Traits</b><ul><li>After moving at least 3 squares straight toward its target, a hit also pushes the target 1 square. This boar abandons a chase as soon as it can get back to rooting.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks · <b>Resistant</b> Fire</div>
+  <div class="blk"><b>Loot</b> Rough Hide, Ember Root <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Bristleback boar</h3><span class="tier t2">Standard · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>26</td><td>14</td><td>6</td><td>+1</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+3</td><td>0</td><td>+3</td><td>-2</td><td>+1</td><td>-1</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Gore +5, 1d8+4. If it moved 3 or more squares in a straight line first, the target Resists Might vs 13 or falls Prone.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Stubborn: the first time it drops to 0 HP it keeps going until the end of its next turn.</li><li>A sack of windfall apples thrown wide makes it break off for a round.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b> Rough Hide, Wild Game, Boar Tusk <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: boar tusks (Uncommon trophy).</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Briarback badger</h3><span class="tier t2">Standard · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>20</td><td>13</td><td>4</td><td>0</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+3</td><td>0</td><td>+3</td><td>-1</td><td>+1</td><td>0</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Claw +4, 1d8+2.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Its thorny coat catches close blows. Once per round as a reaction after a melee hit, deal 2 damage to the attacker. It scrapes the thorns against rocks before charging.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b> Rough Hide, standard weapon beside an abandoned trap <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Barrow warden</h3><span class="tier t3">Elite · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>44</td><td>15</td><td>5</td><td>+1</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+3</td><td>+1</td><td>+3</td><td>0</td><td>+2</td><td>+2</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Spear +6, 1d8+8, reach 2.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Warden&#x27;s challenge (once per fight, quick action): one creature within 6 squares Resists Presence vs 14 or can&#x27;t move away from the warden on its next turn.</li><li>Anyone who speaks the warden&#x27;s oath aloud (&#x27;the mile is kept&#x27;) gets Edge on Persuasion with it. It will stop fighting for one who carries a road-warden&#x27;s token.</li></ul></div>
+  <div class="blk"><b>Morale</b> Fearless (bound by oath) · <b>Weak</b> Fire</div>
+  <div class="blk"><b>Loot</b> Iron Ore, Spear <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Can be laid to rest instead of destroyed: return its stolen grave goods. Loot detail: a road-warden&#x27;s spear from its barrow.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Roadside skeleton</h3><span class="tier t2">Standard · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>17</td><td>13</td><td>5</td><td>+1</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+2</td><td>+1</td><td>+2</td><td>−2</td><td>0</td><td>−2</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Rusted spear +4, 1d8+2.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Rattling joints reveal it within 6 squares even in fog.</li></ul></div>
+  <div class="blk"><b>Morale</b> Fearless</div>
+  <div class="blk"><b>Loot</b> Iron Ore, shield <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Ford snapper</h3><span class="tier t2">Standard · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>28</td><td>16</td><td>3, swim 6</td><td>-1</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+3</td><td>-1</td><td>+3</td><td>-2</td><td>+1</td><td>-2</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Snap +5, 1d10+3. On a hit the target is Pinned (escape vs 13); it doesn&#x27;t let go while it holds someone.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Shell up (quick action): +3 Guard until its next turn, but it can&#x27;t attack.</li><li>Ferrywarden Pipkin Rush knows it hates the smell of tar.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b> Turtle Shell, Wild Game <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: turtle shell (Uncommon crafting).</div><div class="brand">GM ONLY</div></div></div>
+<div class="sheet"><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/charcoal-prowler.jpg" alt=""></div>
+  <h2>Charcoal prowler</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆◆<span class="off">◇◇</span></span></div><p class="desc">A great dark cat watches from a burned oak. Glowing specks fall where its paws press the bark.</p><p class="tell">Its coat glows beside embers and cracks under cold rain.</p><div class="where">Charred ridge above the Ashen Road</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/rusk.jpg" alt=""></div>
+  <h2>Rusk</h2><div class="subtitle">Bandit captain of the toll house</div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆◆<span class="off">◇◇</span></span></div><p class="desc">A broad, scarred man in a stolen toll-keeper&#x27;s coat, sabre loose at his side, talking terms before he talks blades.</p><p class="tell">He keeps a battered ledger tucked inside his coat and touches it when he lies.</p><div class="where">The toll house, Ashen Road</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/harvest-scarecrow.jpg" alt=""></div>
+  <h2>The Harvest Scarecrow</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆◆<span class="off">◇◇</span></span></div><p class="desc">A scarecrow with a carved turnip head and a rusty scythe, which is never standing where it stood a moment ago.</p><p class="tell">Crows go quiet when it&#x27;s near, then all take off at once.</p><div class="where">Emberfall&#x27;s fields after dark</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><img src="../art/oswin.jpg" alt=""></div>
+  <h2>Oswin</h2><div class="subtitle">The missing caravan&#x27;s merchant</div>
+  <p class="desc">A round, rumpled trader with ink-stained fingers and rope burns on his wrists, trying very hard to look brave.</p><div class="where">Held at the toll house, Ashen Road</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><img src="../art/bram.jpg" alt=""></div>
+  <h2>Quartermaster Bram</h2><div class="subtitle">Quartermaster of the Highmere Guild Hall</div>
+  <p class="desc">A grey-bearded quartermaster behind a counter of rope, lanterns and draughts, frowning at a half-empty shield rack.</p><div class="where">The Guild Hall, Highmere</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><img src="../art/bryn-tallow.jpg" alt=""></div>
+  <h2>Bryn Tallow</h2><div class="subtitle">A merchant’s daughter</div>
+  <p class="desc">A traveler with road dust on her cuffs sets a worn wheel pin on the guild counter.</p><div class="where">Highmere</div>
+  <div class="brand">EVERBOUND</div></div></div>
+<div class="sheet"><div class="card back">
+  <div class="gmhead"><h3>The Harvest Scarecrow</h3><span class="tier t3">Elite · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>44</td><td>14</td><td>6</td><td>+3</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+2</td><td>+3</td><td>+1</td><td>0</td><td>+2</td><td>+3</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Scythe +6, 1d10+7, reach 2.</li><li>Crow cloud (recharge 5-6, action): every creature within 2 squares Resists Insight vs 14 or has Strain on attacks until the end of its next turn.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Not there: when it is hit for the first time each round, it may move 2 squares.</li><li>Burning its stake in the north field ends it for good; anything else and it is back next harvest.</li></ul></div>
+  <div class="blk"><b>Morale</b> Fearless (bound) · <b>Weak</b> Fire</div>
+  <div class="blk"><b>Loot</b> Lucky button (story item), Moonpetal <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Rare. Farmers swear it&#x27;s Margery Hobb&#x27;s late husband guarding the harvest. Gerta Hobb will pay to have it put to rest kindly. Loot detail: a scarecrow&#x27;s lucky button (Rare trinket: once per session, reroll a failed Resist).</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Rusk</h3><span class="tier t3">Elite · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>34</td><td>14</td><td>6</td><td>+2</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+3</td><td>+2</td><td>+2</td><td>+1</td><td>+1</td><td>+3</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Sabre +5, 1d8+3.</li><li>Rally (quick action, once per fight): one ally within 6 squares who hears him gets Edge on its next attack before Rusk&#x27;s next turn.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Surrender offer: Oswin&#x27;s safe release in exchange for safe passage.</li><li>Checks morale only when his own leader falls (he has none here) or when forced by a Command check.</li></ul></div>
+  <div class="blk"><b>Morale</b> Elite</div>
+  <div class="blk"><b>Loot</b> Sabre, Shield, Torn Caravan Ledger (story item, bound on pickup) <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">His ledger and Oswin matter more than his HP. Spared, he can become an informant.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Charcoal prowler</h3><span class="tier t3">Elite · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>33</td><td>14</td><td>7</td><td>+3</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+3</td><td>+3</td><td>+2</td><td>0</td><td>+2</td><td>+1</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Claw +5, 1d8+3.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Once per fight after moving at least 3 squares toward a target, a hit also forces Grace Resist vs 13 or Prone. This large cat&#x27;s cracked charcoal coat sheds glowing flecks that reveal its trail.</li></ul></div>
+  <div class="blk"><b>Morale</b> Elite · <b>Weak</b> Frost · <b>Resistant</b> Fire</div>
+  <div class="blk"><b>Loot</b> Ember Root, hunting bow recovered from its territory <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Bryn Tallow</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> A merchant’s daughter</div>
+  <div class="blk"><b>Wants</b> Find her missing father.</div>
+  <div class="blk"><b>Knows</b><ul><li>Oswin last traveled the Ashen Road near the burned bridge.</li></ul></div>
+  <div class="blk"><b>Attitude</b> Anxious and direct.</div>
+  
+  <div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Quartermaster Bram</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Runs the Guild Hall&#x27;s supply shop (the website&#x27;s Supply Shop).</div>
+  <div class="blk"><b>Wants</b> The Ashen Road cleared so his ironwood shields can come up from the south again.</div>
+  <div class="blk"><b>Knows</b><ul><li>Nothing has come up the Ashen Road in a fortnight.</li><li>Caravans that paid a &#x27;toll&#x27; got through; the ones that refused vanished.</li><li>Rope, lanterns and draughts he can still get.</li></ul></div>
+  <div class="blk"><b>Attitude</b> Gruff but fair. Warms up fast to anyone who brings back news of the road.</div>
+  
+  <div class="blk"><b>Reward</b> When the merchant route reopens (world counter), he stocks Rare Ironwood Shields.</div><div class="note">A good first stop before The Missing Caravan: he points the party at the road.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Oswin</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Merchant whose caravan vanished on the Ashen Road; Rusk&#x27;s prisoner and bargaining chip.</div>
+  <div class="blk"><b>Wants</b> To get out alive, and to get his ledger and goods back.</div>
+  <div class="blk"><b>Knows</b><ul><li>How many bandits are at the toll house and where they sleep.</li><li>Rusk keeps a ledger of every caravan he has taxed, and someone pays him for it.</li><li>The strange symbol in the ledger also appeared on the crates he was hired to carry.</li></ul></div>
+  <div class="blk"><b>Attitude</b> Grateful and talkative once safe; frightened and useless while a blade is near him.</div>
+  
+  <div class="blk"><b>Reward</b> Pays the party in gold at the Guild Hall, and speaks well of them (renown) if his goods survive.</div><div class="note">Getting Oswin out safely matters more to the quest than defeating Rusk.</div><div class="brand">GM ONLY</div></div></div>
+<div class="sheet"><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><img src="../art/wounded-courier.jpg" alt=""></div>
+  <h2>Wounded courier</h2><div class="subtitle">Road courier</div>
+  <p class="desc">A traveler with a torn dispatch strap leans against the overturned cart.</p><div class="where">Ashen Crossroads</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>H</span></div></div>
+  <h2>High Warden Aldric Venn</h2><div class="subtitle">Head of the Adventurers Guild</div>
+  <p class="desc">Sixty, broad, grey-bearded, an old campaign wound that makes him lean on the Guild Hall&#x27;s rail.</p><p class="tell">Speaks slowly and never wastes a word. Remembers every adventurer&#x27;s name.</p><div class="where">Highmere</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>B</span></div></div>
+  <h2>Brother Calloway</h2><div class="subtitle">Priest of the Tide</div>
+  <p class="desc">Thin, kind-eyed, sea-green robes, a rope belt with knots for every prayer.</p><p class="tell">Gentle and sincere. Listens more than he talks, and remembers what you were afraid of.</p><div class="where">Highmere</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>A</span></div></div>
+  <h2>Archivist Edda Morrow</h2><div class="subtitle">The Guild&#x27;s vault clerk</div>
+  <p class="desc">Small, ink-stained, spectacles on a chain, always carrying three ledgers at once.</p><p class="tell">Fussy and helpful. Offers tea. Corrects everyone&#x27;s spelling.</p><div class="where">Highmere</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>O</span></div></div>
+  <h2>Old Teodric</h2><div class="subtitle">Captain of the Lantern Company</div>
+  <p class="desc">Seventy, white-haired, one eye, carries a lantern on a pole everywhere, even at noon.</p><p class="tell">Gruff, funny, tells the same three stories. Calls everyone &#x27;lad&#x27; or &#x27;lass&#x27;.</p><div class="where">The Ashen Crossroads</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>A</span></div></div>
+  <h2>Alewife Gerta Hobb</h2><div class="subtitle">Runs the Emberfall alehouse</div>
+  <p class="desc">Round, red-cheeked, forearms like hams, an apron with a hundred stains.</p><p class="tell">Loud, warm, nosy. Knows everyone&#x27;s business and shares it.</p><div class="where">Emberfall Village</div>
+  <div class="brand">EVERBOUND</div></div></div>
+<div class="sheet"><div class="card back">
+  <div class="gmhead"><h3>Brother Calloway</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Priest of the Tide (secretly the Hand&#x27;s voice)</div>
+  <div class="blk"><b>Wants</b> To wake the Wyrm and &#x27;burn the old world clean&#x27;.</div>
+  <div class="blk"><b>Knows</b><ul><li>Councillor Dellacourt&#x27;s caravans never seem to be robbed.</li><li>A ravenkin has been buying every map of the Northern Ruins in the city.</li><li>The ford snapper ate a whole cart once.</li></ul></div>
+  <div class="blk"><b>Appears in</b> The Founding Charter (Act 1), The False Priest (Act 1), The Red Gold Ledger (Act 1)</div>
+  <div class="blk"><b>Stats</b> Fights as Temple priest (template)</div>
+  <div class="note">Secret: He is the Hollow Prophet by default. If the owner chooses someone else, he is the Prophet&#x27;s most loyal voice.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>High Warden Aldric Venn</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Head of the Adventurers Guild</div>
+  <div class="blk"><b>Wants</b> To keep the five sigils out of the Hand&#x27;s grip without sending children to die.</div>
+  <div class="blk"><b>Knows</b><ul><li>Hetta&#x27;s two scouts were seen in the Black Hollow, alive.</li><li>The Watch found red gold in the river, a whole sack of it.</li><li>Granny Rosehip makes the best seed-cake in Caldreth.</li></ul></div>
+  <div class="blk"><b>Appears in</b> The Muster (Act 4), The Prophet Unmasked (Act 3)</div>
+  <div class="blk"><b>Stats</b> Fights as Captain (template)</div>
+  <div class="note">Secret: He let the Watch Sigil&#x27;s guard be cut to save money ten years ago, and blames himself for the Watchtower.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Wounded courier</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Road courier</div>
+  <div class="blk"><b>Wants</b> Receive help and survive the clash.</div>
+  <div class="blk"><b>Knows</b><ul><li>Saw where the cart overturned. Can direct a helpful party toward the hidden fragment.</li></ul></div>
+  <div class="blk"><b>Attitude</b> Neutral toward both parties.</div>
+  
+  <div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Alewife Gerta Hobb</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Runs the Emberfall alehouse</div>
+  <div class="blk"><b>Wants</b> A good harvest, and for her nephew to stop running off with adventurers.</div>
+  <div class="blk"><b>Knows</b><ul><li>A boy from the village works the lights at Wreckers&#x27; Cove.</li><li>The north-field scarecrow is never where it was.</li><li>There&#x27;s a bell at the bottom of the ford.</li></ul></div>
+  <div class="blk"><b>Stats</b> Fights as Townsfolk (template)</div>
+  <div class="note">Secret: She knows the Harvest Scarecrow is her dead brother-in-law, and leaves him a pint every autumn.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Old Teodric</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Captain of the Lantern Company (road guards)</div>
+  <div class="blk"><b>Wants</b> To keep the Ashen Road lit until he dies on it.</div>
+  <div class="blk"><b>Knows</b><ul><li>The fog brings rival parties as well as bandits.</li><li>The Silver Spurs drink here and pay in odd coins.</li><li>Someone in the Guild Hall is talking to the Hand.</li></ul></div>
+  <div class="blk"><b>Appears in</b> The Hand Marches (Act 4)</div>
+  <div class="blk"><b>Stats</b> Fights as Veteran (template)</div>
+  <div class="note">Secret: He was one of Rusk&#x27;s crew forty years ago, before he went straight.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Archivist Edda Morrow</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> The Guild&#x27;s vault clerk</div>
+  <div class="blk"><b>Wants</b> To be remembered for something. Calloway promised her a place in the new world.</div>
+  <div class="blk"><b>Knows</b><ul><li>The Silver Spurs are deep in debt to someone dangerous.</li><li>Someone in the Guild Hall is talking to the Hand.</li><li>Tilly keeps a list of night crossings.</li></ul></div>
+  <div class="blk"><b>Appears in</b> The Prophet Unmasked (Act 3)</div>
+  <div class="blk"><b>Stats</b> Fights as Hedge mage (template)</div>
+  <div class="note">Secret: She has copied the sigil records for the Hand for years.</div><div class="brand">GM ONLY</div></div></div>
+<div class="sheet"><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>F</span></div></div>
+  <h2>Ferrywarden Pipkin Rush</h2><div class="subtitle">Runs the ferry at Bellwater Ford</div>
+  <p class="desc">A halfling with a boathook taller than he is, wet to the knees, smelling of river and tar.</p><p class="tell">Cheerful, chatty, haggles over the ferry toll for sport.</p><div class="where">Bellwater Ford</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>M</span></div></div>
+  <h2>Map-keeper Doss Underbank</h2><div class="subtitle">The Guild&#x27;s cartographer</div>
+  <p class="desc">A gnome in a coat made of pockets, each holding a rolled map.</p><p class="tell">Distracted and precise. Asks for exact distances and gets cross about estimates.</p><div class="where">Tumblehill</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>D</span></div></div>
+  <h2>Dana Thorne</h2><div class="subtitle">Leader of the Silver Spurs, a rival adventuring party</div>
+  <p class="desc">Tall, sharp-featured, silver spurs that ring when she walks, a smile that isn&#x27;t friendly.</p><p class="tell">Charming in public. Keeps score.</p><div class="where">The Ashen Crossroads</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>O</span></div></div>
+  <h2>Ozzie Pennywhistle</h2><div class="subtitle">A travelling peddler</div>
+  <p class="desc">A cheerful gnome with a cart pulled by a very old goat, rattling with pots and trinkets.</p><p class="tell">Never stops talking or selling. Will trade gossip for anything.</p><div class="where">The Ashen Road</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>T</span></div></div>
+  <h2>Torvald Ashgrin</h2><div class="subtitle">Weaponsmith, Ashgrin&#x27;s Forge</div>
+  <p class="desc">Burn-speckled forearms, a beard tied in a knot, a laugh like a bellows.</p><p class="tell">Booming and proud. Names every blade he makes (&#x27;This is Gretchen&#x27;) and is offended if you don&#x27;t ask.</p><div class="where">Highmere</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>I</span></div></div>
+  <h2>Ivetta Brask</h2><div class="subtitle">Armourer, Hide &amp; Hauberk</div>
+  <p class="desc">Broad-shouldered, tape measure round her neck, scars on both hands from rivets.</p><p class="tell">Blunt. Sizes you up from the doorway and has guessed your fit before you reach the counter.</p><div class="where">Highmere</div>
+  <div class="brand">EVERBOUND</div></div></div>
+<div class="sheet"><div class="card back">
+  <div class="gmhead"><h3>Dana Thorne</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Leader of the Silver Spurs, a rival adventuring party</div>
+  <div class="blk"><b>Wants</b> To be the first party in the Guild&#x27;s Chronicle every month.</div>
+  <div class="blk"><b>Knows</b><ul><li>There&#x27;s a tunnel under the inn, older than the inn.</li><li>Old Teodric used to ride with Rusk.</li><li>Hetta&#x27;s two scouts were seen in the Black Hollow, alive.</li></ul></div>
+  <div class="blk"><b>Attitude</b> Charming in public, cutting in private. Keeps score.</div>
+  <div class="blk"><b>Stats</b> Fights as Duelist (template)</div>
+  <div class="note">Secret: The Spurs owe a Highmere broker a fortune, and take Hand jobs on the side to pay it.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Map-keeper Doss Underbank</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> The Guild&#x27;s cartographer</div>
+  <div class="blk"><b>Wants</b> To fill in every blank on the Guild&#x27;s map before he dies.</div>
+  <div class="blk"><b>Knows</b><ul><li>The warrens reach the Kingsmile Barrows.</li><li>Goodbarrel cheats at the harvest contest.</li><li>A ravenkin has been buying every map of the Northern Ruins in the city.</li></ul></div>
+  <div class="blk"><b>Appears in</b> Sails to the West (Act 4)</div>
+  <div class="blk"><b>Stats</b> Fights as Townsfolk (template)</div>
+  <div class="note">Secret: He&#x27;s drawn maps of Sunscour and Galeward from sailors&#x27; stories, and is sure they&#x27;re real.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Ferrywarden Pipkin Rush</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Runs the ferry at Bellwater Ford</div>
+  <div class="blk"><b>Wants</b> A proper bridge, so he can retire.</div>
+  <div class="blk"><b>Knows</b><ul><li>Wagons cross at night with no lanterns.</li><li>Granny Rosehip makes the best seed-cake in Caldreth.</li><li>Councillor Dellacourt&#x27;s caravans never seem to be robbed.</li></ul></div>
+  <div class="blk"><b>Stats</b> Fights as Townsfolk (template)</div>
+  <div class="note">Secret: He&#x27;s been taking bribes to let Hand wagons cross after dark, and is scared stiff.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Ivetta Brask</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Armourer, Hide &amp; Hauberk (steppe orc)</div>
+  <div class="blk"><b>Wants</b> Hides that don&#x27;t arrive scorched, and an apprentice who listens.</div>
+  <div class="blk"><b>Knows</b><ul><li>The Silver Spurs are deep in debt to someone dangerous.</li><li>Someone in the Guild Hall is talking to the Hand.</li><li>Tilly keeps a list of night crossings.</li></ul></div>
+  <div class="blk"><b>Stats</b> Fights as Veteran (template)</div>
+  <div class="blk"><b>Teaches: Leatherworking to Journeyman. Test piece: Hauberk-lined Jerkin.</b></div><div class="note">Secret: She keeps a ledger of every adventurer she has armoured who didn&#x27;t come back.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Torvald Ashgrin</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Weaponsmith, Ashgrin&#x27;s Forge (ember dwarf)</div>
+  <div class="blk"><b>Wants</b> Good iron from Whisperstone again, and a customer worthy of his best blade.</div>
+  <div class="blk"><b>Knows</b><ul><li>The Silver Spurs are deep in debt to someone dangerous.</li><li>Hetta&#x27;s two scouts were seen in the Black Hollow, alive.</li><li>Pipkin&#x27;s been taking bribes.</li></ul></div>
+  <div class="blk"><b>Stats</b> Fights as Veteran (template)</div>
+  <div class="blk"><b>Teaches: Blacksmithing to Journeyman. Test piece: Ashgrin&#x27;s Balanced Blade.</b></div><div class="note">Secret: He trained alongside Kell Ashgrip in Cinderhold and knows the truth of Kell&#x27;s exile.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Ozzie Pennywhistle</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> A travelling peddler</div>
+  <div class="blk"><b>Wants</b> To find a buyer for the &#x27;magic&#x27; teapot he&#x27;s been carrying for twenty years.</div>
+  <div class="blk"><b>Knows</b><ul><li>A courier came in wounded, with a letter nobody has read.</li><li>The gallows creaks on windless nights.</li><li>The Watch found red gold in the river, a whole sack of it.</li></ul></div>
+  <div class="blk"><b>Stats</b> Fights as Townsfolk (template)</div>
+  <div class="note">Secret: The teapot really is magic: it pours whatever was last drunk from it.</div><div class="brand">GM ONLY</div></div></div>
+<div class="sheet"><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>M</span></div></div>
+  <h2>Master Corvin Ashbury</h2><div class="subtitle">Keeper of the Arcane Exchange</div>
+  <p class="desc">Black-feathered, spectacles on a silver chain, glass cases floor to ceiling.</p><p class="tell">Speaks in a hush, as if every item might be asleep. Thrilled by any new rumour of magic.</p><div class="where">Highmere</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>P</span></div></div>
+  <h2>Pell and Posy Underbough</h2><div class="subtitle">Alchemists, the Copper Kettle</div>
+  <p class="desc">Matching aprons, matching freckles, two handwritings on every label.</p><p class="tell">Finish each other&#x27;s sentences and argue about everything else.</p><div class="where">Highmere</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>H</span></div></div>
+  <h2>Hetta Brune</h2><div class="subtitle">Keeper of the Cracked Bell tavern</div>
+  <p class="desc">Broad and cheerful, sleeves rolled, a tally-board of debts behind the bar.</p><p class="tell">Warm and loud. Never forgets an order, a name or a debt.</p><div class="where">Highmere</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>S</span></div></div>
+  <h2>Sabine Fenlow</h2><div class="subtitle">Trapper, Fenlow&#x27;s Fletchery</div>
+  <p class="desc">Weathered leathers, drying fletchings in her hair, eyes always on the north road.</p><p class="tell">Few words, all useful.</p><div class="where">Highmere</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>S</span></div></div>
+  <h2>Sister Odile</h2><div class="subtitle">Healer, the Chapel of the Bell</div>
+  <p class="desc">Silver-haired, a grey habit, hands that smell of lavender and iodine.</p><p class="tell">Gentle and unhurried. Remembers every scar she has stitched.</p><div class="where">Highmere</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>T</span></div></div>
+  <h2>Tamsin Quickfingers</h2><div class="subtitle">Trader, the Magpie&#x27;s Nest</div>
+  <p class="desc">A dozen rings, a too-wide smile, a live magpie on the counter.</p><p class="tell">Charming, evasive, always selling. Never asks where things came from.</p><div class="where">Highmere</div>
+  <div class="brand">EVERBOUND</div></div></div>
+<div class="sheet"><div class="card back">
+  <div class="gmhead"><h3>Hetta Brune</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Keeper of the Cracked Bell tavern (highlander)</div>
+  <div class="blk"><b>Wants</b> Her tabs paid, and her two missing scouts found.</div>
+  <div class="blk"><b>Knows</b><ul><li>The Silver Spurs are deep in debt to someone dangerous.</li><li>Someone in the Guild Hall is talking to the Hand.</li><li>Pipkin&#x27;s been taking bribes.</li></ul></div>
+  <div class="blk"><b>Stats</b> Fights as Townsfolk (template)</div>
+  <div class="blk"><b>Teaches: Cooking to Journeyman. Test piece: Cracked Bell Pie.</b></div><div class="note">Secret: The crack in the bell on her sign is real: it&#x27;s the old Watch bell, and she has the other half.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Pell and Posy Underbough</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Alchemists, the Copper Kettle (hillfoot halfling twins)</div>
+  <div class="blk"><b>Wants</b> Posy wants to try every new herb; Pell wants to sell what they have.</div>
+  <div class="blk"><b>Knows</b><ul><li>A ravenkin has been buying every map of the Northern Ruins in the city.</li><li>Councillor Dellacourt&#x27;s caravans never seem to be robbed.</li><li>The ford snapper ate a whole cart once.</li></ul></div>
+  <div class="blk"><b>Stats</b> Fights as Townsfolk (template)</div>
+  <div class="blk"><b>Teaches: Alchemy to Journeyman. Test piece: Kettle Fizz.</b></div><div class="note">Secret: Their best remedy is Mother Wren&#x27;s recipe, and they&#x27;ve never told her they sell it.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Master Corvin Ashbury</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Keeper of the Arcane Exchange (ravenkin)</div>
+  <div class="blk"><b>Wants</b> To hear a Silverfen crystal sing, and the trinket order that vanished on the Ashen Road.</div>
+  <div class="blk"><b>Knows</b><ul><li>The Watch found red gold in the river, a whole sack of it.</li><li>Councillor Dellacourt&#x27;s caravans never seem to be robbed.</li><li>There&#x27;s a bell at the bottom of the ford.</li></ul></div>
+  <div class="blk"><b>Stats</b> Fights as Hedge mage (template)</div>
+  <div class="blk"><b>Teaches: Artificing to Journeyman. Test piece: Raven&#x27;s-eye Monocle.</b></div><div class="note">Secret: He is the one buying maps of the Northern Ruins through Tamsin Quickfingers.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Tamsin Quickfingers</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Trader, the Magpie&#x27;s Nest (foxkin)</div>
+  <div class="blk"><b>Wants</b> A buyer for everything, and to know everyone&#x27;s secrets before they know hers.</div>
+  <div class="blk"><b>Knows</b><ul><li>A ravenkin has been buying every map of the Northern Ruins in the city.</li><li>Hetta&#x27;s two scouts were seen in the Black Hollow, alive.</li><li>Wagons cross at night with no lanterns.</li></ul></div>
+  <div class="blk"><b>Stats</b> Fights as Duelist (template)</div>
+  <div class="note">Secret: She fences for the Silver Spurs and knows Dana Thorne&#x27;s debts to the coin.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Sister Odile</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Healer, the Chapel of the Bell (moon elf)</div>
+  <div class="blk"><b>Wants</b> Fewer young adventurers on her table.</div>
+  <div class="blk"><b>Knows</b><ul><li>The Watch found red gold in the river, a whole sack of it.</li><li>Someone in the Guild Hall is talking to the Hand.</li><li>Pipkin&#x27;s been taking bribes.</li></ul></div>
+  <div class="blk"><b>Stats</b> Fights as Temple priest (template)</div>
+  <div class="note">Secret: She sheltered Sergeant Hale and is keeping his secret.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Sabine Fenlow</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Trapper, Fenlow&#x27;s Fletchery (wood elf)</div>
+  <div class="blk"><b>Wants</b> To know what is marching in the woods north of the gate.</div>
+  <div class="blk"><b>Knows</b><ul><li>A ravenkin has been buying every map of the Northern Ruins in the city.</li><li>Hetta&#x27;s two scouts were seen in the Black Hollow, alive.</li><li>Wagons cross at night with no lanterns.</li></ul></div>
+  <div class="blk"><b>Stats</b> Fights as Scout (template)</div>
+  <div class="note">Secret: She is Warden Ilsevel&#x27;s cousin, and the Thornwood Court&#x27;s eyes in Highmere.</div><div class="brand">GM ONLY</div></div></div>
+<div class="sheet"><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>M</span></div></div>
+  <h2>Maren Silverstitch</h2><div class="subtitle">Tailor, the Silver Needle</div>
+  <p class="desc">A tall, sharp-eyed woman with a pincushion on her wrist and a measuring tape always around her neck.</p><p class="tell">Precise and dry-humored. Judges people by their hems. Warms instantly to anyone who notices good stitching.</p><div class="where">Highmere</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>C</span></div></div>
+  <h2>Captain Marek Dunholt</h2><div class="subtitle">Captain of the City Watch</div>
+  <p class="desc">A grey-moustached veteran in a blue tabard, keys and a whistle at his belt.</p><p class="tell">Weary, decent, follows the rules and bends them for good reasons.</p><div class="where">Highmere</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>C</span></div></div>
+  <h2>Councillor Ambrose Dellacourt</h2><div class="subtitle">Head of the Merchants&#x27; Council</div>
+  <p class="desc">Plump, beautifully dressed, a gold chain of office and ink on one cuff.</p><p class="tell">Smooth and reasonable. Every sentence has a price in it somewhere.</p><div class="where">Highmere</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>R</span></div></div>
+  <h2>Registrar Mott Fairweather</h2><div class="subtitle">Guild Hall registrar and keeper of the bounty board</div>
+  <p class="desc">A young, earnest clerk with a quill behind each ear.</p><p class="tell">Over-eager, apologises constantly, knows every rule in the charter.</p><div class="where">Highmere</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>L</span></div></div>
+  <h2>Lark Amberly</h2><div class="subtitle">Bard at the Cracked Bell</div>
+  <p class="desc">A lanky young half-elf with a battered lute and a feather in his cap.</p><p class="tell">Flirtatious, dramatic, turns every story into a song.</p><div class="where">Highmere</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>N</span></div></div>
+  <h2>Nib</h2><div class="subtitle">Street urchin and informant</div>
+  <p class="desc">A small, quick child in a coat three sizes too big.</p><p class="tell">Cheeky, hungry, knows every alley and every rooftop.</p><div class="where">Highmere</div>
+  <div class="brand">EVERBOUND</div></div></div>
+<div class="sheet"><div class="card back">
+  <div class="gmhead"><h3>Councillor Ambrose Dellacourt</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Head of the Merchants&#x27; Council</div>
+  <div class="blk"><b>Wants</b> The roads open, the taxes paid, and the Guild a little less powerful.</div>
+  <div class="blk"><b>Knows</b><ul><li>Hetta&#x27;s two scouts were seen in the Black Hollow, alive.</li><li>The Watch found red gold in the river, a whole sack of it.</li><li>There&#x27;s a bell at the bottom of the ford.</li></ul></div>
+  <div class="blk"><b>Stats</b> Fights as Townsfolk (template)</div>
+  <div class="note">Secret: He paid Rusk&#x27;s &#x27;toll&#x27; for his own caravans to get through.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Captain Marek Dunholt</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Captain of the City Watch</div>
+  <div class="blk"><b>Wants</b> Quiet streets, and the Guild&#x27;s adventurers to stop brawling in them.</div>
+  <div class="blk"><b>Knows</b><ul><li>Councillor Dellacourt&#x27;s caravans never seem to be robbed.</li><li>A ravenkin has been buying every map of the Northern Ruins in the city.</li><li>The ford snapper ate a whole cart once.</li></ul></div>
+  <div class="blk"><b>Stats</b> Fights as Captain (template)</div>
+  <div class="note">Secret: He suspects someone in the Guild Hall is leaking, and has no proof.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Maren Silverstitch</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Tailor, the Silver Needle; Journeyman master of Tailoring</div>
+  <div class="blk"><b>Wants</b> Moth-silk from the Thornwood, and an apprentice with patience.</div>
+  <div class="blk"><b>Knows</b><ul><li>The Watch found red gold in the river, a whole sack of it.</li><li>The Silver Spurs are deep in debt to someone dangerous.</li><li>Granny Rosehip makes the best seed-cake in Caldreth.</li></ul></div>
+  <div class="blk"><b>Stats</b> Fights as Townsfolk (template)</div>
+  <div class="blk"><b>Teaches: Tailoring to Journeyman. Test piece: Silverstitch Travelling Robe.</b></div><div class="note">Secret: She sews the Guild&#x27;s ceremonial banners, and has been asked to sew a red-hand banner too. She took the job to find out who ordered it.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Nib</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Street urchin and informant</div>
+  <div class="blk"><b>Wants</b> A hot meal, a warm place, and nobody asking about her family.</div>
+  <div class="blk"><b>Knows</b><ul><li>Councillor Dellacourt&#x27;s caravans never seem to be robbed.</li><li>Hetta&#x27;s two scouts were seen in the Black Hollow, alive.</li><li>Wagons cross at night with no lanterns.</li></ul></div>
+  <div class="blk"><b>Stats</b> Fights as Townsfolk (template)</div>
+  <div class="note">Secret: Her mother is one of Calloway&#x27;s converts and hasn&#x27;t come home.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Lark Amberly</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Bard at the Cracked Bell</div>
+  <div class="blk"><b>Wants</b> Material. He&#x27;ll follow any party that looks like it&#x27;s going somewhere interesting.</div>
+  <div class="blk"><b>Knows</b><ul><li>Councillor Dellacourt&#x27;s caravans never seem to be robbed.</li><li>A ravenkin has been buying every map of the Northern Ruins in the city.</li><li>The ford snapper ate a whole cart once.</li></ul></div>
+  <div class="blk"><b>Stats</b> Fights as Townsfolk (template)</div>
+  <div class="note">Secret: His songs about the Guild are popular with the Hand, who use them to count adventurers.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Registrar Mott Fairweather</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Guild Hall registrar and keeper of the bounty board</div>
+  <div class="blk"><b>Wants</b> To be an adventurer himself one day.</div>
+  <div class="blk"><b>Knows</b><ul><li>The Silver Spurs are deep in debt to someone dangerous.</li><li>Someone in the Guild Hall is talking to the Hand.</li><li>Tilly keeps a list of night crossings.</li></ul></div>
+  <div class="blk"><b>Stats</b> Fights as Townsfolk (template)</div>
+  <div class="note">Secret: He has noticed Archivist Morrow working late in the vault, and thinks she&#x27;s in love.</div><div class="brand">GM ONLY</div></div></div>
+<div class="sheet"><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>O</span></div></div>
+  <h2>Old Josiah Tillet</h2><div class="subtitle">Stablemaster and coachman at the North Gate</div>
+  <p class="desc">Bow-legged, leathery, a pipe and a horse blanket over his shoulders.</p><p class="tell">Slow, kind to animals, rude to everyone else.</p><div class="where">Highmere</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>W</span></div></div>
+  <h2>Widow Hespera Vane</h2><div class="subtitle">A respectable widow</div>
+  <p class="desc">Elegant, in mourning grey, a lace veil and a cane she doesn&#x27;t need.</p><p class="tell">Gracious and generous. Gives to every charity, asks after everyone&#x27;s family.</p><div class="where">Highmere</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>M</span></div></div>
+  <h2>Marta Greaves</h2><div class="subtitle">Keeper of the Lantern &amp; Gallows coaching inn</div>
+  <p class="desc">A tall, iron-grey woman with a ladle she uses as a gavel.</p><p class="tell">Strict about her house rules, generous with the soup.</p><div class="where">The Ashen Crossroads</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>R</span></div></div>
+  <h2>Reeve Absalom Stroud</h2><div class="subtitle">Crossroads reeve and hangman</div>
+  <p class="desc">A thin, black-coated man with a ledger of sentences.</p><p class="tell">Grave, precise, oddly gentle.</p><div class="where">The Ashen Crossroads</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>T</span></div></div>
+  <h2>Tobin</h2><div class="subtitle">Stable boy at the coaching inn</div>
+  <p class="desc">A gangly, freckled lad with straw in his hair.</p><p class="tell">Shy until you mention horses or adventures.</p><div class="where">The Ashen Crossroads</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>R</span></div></div>
+  <h2>Reeve Corrin Tull</h2><div class="subtitle">Village reeve and farmer</div>
+  <p class="desc">Sunburned, big hands, a straw hat with the brim chewed by a goat.</p><p class="tell">Worried, honest, slow to trust strangers with swords.</p><div class="where">Emberfall Village</div>
+  <div class="brand">EVERBOUND</div></div></div>
+<div class="sheet"><div class="card back">
+  <div class="gmhead"><h3>Marta Greaves</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Keeper of the Lantern &amp; Gallows coaching inn</div>
+  <div class="blk"><b>Wants</b> No fights under her roof, and the road safe again.</div>
+  <div class="blk"><b>Knows</b><ul><li>There&#x27;s a tunnel under the inn, older than the inn.</li><li>Old Teodric used to ride with Rusk.</li><li>Councillor Dellacourt&#x27;s caravans never seem to be robbed.</li></ul></div>
+  <div class="blk"><b>Stats</b> Fights as Veteran (template)</div>
+  <div class="note">Secret: The inn&#x27;s cellar connects to an old smugglers&#x27; tunnel she pretends not to know about.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Widow Hespera Vane</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> A respectable widow (the Hand&#x27;s cell in Highmere after Calloway)</div>
+  <div class="blk"><b>Wants</b> To keep the Hand&#x27;s cell alive in Highmere once Calloway has gone.</div>
+  <div class="blk"><b>Knows</b><ul><li>The Watch found red gold in the river, a whole sack of it.</li><li>Hetta&#x27;s two scouts were seen in the Black Hollow, alive.</li><li>Granny Rosehip makes the best seed-cake in Caldreth.</li></ul></div>
+  <div class="blk"><b>Appears in</b> The Prophet Unmasked (Act 3)</div>
+  <div class="blk"><b>Stats</b> Fights as Hedge mage (template)</div>
+  <div class="note">Secret: She runs what is left of the Hand in the city after Act 1, and she pays Archivist Morrow.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Old Josiah Tillet</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Stablemaster and coachman at the North Gate</div>
+  <div class="blk"><b>Wants</b> Horses back in their stalls; too many have gone north and not come back.</div>
+  <div class="blk"><b>Knows</b><ul><li>The Silver Spurs are deep in debt to someone dangerous.</li><li>Someone in the Guild Hall is talking to the Hand.</li><li>Tilly keeps a list of night crossings.</li></ul></div>
+  <div class="blk"><b>Stats</b> Fights as Townsfolk (template)</div>
+  <div class="note">Secret: He drove the coach that took Calloway out of the city.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Reeve Corrin Tull</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Village reeve and farmer</div>
+  <div class="blk"><b>Wants</b> A harvest in safely, and the Scarecrow left alone.</div>
+  <div class="blk"><b>Knows</b><ul><li>Tumblehill&#x27;s brewer has it in for Gerta.</li><li>Crows have stopped landing in the north field.</li><li>There&#x27;s a bell at the bottom of the ford.</li></ul></div>
+  <div class="blk"><b>Stats</b> Fights as Townsfolk (template)</div>
+  <div class="note">Secret: He owes Councillor Dellacourt for seed grain he can&#x27;t repay.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Tobin</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Stable boy at the coaching inn</div>
+  <div class="blk"><b>Wants</b> To join the Lantern Company.</div>
+  <div class="blk"><b>Knows</b><ul><li>There&#x27;s a tunnel under the inn, older than the inn.</li><li>Old Teodric used to ride with Rusk.</li><li>The Watch found red gold in the river, a whole sack of it.</li></ul></div>
+  <div class="blk"><b>Stats</b> Fights as Townsfolk (template)</div>
+  <div class="note">Secret: He&#x27;s been carrying messages for the Silver Spurs and doesn&#x27;t know what&#x27;s in them.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Reeve Absalom Stroud</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Crossroads reeve and hangman</div>
+  <div class="blk"><b>Wants</b> Justice done properly, by law and not by mobs.</div>
+  <div class="blk"><b>Knows</b><ul><li>A courier came in wounded, with a letter nobody has read.</li><li>The Silver Spurs drink here and pay in odd coins.</li><li>A ravenkin has been buying every map of the Northern Ruins in the city.</li></ul></div>
+  <div class="blk"><b>Stats</b> Fights as Townsfolk (template)</div>
+  <div class="note">Secret: He hanged an innocent man ten years ago and visits his grave every week.</div><div class="brand">GM ONLY</div></div></div>
+<div class="sheet"><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>M</span></div></div>
+  <h2>Mad Margery Hobb</h2><div class="subtitle">Widow and hedge-witch</div>
+  <p class="desc">Tiny, wild-haired, a shawl of crow feathers and a basket of charms.</p><p class="tell">Talks to crows and watches the weather.</p><div class="where">Emberfall Village</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>W</span></div></div>
+  <h2>Wil the carter</h2><div class="subtitle">Carter on the Emberfall-Highmere road</div>
+  <p class="desc">A cheerful young man with a cart, a mule called Duchess and a terrible singing voice.</p><p class="tell">Friendly, talks too much, scared of the dark.</p><div class="where">Emberfall Village</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>G</span></div></div>
+  <h2>Granny Rosehip Rush</h2><div class="subtitle">Keeps the Ford teahouse</div>
+  <p class="desc">Round and rosy, with a teapot always in hand.</p><p class="tell">Motherly and nosy. Feeds everyone, asks everything.</p><div class="where">Bellwater Ford</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>T</span></div></div>
+  <h2>Tilly Burrows</h2><div class="subtitle">Bait, nets and eel traps</div>
+  <p class="desc">A young halfling with mud to the elbows and a net over one shoulder.</p><p class="tell">Practical, bossy, competitive.</p><div class="where">Bellwater Ford</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>W</span></div></div>
+  <h2>Warren-mother Clover</h2><div class="subtitle">Leader of the rabbitkin warrens</div>
+  <p class="desc">A plump rabbitkin with one ear bent and a necklace of polished acorns.</p><p class="tell">Kind, fussy, counts everyone twice.</p><div class="where">Tumblehill</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>B</span></div></div>
+  <h2>Barnabus Goodbarrel</h2><div class="subtitle">Brewer</div>
+  <p class="desc">Rotund, red-nosed, a barrel-stave walking stick.</p><p class="tell">Jolly, boastful, very sensitive about Emberfall&#x27;s ale.</p><div class="where">Tumblehill</div>
+  <div class="brand">EVERBOUND</div></div></div>
+<div class="sheet"><div class="card back">
+  <div class="gmhead"><h3>Granny Rosehip Rush</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Keeps the Ford teahouse (riverfoot halfling)</div>
+  <div class="blk"><b>Wants</b> Pipkin married, and the ford quiet.</div>
+  <div class="blk"><b>Knows</b><ul><li>Wagons cross at night with no lanterns.</li><li>Tilly keeps a list of night crossings.</li><li>The Silver Spurs are deep in debt to someone dangerous.</li></ul></div>
+  <div class="blk"><b>Stats</b> Fights as Townsfolk (template)</div>
+  <div class="note">Secret: She knows her son takes bribes and is quietly furious.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Wil the carter</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Carter on the Emberfall-Highmere road</div>
+  <div class="blk"><b>Wants</b> To get the harvest to Highmere and come home alive.</div>
+  <div class="blk"><b>Knows</b><ul><li>Margery Hobb talks to her dead husband every night.</li><li>Crows have stopped landing in the north field.</li><li>There&#x27;s a bell at the bottom of the ford.</li></ul></div>
+  <div class="blk"><b>Stats</b> Fights as Townsfolk (template)</div>
+  <div class="note">Secret: He saw the Scarecrow move one night and has told no one.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Mad Margery Hobb</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Widow and hedge-witch</div>
+  <div class="blk"><b>Wants</b> For her husband to rest, and for nobody to burn his stake.</div>
+  <div class="blk"><b>Knows</b><ul><li>Seed grain is short, and the reeve owes money in the city.</li><li>The north-field scarecrow is never where it was.</li><li>Pipkin&#x27;s been taking bribes.</li></ul></div>
+  <div class="blk"><b>Attitude</b> Talks to crows and to her dead husband. Usually right about the weather.</div>
+  <div class="blk"><b>Stats</b> Fights as Hedge mage (template)</div>
+  <div class="note">Secret: The Harvest Scarecrow is her husband, and she raised him herself.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Barnabus Goodbarrel</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Brewer (hillfoot halfling)</div>
+  <div class="blk"><b>Wants</b> To win the harvest festival&#x27;s brewing contest, just once.</div>
+  <div class="blk"><b>Knows</b><ul><li>Rabbitkin kits are going missing near the barrows.</li><li>A barrow warden walks the downs at night.</li><li>The Watch found red gold in the river, a whole sack of it.</li></ul></div>
+  <div class="blk"><b>Stats</b> Fights as Townsfolk (template)</div>
+  <div class="note">Secret: He sabotages Emberfall&#x27;s ale every year, and that&#x27;s why it&#x27;s terrible.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Warren-mother Clover</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Leader of the rabbitkin warrens</div>
+  <div class="blk"><b>Wants</b> All her kits home before dark.</div>
+  <div class="blk"><b>Knows</b><ul><li>There&#x27;s treasure in the barrows, and a curse.</li><li>Doss has a map of lands nobody has seen.</li><li>The Silver Spurs are deep in debt to someone dangerous.</li></ul></div>
+  <div class="blk"><b>Stats</b> Fights as Townsfolk (template)</div>
+  <div class="note">Secret: Her warrens connect to tunnels under the Kingsmile Barrows.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Tilly Burrows</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Bait, nets and eel traps</div>
+  <div class="blk"><b>Wants</b> To beat the ford snapper, which ate her best trap.</div>
+  <div class="blk"><b>Knows</b><ul><li>The ford snapper ate a whole cart once.</li><li>Granny Rosehip makes the best seed-cake in Caldreth.</li><li>Someone in the Guild Hall is talking to the Hand.</li></ul></div>
+  <div class="blk"><b>Stats</b> Fights as Townsfolk (template)</div>
+  <div class="note">Secret: She has seen Hand wagons cross at night and wrote down the dates.</div><div class="brand">GM ONLY</div></div></div>
+<div class="sheet"><div class="card front creature">
+  <div class="kind">FIGHT TEMPLATE</div>
+  <div class="art"><div class="emblem"><span>T</span></div></div>
+  <h2>Townsfolk (template)</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆<span class="off">◇◇◇◇◇</span></span></div><p class="desc">An ordinary person: a farmer, a clerk, a sailor, a shopkeeper.</p><p class="tell">They hesitate before they swing.</p><div class="where">Any town or village</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">FIGHT TEMPLATE</div>
+  <div class="art"><div class="emblem"><span>T</span></div></div>
+  <h2>Town guard (template)</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆<span class="off">◇◇◇◇</span></span></div><p class="desc">A guard in a padded jacket with a spear and a whistle.</p><p class="tell">A whistle, answered by another.</p><div class="where">Any town or village</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">FIGHT TEMPLATE</div>
+  <div class="art"><div class="emblem"><span>T</span></div></div>
+  <h2>Thug (template)</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆<span class="off">◇◇◇◇</span></span></div><p class="desc">A hired bruiser with a cudgel and no interest in why.</p><p class="tell">Knuckles cracking.</p><div class="where">Back alleys and roads</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">FIGHT TEMPLATE</div>
+  <div class="art"><div class="emblem"><span>S</span></div></div>
+  <h2>Scout (template)</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆<span class="off">◇◇◇</span></span></div><p class="desc">A ranger or hunter, light on their feet, with a bow and a good knife.</p><p class="tell">You never see them until they want you to.</p><div class="where">Anywhere wild</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">FIGHT TEMPLATE</div>
+  <div class="art"><div class="emblem"><span>V</span></div></div>
+  <h2>Veteran (template)</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆<span class="off">◇◇◇</span></span></div><p class="desc">An old soldier with a scarred shield and a steady hand.</p><p class="tell">They square up to you without hurrying.</p><div class="where">Guild halls, garrisons and taverns</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">FIGHT TEMPLATE</div>
+  <div class="art"><div class="emblem"><span>H</span></div></div>
+  <h2>Hedge mage (template)</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆<span class="off">◇◇◇</span></span></div><p class="desc">A spellcaster with ink-stained fingers and a satchel of reagents.</p><p class="tell">The air smells of ozone.</p><div class="where">Towers, libraries, back rooms</div>
+  <div class="brand">EVERBOUND</div></div></div>
+<div class="sheet"><div class="card back">
+  <div class="gmhead"><h3>Thug (template)</h3><span class="tier t1">Minion · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>12</td><td>12</td><td>5</td><td>+1</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+2</td><td>+1</td><td>+2</td><td>-1</td><td>0</td><td>0</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Cudgel +4, 1d6+3.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Paid by the job: offering more coin works (Persuasion vs 12).</li><li>Use for bandits, toughs and hired muscle.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b>  <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: a few silver.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Town guard (template)</h3><span class="tier t1">Minion · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>11</td><td>14</td><td>5</td><td>+1</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+2</td><td>+1</td><td>+1</td><td>0</td><td>+1</td><td>0</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Spear +4, reach 2, 1d6+3.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Calls for help: each round the fight lasts in town, roll d6; on a 6 two more guards arrive.</li><li>Use for watchmen, militia and gate guards.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b> Whistle (story item) <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: a few silver; a whistle.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Townsfolk (template)</h3><span class="tier t1">Minion · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>8</td><td>11</td><td>5</td><td>+0</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Improvised weapon +2, 1d4+1.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Not a fighter: they flee or surrender after the first hit.</li><li>Use for commoners, servants and bystanders.</li></ul></div>
+  <div class="blk"><b>Morale</b> Skittish</div>
+  <div class="blk"><b>Loot</b>  <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: a few coppers.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Hedge mage (template)</h3><span class="tier t2">Standard · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>22</td><td>13</td><td>5</td><td>+2</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>-1</td><td>+2</td><td>0</td><td>+3</td><td>+2</td><td>+1</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Bolt +5, range 12, 1d8+4 (fire, frost or lightning).</li><li>Ward (quick action, once per fight): +3 Guard until its next turn.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Fragile: it surrenders if it drops below half HP and can&#x27;t flee.</li><li>Use for scholars, cultist casters and travelling magicians.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b> Glimmer Dust, Scroll of Sending <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: a spell scroll (Uncommon).</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Veteran (template)</h3><span class="tier t2">Standard · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>28</td><td>16</td><td>5</td><td>+1</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+3</td><td>+1</td><td>+3</td><td>0</td><td>+2</td><td>+1</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Longsword +5, 1d8+4.</li><li>Shield bash (quick action, recharge 5-6): the target Resists Might vs 13 or falls Prone.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Steady: can&#x27;t be made Frightened.</li><li>Use for sergeants, knights&#x27; squires, mercenaries and retired adventurers.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b> Campaign medal (story item) <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: a few silver; a campaign medal.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Scout (template)</h3><span class="tier t2">Standard · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>24</td><td>14</td><td>7</td><td>+4</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+1</td><td>+4</td><td>+1</td><td>+1</td><td>+3</td><td>0</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Bow +5, range 16, 1d8+4.</li><li>Knife +5, 1d6+4.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Skirmisher: after attacking, may move 2 squares without provoking.</li><li>Use for rangers, hunters, spies and outriders.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b> Arrows (story item), Trail Rations <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: arrows.</div><div class="brand">GM ONLY</div></div></div>
+<div class="sheet"><div class="card front creature">
+  <div class="kind">FIGHT TEMPLATE</div>
+  <div class="art"><div class="emblem"><span>T</span></div></div>
+  <h2>Temple priest (template)</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆<span class="off">◇◇◇</span></span></div><p class="desc">A priest with a holy symbol and a mace, kinder than they look.</p><p class="tell">A prayer under the breath.</p><div class="where">Temples and shrines</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">FIGHT TEMPLATE</div>
+  <div class="art"><div class="emblem"><span>D</span></div></div>
+  <h2>Duelist (template)</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆◆<span class="off">◇◇</span></span></div><p class="desc">A fencer in good clothes, who has killed men over insults.</p><p class="tell">A slight bow, and a hand on the hilt.</p><div class="where">Noble houses and duelling rings</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">FIGHT TEMPLATE</div>
+  <div class="art"><div class="emblem"><span>C</span></div></div>
+  <h2>Captain (template)</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆◆<span class="off">◇◇</span></span></div><p class="desc">A commander in good armor, with a loud voice and soldiers who listen to it.</p><p class="tell">Orders shouted, and people move.</p><div class="where">Garrisons, ships and war camps</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">FIGHT TEMPLATE</div>
+  <div class="art"><div class="emblem"><span>M</span></div></div>
+  <h2>Master mage (template)</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆◆◆<span class="off">◇</span></span></div><p class="desc">A mage of real power, calm and dangerous.</p><p class="tell">Your torches gutter, all at once.</p><div class="where">Towers and great houses</div>
+  <div class="brand">EVERBOUND</div></div><div class="card ref player"><div class="kind">CRAFTING REFERENCE</div><h2>Gathering &amp; harvest</h2><h3>Checks</h3><p><strong>Mining</strong> Craft</p><p><strong>Herbalism</strong> Medicine or Survival</p><p><strong>Skinning</strong> Survival</p><p><strong>Fishing</strong> Survival</p><p><strong>Salvaging</strong> Investigation</p><h3>Spots and gathering tiers</h3><p><strong>Spot DC</strong> Set by the material: Common 10 · Uncommon 13 · Rare 16.</p><p><strong>Your skill 1–3</strong> +1 to the check. Best material: Common.</p><p><strong>Your skill 4–6</strong> +2 to the check. Best material: Uncommon.</p><p><strong>Your skill 7–10</strong> +3 to the check. Best material: Rare.</p><h3>After a fight</h3><p><strong></strong> At wrap-up, each adventurer can take one eligible material from the loot list of one creature. Use the material&#x27;s gathering role and your tier in it. Each creature can be harvested once. Harvest adds to the usual loot. Epic and Legendary materials drop only.</p><div class="brand">EVERBOUND</div></div><div class="card ref player"><div class="kind">CRAFTING REFERENCE</div><h2>Quick crafts &amp; quality</h2><h3>One per adventurer per Breather</h3><p><strong></strong> Roll Craft against the listed DC. Specialists get +2. Quick crafts are Common, with no quality roll or profession XP.</p><h3>Quick crafts</h3><p><strong>Camp meal · Cooking 10</strong> 1 Wild Game + 1 other food material. Well Fed for up to 4.</p><p><strong>Field draught · Alchemy 12</strong> 3 Moonpetal + 1 Marsh Water. Healing Draught. Failure costs 1 Moonpetal.</p><p><strong>Field remedy · Alchemy 12</strong> 2 of any herb. Antidote.</p><p><strong>Field repair · matching craft 12</strong> 1 Iron Ingot, Cured Leather or Glimmer Dust. Restore 1 durability, or 2 on 17+. A Broken piece returns to 1. Once per item per session.</p><p><strong>Quick snare · Leatherworking 10</strong> 1 Cured Leather. One Snare Kit (one use).</p><p><strong>Hone the edge · Blacksmithing 10</strong> 1 Coal. One ally&#x27;s weapon deals +1 damage next fight.</p><p><strong>Tune a focus · Artificing 12</strong> 1 Glimmer Dust. One ally gets Edge on their first spell attack next fight.</p><div class="brand">EVERBOUND</div></div></div>
+<div class="sheet"><div class="card back">
+  <div class="gmhead"><h3>Captain (template)</h3><span class="tier t3">Elite · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>44</td><td>16</td><td>5</td><td>+2</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+3</td><td>+2</td><td>+3</td><td>+1</td><td>+2</td><td>+3</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Sword +6, 1d10+6.</li><li>Command (quick action): one ally within 6 squares moves 2 squares or makes an attack.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Leader: while the captain stands, its allies check morale at -2.</li><li>Use for ship captains, guard captains, outlaw chiefs and war leaders.</li></ul></div>
+  <div class="blk"><b>Morale</b> Fearless near its soldiers</div>
+  <div class="blk"><b>Loot</b> Signet (story item) <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: gold; a signet.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Duelist (template)</h3><span class="tier t3">Elite · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>40</td><td>17</td><td>6</td><td>+4</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+2</td><td>+4</td><td>+2</td><td>+1</td><td>+3</td><td>+3</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Rapier: two attacks +7, 1d8+5.</li><li>Parry (reaction): +3 Guard against one melee attack.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Duelling rules: fights one opponent at a time if it can.</li><li>Use for noble champions, Hand assassins and rival adventurers.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b> Light weapon, Traveler&#x27;s Cloak <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: a fine rapier; good clothes; gold.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Temple priest (template)</h3><span class="tier t2">Standard · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>24</td><td>15</td><td>5</td><td>+0</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+1</td><td>0</td><td>+2</td><td>+1</td><td>+3</td><td>+2</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Mace +5, 1d8+3.</li><li>Mend (action, twice per fight): an ally within 6 squares heals 2d6+2.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Sanctuary: it won&#x27;t fight inside its own temple unless attacked first.</li><li>Use for priests, healers and Hand chaplains.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b> Holy Symbol, Healing Draught <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: a holy symbol; a healing draught.</div><div class="brand">GM ONLY</div></div><div class="card ref gm"><div class="kind">CRAFTING REFERENCE</div><h2>Quick crafts &amp; quality</h2><h3>Quick craft at the table</h3><p><strong></strong> Spend ingredients from the Pack. For field repair, use Blacksmithing with Iron Ingot, Leatherworking with Cured Leather, or Artificing with Glimmer Dust, matching the item. A failed field draught still spends 1 Moonpetal.</p><h3>Website gear quality</h3><p><strong>Total</strong> d100 + 5 per skill level above the recipe. Skill bonus capped at +25.</p><p><strong>One optional catalyst</strong> Essence: +5 Uncommon, +10 Rare, +15 Epic. A Wyrm Scale adds +30.</p><p><strong>Rarity bands</strong> 1–75 Common · 76–95 Uncommon · 96–110 Rare · 111–125 Epic · 126+ Legendary.</p><p><strong>Ceiling</strong> Novice: Rare. Journeyman: Epic. Master: Epic, or Legendary with a Legendary catalyst.</p><p><strong>Push the forge</strong> One reroll at +10. Keep the new result. A raw 1–15 ruins the craft.</p><div class="brand">GM ONLY</div></div><div class="card ref gm"><div class="kind">CRAFTING REFERENCE</div><h2>Gathering &amp; harvest</h2><h3>Resolving a spot</h3><p><strong>Haul</strong> Success gives 1d3, plus one per 5 over DC. Failure gives one.</p><p><strong>Specialization tie</strong> +2 to check, +1 per haul and ×1.5 gathering XP.</p><p><strong>Limits</strong> One spot per adventurer per scene. A spot runs dry after three hauls.</p><p><strong>Natural 1</strong> Roll the region&#x27;s encounter table for the noise.</p><h3>Who can harvest</h3><p><strong>Skinning</strong> Beasts.</p><p><strong>Mining</strong> Stone creatures.</p><p><strong>Herbalism</strong> Plants and fungus.</p><p><strong>Salvaging</strong> Constructs, undead gear and Hand fighters&#x27; kit.</p><h3>Wrap-up</h3><p><strong></strong> At wrap-up, each adventurer can take one eligible material from the loot list of one creature. Use the material&#x27;s gathering role and your tier in it. Each creature can be harvested once. Harvest adds to the usual loot. Epic and Legendary materials drop only.</p><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Master mage (template)</h3><span class="tier t3">Elite · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>40</td><td>15</td><td>5</td><td>+3</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>-1</td><td>+2</td><td>+1</td><td>+4</td><td>+3</td><td>+2</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Arcane blast +7, range 12, 2d8+4 (fire, frost or lightning).</li><li>Blink (quick action, recharge 5-6): teleport 6 squares.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Countermagic (reaction, once per fight): cancel one spell cast within 12 squares.</li><li>Use for lorekeepers, court mages and the Hand&#x27;s sorcerers. Rarely fights to the death.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b> Glimmer Dust, Spellbook (story item) <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: a spellbook (Rare).</div><div class="brand">GM ONLY</div></div></div></body></html>

@@ -1,19 +1,27 @@
 """Build printable two-sided Everbound creature and NPC cards.
 
-Usage:  python3 presentation/tools/cards/build_cards.py [optional: card ids to include]
-Reads:  presentation/cards/cards.json
-Writes: presentation/cards/Everbound_Cards.html
+Usage: python3 presentation/tools/cards/build_cards.py [card ids | --region SLUG | --all-regions]
+The default deck uses the approved playtest cards. Regional decks use the world
+roster, generated people cards, universal fight templates and crafting references.
 
 Print on US Letter, double-sided, "flip on long edge", at 100% scale.
 Each sheet is a page of 6 PLAYER sides followed by a page of the 6 matching
 GM sides, mirrored so each GM side lands on the back of its player side.
 """
-import html, json, os, sys
+import argparse, html, json, os
+from pathlib import Path
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 CARDS_DIR = os.path.abspath(os.path.join(HERE, '..', '..', 'cards'))
 SRC = os.path.join(CARDS_DIR, 'cards.json')
 OUT = os.path.join(CARDS_DIR, 'Everbound_Cards.html')
+WORLD_DIR = Path(CARDS_DIR).parent / 'world'
+DECKS = Path(CARDS_DIR) / 'decks'
+APPROVED_NPC_REGIONS = {
+    'oswin': 'heartlands', 'bram': 'heartlands', 'bryn-tallow': 'heartlands',
+    'wounded-courier': 'heartlands', 'foreman-dagna': 'greyridge',
+    'mother-wren': 'glimmering-marsh', 'sergeant-hale': 'frostmarch',
+}
 PER_ROW, ROWS = 3, 2
 TIERS = ['Critter', 'Minion', 'Standard', 'Elite', 'Boss', 'Legendary']
 RES = ['MIG', 'GRA', 'VIG', 'WIT', 'INS', 'PRE']
@@ -23,15 +31,16 @@ def pips(n):
     n = max(0, min(6, int(n or 0)))
     return '<span class="pips" title="Danger">' + '◆' * n + '<span class="off">' + '◇' * (6 - n) + '</span></span>'
 
-def player_side(c):
+def player_side(c, art_base=''):
     p = c.get('player', {}); kind = c.get('kind', 'creature')
+    label = 'FIGHT TEMPLATE' if c['id'].startswith('tpl-') else ('CREATURE' if kind == 'creature' else 'CHARACTER')
     art = p.get('art')
-    art_html = (f'<img src="{e(art)}" alt="">' if art else f'<div class="emblem"><span>{e(c["name"][:1])}</span></div>')
+    art_html = (f'<img src="{e(art_base + art)}" alt="">' if art else f'<div class="emblem"><span>{e(c["name"][:1])}</span></div>')
     danger = f'<div class="danger">{pips(p.get("danger"))}</div>' if kind == 'creature' and p.get('danger') else ''
     tell = f'<p class="tell">{e(p["tell"])}</p>' if p.get('tell') else ''
     where = f'<div class="where">{e(p["where"])}</div>' if p.get('where') else ''
     return f'''<div class="card front {kind}">
-  <div class="kind">{'CREATURE' if kind == 'creature' else 'CHARACTER'}</div>
+  <div class="kind">{label}</div>
   <div class="art">{art_html}</div>
   <h2>{e(c["name"])}</h2><div class="subtitle">{e(p.get("subtitle"))}</div>
   {danger}<p class="desc">{e(p.get("description"))}</p>{tell}{where}
@@ -46,10 +55,13 @@ def gm_side(c):
     if c.get('kind') == 'npc':
         body = f'''<div class="blk"><b>Who</b> {e(g.get("role"))}</div>
   <div class="blk"><b>Wants</b> {e(g.get("wants"))}</div>
-  {lst("Knows", g.get("knows"))}
-  <div class="blk"><b>Attitude</b> {e(g.get("attitude"))}</div>
+  {lst("Knows", g.get("knows"))}{f"""
+  <div class="blk"><b>Appears in</b> {e(", ".join(g["quests"]))}</div>""" if g.get("quests") else ''}{f"""
+  <div class="blk"><b>Attitude</b> {e(g["attitude"])}</div>""" if g.get("attitude") else ''}
   {f'<div class="blk"><b>Stats</b> {e(g["stats"])}</div>' if g.get("stats") else ''}
   {f'<div class="blk"><b>Reward</b> {e(g["reward"])}</div>' if g.get("reward") else ''}'''
+        if g.get("teaching"):
+            body += f'<div class="blk"><b>{e(g["teaching"])}</b></div>'
         head = '<span class="tier npc">NPC</span>'
     else:
         tier = g.get('tier', '')
@@ -108,17 +120,59 @@ th { font-size: 5.8pt; color: #6a6170; font-weight: 700; } td { font-size: 8.5pt
 .note { margin-top: 3pt; padding: 3pt 5pt; background: #fbf8f2; border-left: 2px solid #9a7420; font-style: italic; }
 '''
 
-def main():
-    data = json.load(open(SRC, encoding='utf-8'))
-    cards = data['cards']
-    if len(sys.argv) > 1:
-        want = set(sys.argv[1:]); cards = [c for c in cards if c['id'] in want]
+REGION_CSS = '''
+.regional .front.npc .art { height: 1.58in; flex-shrink: 0; }
+.regional .back { font-size: 7.8pt; line-height: 1.25; }
+.regional .brand { bottom: 0.06in; }
+.regional .ref { background: linear-gradient(#faf7ed, #f0e8d7); }
+.regional .ref h2 { font: bold 14pt Georgia, serif; color: #4a1d3f; margin: 4pt 0 7pt; }
+.regional .ref h3 { font: bold 8.7pt Arial, sans-serif; color: #4a1d3f; margin: 5pt 0 2pt;
+  padding-bottom: 1.5pt; border-bottom: 1px solid #c7a970; }
+.regional .ref p { font-size: 8.2pt; line-height: 1.23; margin: 0 0 3pt; }
+.regional .ref strong { color: #4a1d3f; }
+'''
+
+
+def reference_side(card, side):
+    groups = []
+    for title, rows in card[side]:
+        entries = [f'<p><strong>{e(label)}</strong> {e(detail)}</p>' for label, detail in rows]
+        groups.append(f'<h3>{e(title)}</h3>' + ''.join(entries))
+    imprint = 'GM ONLY' if side == 'gm' else 'EVERBOUND'
+    return (f'<div class="card ref {side}"><div class="kind">CRAFTING REFERENCE</div>'
+            f'<h2>{e(card["name"])}</h2>{"".join(groups)}<div class="brand">{imprint}</div></div>')
+
+
+def read(path):
+    return json.loads(Path(path).read_text(encoding='utf-8'))
+
+
+def beta_sources(approved):
+    world = read(WORLD_DIR / 'world.json')
+    creatures = read(WORLD_DIR / 'world_creatures.json')['cards']
+    people = read(Path(CARDS_DIR) / 'people_cards.json')
+    # Only beta renderers apply the crafting overlay to approved NPCs.
+    legacy = []
+    for card in approved:
+        cid = card['id']
+        if cid in APPROVED_NPC_REGIONS:
+            gm = dict(card['gm'])
+            if cid in people['approved_teaching']:
+                gm['teaching'] = people['approved_teaching'][cid]
+            card = {**card, 'region': APPROVED_NPC_REGIONS[cid], 'gm': gm}
+        legacy.append(card)
+    return world['regions'], legacy, creatures, people['cards']
+
+
+def render(cards, out, region=None):
     per = PER_ROW * ROWS
     pages = []
+    art_base = '../' if region else ''
     for i in range(0, len(cards), per):
         group = cards[i:i + per]
-        fronts = [player_side(c) for c in group] + ['<div class="card"></div>'] * (per - len(group))
-        backs = [gm_side(c) for c in group] + ['<div class="card"></div>'] * (per - len(group))
+        blanks = ['<div class="card"></div>'] * (per - len(group))
+        fronts = [reference_side(c, 'player') if c['kind'] == 'reference' else player_side(c, art_base) for c in group] + blanks
+        backs = [reference_side(c, 'gm') if c['kind'] == 'reference' else gm_side(c) for c in group] + blanks
         # mirror each row so a GM side prints on the back of its own player side (long-edge flip)
         mirrored = []
         for r in range(ROWS):
@@ -131,8 +185,42 @@ def main():
                 'Cut on the dashed lines. Player sides never show numbers; GM sides stay behind the screen.</div>')
     page = (f"<!doctype html><html><head><meta charset='utf-8'><title>Everbound Cards</title><style>{CSS}</style></head><body>"
             + help_box + '\n'.join(pages) + '</body></html>')
-    open(OUT, 'w', encoding='utf-8').write(page)
-    print(f'wrote {OUT}: {len(cards)} cards on {len(pages)} pages')
+    if region:
+        name = e(region['name'])
+        page = page.replace('<title>Everbound Cards</title>', f'<title>Everbound Cards · {name}</title>')
+        page = page.replace('</style></head><body>', REGION_CSS + '</style></head><body class="regional">')
+        page = page.replace('Everbound creature and NPC cards</b>', f'Everbound cards · {name}</b>')
+        page = page.replace('Player sides never show numbers;', 'Crafting references include player rules;')
+    Path(out).write_text(page, encoding='utf-8')
+    print(f'wrote {out}: {len(cards)} cards on {len(pages)} pages')
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument('--region', metavar='SLUG')
+    mode.add_argument('--all-regions', action='store_true')
+    parser.add_argument('ids', nargs='*')
+    args = parser.parse_args()
+    approved = read(SRC)['cards']
+    if not (args.region or args.all_regions):
+        cards = [card for card in approved if not args.ids or card['id'] in args.ids]
+        render(cards, OUT)
+        return
+    if args.ids:
+        parser.error('card IDs are only supported for the approved deck')
+    from crafting_reference import references
+    regions, legacy, creatures, people = beta_sources(approved)
+    selected = [region for region in regions if args.all_regions or region['id'] == args.region]
+    if not selected:
+        parser.error(f"unknown region {args.region!r}; choose from: " + ', '.join(r['id'] for r in regions))
+    by_id = {c['id']: c for c in legacy + creatures}
+    templates = [c for c in creatures if c['id'].startswith('tpl-')]
+    DECKS.mkdir(exist_ok=True)
+    for region in selected:
+        cards = [by_id[entry['id']] for entry in region['creatures']]
+        cards += [c for c in legacy + people if c['kind'] == 'npc' and c.get('region') == region['id']]
+        render(cards + templates + references(), DECKS / f"Everbound_Cards_{region['id']}.html", region)
 
 if __name__ == '__main__':
     main()

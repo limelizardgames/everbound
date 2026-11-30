@@ -1669,3 +1669,94 @@ The Recipe Workshop and the GM Gather & Craft panel come next.
 - **ChatGPT:** do the work in `docs/CHATGPT_CARDS_BRIEF.md` on a local branch `codex/beta-cards`. Don't push.
 - **Owner, after ChatGPT:** approve or reject the proposed loot swaps for the 43 approved cards.
 - **Later:** printable rule books for the beta demo.
+
+### 2026-11-30 16:33 CT - ChatGPT (Codex desktop)
+**Task:** Prepare the Everbound cards for beta following Claude's Nov. 30 brief.
+**Changed files:**
+- `LOG.md`
+- `presentation/cards/people_cards.json`
+- `presentation/creature-guide/index.html`
+- `presentation/tools/cards/build_cards.py`
+- `presentation/tools/cards/build_people_cards.py`
+- `presentation/tools/cards/check_loot.py`
+- `presentation/tools/cards/crafting_reference.py`
+- `presentation/tools/guides/build_creature_guide.py`
+- `presentation/world/build_world.py`
+- `presentation/world/data/creatures_more.py`
+- `presentation/world/data/creatures.py`
+- `presentation/world/world_creatures.json`
+- `presentation/world/world.json`
+- `supabase/functions/gm-reference/reference.json`
+- In $tick presentation/cards/decks/$tick: `Everbound_Cards_brinecoast.html`, `Everbound_Cards_cinderlands.html`, `Everbound_Cards_crimson-peaks.html`, `Everbound_Cards_frostmarch.html`, `Everbound_Cards_galeward.html`, `Everbound_Cards_glimmering-marsh.html`, `Everbound_Cards_greyridge.html`, `Everbound_Cards_heartlands.html`, `Everbound_Cards_northern-ruins.html`, `Everbound_Cards_sunscour.html`, `Everbound_Cards_thornwood.html`, `Everbound_Cards_underdeep.html`
+- In $tick presentation/cards/art/$tick: `antlered-huntsman.jpg`, `ash-vulture.jpg`, `ashbound-knight.jpg`, `ashfang-drake.jpg`, `barkskin-bear.jpg`, `barrow-warden.jpg`, `bog-leech.jpg`, `bone-wyrmling.jpg`, `bramble-hound.jpg`, `briar-queen.jpg`, `brinemaw.jpg`, `bristleback-boar.jpg`, `bronze-hound.jpg`, `brood-mother.jpg`, `captain-blackwake.jpg`, `carrion-knight.jpg`, `cinder-beetle.jpg`, `cinder-drakeling.jpg`, `crystal-scuttler.jpg`, `deep-stalker.jpg`, `deepvine-strangler.jpg`, `drowned-abbot.jpg`, `drowned-pilgrim.jpg`, `drowned-sailor.jpg`, `echo-king.jpg`, `ember-wraith.jpg`, `emberling.jpg`, `fallen-guardsman.jpg`, `fenwisp.jpg`, `ford-snapper.jpg`, `frostbound-captain.jpg`, `frostlander-raider.jpg`, `glassback-lizard.jpg`, `gloomcap-sporeling.jpg`, `grandmother-gulp.jpg`, `grave-rats.jpg`, `grimhild-cairn-queen.jpg`, `grove-spider.jpg`, `gullwing-raider.jpg`, `hand-ashpriest.jpg`, `hand-warcaller.jpg`, `hand-zealot.jpg`, `harvest-scarecrow.jpg`, `hollow-prophet.jpg`, `ice-crawler.jpg`, `kelp-horror.jpg`, `kingsfall-shade.jpg`, `knocker.jpg`, `lanternless.jpg`, `lattice-thrall.jpg`, `mire-lurker.jpg`, `mothlight-swarm.jpg`, `obsidian-golem.jpg`, `old-clank.jpg`, `old-mossjaw.jpg`, `old-smolder.jpg`, `pale-crawler.jpg`, `pale-lattice.jpg`, `peat-golem.jpg`, `pixie-pranksters.jpg`, `red-harpy.jpg`, `reef-grappler.jpg`, `reefstalker.jpg`, `ridge-goat.jpg`, `rime-sprite.jpg`, `rime-wolf.jpg`, `rootling-sentinel.jpg`, `ruin-ghoul.jpg`, `rustbound-sentry.jpg`, `salamander.jpg`, `saltmere-smuggler.jpg`, `scree-goats.jpg`, `sealgate-warden.jpg`, `sir-aldous.jpg`, `slag-imp.jpg`, `smokeborn-outcast.jpg`, `spearbill-heron.jpg`, `spoil-troll.jpg`, `stone-eyed-lizard.jpg`, `thornling.jpg`, `tide-witch.jpg`, `tunnel-wurm.jpg`, `vhar-ashen-champion.jpg`, `whitepelt-bear.jpg`, `wrecker-bruiser.jpg`, `wyrmblood-hulk.jpg`, `wyrmspawn.jpg`
+
+**Branch / commit:** Local codex/beta-cards working tree, based on fetched origin/main at 9550b8e. Used a sibling worktree to preserve the original checkout's pending work.
+
+**Decisions:** Draft loot uses exact catalog names or eligible categories. Unique signature rewards retain their original effects in GM notes. Unspecified small coin drops remain in the notes for the GM to adjudicate. Leech Oil and Drake Scales use the crafting catalog's Uncommon rarity in place of the conflicting draft labels. NPC conversation leads use quest pitches and local settlement rumours, with a nearby town fallback for places without guides. Mother Wren's teaching is a beta rendering overlay. The two undiscovered frontier regions have only universal fight templates and crafting references because the current world supplies no resident cards there.
+
+**Validation:** Rebuilt the world, people cards, approved deck, all 12 regional decks, Creature Guide and GM Table reference. The strict draft loot audit passed. The full audit reports only the 26 approved-deck lines below. Compared the approved deck with main and compared all 97 draft combat blocks. Verified 87 unique 718 × 537 JPGs (median 160 KB), ten named rares, ten unillustrated templates, 132 new people and all 24 teaching entries. Verified long-edge mirroring, no missing images and no clipped content across all 13 decks. Opened print proofs for the approved deck, Heartlands and Underdeep, which produced 16, 24 and 12 Letter pages respectively. Browser-tested the guide's player view, regional filtering, master teaching and draft scaling.
+
+**Approved-deck loot proposals:** Preserve each line's flavour and special reward conditions in GM notes if the owner approves these swaps.
+
+| Card | Old line | Proposed line |
+| --- | --- | --- |
+| Rusk | Sabre | Standard weapon |
+| Orchard sprig | Moonpetal from its flower patch | Moonpetal |
+| Thimble fox | light weapon from its hoard | Light weapon |
+| Briarback badger | standard weapon beside an abandoned trap | Standard weapon |
+| Ash moth | Ashwood Timber beneath a nesting hollow | Ashwood Timber |
+| Soot jackal | light weapon from a scavenged campsite | Light weapon |
+| Charcoal prowler | hunting bow recovered from its territory | Bow |
+| Reed crab | light weapon from a snagged tackle bag | Light weapon |
+| Mossback ferry beast | Recovered shield | Shield |
+| Mossback ferry beast | spell focus from the wreck beneath its resting place | Spell focus |
+| Orelick gecko | Iron Ore scraped loose from its feeding seam | Iron Ore |
+| Threadglass spider | Glimmer Dust caught in its web | Glimmer Dust |
+| Rubblemaw mole | a miner's shield uncovered in its tunnel | Shield |
+| Snowveil hare | Frost Lichen from its grazing patch | Frost Lichen |
+| Hoarfrost owl | bow dropped below its roost | Bow |
+| Cairn guardian | shield recovered beside the cairn | Shield |
+| Abbey bellshade | a ceremonial focus in the flooded vestry | Spell focus |
+| Hollow lantern | Coal from its stone cup | Coal |
+| Thorncrown stag | focus left as an offering in its grove | Spell focus |
+| Bell swift | Ashwood Timber from discarded nesting twigs | Ashwood Timber |
+| Rimeback elk | a trail-warden's lost shield | Shield |
+| Cave beetle | Iron Ore from its gravel nest | Iron Ore |
+| Wolf | hunter's knife from an abandoned camp | Iron Dagger |
+| Gallery gatekeeper (construct) | Hammer | Warhammer |
+| Crimson Wyrm | Wyrm-themed weapon or focus | Choose one existing reward category: Light weapon, Standard weapon, Heavy weapon, Bow, or Spell focus |
+| Crimson Wyrm | raid catalyst as below | Wyrm Scale |
+
+**Next / open:** Owner approval for the 26 approved-deck swaps. Confirm whether the draft Brood-mother's existing 15% Wyrm Scale drop is intentional given the crafting catalog's Crimson Wyrm raid-only note. Claude reviews the beta cards and artwork before publishing. Physical duplex printing remains untested.
+
+### 2026-11-30 16:56 CT — Claude (cloud session, via desktop app)
+**Task:** Owner: "Check the beta-cards in the codex branch. See if they look correct." Then: "Fix it yourself".
+**Review of ChatGPT's beta cards:**
+- ChatGPT's work was uncommitted in the `everbound-beta-cards` worktree on the owner's computer. I copied it onto `claude/character-builder`, line endings normalised. ChatGPT's log entry above is copied unchanged.
+- **Correct as delivered:**
+  - No creature numbers, names or ids changed; only loot, notes and art.
+  - The 43 approved cards build exactly as before.
+  - Every world-creature loot line passes the checker.
+  - All 87 pictures are 718 × 537, in the approved style, and match their descriptions and tells.
+  - The crafting card numbers match the rules.
+  - Front and back pages line up when printed on Letter.
+**Fixed:**
+- **People cards, Knows** (`build_people_cards.py`):
+  - The lines were sorted to put rumours about the person themselves first. Now those rumours are never used; 47 cards had one, for example Pipkin's own card saying "Pipkin's been taking bribes".
+  - Least-used rumours come first. Two rumours come from the person's own town and one from the next town, so no rumour appears on more than 9 cards (before, 12).
+  - Quest pitches are no longer pasted in. Late-act pitches gave away the ending, and some quests were about exposing the speaker. A new **Appears in** line instead lists each quest by title and act.
+- **People cards, Attitude:** it repeated the front's tell on 128 cards. It now prints only for the 4 people whose front tell was rewritten to hide something.
+- **Crafting card:** "Common spot · DC 10 · skill 1–3 · +1" is now two parts. The spot DC comes from the material (Common 10, Uncommon 13, Rare 16). The gatherer's skill sets the bonus and the best material (1–3: +1, Common; 4–6: +2, Uncommon; 7–10: +3, Rare).
+- **Rebuilt and checked:**
+  - Rebuilt the world, the people cards, the approved deck (unchanged), all 12 region decks, the Creature Guide and the GM reference. In the GM reference only the loot on 86 creature entries changed.
+  - The Creature Guide shows "Appears in" and hides an empty Attitude.
+  - Printed the Heartlands deck again: 24 pages, people and crafting cards fit.
+**Changed (on `claude/character-builder`, not on `main`):**
+- Added: `presentation/cards/people_cards.json`, `presentation/cards/decks/` (12 region decks), `presentation/tools/cards/build_people_cards.py`, `presentation/tools/cards/crafting_reference.py`, and 87 creature pictures in `presentation/cards/art/` (as listed in ChatGPT's entry).
+- Changed: `presentation/tools/cards/build_cards.py`, `presentation/tools/cards/check_loot.py`, `presentation/tools/guides/build_creature_guide.py`, `presentation/creature-guide/index.html`, `presentation/world/build_world.py`, `presentation/world/data/creatures.py`, `presentation/world/data/creatures_more.py`, `presentation/world/world.json`, `presentation/world/world_creatures.json`, `supabase/functions/gm-reference/reference.json`, `LOG.md`.
+**Next / open:**
+- **Owner:** approve or reject the 26 loot swaps on the approved cards (table in ChatGPT's entry above).
+- **Owner:** decide whether the Brood-mother's 15% Wyrm Scale drop is an exception you want. The crafting rules say Wyrm Scale only comes from the Crimson Wyrm raid.
+- **Owner:** the SQL files and "push" from the 15:37 entry are still waiting.
+- **Untested:** physical two-sided printing.
+- **ChatGPT:** the `everbound-beta-cards` worktree is now copied to Claude's branch. Don't keep editing it; start new card work from `main` after the push.

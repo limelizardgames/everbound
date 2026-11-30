@@ -1,0 +1,423 @@
+<!doctype html><html><head><meta charset='utf-8'><title>Everbound Cards · The Underdeep</title><style>
+@page { size: letter; margin: 0.35in 0.125in; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: "Liberation Sans", "DejaVu Sans", Arial, sans-serif; color: #231a2b; }
+.help { max-width: 7.8in; margin: 0 auto 12pt; font-size: 10pt; border: 1px solid #d9d2c7; padding: 8pt 12pt; background: #fbf8f2; }
+@media print { .help { display: none; } }
+.sheet { display: grid; grid-template-columns: repeat(3, 2.75in); grid-auto-rows: 4.75in; gap: 0; width: 8.25in; margin: 0 auto; page-break-after: always; }
+.card { position: relative; width: 2.75in; height: 4.75in; padding: 0.16in; border: 1px dashed #c9bfb2; overflow: hidden; }
+.front { background: linear-gradient(#fbf8f2, #f1e9dc); display: flex; flex-direction: column; }
+.front.npc { background: linear-gradient(#f6f8fb, #e6ebf2); }
+.kind { font-size: 6.5pt; letter-spacing: .25em; color: #9a7420; font-weight: 700; }
+.art { height: 1.9in; margin: 5pt 0 6pt; border: 1px solid #d9d2c7; border-radius: 4pt; overflow: hidden; background: #efe8df; display: flex; align-items: center; justify-content: center; }
+.art img { width: 100%; height: 100%; object-fit: cover; }
+.emblem { width: 1.1in; height: 1.1in; border-radius: 50%; border: 2px solid #9a7420; display: flex; align-items: center; justify-content: center; background: radial-gradient(#fff9ee, #e8dcc8); }
+.emblem span { font-family: "Liberation Serif", Georgia, serif; font-size: 40pt; color: #4a1d3f; }
+.front h2 { font-family: "Liberation Serif", Georgia, serif; font-size: 15pt; color: #4a1d3f; margin: 0; line-height: 1.1; }
+.subtitle { font-size: 8pt; font-style: italic; color: #6a6170; margin-bottom: 3pt; }
+.danger { font-size: 9pt; color: #8a2b2b; letter-spacing: 1pt; margin-bottom: 3pt; }
+.pips .off { color: #c9bfb2; }
+.desc { font-family: "Liberation Serif", Georgia, serif; font-size: 9pt; line-height: 1.3; margin: 2pt 0 4pt; }
+.tell { font-size: 7.6pt; color: #3b3040; border-left: 2px solid #9a7420; padding-left: 5pt; margin: 2pt 0; font-style: italic; }
+.where { margin-top: auto; font-size: 7pt; color: #6a6170; }
+.brand { position: absolute; bottom: 0.08in; right: 0.16in; font-size: 5.5pt; letter-spacing: .3em; color: #b8ad9e; }
+.back { background: #fff; font-size: 7.8pt; line-height: 1.3; }
+.gmhead { display: flex; justify-content: space-between; align-items: baseline; border-bottom: 1.5px solid #4a1d3f; margin-bottom: 4pt; }
+.gmhead h3 { margin: 0; font-size: 11pt; color: #4a1d3f; }
+.tier { font-size: 6.5pt; font-weight: 700; padding: 1pt 4pt; border-radius: 3pt; color: #fff; background: #6a6170; }
+.tier.t0 { background: #8d8478; } .tier.t1 { background: #4f7a4f; } .tier.t2 { background: #3d6a8f; }
+.tier.t3 { background: #6b3f8f; } .tier.t4 { background: #a3631d; } .tier.t5 { background: #8a2b2b; } .tier.npc { background: #4a1d3f; }
+table { width: 100%; border-collapse: collapse; margin: 0 0 4pt; text-align: center; }
+th { font-size: 5.8pt; color: #6a6170; font-weight: 700; } td { font-size: 8.5pt; font-weight: 700; border-top: 1px solid #e3dcd2; }
+.res td { font-size: 7.5pt; }
+.blk { margin: 0 0 3.5pt; } .blk b { color: #4a1d3f; }
+.blk ul { margin: 1pt 0 0 10pt; padding: 0; } .blk li { margin: 0 0 1pt; }
+.hint { color: #8d8478; font-size: 6pt; }
+.note { margin-top: 3pt; padding: 3pt 5pt; background: #fbf8f2; border-left: 2px solid #9a7420; font-style: italic; }
+
+.regional .front.npc .art { height: 1.58in; flex-shrink: 0; }
+.regional .back { font-size: 7.8pt; line-height: 1.25; }
+.regional .brand { bottom: 0.06in; }
+.regional .ref { background: linear-gradient(#faf7ed, #f0e8d7); }
+.regional .ref h2 { font: bold 14pt Georgia, serif; color: #4a1d3f; margin: 4pt 0 7pt; }
+.regional .ref h3 { font: bold 8.7pt Arial, sans-serif; color: #4a1d3f; margin: 5pt 0 2pt;
+  padding-bottom: 1.5pt; border-bottom: 1px solid #c7a970; }
+.regional .ref p { font-size: 8.2pt; line-height: 1.23; margin: 0 0 3pt; }
+.regional .ref strong { color: #4a1d3f; }
+</style></head><body class="regional"><div class="help"><b>Everbound cards · The Underdeep</b> · 33 cards. Print on US Letter at <b>100% scale</b>, <b>double-sided, flip on long edge</b>. Pages alternate: player sides, then the matching GM sides (already mirrored). Cut on the dashed lines. Crafting references include player rules; GM sides stay behind the screen.</div><div class="sheet"><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/cave-beetle.jpg" alt=""></div>
+  <h2>Cave beetle</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆<span class="off">◇◇◇◇◇</span></span></div><p class="desc">A heavy beetle works its way across the roof of the gallery. Grit patters down where its feet scrape.</p><div class="where">Whisperstone Mines</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/gloomcap-sporeling.jpg" alt=""></div>
+  <h2>Gloomcap sporeling</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆<span class="off">◇◇◇◇</span></span></div><p class="desc">A waddling mushroom on root legs, cap glowing a faint violet.</p><p class="tell">A puff of violet spores drifts by against the draft.</p><div class="where">The Gloomcap Warrens</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/lattice-thrall.jpg" alt=""></div>
+  <h2>Lattice thrall</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆<span class="off">◇◇◇◇</span></span></div><p class="desc">A miner with a sliver of pale crystal in their forehead, eyes glassy, walking where the lattice wants.</p><p class="tell">The thrall says your name, in a voice that isn&#x27;t theirs.</p><div class="where">Near the Pale Lattice</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/pale-crawler.jpg" alt=""></div>
+  <h2>Pale crawler</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆<span class="off">◇◇◇◇</span></span></div><p class="desc">A white, eyeless thing like a hairless dog, which moves along walls and ceilings as easily as floors.</p><p class="tell">A clicking, close by, that stops when you hold your breath.</p><div class="where">The lightless tunnels</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/crystal-scuttler.jpg" alt=""></div>
+  <h2>Crystal scuttler</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆<span class="off">◇◇◇</span></span></div><p class="desc">A crab-like creature with a shell of living quartz that hums when it&#x27;s angry.</p><p class="tell">The crystals around you start to hum in harmony.</p><div class="where">Crystal grottoes</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/deep-stalker.jpg" alt=""></div>
+  <h2>Deep stalker</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆<span class="off">◇◇◇</span></span></div><p class="desc">A long, eyeless hunter with skin like wet slate, moving on six legs along the ceiling.</p><p class="tell">Pebbles fall from above, one at a time.</p><div class="where">Lightless tunnels of the Underdeep</div>
+  <div class="brand">EVERBOUND</div></div></div>
+<div class="sheet"><div class="card back">
+  <div class="gmhead"><h3>Lattice thrall</h3><span class="tier t1">Minion · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>11</td><td>13</td><td>5</td><td>+0</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+1</td><td>0</td><td>+2</td><td>0</td><td>-1</td><td>-1</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Pick +4, 1d6+3.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Still a person: a Medicine check vs 13 (an action) removes the shard and frees them.</li><li>Thralls never attack while the lattice is singing (any loud music stops it).</li></ul></div>
+  <div class="blk"><b>Morale</b> Fearless (bound)</div>
+  <div class="blk"><b>Loot</b> Lattice shard (story item), Deep-glass <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: a lattice shard (dangerous).</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Gloomcap sporeling</h3><span class="tier t1">Minion · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>12</td><td>13</td><td>4</td><td>+1</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+1</td><td>0</td><td>+3</td><td>-3</td><td>+1</td><td>-2</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Spore slam +3, 1d6+3.</li></ul></div><div class="blk"><b>Traits</b><ul><li>When it drops, spores burst: adjacent creatures Resist Vigor vs 12 or have Strain on their next attack.</li><li>Light from the surface (sunstone, daylight) makes it freeze in place.</li></ul></div>
+  <div class="blk"><b>Morale</b> Fearless (mindless) · <b>Weak</b> Fire</div>
+  <div class="blk"><b>Loot</b> Glimmer Dust, Moonpetal <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Cave beetle</h3><span class="tier t0">Critter · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>4</td><td>12</td><td>4</td><td>+1</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+1</td><td>+1</td><td>+1</td><td>−2</td><td>0</td><td>−2</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Nip +2, 1d4.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Climbs gallery walls at its move. Scraping sounds give its position away in darkness.</li></ul></div>
+  <div class="blk"><b>Morale</b> Skittish</div>
+  <div class="blk"><b>Loot</b> Iron Ore from its gravel nest <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Deep stalker</h3><span class="tier t2">Standard · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>26</td><td>15</td><td>6, climb 6</td><td>+3</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+2</td><td>+3</td><td>+2</td><td>-1</td><td>+3</td><td>-1</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Barbed tongue +5, 1d6+5, reach 3; a hit pulls the target 2 squares closer.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Ambusher: Edge on attacks against a creature that hasn&#x27;t acted yet this fight.</li><li>Blind: it hunts by sound. A silenced creature it can&#x27;t hear can&#x27;t be targeted by its tongue.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b> Rough Hide, Iron Ore <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Crystal scuttler</h3><span class="tier t2">Standard · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>26</td><td>17</td><td>4</td><td>+1</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+3</td><td>0</td><td>+3</td><td>-3</td><td>0</td><td>-3</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Crystal claws +5, 1d8+4.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Resonance: when it is hit by an attack with a metal weapon, everyone next to it takes 1 lightning.</li><li>A single pure note (Performance vs 13) shatters its shell: Guard 12 for the rest of the fight.</li></ul></div>
+  <div class="blk"><b>Morale</b> Fearless (mindless) · <b>Weak</b> Lightning</div>
+  <div class="blk"><b>Loot</b> Deep-glass, Living Quartz <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: living quartz (Rare crafting).</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Pale crawler</h3><span class="tier t1">Minion · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>11</td><td>13</td><td>6, climb 6</td><td>+3</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+1</td><td>+3</td><td>+1</td><td>-3</td><td>+2</td><td>-3</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Bite +4, 1d6+3.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Blind: it can&#x27;t be fooled by darkness or invisibility, but loud noise within 2 squares makes it lose its next turn.</li><li>Crawlers flee from bright light (a lantern held up as an action).</li></ul></div>
+  <div class="blk"><b>Morale</b> Skittish</div>
+  <div class="blk"><b>Loot</b> Cave Moss, Rough Hide <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: crawler hide.</div><div class="brand">GM ONLY</div></div></div>
+<div class="sheet"><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/deepvine-strangler.jpg" alt=""></div>
+  <h2>Deepvine strangler</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆<span class="off">◇◇◇</span></span></div><p class="desc">A pale vine as thick as an arm that hangs from cavern ceilings, waiting for something warm.</p><p class="tell">Something drips on your neck from above.</p><div class="where">Fungus forests of the Underdeep</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/stone-eyed-lizard.jpg" alt=""></div>
+  <h2>Stone-eyed lizard</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆◆<span class="off">◇◇</span></span></div><p class="desc">A heavy, eight-legged lizard with grey scales and a gaze that stiffens muscles.</p><p class="tell">Small stone figures of rats and bats, very lifelike, scattered on the floor.</p><div class="where">Deep caverns below the Warrens</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/echo-king.jpg" alt=""></div>
+  <h2>The Echo King</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆◆<span class="off">◇◇</span></span></div><p class="desc">A tall, thin shadow in a crown of stalactites, made of every word ever shouted in the Underdeep.</p><p class="tell">Your last words come back to you from the dark, a moment late, in someone else&#x27;s voice.</p><div class="where">Wherever a voice echoes too long</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/lanternless.jpg" alt=""></div>
+  <h2>The Lanternless</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆◆<span class="off">◇◇</span></span></div><p class="desc">A deep elf hunter who put out their own eyes to hear the lattice better, moving in total silence.</p><p class="tell">Every lantern within 10 squares gutters and goes out.</p><div class="where">The Gloomcap Warrens and the Pale Lattice</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/tunnel-wurm.jpg" alt=""></div>
+  <h2>Tunnel wurm</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆◆<span class="off">◇◇</span></span></div><p class="desc">A grub as long as a wagon train with a mouth like a mine shaft and a ring of grinding teeth.</p><p class="tell">The tunnel floor trembles, and grit falls from the ceiling.</p><div class="where">The deep road and old mine tunnels</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/pale-lattice.jpg" alt=""></div>
+  <h2>The Pale Lattice</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆◆◆<span class="off">◇</span></span></div><p class="desc">A cavern-sized web of white crystal pulsing with red light, humming the same note as the Silverfen shards.</p><p class="tell">The hum gets inside your teeth, and for a moment you hear a heartbeat that isn&#x27;t yours.</p><div class="where">The Pale Lattice</div>
+  <div class="brand">EVERBOUND</div></div></div>
+<div class="sheet"><div class="card back">
+  <div class="gmhead"><h3>The Echo King</h3><span class="tier t3">Elite · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>44</td><td>15</td><td>6</td><td>+4</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+1</td><td>+4</td><td>+1</td><td>+3</td><td>+4</td><td>+3</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Stolen voice +7, range 8, 1d10+6 lightning.</li><li>Mimic (recharge 5-6): it speaks in the voice of someone the party trusts; one creature Resists Insight vs 15 or spends its next turn moving toward the voice.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Silence harms it: in magical or complete silence it has Strain and can&#x27;t use Mimic.</li><li>Tell it a story no one in the Underdeep has heard and it leaves, satisfied.</li></ul></div>
+  <div class="blk"><b>Morale</b> Fearless · <b>Weak</b> Lightning</div>
+  <div class="blk"><b>Loot</b> Crown stalactite (story item), Deep-glass <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Rare. Speaker Nyx Veyl collects stories about it, and pays for new ones. Loot detail: a crown stalactite (Rare: speak in anyone&#x27;s voice once).</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Stone-eyed lizard</h3><span class="tier t3">Elite · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>46</td><td>15</td><td>4</td><td>+0</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+4</td><td>0</td><td>+4</td><td>-2</td><td>+2</td><td>-2</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Bite +6, 1d10+7.</li><li>Stiffening gaze (recharge 5-6): one creature that can see it Resists Vigor vs 14 or is Pinned and Exposed until the end of its next turn. A second failure in one fight turns it to stone until a Lanternfall healer can help.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Look away: a creature that fights with its eyes shut is safe from the gaze but has Strain on attacks.</li><li>A mirror held up (an action) turns the gaze back on it once.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b> Lizard Eye, Rough Hide <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: lizard eye (Epic alchemy).</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Deepvine strangler</h3><span class="tier t2">Standard · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>25</td><td>14</td><td>2, climb 4</td><td>+2</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+3</td><td>+2</td><td>+3</td><td>-3</td><td>+1</td><td>-3</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Strangle +5, reach 3, 1d8+4, and the target is Pinned and lifted (escape vs 13).</li></ul></div><div class="blk"><b>Traits</b><ul><li>Lifted prey hangs in the air: allies can&#x27;t reach it without climbing or cutting the vine (Guard 12, 8 HP).</li><li>Fire makes it drop everything it holds.</li></ul></div>
+  <div class="blk"><b>Morale</b> Fearless (mindless) · <b>Weak</b> Fire</div>
+  <div class="blk"><b>Loot</b> Spore-silk, Cave Moss <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>The Pale Lattice</h3><span class="tier t4">Boss · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>20 x players</td><td>15</td><td>0 (fixed)</td><td>+2</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+4</td><td>-2</td><td>+4</td><td>+3</td><td>+4</td><td>+4</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Crystal lance +7, 1d10+5 lightning, range 8. Attacks once per two adventurers each turn (3: one, 4-5: two, 6: three).</li></ul></div><div class="blk"><b>Traits</b><ul><li>Resonance: at half HP the lattice sings. Every creature in the cavern Resists Insight vs 14 or takes 2d6 lightning and is Staggered (half and not Staggered on a success). This happens once.</li><li>Its three anchor crystals (Guard 13, 10 HP each, no actions) feed it; each one broken removes 1 attack from its next turn.</li></ul></div>
+  <div class="blk"><b>Morale</b> Fearless · <b>Weak</b> Fire · <b>Resistant</b> Lightning</div>
+  <div class="blk"><b>Loot</b> Glimmer Dust, Pale Lattice Core <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Breaking the lattice weakens the Wyrm: lower Seal pressure by 2. Loot detail: a lattice-heart crystal (Epic crafting catalyst).</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Tunnel wurm</h3><span class="tier t3">Elite · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>50</td><td>14</td><td>5, burrow 4</td><td>-1</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+5</td><td>-1</td><td>+4</td><td>-4</td><td>0</td><td>-4</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Bite +6, 1d10+7.</li><li>Swallow (recharge 6): a Medium or smaller creature it hits is swallowed: Pinned and Exposed, 2d6 at the start of its turns. 10 damage from inside makes it spit them out.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Burrower: it can go underground and come up somewhere else within 6 squares, as its move.</li><li>The Compact&#x27;s gate-sergeant knows wurms hate the sound of iron bells.</li></ul></div>
+  <div class="blk"><b>Morale</b> Fearless (mindless)</div>
+  <div class="blk"><b>Loot</b> Wurm Hide, Iron Ore <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: wurm hide (Rare crafting).</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>The Lanternless</h3><span class="tier t3">Elite · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>44</td><td>15</td><td>6</td><td>+4</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+2</td><td>+4</td><td>+2</td><td>+2</td><td>+3</td><td>+1</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Twin blades +6, 1d8+8.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Darkness walks with it: magical and mundane light within 3 squares of it goes out. Creatures without darkvision have Strain on attacks against it.</li><li>It serves the lattice willingly. Speaker Nyx Veyl will pay well for it brought back alive.</li></ul></div>
+  <div class="blk"><b>Morale</b> Elite</div>
+  <div class="blk"><b>Loot</b> Light weapon, Spell focus <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: paired light blades; a deep-elf lattice shard focus.</div><div class="brand">GM ONLY</div></div></div>
+<div class="sheet"><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>S</span></div></div>
+  <h2>Speaker Nyx Veyl</h2><div class="subtitle">Voice of Lanternfall&#x27;s deep elves</div>
+  <p class="desc">Pale-skinned, white-eyed, robes of spore-silk, a lantern held but never lit.</p><p class="tell">Soft-spoken, curious, collects stories like coins.</p><div class="where">Lanternfall</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>D</span></div></div>
+  <h2>Deepwarden Holt Gravelbeard</h2><div class="subtitle">Commander of Lanternfall&#x27;s guard</div>
+  <p class="desc">Broad, beard braided with iron rings, eyes adapted to the dark.</p><p class="tell">Stern, fair, distrustful of surface folk.</p><div class="where">Lanternfall</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>F</span></div></div>
+  <h2>Forager-chief Mabbet Dimwhistle</h2><div class="subtitle">Leader of the cavefoot foragers</div>
+  <p class="desc">A cavefoot with huge dark eyes, a mushroom-cap hat and a basket bigger than herself.</p><p class="tell">Chatty, cheerful, obsessed with fungi.</p><div class="where">The Gloomcap Warrens</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>L</span></div></div>
+  <h2>Lamplighter Tibb</h2><div class="subtitle">Keeps Lanternfall&#x27;s lamps lit</div>
+  <p class="desc">An old cavefoot with a long pole and a satchel of glow-oil.</p><p class="tell">Talks to the lamps. Knows every tunnel by its echo.</p><div class="where">Lanternfall</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>Y</span></div></div>
+  <h2>Ysolt</h2><div class="subtitle">Trader at the Deep Market</div>
+  <p class="desc">A hooded deep elf with silver nails and a lead-lined box she never opens in public.</p><p class="tell">Smooth, quiet, always polite. Never names a price first.</p><div class="where">Lanternfall</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>F</span></div></div>
+  <h2>Ferryman Orrin Glimmerdeep</h2><div class="subtitle">Ferryman on the underground lake</div>
+  <p class="desc">A gaunt deep elf with a pole of white wood and a lantern on his boat&#x27;s prow.</p><p class="tell">Speaks only in questions.</p><div class="where">Lanternfall</div>
+  <div class="brand">EVERBOUND</div></div></div>
+<div class="sheet"><div class="card back">
+  <div class="gmhead"><h3>Forager-chief Mabbet Dimwhistle</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Leader of the cavefoot foragers</div>
+  <div class="blk"><b>Wants</b> To clean the cistern and grow the perfect mushroom.</div>
+  <div class="blk"><b>Knows</b><ul><li>The Echo King steals voices.</li><li>The archive has a map of the Lattice.</li></ul></div>
+  <div class="blk"><b>Appears in</b> Spores in the Water (Act 3)</div>
+  <div class="blk"><b>Stats</b> Fights as Townsfolk (template)</div>
+  <div class="blk"><b>Teaches: Alchemy to Master. Test piece: Lattice-eater Tonic.</b></div><div class="note">Secret: She knows a fungus that eats lattice crystal, and has been too scared to try it.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Deepwarden Holt Gravelbeard</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Commander of Lanternfall&#x27;s guard (deep dwarf)</div>
+  <div class="blk"><b>Wants</b> To keep the deep road safe and Lanternfall independent.</div>
+  <div class="blk"><b>Knows</b><ul><li>The Speaker hides a shard in her palm.</li><li>Ysolt sells lattice shards.</li></ul></div>
+  <div class="blk"><b>Stats</b> Fights as Veteran (template)</div>
+  <div class="note">Secret: He&#x27;s been secretly trading with the Hand for food since the Deepgate closed.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Speaker Nyx Veyl</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Voice of Lanternfall&#x27;s deep elves</div>
+  <div class="blk"><b>Wants</b> To understand the Pale Lattice, and to keep Lanternfall out of the surface&#x27;s war.</div>
+  <div class="blk"><b>Knows</b><ul><li>The lake has no bottom.</li><li>Holt trades with the Hand.</li></ul></div>
+  <div class="blk"><b>Appears in</b> The Silent Hunt (Act 3)</div>
+  <div class="blk"><b>Stats</b> Fights as Master mage (template)</div>
+  <div class="blk"><b>Teaches: Artificing to Master. Test piece: The Unlit Lantern.</b></div><div class="note">Secret: She is slowly being called by the lattice, and hides the shard in her palm.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Ferryman Orrin Glimmerdeep</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Ferryman on the underground lake (deep elf)</div>
+  <div class="blk"><b>Wants</b> A good answer, which is his fare.</div>
+  <div class="blk"><b>Knows</b><ul><li>The Speaker hides a shard in her palm.</li><li>The Echo King steals voices.</li></ul></div>
+  <div class="blk"><b>Stats</b> Fights as Townsfolk (template)</div>
+  <div class="note">Secret: He ferried the Pale Lattice&#x27;s first thralls across, without knowing.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Ysolt</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Trader at the Deep Market</div>
+  <div class="blk"><b>Wants</b> To sell her lattice shards to anyone who&#x27;ll pay.</div>
+  <div class="blk"><b>Knows</b><ul><li>The archive has a map of the Lattice.</li><li>The lake has no bottom.</li></ul></div>
+  <div class="blk"><b>Stats</b> Fights as Hedge mage (template)</div>
+  <div class="note">Secret: She&#x27;s selling lattice shards, and doesn&#x27;t know what they do to people.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Lamplighter Tibb</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Keeps Lanternfall&#x27;s lamps lit</div>
+  <div class="blk"><b>Wants</b> For no lamp to ever go out on his watch.</div>
+  <div class="blk"><b>Knows</b><ul><li>Holt trades with the Hand.</li><li>Ysolt sells lattice shards.</li></ul></div>
+  <div class="blk"><b>Stats</b> Fights as Townsfolk (template)</div>
+  <div class="note">Secret: He has heard the Echo King, and leaves it stories on the lamp posts.</div><div class="brand">GM ONLY</div></div></div>
+<div class="sheet"><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>A</span></div></div>
+  <h2>Archivist Vael Duskmere</h2><div class="subtitle">Keeper of Lanternfall&#x27;s archive</div>
+  <p class="desc">A pale deep elf with fungus-ink tattoos of text on her arms.</p><p class="tell">Excitable, whispers, loves surface books.</p><div class="where">Lanternfall</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>G</span></div></div>
+  <h2>Grub Foamcap</h2><div class="subtitle">Keeper of the Glowing Cup alehouse</div>
+  <p class="desc">A round cavefoot with glowing mushroom-ale stains on his apron.</p><p class="tell">Merry, loud, loves surface gossip.</p><div class="where">Lanternfall</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>D</span></div></div>
+  <h2>Durgan Coldforge</h2><div class="subtitle">Smith</div>
+  <p class="desc">A pale dwarf with a beard of white braids and eyes that shine in the dark.</p><p class="tell">Gruff, fair, works by touch.</p><div class="where">Lanternfall</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">FIGHT TEMPLATE</div>
+  <div class="art"><div class="emblem"><span>T</span></div></div>
+  <h2>Townsfolk (template)</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆<span class="off">◇◇◇◇◇</span></span></div><p class="desc">An ordinary person: a farmer, a clerk, a sailor, a shopkeeper.</p><p class="tell">They hesitate before they swing.</p><div class="where">Any town or village</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">FIGHT TEMPLATE</div>
+  <div class="art"><div class="emblem"><span>T</span></div></div>
+  <h2>Town guard (template)</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆<span class="off">◇◇◇◇</span></span></div><p class="desc">A guard in a padded jacket with a spear and a whistle.</p><p class="tell">A whistle, answered by another.</p><div class="where">Any town or village</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">FIGHT TEMPLATE</div>
+  <div class="art"><div class="emblem"><span>T</span></div></div>
+  <h2>Thug (template)</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆<span class="off">◇◇◇◇</span></span></div><p class="desc">A hired bruiser with a cudgel and no interest in why.</p><p class="tell">Knuckles cracking.</p><div class="where">Back alleys and roads</div>
+  <div class="brand">EVERBOUND</div></div></div>
+<div class="sheet"><div class="card back">
+  <div class="gmhead"><h3>Durgan Coldforge</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Smith (deep dwarf)</div>
+  <div class="blk"><b>Wants</b> Iron from the surface, now the Deepgate&#x27;s closed.</div>
+  <div class="blk"><b>Knows</b><ul><li>The Echo King steals voices.</li><li>The Speaker hides a shard in her palm.</li></ul></div>
+  <div class="blk"><b>Stats</b> Fights as Veteran (template)</div>
+  <div class="blk"><b>Teaches: Blacksmithing to Master. Test piece: Durgan&#x27;s Deep-glass Blade.</b></div><div class="note">Secret: He&#x27;s making deep-glass blades for the Guild, if the Compact opens the gate.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Grub Foamcap</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Keeper of the Glowing Cup alehouse (cavefoot)</div>
+  <div class="blk"><b>Wants</b> Surface hops, which won&#x27;t grow in the dark.</div>
+  <div class="blk"><b>Knows</b><ul><li>The archive has a map of the Lattice.</li><li>The lake has no bottom.</li></ul></div>
+  <div class="blk"><b>Stats</b> Fights as Townsfolk (template)</div>
+  <div class="blk"><b>Teaches: Cooking to Master. Test piece: Glowing Cup Ale.</b></div><div class="note">Secret: His cellar is where Deepwarden Holt meets the Hand&#x27;s traders.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Archivist Vael Duskmere</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Keeper of Lanternfall&#x27;s archive</div>
+  <div class="blk"><b>Wants</b> Any book from the surface.</div>
+  <div class="blk"><b>Knows</b><ul><li>Holt trades with the Hand.</li><li>Ysolt sells lattice shards.</li></ul></div>
+  <div class="blk"><b>Stats</b> Fights as Hedge mage (template)</div>
+  <div class="blk"><b>Teaches: Runescribing to Master. Test piece: Deep Script.</b></div><div class="note">Secret: She has the only map of where the Pale Lattice ends.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Thug (template)</h3><span class="tier t1">Minion · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>12</td><td>12</td><td>5</td><td>+1</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+2</td><td>+1</td><td>+2</td><td>-1</td><td>0</td><td>0</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Cudgel +4, 1d6+3.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Paid by the job: offering more coin works (Persuasion vs 12).</li><li>Use for bandits, toughs and hired muscle.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b>  <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: a few silver.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Town guard (template)</h3><span class="tier t1">Minion · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>11</td><td>14</td><td>5</td><td>+1</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+2</td><td>+1</td><td>+1</td><td>0</td><td>+1</td><td>0</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Spear +4, reach 2, 1d6+3.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Calls for help: each round the fight lasts in town, roll d6; on a 6 two more guards arrive.</li><li>Use for watchmen, militia and gate guards.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b> Whistle (story item) <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: a few silver; a whistle.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Townsfolk (template)</h3><span class="tier t1">Minion · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>8</td><td>11</td><td>5</td><td>+0</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Improvised weapon +2, 1d4+1.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Not a fighter: they flee or surrender after the first hit.</li><li>Use for commoners, servants and bystanders.</li></ul></div>
+  <div class="blk"><b>Morale</b> Skittish</div>
+  <div class="blk"><b>Loot</b>  <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: a few coppers.</div><div class="brand">GM ONLY</div></div></div>
+<div class="sheet"><div class="card front creature">
+  <div class="kind">FIGHT TEMPLATE</div>
+  <div class="art"><div class="emblem"><span>S</span></div></div>
+  <h2>Scout (template)</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆<span class="off">◇◇◇</span></span></div><p class="desc">A ranger or hunter, light on their feet, with a bow and a good knife.</p><p class="tell">You never see them until they want you to.</p><div class="where">Anywhere wild</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">FIGHT TEMPLATE</div>
+  <div class="art"><div class="emblem"><span>V</span></div></div>
+  <h2>Veteran (template)</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆<span class="off">◇◇◇</span></span></div><p class="desc">An old soldier with a scarred shield and a steady hand.</p><p class="tell">They square up to you without hurrying.</p><div class="where">Guild halls, garrisons and taverns</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">FIGHT TEMPLATE</div>
+  <div class="art"><div class="emblem"><span>H</span></div></div>
+  <h2>Hedge mage (template)</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆<span class="off">◇◇◇</span></span></div><p class="desc">A spellcaster with ink-stained fingers and a satchel of reagents.</p><p class="tell">The air smells of ozone.</p><div class="where">Towers, libraries, back rooms</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">FIGHT TEMPLATE</div>
+  <div class="art"><div class="emblem"><span>T</span></div></div>
+  <h2>Temple priest (template)</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆<span class="off">◇◇◇</span></span></div><p class="desc">A priest with a holy symbol and a mace, kinder than they look.</p><p class="tell">A prayer under the breath.</p><div class="where">Temples and shrines</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">FIGHT TEMPLATE</div>
+  <div class="art"><div class="emblem"><span>D</span></div></div>
+  <h2>Duelist (template)</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆◆<span class="off">◇◇</span></span></div><p class="desc">A fencer in good clothes, who has killed men over insults.</p><p class="tell">A slight bow, and a hand on the hilt.</p><div class="where">Noble houses and duelling rings</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">FIGHT TEMPLATE</div>
+  <div class="art"><div class="emblem"><span>C</span></div></div>
+  <h2>Captain (template)</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆◆<span class="off">◇◇</span></span></div><p class="desc">A commander in good armor, with a loud voice and soldiers who listen to it.</p><p class="tell">Orders shouted, and people move.</p><div class="where">Garrisons, ships and war camps</div>
+  <div class="brand">EVERBOUND</div></div></div>
+<div class="sheet"><div class="card back">
+  <div class="gmhead"><h3>Hedge mage (template)</h3><span class="tier t2">Standard · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>22</td><td>13</td><td>5</td><td>+2</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>-1</td><td>+2</td><td>0</td><td>+3</td><td>+2</td><td>+1</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Bolt +5, range 12, 1d8+4 (fire, frost or lightning).</li><li>Ward (quick action, once per fight): +3 Guard until its next turn.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Fragile: it surrenders if it drops below half HP and can&#x27;t flee.</li><li>Use for scholars, cultist casters and travelling magicians.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b> Glimmer Dust, Scroll of Sending <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: a spell scroll (Uncommon).</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Veteran (template)</h3><span class="tier t2">Standard · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>28</td><td>16</td><td>5</td><td>+1</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+3</td><td>+1</td><td>+3</td><td>0</td><td>+2</td><td>+1</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Longsword +5, 1d8+4.</li><li>Shield bash (quick action, recharge 5-6): the target Resists Might vs 13 or falls Prone.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Steady: can&#x27;t be made Frightened.</li><li>Use for sergeants, knights&#x27; squires, mercenaries and retired adventurers.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b> Campaign medal (story item) <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: a few silver; a campaign medal.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Scout (template)</h3><span class="tier t2">Standard · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>24</td><td>14</td><td>7</td><td>+4</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+1</td><td>+4</td><td>+1</td><td>+1</td><td>+3</td><td>0</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Bow +5, range 16, 1d8+4.</li><li>Knife +5, 1d6+4.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Skirmisher: after attacking, may move 2 squares without provoking.</li><li>Use for rangers, hunters, spies and outriders.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b> Arrows (story item), Trail Rations <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: arrows.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Captain (template)</h3><span class="tier t3">Elite · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>44</td><td>16</td><td>5</td><td>+2</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+3</td><td>+2</td><td>+3</td><td>+1</td><td>+2</td><td>+3</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Sword +6, 1d10+6.</li><li>Command (quick action): one ally within 6 squares moves 2 squares or makes an attack.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Leader: while the captain stands, its allies check morale at -2.</li><li>Use for ship captains, guard captains, outlaw chiefs and war leaders.</li></ul></div>
+  <div class="blk"><b>Morale</b> Fearless near its soldiers</div>
+  <div class="blk"><b>Loot</b> Signet (story item) <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: gold; a signet.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Duelist (template)</h3><span class="tier t3">Elite · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>40</td><td>17</td><td>6</td><td>+4</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+2</td><td>+4</td><td>+2</td><td>+1</td><td>+3</td><td>+3</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Rapier: two attacks +7, 1d8+5.</li><li>Parry (reaction): +3 Guard against one melee attack.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Duelling rules: fights one opponent at a time if it can.</li><li>Use for noble champions, Hand assassins and rival adventurers.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b> Light weapon, Traveler&#x27;s Cloak <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: a fine rapier; good clothes; gold.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Temple priest (template)</h3><span class="tier t2">Standard · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>24</td><td>15</td><td>5</td><td>+0</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+1</td><td>0</td><td>+2</td><td>+1</td><td>+3</td><td>+2</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Mace +5, 1d8+3.</li><li>Mend (action, twice per fight): an ally within 6 squares heals 2d6+2.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Sanctuary: it won&#x27;t fight inside its own temple unless attacked first.</li><li>Use for priests, healers and Hand chaplains.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b> Holy Symbol, Healing Draught <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: a holy symbol; a healing draught.</div><div class="brand">GM ONLY</div></div></div>
+<div class="sheet"><div class="card front creature">
+  <div class="kind">FIGHT TEMPLATE</div>
+  <div class="art"><div class="emblem"><span>M</span></div></div>
+  <h2>Master mage (template)</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆◆◆<span class="off">◇</span></span></div><p class="desc">A mage of real power, calm and dangerous.</p><p class="tell">Your torches gutter, all at once.</p><div class="where">Towers and great houses</div>
+  <div class="brand">EVERBOUND</div></div><div class="card ref player"><div class="kind">CRAFTING REFERENCE</div><h2>Gathering &amp; harvest</h2><h3>Checks</h3><p><strong>Mining</strong> Craft</p><p><strong>Herbalism</strong> Medicine or Survival</p><p><strong>Skinning</strong> Survival</p><p><strong>Fishing</strong> Survival</p><p><strong>Salvaging</strong> Investigation</p><h3>Spots and gathering tiers</h3><p><strong>Spot DC</strong> Set by the material: Common 10 · Uncommon 13 · Rare 16.</p><p><strong>Your skill 1–3</strong> +1 to the check. Best material: Common.</p><p><strong>Your skill 4–6</strong> +2 to the check. Best material: Uncommon.</p><p><strong>Your skill 7–10</strong> +3 to the check. Best material: Rare.</p><h3>After a fight</h3><p><strong></strong> At wrap-up, each adventurer can take one eligible material from the loot list of one creature. Use the material&#x27;s gathering role and your tier in it. Each creature can be harvested once. Harvest adds to the usual loot. Epic and Legendary materials drop only.</p><div class="brand">EVERBOUND</div></div><div class="card ref player"><div class="kind">CRAFTING REFERENCE</div><h2>Quick crafts &amp; quality</h2><h3>One per adventurer per Breather</h3><p><strong></strong> Roll Craft against the listed DC. Specialists get +2. Quick crafts are Common, with no quality roll or profession XP.</p><h3>Quick crafts</h3><p><strong>Camp meal · Cooking 10</strong> 1 Wild Game + 1 other food material. Well Fed for up to 4.</p><p><strong>Field draught · Alchemy 12</strong> 3 Moonpetal + 1 Marsh Water. Healing Draught. Failure costs 1 Moonpetal.</p><p><strong>Field remedy · Alchemy 12</strong> 2 of any herb. Antidote.</p><p><strong>Field repair · matching craft 12</strong> 1 Iron Ingot, Cured Leather or Glimmer Dust. Restore 1 durability, or 2 on 17+. A Broken piece returns to 1. Once per item per session.</p><p><strong>Quick snare · Leatherworking 10</strong> 1 Cured Leather. One Snare Kit (one use).</p><p><strong>Hone the edge · Blacksmithing 10</strong> 1 Coal. One ally&#x27;s weapon deals +1 damage next fight.</p><p><strong>Tune a focus · Artificing 12</strong> 1 Glimmer Dust. One ally gets Edge on their first spell attack next fight.</p><div class="brand">EVERBOUND</div></div><div class="card"></div><div class="card"></div><div class="card"></div></div>
+<div class="sheet"><div class="card ref gm"><div class="kind">CRAFTING REFERENCE</div><h2>Quick crafts &amp; quality</h2><h3>Quick craft at the table</h3><p><strong></strong> Spend ingredients from the Pack. For field repair, use Blacksmithing with Iron Ingot, Leatherworking with Cured Leather, or Artificing with Glimmer Dust, matching the item. A failed field draught still spends 1 Moonpetal.</p><h3>Website gear quality</h3><p><strong>Total</strong> d100 + 5 per skill level above the recipe. Skill bonus capped at +25.</p><p><strong>One optional catalyst</strong> Essence: +5 Uncommon, +10 Rare, +15 Epic. A Wyrm Scale adds +30.</p><p><strong>Rarity bands</strong> 1–75 Common · 76–95 Uncommon · 96–110 Rare · 111–125 Epic · 126+ Legendary.</p><p><strong>Ceiling</strong> Novice: Rare. Journeyman: Epic. Master: Epic, or Legendary with a Legendary catalyst.</p><p><strong>Push the forge</strong> One reroll at +10. Keep the new result. A raw 1–15 ruins the craft.</p><div class="brand">GM ONLY</div></div><div class="card ref gm"><div class="kind">CRAFTING REFERENCE</div><h2>Gathering &amp; harvest</h2><h3>Resolving a spot</h3><p><strong>Haul</strong> Success gives 1d3, plus one per 5 over DC. Failure gives one.</p><p><strong>Specialization tie</strong> +2 to check, +1 per haul and ×1.5 gathering XP.</p><p><strong>Limits</strong> One spot per adventurer per scene. A spot runs dry after three hauls.</p><p><strong>Natural 1</strong> Roll the region&#x27;s encounter table for the noise.</p><h3>Who can harvest</h3><p><strong>Skinning</strong> Beasts.</p><p><strong>Mining</strong> Stone creatures.</p><p><strong>Herbalism</strong> Plants and fungus.</p><p><strong>Salvaging</strong> Constructs, undead gear and Hand fighters&#x27; kit.</p><h3>Wrap-up</h3><p><strong></strong> At wrap-up, each adventurer can take one eligible material from the loot list of one creature. Use the material&#x27;s gathering role and your tier in it. Each creature can be harvested once. Harvest adds to the usual loot. Epic and Legendary materials drop only.</p><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Master mage (template)</h3><span class="tier t3">Elite · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>40</td><td>15</td><td>5</td><td>+3</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>-1</td><td>+2</td><td>+1</td><td>+4</td><td>+3</td><td>+2</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Arcane blast +7, range 12, 2d8+4 (fire, frost or lightning).</li><li>Blink (quick action, recharge 5-6): teleport 6 squares.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Countermagic (reaction, once per fight): cancel one spell cast within 12 squares.</li><li>Use for lorekeepers, court mages and the Hand&#x27;s sorcerers. Rarely fights to the death.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b> Glimmer Dust, Spellbook (story item) <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: a spellbook (Rare).</div><div class="brand">GM ONLY</div></div><div class="card"></div><div class="card"></div><div class="card"></div></div></body></html>

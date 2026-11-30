@@ -1,15 +1,18 @@
 """Build the Everbound Creature Guide: a searchable web page of every creature and NPC card.
 
 Usage:  python3 presentation/tools/guides/build_creature_guide.py
-Reads:  presentation/cards/cards.json   (the same data as the printed cards)
+Reads:  approved cards, the world creature roster, and generated people cards
 Writes: presentation/creature-guide/index.html
-Only Claude publishes it as the claude.ai artifact; rebuild and republish after cards.json changes.
+Only Claude publishes the guide. Rebuild after its source cards or artwork change.
 """
-import json, os
+import json, os, sys
 
 P = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 SRC = os.path.join(P, 'cards', 'cards.json')
 OUT = os.path.join(P, 'creature-guide', 'index.html')
+sys.path.insert(0, os.path.join(P, 'tools', 'cards'))
+from build_cards import beta_sources
+
 # Card art lives in presentation/cards/art/. The repo page reaches it at ../cards/art/;
 # the published artifact carries the images itself, so Claude rewrites '../cards/art/' to 'art/' when publishing.
 ART_BASE = '../cards/'
@@ -28,14 +31,27 @@ def region(where):
 
 def main():
     data = json.load(open(SRC, encoding='utf-8'))
+    regions, legacy, creatures, people = beta_sources(data['cards'])
+    names = {r['id']: r['name'] for r in regions}
+    memberships = {}
+    for r in regions:
+        for entry in r['creatures']:
+            memberships.setdefault(entry['id'], []).append(r['name'])
     cards = []
-    for c in data['cards']:
-        c = dict(c); c['region'] = region(c.get('player', {}).get('where', ''))
+    for c in legacy + creatures + people:
+        c = dict(c)
+        if c.get('region') in names:
+            c['regions'] = [names[c['region']]]
+        else:
+            c['regions'] = memberships.get(c['id'], [region(c['player'].get('where', ''))])
         art = c.get('player', {}).get('art')
-        if art: c['img'] = ART_BASE + art   # ChatGPT's card art, relative to presentation/cards/
+        if art and os.path.isfile(os.path.join(P, 'cards', art)):
+            c['img'] = ART_BASE + art
         cards.append(c)
     blob = json.dumps(cards, ensure_ascii=False).replace('</', '<\\/')
     html = TEMPLATE.replace('__DATA__', blob).replace('__COUNT__', str(len(cards)))
+    with open(os.path.join(P, 'tools', 'balance', 'proposal_v0.3.json'), encoding='utf-8') as f:
+        html = html.replace('__DRAFT_SCALING__', json.dumps(json.load(f)['_scaling']))
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     open(OUT, 'w', encoding='utf-8').write(html)
     print('wrote', OUT, '-', len(cards), 'cards')
@@ -56,6 +72,8 @@ TEMPLATE = r"""<!DOCTYPE html>
 --t0:#8d8478;--t1:#4f7a4f;--t2:#3d6a8f;--t3:#6b3f8f;--t4:#a3631d;--t5:#8a2b2b;--tn:light-dark(#4a1d3f,#9c5b8b)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
+body.player-view .top,body.player-view .list,body.player-view .tray,body.player-view [data-act="close"]{display:none}
+body.player-view .main,body.player-view .detail{display:block}
 html,body{height:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3{font-family:Spectral,Georgia,serif;margin:0;line-height:1.05;letter-spacing:-.01em;text-wrap:balance}
@@ -146,6 +164,7 @@ button{cursor:pointer}
 <script>
 {
 const CARDS = __DATA__;
+const DRAFT_SCALING = __DRAFT_SCALING__;
 const TIERS = ['Critter','Minion','Standard','Elite','Boss','Legendary'];
 const COLOR = {Critter:'var(--t0)',Minion:'var(--t1)',Standard:'var(--t2)',Elite:'var(--t3)',Boss:'var(--t4)',Legendary:'var(--t5)',NPC:'var(--tn)'};
 const COST = {Critter:1,Minion:1,Standard:2,Elite:4};
@@ -158,20 +177,27 @@ let st = {q:'', tiers:new Set(), region:'', el:'', sort:'tier', sel:null, pv:fal
 try { const s = JSON.parse(localStorage.getItem('eb-guide') || '{}'); if (s.n) st.n = s.n; if (s.lvl) st.lvl = s.lvl; if (Array.isArray(s.tray)) st.tray = s.tray; } catch (e) {}
 const save = () => { try { localStorage.setItem('eb-guide', JSON.stringify({n:st.n, lvl:st.lvl, tray:st.tray})); } catch (e) {} };
 
-function baseHp(c) { const h = String(c.gm.hp || ''), num = parseInt(h, 10) || 0; return /x|×|per/i.test(h) ? num * st.n : num; }
+const hpMultiplier = c => /x|×|per/i.test(String(c.gm.hp || '')) ? st.n : 1;
+const cardHp = c => parseInt(c.gm.hp, 10) || 0;
+const baseHp = c => cardHp(c) * hpMultiplier(c);
 function hp(c) {
   const t = tierOf(c), up = Math.max(0, st.lvl - 1);
   if (t === 'Critter' || t === 'Legendary' || t === 'NPC') return baseHp(c);
+  if (c.draft) return Math.round(cardHp(c) * (1 + DRAFT_SCALING[t].hp_pct * up)) * hpMultiplier(c);
   const add = {Minion:1, Standard:3, Elite:5}[t];
   return baseHp(c) + (t === 'Boss' ? 2 * st.n * up : add * up);
 }
+function guard(c) {
+  const scale = c.draft && DRAFT_SCALING[tierOf(c)];
+  return scale ? Number(c.gm.guard) + Math.floor(scale.guard * (st.lvl - 1)) : c.gm.guard;
+}
 function cost(c) { const t = tierOf(c); return t === 'Boss' ? 2 * st.n : (COST[t] || 0); }
-function text(c) { const p = c.player || {}, g = c.gm || {}; return [c.name, p.subtitle, p.description, p.tell, p.where, c.region, g.tier, ...(g.actions||[]), ...(g.traits||[]), ...(g.loot||[]), g.notes, g.role, g.wants, ...(g.knows||[]), g.weak, g.resistant].join(' ').toLowerCase(); }
+function text(c) { const p = c.player || {}, g = c.gm || {}; return [c.name, p.subtitle, p.description, p.tell, p.where, ...c.regions, g.tier, ...(g.actions||[]), ...(g.traits||[]), ...(g.loot||[]), g.notes, g.role, g.wants, g.teaching, ...(g.knows||[]), ...(g.quests||[]), g.weak, g.resistant].join(' ').toLowerCase(); }
 CARDS.forEach(c => c._t = text(c));
 
 function filtered() {
   const words = st.q.toLowerCase().split(/\s+/).filter(Boolean);
-  let out = CARDS.filter(c => words.every(w => c._t.includes(w)) && (!st.tiers.size || st.tiers.has(tierOf(c))) && (!st.region || c.region === st.region));
+  let out = CARDS.filter(c => words.every(w => c._t.includes(w)) && (!st.tiers.size || st.tiers.has(tierOf(c))) && (!st.region || c.regions.includes(st.region) || c.id.startsWith('tpl-')));
   if (st.el) { const [k, v] = st.el.split(':'); out = out.filter(c => k === 'w' ? (c.gm.weak || '').toLowerCase().includes(v) : !!c.gm.resistant); }
   const order = t => t === 'NPC' ? 99 : TIERS.indexOf(t);
   out.sort(st.sort === 'name' ? (a, b) => a.name.localeCompare(b.name) : st.sort === 'hp' ? (a, b) => hp(b) - hp(a) : (a, b) => order(tierOf(a)) - order(tierOf(b)) || a.name.localeCompare(b.name));
@@ -182,19 +208,20 @@ function renderList() {
   const list = filtered();
   $('cnt').textContent = list.length + (list.length === 1 ? ' result' : ' results');
   $('rows').innerHTML = list.length ? list.map(c => {
-    const t = tierOf(c), v = c.kind === 'npc' ? 'NPC' : `${hp(c)} · ${esc(c.gm.guard)}`;
+    const t = tierOf(c), v = c.kind === 'npc' ? 'NPC' : `${hp(c)} · ${esc(guard(c))}`;
     return `<button class="row" data-id="${esc(c.id)}" aria-current="${st.sel === c.id}" style="--c:${COLOR[t]}"><span class="dot"></span><span><span class="rn">${esc(c.name)}</span><span class="rs" style="display:block">${esc(t)}${c.player.subtitle ? ' · ' + esc(c.player.subtitle) : ''}</span></span><span class="rv">${v}</span></button>`;
   }).join('') : `<div class="empty">Nothing matches “${esc(st.q)}”. Try fewer words or clear a filter.</div>`;
 }
 
 function statText(c) {
-  const g = c.gm; if (c.kind === 'npc') return `${c.name} (NPC): ${g.role}\nWants: ${g.wants}\nKnows: ${(g.knows||[]).join('; ')}\nAttitude: ${g.attitude}`;
-  return `${c.name} (${g.tier}, level ${g.level || 1})\nHP ${hp(c)} · Guard ${g.guard} · Move ${g.move} · Init ${g.init}\nResists ${RES.map((r, i) => r + ' ' + (g.resists||[])[i]).join(', ')}\nActions: ${(g.actions||[]).join(' ')}\nTraits: ${(g.traits||[]).join(' ')}\nMorale: ${g.morale}${g.weak ? ' · Weak: ' + g.weak : ''}${g.resistant ? ' · Resistant: ' + g.resistant : ''}\nLoot: ${(g.loot||[]).join(', ')}`;
+  const g = c.gm; if (c.kind === 'npc') return `${c.name} (NPC): ${g.role}\nWants: ${g.wants}\nKnows: ${(g.knows||[]).join('; ')}${(g.quests||[]).length ? `\nAppears in: ${g.quests.join(', ')}` : ''}${g.attitude ? `\nAttitude: ${g.attitude}` : ''}`;
+  return `${c.name} (${g.tier}, level ${g.level || 1})\nHP ${hp(c)} · Guard ${guard(c)} · Move ${g.move} · Init ${g.init}\nResists ${RES.map((r, i) => r + ' ' + (g.resists||[])[i]).join(', ')}\nActions: ${(g.actions||[]).join(' ')}\nTraits: ${(g.traits||[]).join(' ')}\nMorale: ${g.morale}${g.weak ? ' · Weak: ' + g.weak : ''}${g.resistant ? ' · Resistant: ' + g.resistant : ''}\nLoot: ${(g.loot||[]).join(', ')}`;
 }
 
 function thumb(c) { return c.img ? `<img class="thumb" src="${esc(c.img)}" alt="" data-act="pv" title="Show players" onerror="this.remove()">` : ''; }
 
 function renderDetail() {
+  document.body.classList.toggle('player-view', st.pv);
   const c = CARDS.find(x => x.id === st.sel) || filtered()[0];
   const d = $('detail');
   if (!c) { d.innerHTML = ''; renderTray(); return; }
@@ -208,14 +235,17 @@ function renderDetail() {
     body = `<div class="block"><div class="bh">${thumb(c)}<div style="flex:1"><h2>${esc(c.name)}</h2><div class="sub">${[p.subtitle, p.where].filter(Boolean).map(esc).join(' · ')}</div></div><span class="tier" style="--c:${COLOR.NPC}">NPC</span></div>
       <div class="sec"><h3>Who</h3>${esc(g.role)}</div><div class="sec"><h3>Wants</h3>${esc(g.wants)}</div>
       <div class="sec"><h3>Knows</h3><ul>${(g.knows||[]).map(k => `<li>${esc(k)}</li>`).join('')}</ul></div>
-      <div class="sec"><h3>Attitude</h3>${esc(g.attitude)}</div>${g.stats ? `<div class="sec"><h3>Stats</h3>${esc(g.stats)}</div>` : ''}${g.reward ? `<div class="sec"><h3>Reward</h3>${esc(g.reward)}</div>` : ''}
+      ${(g.quests||[]).length ? `<div class="sec"><h3>Appears in</h3>${esc(g.quests.join(', '))}</div>` : ''}${g.attitude ? `<div class="sec"><h3>Attitude</h3>${esc(g.attitude)}</div>` : ''}${g.stats ? `<div class="sec"><h3>Stats</h3>${esc(g.stats)}</div>` : ''}${g.teaching ? `<div class="sec">${esc(g.teaching)}</div>` : ''}${g.reward ? `<div class="sec"><h3>Reward</h3>${esc(g.reward)}</div>` : ''}
       ${g.notes ? `<div class="note">${esc(g.notes)}</div>` : ''}${actions(c)}</div>`;
   } else {
     const scaled = hp(c) !== baseHp(c) || /x|×|per/i.test(String(g.hp));
-    const bump = st.lvl >= 3 && !['Critter','Legendary'].includes(t);
+    const bump = !c.draft && st.lvl >= 3 && !['Critter','Legendary'].includes(t);
+    const scale = c.draft && DRAFT_SCALING[t], up = st.lvl - 1;
+    const adjustment = scale && up ? ` · attacks and DCs +${Math.floor(scale.atk * up)}, damage +${Math.floor(scale.dmg * up)}, extra damage +${Math.floor(scale.extra_dmg * up)}` : '';
     body = `<div class="block"><div class="bh">${thumb(c)}<div style="flex:1"><h2>${esc(c.name)}</h2><div class="sub">${[p.subtitle, p.where].filter(Boolean).map(esc).join(' · ')}</div></div><span class="tier" style="--c:${COLOR[t]}">${esc(t)} · L${esc(g.level || 1)}</span></div>
-      <div class="stats"><div class="stat"><b>${hp(c)}</b><span>HP</span></div><div class="stat"><b>${esc(g.guard)}</b><span>Guard</span></div><div class="stat"><b>${esc(g.move)}</b><span>Move</span></div><div class="stat"><b>${esc(g.init)}</b><span>Initiative</span></div></div>
-      ${scaled || bump ? `<div class="scale">Scaled for ${st.n} adventurers at level ${st.lvl} (printed HP: ${esc(g.hp)})${bump ? ' · add +1 to its attacks, damage and DCs' : ''}.</div>` : ''}
+      <div class="stats"><div class="stat"><b>${hp(c)}</b><span>HP</span></div><div class="stat"><b>${esc(guard(c))}</b><span>Guard</span></div><div class="stat"><b>${esc(g.move)}</b><span>Move</span></div><div class="stat"><b>${esc(g.init)}</b><span>Initiative</span></div></div>
+      ${c.draft ? '<div class="scale">Draft v0.3</div>' : ''}
+      ${scaled || bump || adjustment ? `<div class="scale">Scaled for ${st.n} adventurers at level ${st.lvl} (printed HP: ${esc(g.hp)})${bump ? ' · add +1 to its attacks, damage and DCs' : adjustment}.</div>` : ''}
       <div class="res">${RES.map((r, i) => `<div>${r}<b>${esc((g.resists||[])[i])}</b></div>`).join('')}</div>
       <div class="sec"><h3>Actions</h3><ul>${(g.actions||[]).map(a => `<li>${esc(a)}</li>`).join('')}</ul></div>
       ${(g.traits||[]).length ? `<div class="sec"><h3>Traits</h3><ul>${g.traits.map(a => `<li>${esc(a)}</li>`).join('')}</ul></div>` : ''}
@@ -232,7 +262,7 @@ function actions(c) {
 }
 
 function renderTray() {
-  const el = $('tray'); if (!el) return;
+  const el = $('tray'); if (!el || st.pv) return;
   const items = st.tray.map(x => ({...x, c: CARDS.find(c => c.id === x.id)})).filter(x => x.c);
   const total = items.reduce((s, x) => s + cost(x.c) * x.n, 0), b = [1, 2, 3].map(k => k * st.n);
   const label = !total ? 'Empty' : total <= b[0] ? 'Gentle' : total <= b[1] ? 'Routine' : total <= b[2] ? 'Hard finale' : 'Over budget';
@@ -247,7 +277,7 @@ function renderTray() {
 function renderChips() {
   $('tiers').innerHTML = [...TIERS, 'NPC'].map(t => `<button class="chip" data-tier="${t}" aria-pressed="${st.tiers.has(t)}" style="--c:${COLOR[t]}"><span class="d"></span>${t === 'NPC' ? 'NPCs' : t}</button>`).join('');
 }
-const regions = [...new Set(CARDS.map(c => c.region))].sort();
+const regions = [...new Set(CARDS.flatMap(c => c.regions))].sort();
 $('rg').innerHTML = '<option value="">All regions</option>' + regions.map(r => `<option>${esc(r)}</option>`).join('');
 $('ps').value = st.n; $('pl').value = st.lvl;
 

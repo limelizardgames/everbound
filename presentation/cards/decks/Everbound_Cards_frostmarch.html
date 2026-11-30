@@ -1,0 +1,485 @@
+<!doctype html><html><head><meta charset='utf-8'><title>Everbound Cards · The Frostmarch</title><style>
+@page { size: letter; margin: 0.35in 0.125in; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: "Liberation Sans", "DejaVu Sans", Arial, sans-serif; color: #231a2b; }
+.help { max-width: 7.8in; margin: 0 auto 12pt; font-size: 10pt; border: 1px solid #d9d2c7; padding: 8pt 12pt; background: #fbf8f2; }
+@media print { .help { display: none; } }
+.sheet { display: grid; grid-template-columns: repeat(3, 2.75in); grid-auto-rows: 4.75in; gap: 0; width: 8.25in; margin: 0 auto; page-break-after: always; }
+.card { position: relative; width: 2.75in; height: 4.75in; padding: 0.16in; border: 1px dashed #c9bfb2; overflow: hidden; }
+.front { background: linear-gradient(#fbf8f2, #f1e9dc); display: flex; flex-direction: column; }
+.front.npc { background: linear-gradient(#f6f8fb, #e6ebf2); }
+.kind { font-size: 6.5pt; letter-spacing: .25em; color: #9a7420; font-weight: 700; }
+.art { height: 1.9in; margin: 5pt 0 6pt; border: 1px solid #d9d2c7; border-radius: 4pt; overflow: hidden; background: #efe8df; display: flex; align-items: center; justify-content: center; }
+.art img { width: 100%; height: 100%; object-fit: cover; }
+.emblem { width: 1.1in; height: 1.1in; border-radius: 50%; border: 2px solid #9a7420; display: flex; align-items: center; justify-content: center; background: radial-gradient(#fff9ee, #e8dcc8); }
+.emblem span { font-family: "Liberation Serif", Georgia, serif; font-size: 40pt; color: #4a1d3f; }
+.front h2 { font-family: "Liberation Serif", Georgia, serif; font-size: 15pt; color: #4a1d3f; margin: 0; line-height: 1.1; }
+.subtitle { font-size: 8pt; font-style: italic; color: #6a6170; margin-bottom: 3pt; }
+.danger { font-size: 9pt; color: #8a2b2b; letter-spacing: 1pt; margin-bottom: 3pt; }
+.pips .off { color: #c9bfb2; }
+.desc { font-family: "Liberation Serif", Georgia, serif; font-size: 9pt; line-height: 1.3; margin: 2pt 0 4pt; }
+.tell { font-size: 7.6pt; color: #3b3040; border-left: 2px solid #9a7420; padding-left: 5pt; margin: 2pt 0; font-style: italic; }
+.where { margin-top: auto; font-size: 7pt; color: #6a6170; }
+.brand { position: absolute; bottom: 0.08in; right: 0.16in; font-size: 5.5pt; letter-spacing: .3em; color: #b8ad9e; }
+.back { background: #fff; font-size: 7.8pt; line-height: 1.3; }
+.gmhead { display: flex; justify-content: space-between; align-items: baseline; border-bottom: 1.5px solid #4a1d3f; margin-bottom: 4pt; }
+.gmhead h3 { margin: 0; font-size: 11pt; color: #4a1d3f; }
+.tier { font-size: 6.5pt; font-weight: 700; padding: 1pt 4pt; border-radius: 3pt; color: #fff; background: #6a6170; }
+.tier.t0 { background: #8d8478; } .tier.t1 { background: #4f7a4f; } .tier.t2 { background: #3d6a8f; }
+.tier.t3 { background: #6b3f8f; } .tier.t4 { background: #a3631d; } .tier.t5 { background: #8a2b2b; } .tier.npc { background: #4a1d3f; }
+table { width: 100%; border-collapse: collapse; margin: 0 0 4pt; text-align: center; }
+th { font-size: 5.8pt; color: #6a6170; font-weight: 700; } td { font-size: 8.5pt; font-weight: 700; border-top: 1px solid #e3dcd2; }
+.res td { font-size: 7.5pt; }
+.blk { margin: 0 0 3.5pt; } .blk b { color: #4a1d3f; }
+.blk ul { margin: 1pt 0 0 10pt; padding: 0; } .blk li { margin: 0 0 1pt; }
+.hint { color: #8d8478; font-size: 6pt; }
+.note { margin-top: 3pt; padding: 3pt 5pt; background: #fbf8f2; border-left: 2px solid #9a7420; font-style: italic; }
+
+.regional .front.npc .art { height: 1.58in; flex-shrink: 0; }
+.regional .back { font-size: 7.8pt; line-height: 1.25; }
+.regional .brand { bottom: 0.06in; }
+.regional .ref { background: linear-gradient(#faf7ed, #f0e8d7); }
+.regional .ref h2 { font: bold 14pt Georgia, serif; color: #4a1d3f; margin: 4pt 0 7pt; }
+.regional .ref h3 { font: bold 8.7pt Arial, sans-serif; color: #4a1d3f; margin: 5pt 0 2pt;
+  padding-bottom: 1.5pt; border-bottom: 1px solid #c7a970; }
+.regional .ref p { font-size: 8.2pt; line-height: 1.23; margin: 0 0 3pt; }
+.regional .ref strong { color: #4a1d3f; }
+</style></head><body class="regional"><div class="help"><b>Everbound cards · The Frostmarch</b> · 38 cards. Print on US Letter at <b>100% scale</b>, <b>double-sided, flip on long edge</b>. Pages alternate: player sides, then the matching GM sides (already mirrored). Cut on the dashed lines. Crafting references include player rules; GM sides stay behind the screen.</div><div class="sheet"><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/rime-sprite.jpg" alt=""></div>
+  <h2>Rime sprite</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆<span class="off">◇◇◇◇</span></span></div><p class="desc">A shape of drifting snowflakes with two cold blue points for eyes.</p><p class="tell">Your breath freezes into needles in front of your face.</p><div class="where">Snowfields and frozen gardens</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/rime-wolf.jpg" alt=""></div>
+  <h2>Rime wolf</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆<span class="off">◇◇◇◇</span></span></div><p class="desc">A grey wolf with frost on its muzzle that doesn&#x27;t melt, breath freezing in the air in front of it.</p><p class="tell">Howls answer each other from both sides of the road.</p><div class="where">The Old King&#x27;s Road at night</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/snowveil-hare.jpg" alt=""></div>
+  <h2>Snowveil hare</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆<span class="off">◇◇◇◇</span></span></div><p class="desc">A white hare stops beside a bare patch of stone. Its whiskers twitch in the warm air seeping from the crack.</p><div class="where">Frostmarch snowfields</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/wolf.jpg" alt=""></div>
+  <h2>Wolf</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆<span class="off">◇◇◇◇</span></span></div><p class="desc">A grey muzzle appears between the trunks. Further along the trail, another pair of ears turns toward it.</p><div class="where">Woodland trails</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/cairn-guardian.jpg" alt=""></div>
+  <h2>Cairn guardian</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆<span class="off">◇◇◇</span></span></div><p class="desc">A heap of roadside stones unfolds into a squat figure. It points from the wagon bed to a bare patch of earth.</p><div class="where">Frostmarch roadside cairns</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/frost-touched-ghoul.jpg" alt=""></div>
+  <h2>Frost-touched ghoul</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆<span class="off">◇◇◇</span></span></div><p class="desc">White crystals cling to crooked fingers. As the figure reaches out, frost thickens across its knuckles.</p><p class="tell">Torch heat melts the ice binding its joints.</p><div class="where">Northern Watchtower</div>
+  <div class="brand">EVERBOUND</div></div></div>
+<div class="sheet"><div class="card back">
+  <div class="gmhead"><h3>Snowveil hare</h3><span class="tier t1">Minion · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>7</td><td>13</td><td>7</td><td>+3</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>-1</td><td>+3</td><td>+1</td><td>0</td><td>+2</td><td>-1</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Hind kick +4, 1d6+1.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Once per fight as a quick action, scatter loose snow. It gains +2 Guard against ranged attacks until the start of its next turn. Needs snow on the ground.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b> Rough Hide, Frost Lichen from its grazing patch <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Rime wolf</h3><span class="tier t1">Minion · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>12</td><td>13</td><td>7</td><td>+3</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+1</td><td>+2</td><td>+2</td><td>-2</td><td>+2</td><td>-1</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Bite +4, 1d6+3 frost.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Pack tactics: gets Edge on an attack against a creature that another rime wolf hit this round.</li><li>Fire held high makes it check morale.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks · <b>Weak</b> Fire · <b>Resistant</b> Frost</div>
+  <div class="blk"><b>Loot</b> Rough Hide, Frost Lichen <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Rime sprite</h3><span class="tier t1">Minion · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>10</td><td>14</td><td>1, fly 7</td><td>+3</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>-3</td><td>+3</td><td>0</td><td>0</td><td>+2</td><td>0</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Ice needle +4, range 6, 1d6+3 frost.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Snow-step: it can end its turn inside a snowbank and be hidden.</li><li>A fire bigger than a torch makes it flee.</li></ul></div>
+  <div class="blk"><b>Morale</b> Skittish · <b>Weak</b> Fire · <b>Resistant</b> Frost</div>
+  <div class="blk"><b>Loot</b> Frost Lichen, Glimmer Dust <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: frost-lichen.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Frost-touched ghoul</h3><span class="tier t2">Standard · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>18</td><td>13</td><td>5</td><td>+1</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+2</td><td>+1</td><td>+3</td><td>−1</td><td>+1</td><td>−1</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Claws +4, 1d8+2.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Once per fight on a hit, the target Resists Vigor vs 12 or is Pinned by ice. Use the usual Pinned duration and escape DC 12. Frost visibly gathers around its hands before use.</li></ul></div>
+  <div class="blk"><b>Morale</b> Fearless · <b>Weak</b> Fire · <b>Resistant</b> Frost</div>
+  <div class="blk"><b>Loot</b> Iron Ore, Frost Lichen <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Cairn guardian</h3><span class="tier t2">Standard · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>21</td><td>14</td><td>3</td><td>-1</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+3</td><td>-1</td><td>+3</td><td>0</td><td>+1</td><td>0</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Stone fist +4, 1d8+2.</li></ul></div><div class="blk"><b>Traits</b><ul><li>This small stone construct blocks passage while its cairn is disturbed. Replacing a displaced marker takes an adjacent creature&#x27;s action. When all displaced stones are restored, it stops attacking and returns to the cairn.</li></ul></div>
+  <div class="blk"><b>Morale</b> Fearless</div>
+  <div class="blk"><b>Loot</b> Iron Ore, shield recovered beside the cairn <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Wolf</h3><span class="tier t1">Minion · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>8</td><td>12</td><td>7</td><td>+2</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+1</td><td>+2</td><td>+1</td><td>−2</td><td>+2</td><td>−1</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Bite +4, 1d6+2.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Once per turn after hitting a target beside another wolf, shift 1 square without provoking.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b> Rough Hide, hunter&#x27;s knife from an abandoned camp <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="brand">GM ONLY</div></div></div>
+<div class="sheet"><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/frostlander-raider.jpg" alt=""></div>
+  <h2>Frostlander outlaw</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆<span class="off">◇◇◇</span></span></div><p class="desc">An exile from Rimeford in furs and a dented iron cap, with an axe in each hand and a debt to pay.</p><p class="tell">A tripwire of braided horsehair across the road.</p><div class="where">The King&#x27;s Road passes</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/hoarfrost-owl.jpg" alt=""></div>
+  <h2>Hoarfrost owl</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆<span class="off">◇◇◇</span></span></div><p class="desc">An owl drops from the pine. Its translucent feathers make a sound like tiny chimes as it banks.</p><p class="tell">Its feather edges melt near a brazier.</p><div class="where">Old King&#x27;s Road pine stands</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/ice-crawler.jpg" alt=""></div>
+  <h2>Ice crawler</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆<span class="off">◇◇◇</span></span></div><p class="desc">A pale, many-legged insect the length of a canoe that swims through snow as if it were water.</p><p class="tell">A ridge moves through the snow toward you.</p><div class="where">Under the frozen lake and the snowfields</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/roadside-skeleton.jpg" alt=""></div>
+  <h2>Roadside skeleton</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆<span class="off">◇◇◇</span></span></div><p class="desc">A travel-worn belt sags around bare bones. Rust flakes from its spear as it turns at your approach.</p><div class="where">Old King’s Road</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/grimhild-cairn-queen.jpg" alt=""></div>
+  <h2>Grimhild, the Cairn-Queen</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆◆<span class="off">◇◇</span></span></div><p class="desc">A frost-blackened queen in a crown of iron rings, risen from the greatest cairn with her two hounds of bone.</p><p class="tell">Every cairn in sight lights with a cold blue flame.</p><div class="where">The highest cairn on the Cairnfields, on moonless nights</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/rimeback-elk.jpg" alt=""></div>
+  <h2>Rimeback elk</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆◆<span class="off">◇◇</span></span></div><p class="desc">An elk with ice furred antlers taps the ford. Behind it the herd stands quite still.</p><p class="tell">Ice gathers on its antlers while it grazes calmly.</p><div class="where">Old King&#x27;s Road</div>
+  <div class="brand">EVERBOUND</div></div></div>
+<div class="sheet"><div class="card back">
+  <div class="gmhead"><h3>Ice crawler</h3><span class="tier t2">Standard · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>26</td><td>15</td><td>5, burrow 5 (snow and ice only)</td><td>+2</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+3</td><td>+2</td><td>+2</td><td>-3</td><td>+1</td><td>-3</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Mandibles +5, 1d8+4 frost.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Ambush from below: when it surfaces next to a target, that attack has Edge.</li><li>Stamping in rhythm (any three creatures, a quick action each) draws it to the surface: it loses the ambush.</li></ul></div>
+  <div class="blk"><b>Morale</b> Fearless (mindless) · <b>Weak</b> Fire · <b>Resistant</b> Frost</div>
+  <div class="blk"><b>Loot</b> Crawler Chitin, Frost Lichen <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: crawler chitin (Uncommon crafting); frost-lichen.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Hoarfrost owl</h3><span class="tier t2">Standard · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>16</td><td>13</td><td>2, fly 8</td><td>+3</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>0</td><td>+3</td><td>+1</td><td>0</td><td>+3</td><td>+1</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Talons +4, 1d6+3.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Instead, shed frost at a target within 4 squares. The target Resists Vigor vs 12 or loses 2 move until the end of its next turn. The owl&#x27;s feathers chime as it gathers frost.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks · <b>Weak</b> Fire · <b>Resistant</b> Frost</div>
+  <div class="blk"><b>Loot</b> Frost Lichen, bow dropped below its roost <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Frostlander outlaw</h3><span class="tier t2">Standard · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>26</td><td>14</td><td>5</td><td>+2</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+3</td><td>+2</td><td>+2</td><td>-1</td><td>+1</td><td>0</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Two axes: two attacks +5, 1d6+3 each.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Outlaw&#x27;s code: outlaws surrender if their leader falls, and they know a lot about the road.</li><li>Jarl Sigrun Halde has a price on each of their heads, alive.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b> Rough Hide <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: furs; a few silver.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Rimeback elk</h3><span class="tier t3">Elite · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>35</td><td>14</td><td>7</td><td>+2</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+4</td><td>+2</td><td>+3</td><td>0</td><td>+2</td><td>+1</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Antlers +5, 1d8+3.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Once per fight, stamp the ice as an action. Creatures within 2 squares standing on the same ice Resist Grace vs 12 or fall Prone. A low groan from the ice warns of the stamp.</li></ul></div>
+  <div class="blk"><b>Morale</b> Elite · <b>Resistant</b> Frost</div>
+  <div class="blk"><b>Loot</b> Frost Lichen, a trail-warden&#x27;s lost shield <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Grimhild, the Cairn-Queen</h3><span class="tier t3">Elite · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>46</td><td>16</td><td>5</td><td>+2</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+3</td><td>+1</td><td>+3</td><td>+2</td><td>+3</td><td>+4</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Rime blade +7, 1d10+6 frost.</li><li>Call the barrow (recharge 5-6): two roadside skeletons climb out of nearby cairns.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Queen&#x27;s due: anyone who kneels and leaves her a gift of silver is not her target this fight.</li><li>Her crown holds her in the world. Knock it off (an attack against Guard 18) and she has Strain until she puts it back on.</li></ul></div>
+  <div class="blk"><b>Morale</b> Fearless (bound) · <b>Weak</b> Fire · <b>Resistant</b> Frost</div>
+  <div class="blk"><b>Loot</b> Cairn-Queen&#x27;s iron ring (story item), Glimmer Dust <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Rare. The frostlanders&#x27; ancestor-queen. Ice-speaker Gorrak would rather she was appeased than destroyed. Loot detail: the Cairn-Queen&#x27;s iron ring (Rare: +1 to Resist frost).</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Roadside skeleton</h3><span class="tier t2">Standard · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>17</td><td>13</td><td>5</td><td>+1</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+2</td><td>+1</td><td>+2</td><td>−2</td><td>0</td><td>−2</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Rusted spear +4, 1d8+2.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Rattling joints reveal it within 6 squares even in fog.</li></ul></div>
+  <div class="blk"><b>Morale</b> Fearless</div>
+  <div class="blk"><b>Loot</b> Iron Ore, shield <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="brand">GM ONLY</div></div></div>
+<div class="sheet"><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/whitepelt-bear.jpg" alt=""></div>
+  <h2>Whitepelt bear</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆◆<span class="off">◇◇</span></span></div><p class="desc">A white bear as big as a hay wain, scarred from a hundred fights, hungry all winter.</p><p class="tell">Prints in the snow wider than a shield.</p><div class="where">The far snowfields north of the Cairnfields</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">CREATURE</div>
+  <div class="art"><img src="../art/frostbound-captain.jpg" alt=""></div>
+  <h2>Captain Ysra Coldwater</h2><div class="subtitle">The Frostbound Captain</div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆◆◆<span class="off">◇</span></span></div><p class="desc">The Watch&#x27;s last captain, ice in her armor&#x27;s seams and the Watch Sigil&#x27;s empty case on her belt.</p><p class="tell">Her breath frosts the air, but she speaks as if she&#x27;s still alive.</p><div class="where">The Northern Watchtower</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><img src="../art/sergeant-hale.jpg" alt=""></div>
+  <h2>Sergeant Hale</h2><div class="subtitle">Watchtower survivor</div>
+  <p class="desc">A battered uniform sleeve shows through the shutter. A hand taps against the wood.</p><div class="where">Northern Watchtower</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>J</span></div></div>
+  <h2>Jarl Sigrun Halde</h2><div class="subtitle">Ruler of Rimeford</div>
+  <p class="desc">Tall, braided blonde-grey hair, a fur cloak, a sword worn smooth by her grandmother&#x27;s hand.</p><p class="tell">Loud, generous, quick to anger, quicker to laugh. Toasts everything.</p><div class="where">Rimeford</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>I</span></div></div>
+  <h2>Ice-speaker Gorrak</h2><div class="subtitle">Frost orc shaman</div>
+  <p class="desc">A huge frost orc with blue-white skin, ice beads in his beard, and a staff of whale bone.</p><p class="tell">Slow, deep-voiced, listens to the ice before he answers.</p><div class="where">Rimeford</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>L</span></div></div>
+  <h2>Lorekeeper Aelith Snowmere</h2><div class="subtitle">Keeper of Whitethorn Hall&#x27;s records</div>
+  <p class="desc">Ageless, silver-haired, robes of pale blue, ink frozen on her fingertips.</p><p class="tell">Exact, formal, slightly cold. Warms to anyone who loves old books.</p><div class="where">Whitethorn Hall</div>
+  <div class="brand">EVERBOUND</div></div></div>
+<div class="sheet"><div class="card back">
+  <div class="gmhead"><h3>Sergeant Hale</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Watchtower survivor</div>
+  <div class="blk"><b>Wants</b> Get safely out of hiding.</div>
+  <div class="blk"><b>Knows</b><ul><li>The garrison passed through a gate beneath the tower. Direct the party toward the captain’s quarters.</li></ul></div>
+  <div class="blk"><b>Attitude</b> Quiet until reassured.</div>
+  
+  <div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Captain Ysra Coldwater</h3><span class="tier t4">Boss · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>20 x players</td><td>15</td><td>5</td><td>+2</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+3</td><td>+2</td><td>+3</td><td>+1</td><td>+2</td><td>+3</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Longsword +7, 1d10+5 frost. Attacks once per two adventurers each turn (3: one, 4-5: two, 6: three).</li></ul></div><div class="blk"><b>Traits</b><ul><li>Hold the line: at half HP, she calls the Watch. Two frost-touched ghouls rise from the barracks floor at the start of her next turn.</li><li>She swore to give the Watch Sigil only to &#x27;the one who holds the road&#x27;. Proof that the party reopened the Old King&#x27;s Road ends the fight.</li></ul></div>
+  <div class="blk"><b>Morale</b> Fearless · <b>Weak</b> Fire · <b>Resistant</b> Frost</div>
+  <div class="blk"><b>Loot</b> Longsword, Frost Lichen <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Run her in the captain&#x27;s quarters in Ashes of the Watchtower (part 2). The Watch Sigil is in her quarters. Loot detail: a Watch officer&#x27;s longsword.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Whitepelt bear</h3><span class="tier t3">Elite · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>48</td><td>15</td><td>6, swim 4</td><td>+1</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+4</td><td>0</td><td>+4</td><td>-2</td><td>+2</td><td>0</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Two attacks: claw +6, 1d8+6, and bite +6, 1d10+5.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Snow-blind: in a whiteout it has Edge on attacks, and the party has Strain on Perception against it.</li><li>A whole carcass dropped behind the party draws it off.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks · <b>Resistant</b> Frost</div>
+  <div class="blk"><b>Loot</b> White Bear Pelt, Wild Game <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: white bear pelt (Rare crafting).</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Lorekeeper Aelith Snowmere</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Keeper of Whitethorn Hall&#x27;s records (frost elf)</div>
+  <div class="blk"><b>Wants</b> To keep the Watch&#x27;s history safe and complete.</div>
+  <div class="blk"><b>Knows</b><ul><li>Kael loved the Watchtower&#x27;s captain.</li><li>The Lady knows more than she says.</li><li>Grimhild&#x27;s lights burned on the Cairnfields.</li></ul></div>
+  <div class="blk"><b>Appears in</b> Whitethorn&#x27;s Debt (Act 2), The Watch Sigil&#x27;s Song (Act 4)</div>
+  <div class="blk"><b>Stats</b> Fights as Master mage (template)</div>
+  <div class="blk"><b>Teaches: Runescribing to Master. Test piece: Watch-rune.</b></div><div class="note">Secret: She knows the Sealgate Warden&#x27;s command phrase, but only half of it.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Ice-speaker Gorrak</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Frost orc shaman</div>
+  <div class="blk"><b>Wants</b> To keep the old spirits of the north, Grimhild among them, honored.</div>
+  <div class="blk"><b>Knows</b><ul><li>Hale has a room at the Elk&#x27;s Rest.</li><li>The Watchtower&#x27;s dead walk toward Rimeford.</li><li>Records are going missing.</li></ul></div>
+  <div class="blk"><b>Stats</b> Fights as Temple priest (template)</div>
+  <div class="note">Secret: The ice told him the Wyrm will wake, whatever the Guild does. He hasn&#x27;t decided whether to tell anyone.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Jarl Sigrun Halde</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Ruler of Rimeford (frostlander)</div>
+  <div class="blk"><b>Wants</b> To keep Rimeford fed through the winter and free of the Watch&#x27;s old debts.</div>
+  <div class="blk"><b>Knows</b><ul><li>Gorrak knows something about the Wyrm he won&#x27;t say.</li><li>Eira meets outlaws in the woods.</li><li>The steward gambles.</li></ul></div>
+  <div class="blk"><b>Appears in</b> The Wolves of Rimeford (Act 2), The Siege of Rimeford (Act 4)</div>
+  <div class="blk"><b>Stats</b> Fights as Captain (template)</div>
+  <div class="note">Secret: Half her outlaws are her own cousins, exiled for siding with her rival.</div><div class="brand">GM ONLY</div></div></div>
+<div class="sheet"><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>S</span></div></div>
+  <h2>Steward Odric Pale</h2><div class="subtitle">Whitethorn Hall&#x27;s house steward</div>
+  <p class="desc">A neat, nervous man with a chain of keys and a cough he blames on the cold.</p><p class="tell">Overly polite. Answers questions you didn&#x27;t ask.</p><div class="where">Whitethorn Hall</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>Y</span></div></div>
+  <h2>Yrsa One-Mitt</h2><div class="subtitle">Trapper and guide</div>
+  <p class="desc">A frostlander woman in white furs, one hand in a huge mitten, the other bare and scarred.</p><p class="tell">Few words. Points instead of talking.</p><div class="where">Old King&#x27;s Road</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>R</span></div></div>
+  <h2>Ragna Steelbreath</h2><div class="subtitle">Smith</div>
+  <p class="desc">A tall woman with a braided red beard-tail and an apron of white bear hide.</p><p class="tell">Few words, much hammering.</p><div class="where">Rimeford</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>O</span></div></div>
+  <h2>Old Torfi</h2><div class="subtitle">Keeper of the Elk&#x27;s Rest mead hall</div>
+  <p class="desc">A barrel-chested old man with a frost-white beard down to his belt.</p><p class="tell">Jovial, sentimental, cries at sagas.</p><div class="where">Rimeford</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>E</span></div></div>
+  <h2>Eira Halde</h2><div class="subtitle">The Jarl&#x27;s daughter and heir</div>
+  <p class="desc">Young, fierce, a spear and a hawk on her shoulder.</p><p class="tell">Impatient, brave, wants to prove herself.</p><div class="where">Rimeford</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>S</span></div></div>
+  <h2>Skald Hallvard</h2><div class="subtitle">Saga-teller</div>
+  <p class="desc">A one-eyed old man with a harp and a voice like gravel.</p><p class="tell">Dramatic, exaggerates everything, remembers everything.</p><div class="where">Rimeford</div>
+  <div class="brand">EVERBOUND</div></div></div>
+<div class="sheet"><div class="card back">
+  <div class="gmhead"><h3>Ragna Steelbreath</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Smith (frostlander)</div>
+  <div class="blk"><b>Wants</b> Cold-forged steel from the Cairnfields&#x27; old iron.</div>
+  <div class="blk"><b>Knows</b><ul><li>Hale has a room at the Elk&#x27;s Rest.</li><li>Half the outlaws are the Jarl&#x27;s cousins.</li><li>The Lorekeeper knows how to command the Sealgate Warden.</li></ul></div>
+  <div class="blk"><b>Stats</b> Fights as Veteran (template)</div>
+  <div class="blk"><b>Teaches: Blacksmithing to Journeyman. Test piece: Ragna&#x27;s Cold-forged Axe.</b></div><div class="note">Secret: She forged the outlaws&#x27; axes and still sends them repairs.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Yrsa One-Mitt</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Trapper and guide</div>
+  <div class="blk"><b>Wants</b> To find out what is eating the elk before the herders starve.</div>
+  <div class="blk"><b>Knows</b><ul><li>The Watchtower&#x27;s dead walk toward Rimeford.</li><li>Gorrak knows something about the Wyrm he won&#x27;t say.</li><li>The Lady knows more than she says.</li></ul></div>
+  <div class="blk"><b>Appears in</b> The Elk King (Act 2)</div>
+  <div class="blk"><b>Stats</b> Fights as Scout (template)</div>
+  <div class="note">Secret: She saw Grimhild&#x27;s lights and the Elk King&#x27;s ice-charm on the same night.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Steward Odric Pale</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Whitethorn Hall&#x27;s house steward</div>
+  <div class="blk"><b>Wants</b> To pay off his gambling debts before anyone finds out.</div>
+  <div class="blk"><b>Knows</b><ul><li>The Hall&#x27;s ice never melts, even in summer.</li><li>The Lorekeeper knows how to command the Sealgate Warden.</li><li>Half the outlaws are the Jarl&#x27;s cousins.</li></ul></div>
+  <div class="blk"><b>Appears in</b> Whitethorn&#x27;s Debt (Act 2)</div>
+  <div class="blk"><b>Stats</b> Fights as Townsfolk (template)</div>
+  <div class="note">Secret: He sold the Hall&#x27;s records to the Hand.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Skald Hallvard</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Saga-teller</div>
+  <div class="blk"><b>Wants</b> A new saga worth telling, with himself in it.</div>
+  <div class="blk"><b>Knows</b><ul><li>Grimhild&#x27;s lights burned on the Cairnfields.</li><li>Gorrak knows something about the Wyrm he won&#x27;t say.</li><li>Kael loved the Watchtower&#x27;s captain.</li></ul></div>
+  <div class="blk"><b>Stats</b> Fights as Townsfolk (template)</div>
+  <div class="note">Secret: He knows Grimhild&#x27;s real story, and it isn&#x27;t flattering to Rimeford.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Eira Halde</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> The Jarl&#x27;s daughter and heir</div>
+  <div class="blk"><b>Wants</b> To lead the war band herself.</div>
+  <div class="blk"><b>Knows</b><ul><li>Hale has a room at the Elk&#x27;s Rest.</li><li>The Watchtower&#x27;s dead walk toward Rimeford.</li><li>The steward gambles.</li></ul></div>
+  <div class="blk"><b>Stats</b> Fights as Scout (template)</div>
+  <div class="note">Secret: She&#x27;s been meeting her outlaw cousins in secret, trying to bring them home.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Old Torfi</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Keeper of the Elk&#x27;s Rest mead hall</div>
+  <div class="blk"><b>Wants</b> A full hall and the old songs sung.</div>
+  <div class="blk"><b>Knows</b><ul><li>Eira meets outlaws in the woods.</li><li>Grimhild&#x27;s lights burned on the Cairnfields.</li><li>Records are going missing.</li></ul></div>
+  <div class="blk"><b>Stats</b> Fights as Townsfolk (template)</div>
+  <div class="blk"><b>Teaches: Cooking to Journeyman. Test piece: Elk&#x27;s Rest Mead.</b></div><div class="note">Secret: He keeps a room for Sergeant Hale that nobody else may use.</div><div class="brand">GM ONLY</div></div></div>
+<div class="sheet"><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>L</span></div></div>
+  <h2>Lady Ysmeine Whitethorn</h2><div class="subtitle">Matriarch of Whitethorn Hall</div>
+  <p class="desc">Silver-white, still as ice, a gown that seems to be made of frost.</p><p class="tell">Courteous, distant, never raises her voice.</p><div class="where">Whitethorn Hall</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front npc">
+  <div class="kind">CHARACTER</div>
+  <div class="art"><div class="emblem"><span>F</span></div></div>
+  <h2>Frostwarden Kael</h2><div class="subtitle">Captain of the Hall&#x27;s guard</div>
+  <p class="desc">A tall frost elf in white scale with a glaive of blue steel.</p><p class="tell">Stern, loyal, dry.</p><div class="where">Whitethorn Hall</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">FIGHT TEMPLATE</div>
+  <div class="art"><div class="emblem"><span>T</span></div></div>
+  <h2>Townsfolk (template)</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆<span class="off">◇◇◇◇◇</span></span></div><p class="desc">An ordinary person: a farmer, a clerk, a sailor, a shopkeeper.</p><p class="tell">They hesitate before they swing.</p><div class="where">Any town or village</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">FIGHT TEMPLATE</div>
+  <div class="art"><div class="emblem"><span>T</span></div></div>
+  <h2>Town guard (template)</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆<span class="off">◇◇◇◇</span></span></div><p class="desc">A guard in a padded jacket with a spear and a whistle.</p><p class="tell">A whistle, answered by another.</p><div class="where">Any town or village</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">FIGHT TEMPLATE</div>
+  <div class="art"><div class="emblem"><span>T</span></div></div>
+  <h2>Thug (template)</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆<span class="off">◇◇◇◇</span></span></div><p class="desc">A hired bruiser with a cudgel and no interest in why.</p><p class="tell">Knuckles cracking.</p><div class="where">Back alleys and roads</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">FIGHT TEMPLATE</div>
+  <div class="art"><div class="emblem"><span>S</span></div></div>
+  <h2>Scout (template)</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆<span class="off">◇◇◇</span></span></div><p class="desc">A ranger or hunter, light on their feet, with a bow and a good knife.</p><p class="tell">You never see them until they want you to.</p><div class="where">Anywhere wild</div>
+  <div class="brand">EVERBOUND</div></div></div>
+<div class="sheet"><div class="card back">
+  <div class="gmhead"><h3>Townsfolk (template)</h3><span class="tier t1">Minion · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>8</td><td>11</td><td>5</td><td>+0</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Improvised weapon +2, 1d4+1.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Not a fighter: they flee or surrender after the first hit.</li><li>Use for commoners, servants and bystanders.</li></ul></div>
+  <div class="blk"><b>Morale</b> Skittish</div>
+  <div class="blk"><b>Loot</b>  <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: a few coppers.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Frostwarden Kael</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Captain of the Hall&#x27;s guard (frost elf)</div>
+  <div class="blk"><b>Wants</b> A real fight, after a century of guarding a library.</div>
+  <div class="blk"><b>Knows</b><ul><li>The Lorekeeper knows how to command the Sealgate Warden.</li><li>The Lady knows more than she says.</li><li>Eira meets outlaws in the woods.</li></ul></div>
+  <div class="blk"><b>Stats</b> Fights as Captain (template)</div>
+  <div class="note">Secret: He was in love with the Watchtower&#x27;s captain, Ysra Coldwater.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Lady Ysmeine Whitethorn</h3><span class="tier npc">NPC</span></div>
+  <div class="blk"><b>Who</b> Matriarch of Whitethorn Hall (frost elf)</div>
+  <div class="blk"><b>Wants</b> The Hall&#x27;s honor and its records kept.</div>
+  <div class="blk"><b>Knows</b><ul><li>The Hall&#x27;s ice never melts, even in summer.</li><li>Records are going missing.</li><li>Half the outlaws are the Jarl&#x27;s cousins.</li></ul></div>
+  <div class="blk"><b>Stats</b> Fights as Master mage (template)</div>
+  <div class="blk"><b>Teaches: Tailoring to Master. Test piece: Frost-lady&#x27;s Gown.</b></div><div class="note">Secret: She knows her steward is selling records, and is waiting to see who&#x27;s buying.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Scout (template)</h3><span class="tier t2">Standard · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>24</td><td>14</td><td>7</td><td>+4</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+1</td><td>+4</td><td>+1</td><td>+1</td><td>+3</td><td>0</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Bow +5, range 16, 1d8+4.</li><li>Knife +5, 1d6+4.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Skirmisher: after attacking, may move 2 squares without provoking.</li><li>Use for rangers, hunters, spies and outriders.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b> Arrows (story item), Trail Rations <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: arrows.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Thug (template)</h3><span class="tier t1">Minion · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>12</td><td>12</td><td>5</td><td>+1</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+2</td><td>+1</td><td>+2</td><td>-1</td><td>0</td><td>0</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Cudgel +4, 1d6+3.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Paid by the job: offering more coin works (Persuasion vs 12).</li><li>Use for bandits, toughs and hired muscle.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b>  <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: a few silver.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Town guard (template)</h3><span class="tier t1">Minion · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>11</td><td>14</td><td>5</td><td>+1</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+2</td><td>+1</td><td>+1</td><td>0</td><td>+1</td><td>0</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Spear +4, reach 2, 1d6+3.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Calls for help: each round the fight lasts in town, roll d6; on a 6 two more guards arrive.</li><li>Use for watchmen, militia and gate guards.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b> Whistle (story item) <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: a few silver; a whistle.</div><div class="brand">GM ONLY</div></div></div>
+<div class="sheet"><div class="card front creature">
+  <div class="kind">FIGHT TEMPLATE</div>
+  <div class="art"><div class="emblem"><span>V</span></div></div>
+  <h2>Veteran (template)</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆<span class="off">◇◇◇</span></span></div><p class="desc">An old soldier with a scarred shield and a steady hand.</p><p class="tell">They square up to you without hurrying.</p><div class="where">Guild halls, garrisons and taverns</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">FIGHT TEMPLATE</div>
+  <div class="art"><div class="emblem"><span>H</span></div></div>
+  <h2>Hedge mage (template)</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆<span class="off">◇◇◇</span></span></div><p class="desc">A spellcaster with ink-stained fingers and a satchel of reagents.</p><p class="tell">The air smells of ozone.</p><div class="where">Towers, libraries, back rooms</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">FIGHT TEMPLATE</div>
+  <div class="art"><div class="emblem"><span>T</span></div></div>
+  <h2>Temple priest (template)</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆<span class="off">◇◇◇</span></span></div><p class="desc">A priest with a holy symbol and a mace, kinder than they look.</p><p class="tell">A prayer under the breath.</p><div class="where">Temples and shrines</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">FIGHT TEMPLATE</div>
+  <div class="art"><div class="emblem"><span>D</span></div></div>
+  <h2>Duelist (template)</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆◆<span class="off">◇◇</span></span></div><p class="desc">A fencer in good clothes, who has killed men over insults.</p><p class="tell">A slight bow, and a hand on the hilt.</p><div class="where">Noble houses and duelling rings</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">FIGHT TEMPLATE</div>
+  <div class="art"><div class="emblem"><span>C</span></div></div>
+  <h2>Captain (template)</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆◆<span class="off">◇◇</span></span></div><p class="desc">A commander in good armor, with a loud voice and soldiers who listen to it.</p><p class="tell">Orders shouted, and people move.</p><div class="where">Garrisons, ships and war camps</div>
+  <div class="brand">EVERBOUND</div></div><div class="card front creature">
+  <div class="kind">FIGHT TEMPLATE</div>
+  <div class="art"><div class="emblem"><span>M</span></div></div>
+  <h2>Master mage (template)</h2><div class="subtitle"></div>
+  <div class="danger"><span class="pips" title="Danger">◆◆◆◆◆<span class="off">◇</span></span></div><p class="desc">A mage of real power, calm and dangerous.</p><p class="tell">Your torches gutter, all at once.</p><div class="where">Towers and great houses</div>
+  <div class="brand">EVERBOUND</div></div></div>
+<div class="sheet"><div class="card back">
+  <div class="gmhead"><h3>Temple priest (template)</h3><span class="tier t2">Standard · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>24</td><td>15</td><td>5</td><td>+0</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+1</td><td>0</td><td>+2</td><td>+1</td><td>+3</td><td>+2</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Mace +5, 1d8+3.</li><li>Mend (action, twice per fight): an ally within 6 squares heals 2d6+2.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Sanctuary: it won&#x27;t fight inside its own temple unless attacked first.</li><li>Use for priests, healers and Hand chaplains.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b> Holy Symbol, Healing Draught <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: a holy symbol; a healing draught.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Hedge mage (template)</h3><span class="tier t2">Standard · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>22</td><td>13</td><td>5</td><td>+2</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>-1</td><td>+2</td><td>0</td><td>+3</td><td>+2</td><td>+1</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Bolt +5, range 12, 1d8+4 (fire, frost or lightning).</li><li>Ward (quick action, once per fight): +3 Guard until its next turn.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Fragile: it surrenders if it drops below half HP and can&#x27;t flee.</li><li>Use for scholars, cultist casters and travelling magicians.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b> Glimmer Dust, Scroll of Sending <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: a spell scroll (Uncommon).</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Veteran (template)</h3><span class="tier t2">Standard · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>28</td><td>16</td><td>5</td><td>+1</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+3</td><td>+1</td><td>+3</td><td>0</td><td>+2</td><td>+1</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Longsword +5, 1d8+4.</li><li>Shield bash (quick action, recharge 5-6): the target Resists Might vs 13 or falls Prone.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Steady: can&#x27;t be made Frightened.</li><li>Use for sergeants, knights&#x27; squires, mercenaries and retired adventurers.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b> Campaign medal (story item) <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: a few silver; a campaign medal.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Master mage (template)</h3><span class="tier t3">Elite · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>40</td><td>15</td><td>5</td><td>+3</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>-1</td><td>+2</td><td>+1</td><td>+4</td><td>+3</td><td>+2</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Arcane blast +7, range 12, 2d8+4 (fire, frost or lightning).</li><li>Blink (quick action, recharge 5-6): teleport 6 squares.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Countermagic (reaction, once per fight): cancel one spell cast within 12 squares.</li><li>Use for lorekeepers, court mages and the Hand&#x27;s sorcerers. Rarely fights to the death.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b> Glimmer Dust, Spellbook (story item) <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: a spellbook (Rare).</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Captain (template)</h3><span class="tier t3">Elite · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>44</td><td>16</td><td>5</td><td>+2</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+3</td><td>+2</td><td>+3</td><td>+1</td><td>+2</td><td>+3</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Sword +6, 1d10+6.</li><li>Command (quick action): one ally within 6 squares moves 2 squares or makes an attack.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Leader: while the captain stands, its allies check morale at -2.</li><li>Use for ship captains, guard captains, outlaw chiefs and war leaders.</li></ul></div>
+  <div class="blk"><b>Morale</b> Fearless near its soldiers</div>
+  <div class="blk"><b>Loot</b> Signet (story item) <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: gold; a signet.</div><div class="brand">GM ONLY</div></div><div class="card back">
+  <div class="gmhead"><h3>Duelist (template)</h3><span class="tier t3">Elite · L1</span></div>
+  <table class="stats"><tr><th>HP</th><th>Guard</th><th>Move</th><th>Init</th></tr>
+  <tr><td>40</td><td>17</td><td>6</td><td>+4</td></tr></table>
+  <table class="res"><tr><th>MIG</th><th>GRA</th><th>VIG</th><th>WIT</th><th>INS</th><th>PRE</th></tr><tr><td>+2</td><td>+4</td><td>+2</td><td>+1</td><td>+3</td><td>+3</td></tr></table>
+  <div class="blk"><b>Actions</b><ul><li>Rapier: two attacks +7, 1d8+5.</li><li>Parry (reaction): +3 Guard against one melee attack.</li></ul></div><div class="blk"><b>Traits</b><ul><li>Duelling rules: fights one opponent at a time if it can.</li><li>Use for noble champions, Hand assassins and rival adventurers.</li></ul></div>
+  <div class="blk"><b>Morale</b> Checks</div>
+  <div class="blk"><b>Loot</b> Light weapon, Traveler&#x27;s Cloak <span class="hint">(roll rarity by tier: Gear §11)</span></div><div class="note">Loot detail: a fine rapier; good clothes; gold.</div><div class="brand">GM ONLY</div></div></div>
+<div class="sheet"><div class="card ref player"><div class="kind">CRAFTING REFERENCE</div><h2>Gathering &amp; harvest</h2><h3>Checks</h3><p><strong>Mining</strong> Craft</p><p><strong>Herbalism</strong> Medicine or Survival</p><p><strong>Skinning</strong> Survival</p><p><strong>Fishing</strong> Survival</p><p><strong>Salvaging</strong> Investigation</p><h3>Spots and gathering tiers</h3><p><strong>Spot DC</strong> Set by the material: Common 10 · Uncommon 13 · Rare 16.</p><p><strong>Your skill 1–3</strong> +1 to the check. Best material: Common.</p><p><strong>Your skill 4–6</strong> +2 to the check. Best material: Uncommon.</p><p><strong>Your skill 7–10</strong> +3 to the check. Best material: Rare.</p><h3>After a fight</h3><p><strong></strong> At wrap-up, each adventurer can take one eligible material from the loot list of one creature. Use the material&#x27;s gathering role and your tier in it. Each creature can be harvested once. Harvest adds to the usual loot. Epic and Legendary materials drop only.</p><div class="brand">EVERBOUND</div></div><div class="card ref player"><div class="kind">CRAFTING REFERENCE</div><h2>Quick crafts &amp; quality</h2><h3>One per adventurer per Breather</h3><p><strong></strong> Roll Craft against the listed DC. Specialists get +2. Quick crafts are Common, with no quality roll or profession XP.</p><h3>Quick crafts</h3><p><strong>Camp meal · Cooking 10</strong> 1 Wild Game + 1 other food material. Well Fed for up to 4.</p><p><strong>Field draught · Alchemy 12</strong> 3 Moonpetal + 1 Marsh Water. Healing Draught. Failure costs 1 Moonpetal.</p><p><strong>Field remedy · Alchemy 12</strong> 2 of any herb. Antidote.</p><p><strong>Field repair · matching craft 12</strong> 1 Iron Ingot, Cured Leather or Glimmer Dust. Restore 1 durability, or 2 on 17+. A Broken piece returns to 1. Once per item per session.</p><p><strong>Quick snare · Leatherworking 10</strong> 1 Cured Leather. One Snare Kit (one use).</p><p><strong>Hone the edge · Blacksmithing 10</strong> 1 Coal. One ally&#x27;s weapon deals +1 damage next fight.</p><p><strong>Tune a focus · Artificing 12</strong> 1 Glimmer Dust. One ally gets Edge on their first spell attack next fight.</p><div class="brand">EVERBOUND</div></div><div class="card"></div><div class="card"></div><div class="card"></div><div class="card"></div></div>
+<div class="sheet"><div class="card"></div><div class="card ref gm"><div class="kind">CRAFTING REFERENCE</div><h2>Quick crafts &amp; quality</h2><h3>Quick craft at the table</h3><p><strong></strong> Spend ingredients from the Pack. For field repair, use Blacksmithing with Iron Ingot, Leatherworking with Cured Leather, or Artificing with Glimmer Dust, matching the item. A failed field draught still spends 1 Moonpetal.</p><h3>Website gear quality</h3><p><strong>Total</strong> d100 + 5 per skill level above the recipe. Skill bonus capped at +25.</p><p><strong>One optional catalyst</strong> Essence: +5 Uncommon, +10 Rare, +15 Epic. A Wyrm Scale adds +30.</p><p><strong>Rarity bands</strong> 1–75 Common · 76–95 Uncommon · 96–110 Rare · 111–125 Epic · 126+ Legendary.</p><p><strong>Ceiling</strong> Novice: Rare. Journeyman: Epic. Master: Epic, or Legendary with a Legendary catalyst.</p><p><strong>Push the forge</strong> One reroll at +10. Keep the new result. A raw 1–15 ruins the craft.</p><div class="brand">GM ONLY</div></div><div class="card ref gm"><div class="kind">CRAFTING REFERENCE</div><h2>Gathering &amp; harvest</h2><h3>Resolving a spot</h3><p><strong>Haul</strong> Success gives 1d3, plus one per 5 over DC. Failure gives one.</p><p><strong>Specialization tie</strong> +2 to check, +1 per haul and ×1.5 gathering XP.</p><p><strong>Limits</strong> One spot per adventurer per scene. A spot runs dry after three hauls.</p><p><strong>Natural 1</strong> Roll the region&#x27;s encounter table for the noise.</p><h3>Who can harvest</h3><p><strong>Skinning</strong> Beasts.</p><p><strong>Mining</strong> Stone creatures.</p><p><strong>Herbalism</strong> Plants and fungus.</p><p><strong>Salvaging</strong> Constructs, undead gear and Hand fighters&#x27; kit.</p><h3>Wrap-up</h3><p><strong></strong> At wrap-up, each adventurer can take one eligible material from the loot list of one creature. Use the material&#x27;s gathering role and your tier in it. Each creature can be harvested once. Harvest adds to the usual loot. Epic and Legendary materials drop only.</p><div class="brand">GM ONLY</div></div><div class="card"></div><div class="card"></div><div class="card"></div></div></body></html>
