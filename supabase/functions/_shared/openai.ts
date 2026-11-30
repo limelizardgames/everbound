@@ -13,9 +13,12 @@ const IMAGE_RATES: Record<string, { text: number; image: number; out: number }> 
   "gpt-image-2": { text: 5, image: 8, out: 30 },
   "gpt-image-1.5": { text: 5, image: 8, out: 32 },
 };
-const TEXT_RATES: Record<string, { in: number; out: number }> = {
-  "gpt-5.4-nano": { in: 0.2, out: 1.25 },
-  "gpt-5.4-mini": { in: 0.75, out: 4.5 },
+const TEXT_RATES: Record<string, { in: number; out: number; cached?: number }> = {
+  "gpt-5.4-nano": { in: 0.2, out: 1.25, cached: 0.02 },
+  "gpt-5.4-mini": { in: 0.75, out: 4.5, cached: 0.075 },
+  "gpt-6-luna": { in: 0.1, out: 0.5, cached: 0.01 },
+  "gpt-6.1-sol": { in: 2, out: 10, cached: 0.1 },
+  "gpt-6.2-sol": { in: 2, out: 10, cached: 0.1 },
 };
 
 // deno-lint-ignore no-explicit-any
@@ -26,6 +29,18 @@ export function imageCost(model: string, u: any): number {
   const imgIn = u.input_tokens_details?.image_tokens ?? Math.max(0, (u.input_tokens ?? 0) - textIn);
   return (textIn * r.text + imgIn * r.image + (u.output_tokens ?? 0) * r.out) / 1e6;
 }
+/** Cost of a Responses API call, counting cached reads (0.1x) and 30-minute cache writes (1.25x). */
+// deno-lint-ignore no-explicit-any
+export function responsesCost(model: string, u: any): number {
+  const r = TEXT_RATES[model] ?? { in: 5, out: 30, cached: 0.5 };
+  if (!u) return 0.02;
+  const input = u.input_tokens ?? 0;
+  const cached = u.input_tokens_details?.cached_tokens ?? 0;
+  const written = u.input_tokens_details?.cache_write_tokens ?? 0;
+  const plain = Math.max(0, input - cached - written);
+  return (plain * r.in + cached * (r.cached ?? r.in / 10) + written * r.in * 1.25 + (u.output_tokens ?? 0) * r.out) / 1e6;
+}
+
 // deno-lint-ignore no-explicit-any
 export function textCost(model: string, u: any): number {
   const r = TEXT_RATES[model] ?? { in: 5, out: 30 };
@@ -98,4 +113,52 @@ export function b64ToBytes(b64: string): Uint8Array {
   const bytes = new Uint8Array(bin.length);
   for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
   return bytes;
+}
+
+/**
+ * One structured reply from the Responses API. Blocks are sent as developer/user messages in order; the
+ * ones marked cache get an explicit cache breakpoint (30 minutes), so the stable prefix is billed at 10%.
+ * If the account or model rejects the caching options, it retries once with plain implicit caching.
+ */
+export async function askStructured(opts: {
+  model: string; blocks: { role: "developer" | "user"; text: string; cache?: boolean }[]; schema: unknown; schemaName: string;
+  maxOutput: number; user: string; cacheKey: string; reasoning?: string | null;
+}) {
+  if (!KEY()) fail(503, "The Co-GM isn't set up yet (no OpenAI key in Supabase secrets).");
+  const build = (explicit: boolean, reasoning: boolean) => ({
+    model: opts.model,
+    input: opts.blocks.map((b) => ({
+      role: b.role,
+      content: [{ type: "input_text", text: b.text, ...(explicit && b.cache ? { prompt_cache_breakpoint: { mode: "explicit" } } : {}) }],
+    })),
+    text: { format: { type: "json_schema", name: opts.schemaName, schema: opts.schema, strict: true } },
+    max_output_tokens: opts.maxOutput,
+    prompt_cache_key: opts.cacheKey,
+    ...(explicit ? { prompt_cache_options: { mode: "explicit", ttl: "30m" } } : {}),
+    ...(reasoning && opts.reasoning ? { reasoning: { effort: opts.reasoning } } : {}),
+    safety_identifier: opts.user,
+    store: false,
+  });
+  const send = (body: unknown) => fetch("https://api.openai.com/v1/responses", {
+    method: "POST", headers: { Authorization: `Bearer ${KEY()}`, "Content-Type": "application/json" }, body: JSON.stringify(body),
+  });
+  let res = await send(build(true, true));
+  if (res.status === 400) {
+    const msg = await res.clone().text();
+    if (/prompt_cache|breakpoint|reasoning|unsupported|unknown parameter/i.test(msg)) res = await send(build(false, false));
+  }
+  if (!res.ok) {
+    const body = await res.text();
+    console.error("OpenAI error", res.status, body.slice(0, 500));
+    if (res.status === 401) fail(503, "The Co-GM isn't set up yet (the OpenAI key is missing or wrong).");
+    if (res.status === 429) fail(429, "The Co-GM is busy. Try again in a moment.");
+    fail(502, "The Co-GM couldn't answer. Try again.");
+  }
+  const out = await res.json();
+  // deno-lint-ignore no-explicit-any
+  const text: string = out?.output_text ?? (out?.output ?? []).flatMap((o: any) => o?.content ?? []).find((c: any) => c?.type === "output_text")?.text ?? "";
+  // deno-lint-ignore no-explicit-any
+  let parsed: any = null;
+  try { parsed = JSON.parse(text); } catch { try { parsed = JSON.parse((text.match(/\{[\s\S]*\}/) ?? ["{}"])[0]); } catch { parsed = null; } }
+  return { json: parsed, usage: out?.usage ?? null, status: out?.status as string | undefined };
 }

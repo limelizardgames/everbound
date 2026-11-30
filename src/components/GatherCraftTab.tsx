@@ -71,7 +71,7 @@ export function GatherCraftTab({ party, canRun, run }: { party: Seat[]; canRun: 
   const marks = new Set(who?.state.marks.map((m) => m.master_id));
 
   return (
-    <div className="grid gap-6">
+    <div className="grid min-w-0 gap-6">
       <section className="panel flex flex-wrap items-end gap-3">
         <label className="grid gap-1 text-sm">Adventurer
           <select className="input" value={seatId} onChange={(e) => setSeatId(e.target.value)}>{party.map((p) => <option key={p.id} value={p.id}>{p.character.name}</option>)}</select>
@@ -79,8 +79,8 @@ export function GatherCraftTab({ party, canRun, run }: { party: Seat[]; canRun: 
         {who && <p className="muted text-sm">Gathering: {who.state.gathering.map((x) => `${x.name} ${x.level}${x.tied ? "★" : ""}`).join(" · ")} <span className="text-xs">(★ tied: +2 on checks, +1 each haul)</span></p>}
       </section>
 
-      <div className="grid gap-6 xl:grid-cols-2">
-        <section className="panel grid content-start gap-3">
+      <div className="grid min-w-0 gap-6 xl:grid-cols-2">
+        <section className="panel grid min-w-0 content-start gap-3">
           <h2 className="heading text-xl">Gathering</h2>
           <div className="flex gap-2">
             <button type="button" className={`btn-sm ${mode === "spot" ? "btn-gold" : "btn-ghost"}`} onClick={() => setMode("spot")}>Gathering spot</button>
@@ -116,7 +116,7 @@ export function GatherCraftTab({ party, canRun, run }: { party: Seat[]; canRun: 
           }}>{mode === "spot" ? "Gather" : "Harvest"}</button>
         </section>
 
-        <section className="panel grid content-start gap-3">
+        <section className="panel grid min-w-0 content-start gap-3">
           <h2 className="heading text-xl">Quick craft <span className="muted font-body text-sm normal-case">one per adventurer per Breather</span></h2>
           <label className="grid gap-1 text-sm">Craft
             <select className="input" value={quick} onChange={(e) => { setQuick(e.target.value); setQTarget(""); }}>{QUICK.map(([k, n]) => <option key={k} value={k}>{n}</option>)}</select>
@@ -140,7 +140,7 @@ export function GatherCraftTab({ party, canRun, run }: { party: Seat[]; canRun: 
           }}>Make it</button>
         </section>
 
-        <section className="panel grid content-start gap-3">
+        <section className="panel grid min-w-0 content-start gap-3">
           <h2 className="heading text-xl">Masters&apos; marks</h2>
           <p className="muted text-xs">When the party reaches a master&apos;s town and the consultation scene is played (a delivery, a test piece or one of the town&apos;s small troubles), record the mark. Master marks need the adventurer to be a specialist at skill 6.</p>
           <select className="input" value={master} onChange={(e) => setMaster(e.target.value)} aria-label="Master">
@@ -154,7 +154,7 @@ export function GatherCraftTab({ party, canRun, run }: { party: Seat[]; canRun: 
           }}>Record mark</button>
         </section>
 
-        <section className="panel grid content-start gap-3">
+        <section className="panel grid min-w-0 content-start gap-3">
           <h2 className="heading text-xl">Wear</h2>
           <p className="muted text-xs">One point: a weapon or focus on a natural 1; armor and shield (each) when Downed or critically hit. At 0 the piece is Broken until repaired; Legendary stops at 1.</p>
           <ul className="grid gap-2">

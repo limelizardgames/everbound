@@ -15,3 +15,4 @@ psql "$DB" -v ON_ERROR_STOP=1 -f supabase/tests/builder_test.sql | grep -E '^(--
 psql "$DB" -v ON_ERROR_STOP=1 -f supabase/tests/gm_table_test.sql | grep -E '^(---|GM TABLE TESTS)'
 psql "$DB" -v ON_ERROR_STOP=1 -f supabase/tests/crafting_test.sql | grep -E '^(---|CRAFTING TESTS)'
 psql "$DB" -v ON_ERROR_STOP=1 -f supabase/tests/crafting_v2_test.sql | grep -E '^(---|CRAFTING V2 TESTS)'
+psql "$DB" -v ON_ERROR_STOP=1 -f supabase/tests/cogm_test.sql | grep -E '^(---|CO-GM TESTS)'

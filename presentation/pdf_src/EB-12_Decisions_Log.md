@@ -80,6 +80,7 @@ A record of what the founders have decided, so the other documents can be checke
 | Character sheet crafting pages | The official sheet has four pages. Page 3 is crafts, gathering and masters; page 4 is a recipe book with recipes known, their source, and the player's inventions (2026-11-30). |
 | Beta rule books | Next: update the site for crafting, then compile the rules into printable books for a rough-draft demo for serious beta testing. Quests are not put in a book, since they change with the outcomes of other quests (2026-11-30). |
 | Crafting build scope | Build steps 1 and 2 first: every piece of gear gets its own rarity and durability, then professions, gathering, masters, recipes and timed crafts on the website. The Recipe Workshop (inventions and licences) and the GM Table Gather & Craft panel come in the next batch (2026-11-30). |
+| Co-GM | An AI helper on the GM Table, for GMs only: rules calls, NPC reactions and help when the party leaves the script, within the Everbound rules. It uses gpt-6-luna by default. Think harder sends a question to gpt-6.1-sol, several times a session but not by default (limit 15, a setting). The spending cap is $25 a month and it warns at 80%. NPC memories: the Co-GM suggests them and the GM taps to save; the GM sees what NPCs remember about the party in the session briefing (2026-11-30). |
 
 ## Still open <span class="badge draft">DRAFT</span>
 

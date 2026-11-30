@@ -1574,3 +1574,59 @@ The Recipe Workshop and the GM Gather & Craft panel come next.
 - **Owner:** run `Everbound_Crafting2_Part1_Database.txt` and then `Everbound_Crafting2_Part2_Content.txt`, both "without RLS", then say "push".
 - **Not built:** Guild Map and Survey Map bonuses, and recipe scrolls teaching recipes (still manual). Invention trial crafts are instant even for Journeyman/Master gear.
 - **Then:** the printable rule books for the beta demo (no quest book).
+
+### 2026-11-30 15:20 CT — Claude (cloud session, via desktop app)
+**Task:** Owner (15:07) asked for a GPT-powered Co-GM. It should give quick rules calls and responses, plus a fast story helper for when the party leaves the scripted path, within the core rules. It should also keep a per-player log of NPC interactions so NPCs remember (for example, a theft). The budget should keep the game profitable.
+- **Owner choices (AskUserQuestion):**
+  - A $25/month cap.
+  - Luna by default with a "Think harder" (Sol) button, allowed more than once a session but not the default for every question.
+  - The Co-GM suggests NPC memories and the GM taps to save.
+**Done:**
+- **Researched current OpenAI prices:**
+  - gpt-6-luna: $0.10 in, $0.01 cached, $0.50 out.
+  - gpt-6.1-sol: $2 in, $0.10 cached, $10 out.
+  - Explicit cache breakpoints write at 1.25× and read at 0.1×.
+  - **Estimate:** about $0.0005–0.001 per everyday answer, about $0.02 per Think harder, and about $0.10 for a busy session.
+- **Migration `20261130000003_cogm.sql`:**
+  - Settings: `cogm_enabled`, `cogm_model`, `cogm_deep_model`, `cogm_deep_per_session` 15, `cogm_calls_per_session` 200, `cogm_monthly_cap_usd` 25.
+  - `cogm_calls` cost log (staff-read).
+  - `npc_memories` (staff-read; players can't see them).
+  - `npc_memory_save` (assigned GM or Senior GM; the adventurer must be at that table).
+  - `npc_memory_retire` (the GM who saved it, or a Senior GM).
+  - `npc_memories_for(session)`: memories about tonight's adventurers, plus party memories from sessions they attended.
+  - `cogm_usage`.
+- **Edge Function `cogm`:**
+  - **Access:** staff only, and only the assigned GM or a Senior GM.
+  - **Limits:** the monthly cap, per-session calls, and the Think harder limit.
+  - **Prompt:** a cached core (instructions + core rules + acts, about 6k tokens, identical bytes), a cached session layer (quest card, script with finished scenes marked, party with sheet numbers, NPC memories), and a turn layer (up to 6 reference entries by keyword, the last 3 turns, the question).
+  - **Reply:** structured JSON (answer, rules relied on, memory suggestions). Wrap-up mode reads the Session notes and the night's questions.
+  - **Logging:** every call goes into `cogm_calls` with its cost.
+- **`_shared/openai.ts`:**
+  - New `askStructured` (Responses API, explicit cache breakpoints, `store: false`, `safety_identifier`). If the caching or reasoning options are rejected, it retries once without them.
+  - New `responsesCost` (counts cached and cache-write tokens) and rates for gpt-6-luna and gpt-6.1-sol.
+- **Deploys:** `.github/workflows/functions.yml` now deploys `cogm`.
+- **GM Table Co-GM tab** (`src/components/CoGmTab.tsx`, `src/lib/cogm.ts`):
+  - Quick-start prompts, Ask and Think harder (with how many are left), and answers with clickable reference sources.
+  - Memory suggestions with editable Save forms. A "What NPCs remember" briefing with Forget. A wrap-up button. Adding a memory by hand.
+  - A cost meter.
+  - Only the session's GM or a Senior GM sees it.
+- **Docs and decisions:** `docs/CO_GM.md` (design, costs, settings, privacy). EB-12 row "Co-GM".
+- **Checks:**
+  - **Tests:** new `supabase/tests/cogm_test.sql` and the full suite passes. Undo and redo of the Co-GM update tested; the owner's file ran twice on a simulated live database.
+  - **Deno:** `cogm` type-checks. The prompt layers were checked offline: core about 6.1k tokens and the same bytes each time; session about 1.3k plus the script; turn about 1k; retrieval finds the right place, NPC, creature and condition.
+  - **Faked OpenAI:** verified the caching fallback and the cost math (Luna $0.00042 and Sol $0.0197 for a typical call).
+  - **Browser:** a mocked smoke test of the tab showed the answer, sources and memory form, with no errors.
+  - **Phone layout:** the Co-GM and Gather & craft panels can now shrink; a small leftover (about 7px) comes from the GM page shell.
+  - tsc, lint and the build pass.
+  - **Not tested:** a real OpenAI call (no key here). The first live question is the real test, and the fallback covers rejected caching options.
+**Changed (on `claude/character-builder`, not on `main`):**
+- Added: `supabase/migrations/20261130000003_cogm.sql`, `supabase/undo/20261130000003_cogm_undo.sql`, `supabase/tests/cogm_test.sql`, `supabase/functions/cogm/index.ts`, `supabase/functions/cogm/context.ts`, `src/components/CoGmTab.tsx`, `src/lib/cogm.ts`, `docs/CO_GM.md`.
+- Changed: `supabase/functions/_shared/openai.ts`, `.github/workflows/functions.yml`, `supabase/tests/run.sh`, `supabase/setup.sql`, `src/app/(site)/gm/table/page.tsx`, `src/components/GatherCraftTab.tsx`, `presentation/pdf_src/EB-12_Decisions_Log.md`, `LOG.md`.
+**Next / open:**
+- **Owner:** run (all "without RLS"):
+  1. `Everbound_Crafting2_Part1_Database.txt` and `Everbound_Crafting2_Part2_Content.txt`, if not yet run.
+  2. `Everbound_CoGM_Database.txt`.
+  3. Then say "push". That deploys the site and the `cogm` function together.
+- **Owner:** check the OpenAI account can use gpt-6-luna and gpt-6.1-sol. If not, change `cogm_model` and `cogm_deep_model` in Settings.
+- **Owner:** add a line to the privacy policy: GMs use an AI assistant that receives character names, sheet numbers and session notes, but no player names, emails or ages.
+- **Later:** printable rule books for the beta demo.
