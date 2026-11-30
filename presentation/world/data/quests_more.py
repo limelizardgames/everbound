@@ -90,9 +90,9 @@ MORE_QUESTS = [
 
     # ================================================================ ACT III · Heartlands and Glimmering Marsh (the war comes home)
     Q("the-prophet-unmasked", "The Prophet Unmasked", "heartlands", "highmere", 3, "story", 6, "hard",
-      "The red gold, the stolen records and the false lights all lead back to one house in Highmere.",
-      "Brother Calloway speaks for the Hollow Prophet in the city. Exposing him in public breaks the Hand's hold on Highmere and sends him running to the Black Hollow.",
-      ["Gather proof the High Warden can't ignore.", "The chapel cellar and the Hand's ledger.", "Calloway's escape over the rooftops."],
+      "Calloway fled north long ago, yet the Hand still knows what the Guild plans. Someone inside the Guild Hall is talking.",
+      "Archivist Edda Morrow, the Guild's vault clerk, has been copying the sigil records for the Hand since Calloway recruited her. Her letters, signed in his hand, prove the Hollow Prophet is Calloway. Exposing her shuts the Hand out of the Guild for good.",
+      ["A leak: the Hand knew a route only the Guild Hall had.", "The vault records and the archivist's cellar.", "Morrow's escape over the rooftops, and the letters she tries to burn."],
       [("sleeper-s-hand-cultist", 4), ("hand-ashpriest", 1)], {"hand_influence": -2}, sessions=2, spine=True, week=26),
     Q("the-burning-road", "The Burning Road", "heartlands", "ashen-road", 3, "contract", 5, "moderate",
       "Hand raiders are burning waystations on the Ashen Road to frighten the Heartlands.",

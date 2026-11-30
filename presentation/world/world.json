@@ -4927,12 +4927,12 @@
    "type": "story",
    "level": 6,
    "difficulty": "hard",
-   "pitch": "The red gold, the stolen records and the false lights all lead back to one house in Highmere.",
-   "truth": "Brother Calloway speaks for the Hollow Prophet in the city. Exposing him in public breaks the Hand's hold on Highmere and sends him running to the Black Hollow.",
+   "pitch": "Calloway fled north long ago, yet the Hand still knows what the Guild plans. Someone inside the Guild Hall is talking.",
+   "truth": "Archivist Edda Morrow, the Guild's vault clerk, has been copying the sigil records for the Hand since Calloway recruited her. Her letters, signed in his hand, prove the Hollow Prophet is Calloway. Exposing her shuts the Hand out of the Guild for good.",
    "beats": [
-    "Gather proof the High Warden can't ignore.",
-    "The chapel cellar and the Hand's ledger.",
-    "Calloway's escape over the rooftops."
+    "A leak: the Hand knew a route only the Guild Hall had.",
+    "The vault records and the archivist's cellar.",
+    "Morrow's escape over the rooftops, and the letters she tries to burn."
    ],
    "foes": [
     [
