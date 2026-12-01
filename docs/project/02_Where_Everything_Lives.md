@@ -44,11 +44,11 @@
 ## The owner's computer (`Documents\ChatGPT\Everbound`)
 | Folder | What it is |
 |---|---|
-| `everbound-repo` | ChatGPT's copy of the repo. **Currently on an old branch (24 Nov) with stale changes**; see `05`. |
+| `everbound-repo` | ChatGPT's copy of the repo, on `main` (reset clean 2026-12-01). ChatGPT branches or adds a worktree from here; Claude brings the work in. |
 | `Cards` | The 13 deck PDFs (approved 43 plus 12 regions) |
-| `Archive\Lineage book drafts` | The ten superseded lineage-book versions, moved out of the repo on 2026-12-01 |
+| `Archive` | `Lineage book drafts` (ten superseded lineage-book versions) and `Old repo state 2026-11-24` (a patch of the folder's old uncommitted changes) |
 | `Races` | Race portraits (12 PNGs) |
-| Loose PDFs | EB-00 to EB-12, the Caldreth map and a character-sheet preview: earlier exports (see `05`) |
+| `Everbound_Caldreth_Map.pdf`, `Everbound_Character_Sheet.pdf` | The current atlas (17 × 11 in) and the blank 4-page sheet (Letter), built 2026-12-01 |
 
 `Documents\Everbound_Races` is also connected to Claude.
 

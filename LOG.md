@@ -2031,3 +2031,18 @@ The Recipe Workshop and the GM Gather & Craft panel come next.
 - **Owner:** decide whether to reset ChatGPT's `everbound-repo` folder to `main`. It sits on the 24 Nov branch; its 130 local changes are all older than `main`.
 - **Owner:** decide what to do with the loose PDFs in the Everbound folder (older exports).
 - See `docs/project/05_Open_Items_and_Next_Steps.md` for everything else.
+
+### 2026-12-01 14:15 CT — Claude (cloud session, via desktop app)
+**Task:** Owner: "1. If they are old and not needed then reset it to a new version for GPT to start clean. 2. If they are not needed or referenced for anything replace and remove. Let me know your recommendation."
+**Done:**
+- **ChatGPT's `everbound-repo` folder:**
+  - Its only untracked files that aren't on `main` were the ten lineage drafts already archived.
+  - The old tracked changes are saved as `Archive\Old repo state 2026-11-24\uncommitted-changes.patch`.
+  - Then: checkout `main`, hard reset to `origin/main` (71e8732), `git clean -fd` (ignored files kept), and the old `codex/starter-bestiary` branch deleted. The folder is now clean on `main`.
+- **Loose PDFs** in the Everbound folder:
+  - The 13 EB-00 to EB-12 PDFs were byte-identical to `presentation/pdf/` in the repo, and nothing references them, so they were removed.
+  - `Everbound_Character_Sheet_Preview.pdf` was replaced by a fresh `Everbound_Character_Sheet.pdf` (4 Letter pages).
+  - `Everbound_Caldreth_Map.pdf` was replaced with the current atlas (17 × 11 in, with the Sunscour and the Galeward).
+- **Docs:** `docs/project/02` and `05` updated (both housekeeping items done); the claude.ai project copies updated too.
+**Changed:** `docs/project/02_Where_Everything_Lives.md`, `docs/project/05_Open_Items_and_Next_Steps.md`, `LOG.md`. Committed to `claude/character-builder`; not yet on `main`.
+**Next / open:** push these doc updates to `main` when the owner says.

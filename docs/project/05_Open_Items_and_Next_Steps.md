@@ -37,12 +37,10 @@ This is the live to-do list. Tick items off here, and log them.*
 - [ ] Online payments (Stripe), the Crimson Wyrm raid night, more GMs and stores
 
 ## Housekeeping
-- [ ] **ChatGPT's repo folder** (`Documents\ChatGPT\Everbound\everbound-repo`) is still on the old `codex/starter-bestiary`
-  branch from 24 November, with 130 uncommitted changes. All of them are older copies of files that are now
-  newer on `main`; nothing unique was found. Resetting it to `main` gives ChatGPT a clean start (needs the
-  owner's yes).
-- [ ] **Loose PDFs** in `Documents\ChatGPT\Everbound` (EB-00 to EB-12, the Caldreth map, a sheet preview) are older
-  exports. Replace them with fresh builds, or delete them (owner's call).
+- [x] ChatGPT's repo folder reset to `main` (2026-12-01). The old 24 Nov state is saved as a patch in
+  `Everbound\Archive\Old repo state 2026-11-24`.
+- [x] Loose PDFs in `Documents\ChatGPT\Everbound` cleared (2026-12-01). The EB-00 to EB-12 copies were duplicates of
+  `presentation/pdf/`. The Caldreth map and the character sheet were replaced with fresh builds.
 - [ ] Rebuild `presentation/pdf/` from `pdf_src/` before any PDF is shared.
 - [ ] Painted world map: the owner will rework it by hand. ChatGPT's painted version was discarded.
 
