@@ -138,7 +138,7 @@ def build():
                 "description": npc["look"],
                 "tell": PUBLIC_MANNER.get(cid, npc["manner"]),
                 "where": place["name"],
-                "art": "",
+                "art": f"art/{cid}.jpg" if (PRESENTATION / "cards" / "art" / f"{cid}.jpg").exists() else "",
             },
             "gm": gm,
         })

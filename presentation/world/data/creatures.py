@@ -9,7 +9,7 @@ def C(id, name, tier, region, where, danger, desc, tell, hp, guard, move, init, 
       loot, weak="", resistant="", notes="", subtitle=""):
     return {
         "id": id, "kind": "creature", "name": name, "region": region, "draft": True,
-        "player": {"art": "" if region is None else f"art/{id}.jpg", "subtitle": subtitle, "description": desc, "danger": danger, "where": where, "tell": tell},
+        "player": {"art": f"art/{id}.jpg", "subtitle": subtitle, "description": desc, "danger": danger, "where": where, "tell": tell},
         "gm": {"tier": tier, "level": 1, "hp": hp, "guard": guard, "move": move, "init": init, "resists": resists,
                "actions": actions, "traits": traits, "morale": morale, "weak": weak, "resistant": resistant, "loot": loot, "notes": notes},
     }

@@ -5011,7 +5011,7 @@
    "region": null,
    "draft": true,
    "player": {
-    "art": "",
+    "art": "art/tpl-townsfolk.jpg",
     "subtitle": "",
     "description": "An ordinary person: a farmer, a clerk, a sailor, a shopkeeper.",
     "danger": 1,
@@ -5056,7 +5056,7 @@
    "region": null,
    "draft": true,
    "player": {
-    "art": "",
+    "art": "art/tpl-town-guard.jpg",
     "subtitle": "",
     "description": "A guard in a padded jacket with a spear and a whistle.",
     "danger": 2,
@@ -5103,7 +5103,7 @@
    "region": null,
    "draft": true,
    "player": {
-    "art": "",
+    "art": "art/tpl-thug.jpg",
     "subtitle": "",
     "description": "A hired bruiser with a cudgel and no interest in why.",
     "danger": 2,
@@ -5148,7 +5148,7 @@
    "region": null,
    "draft": true,
    "player": {
-    "art": "",
+    "art": "art/tpl-scout.jpg",
     "subtitle": "",
     "description": "A ranger or hunter, light on their feet, with a bow and a good knife.",
     "danger": 3,
@@ -5197,7 +5197,7 @@
    "region": null,
    "draft": true,
    "player": {
-    "art": "",
+    "art": "art/tpl-veteran.jpg",
     "subtitle": "",
     "description": "An old soldier with a scarred shield and a steady hand.",
     "danger": 3,
@@ -5245,7 +5245,7 @@
    "region": null,
    "draft": true,
    "player": {
-    "art": "",
+    "art": "art/tpl-hedge-mage.jpg",
     "subtitle": "",
     "description": "A spellcaster with ink-stained fingers and a satchel of reagents.",
     "danger": 3,
@@ -5294,7 +5294,7 @@
    "region": null,
    "draft": true,
    "player": {
-    "art": "",
+    "art": "art/tpl-priest.jpg",
     "subtitle": "",
     "description": "A priest with a holy symbol and a mace, kinder than they look.",
     "danger": 3,
@@ -5343,7 +5343,7 @@
    "region": null,
    "draft": true,
    "player": {
-    "art": "",
+    "art": "art/tpl-duelist.jpg",
     "subtitle": "",
     "description": "A fencer in good clothes, who has killed men over insults.",
     "danger": 4,
@@ -5392,7 +5392,7 @@
    "region": null,
    "draft": true,
    "player": {
-    "art": "",
+    "art": "art/tpl-captain.jpg",
     "subtitle": "",
     "description": "A commander in good armor, with a loud voice and soldiers who listen to it.",
     "danger": 4,
@@ -5440,7 +5440,7 @@
    "region": null,
    "draft": true,
    "player": {
-    "art": "",
+    "art": "art/tpl-archmage.jpg",
     "subtitle": "",
     "description": "A mage of real power, calm and dangerous.",
     "danger": 5,
