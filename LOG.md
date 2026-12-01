@@ -2046,3 +2046,9 @@ The Recipe Workshop and the GM Gather & Craft panel come next.
 - **Docs:** `docs/project/02` and `05` updated (both housekeeping items done); the claude.ai project copies updated too.
 **Changed:** `docs/project/02_Where_Everything_Lives.md`, `docs/project/05_Open_Items_and_Next_Steps.md`, `LOG.md`. Committed to `claude/character-builder`; not yet on `main`.
 **Next / open:** push these doc updates to `main` when the owner says.
+
+### 2026-12-01 15:46 CT — Claude (cloud session, via desktop app)
+**Task:** Owner: "Push"
+**Done:** Pushed `claude/character-builder` to `main`. This brings the housekeeping doc updates from the entry above to `main`. No site code changed.
+**Changed:** `LOG.md`.
+**Next / open:** none.
