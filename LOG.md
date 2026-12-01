@@ -1928,3 +1928,13 @@ The Recipe Workshop and the GM Gather & Craft panel come next.
 - **Owner:** say "push", then run `Everbound_World_Map_Update.txt` without RLS straight after, so the pins match the new terrain.
 - **Owner:** approve or rename the Dawnward Sea.
 - **ChatGPT:** world map brief and art list, from `main` after the push.
+
+### 2026-11-30 18:58 CT — Claude (cloud session, via desktop app)
+**Task:** Owner: "Push with sea name I'll run the sql when you tell me to or do I need to do it while you're pushing"
+**Done:**
+- The Dawnward Sea is approved (EB-12 row updated; ChatGPT brief updated).
+- Pushed `claude/character-builder` to `main`. This brings the GM search changes, the class emblems, the geography tools, the ChatGPT world-map brief, the wider chart with the Sunscour and the Galeward, and the beta-card changes already listed.
+**Changed:** `presentation/pdf_src/EB-12_Decisions_Log.md`, `docs/CHATGPT_WORLD_MAP_BRIEF.md`, `LOG.md`.
+**Next / open:**
+- **Owner:** run `Everbound_World_Map_Update.txt` (without RLS) once the site deploy finishes.
+- **ChatGPT:** pull `main`, then follow `docs/CHATGPT_WORLD_MAP_BRIEF.md` and `docs/ART_NEEDED.md`.

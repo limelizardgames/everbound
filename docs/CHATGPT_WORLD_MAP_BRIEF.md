@@ -30,7 +30,7 @@ neighbours. Don't invent geography; if the map needs to change, change the data 
 **Fixed facts:**
 - **Orientation:** north is up.
 - **Coordinates and scale:** all world data uses **map units** of 4 leagues (`presentation/world/data/frame.py`). The chart shows map units -12 to 112 on both axes, about 500 leagues across. A road day is 20 leagues; open country, 12; marsh, forest, snow or mountains, 8; under sail, 25.
-- **Seas:** the Hoarwater (north), the Western Deep (west), the Saltreach (south) and the Dawnward Sea (east, a draft name).
+- **Seas:** the Hoarwater (north), the Western Deep (west), the Saltreach (south) and the Dawnward Sea (east).
 - **The High Mere** is the lake just north-east of Highmere.
 - **Rivers:** the River Aldwen, the Rimewater, the Silverrun, the Ironwater and the Hollowbrook (all approved 2026-11-30).
 - **The Underdeep** has no surface position: it lies beneath the Greyridge, reached through the Deepgate and the Whisperstone Mines.
