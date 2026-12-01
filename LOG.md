@@ -1979,3 +1979,15 @@ The Recipe Workshop and the GM Gather & Craft panel come next.
 - **Owner:** say "push".
 - **ChatGPT:** repaint `dune-ray` and `dune-skink` so the creature is visible. A dune ray breaking the surface, or skinks mid-leap out of the sand, would work.
 - **ChatGPT:** the `everbound-world-art` worktree is now copied to Claude's branch; start new work from `main` after the push.
+
+### 2026-12-01 08:22 CT — Claude (cloud session, via desktop app)
+**Task:** Owner: "Push without the painted map."
+**Done:**
+- Took the painted map (`caldreth_painted.png`) and its overlay out of the branch. It isn't installed on the site; the original stays in ChatGPT's `everbound-world-art` folder on the owner's computer.
+- Pushed `claude/character-builder` to `main` with the 338 pictures and the picture wiring.
+**Changed:**
+- Removed: `presentation/world/map/caldreth_painted.png`, `presentation/world/map/caldreth_painted_overlay.jpg`.
+- Changed: `LOG.md`.
+**Next / open:**
+- **Owner:** decide on the painted map later.
+- **ChatGPT:** repaint `dune-ray` and `dune-skink` so the creature is visible.
