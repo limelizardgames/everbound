@@ -20,6 +20,8 @@ Missing Caravan script are untouched; the 28 new creatures use the v0.3 balance 
 | `data/encounters.py` | The off-script encounter table (d20) and each region's strange sights |
 | `build_world.py` | Checks everything and writes `world.json`, `world_creatures.json` and `supabase/world_season1.sql` |
 | `draw_map.py` | Draws the atlas (`map/*.svg`), the site's terrain art and `src/lib/worldGeo.ts` |
+| `geography.py` | One geography source for painting: `geography.json`, `place_briefs.md` (a setting brief per place, and where each lineage lives), the painting plate and guide in `map/`, and `locate X Y` for picking a new place's spot. Run after `draw_map.py` |
+| `check_painting.py` | Overlays the true coast, rivers, roads and places on a painted map, and `--install` puts an approved painting on the site |
 
 ## Change something
 
@@ -28,9 +30,10 @@ Missing Caravan script are untouched; the 28 new creatures use the v0.3 balance 
 3. If a place moved or a region changed shape: `python3 presentation/world/draw_map.py`, then turn the terrain
    into WebP and delete the SVG (the site only ships the WebP):
    `rsvg-convert -w 2400 public/world/map-terrain.svg -o /tmp/t.png && convert /tmp/t.png -quality 80 public/world/map-terrain.webp && rm public/world/map-terrain.svg`
-4. `python3 presentation/tools/gm/build_gm_reference.py` so the GM Table's Search finds the new places, quests and creatures.
-5. Run `supabase/world_season1.sql` in the Supabase SQL Editor (safe to run again).
-6. If you change `contracts.py`'s generate(), change `src/lib/contracts.ts` the same way: the same contract code must give
+4. `python3 presentation/world/geography.py` (place briefs, plate, travel network; fails if a place is cut off or a lineage has no home).
+5. `python3 presentation/tools/gm/build_gm_reference.py` so the GM Table's Search finds the new places, quests and creatures.
+6. Run `supabase/world_season1.sql` in the Supabase SQL Editor (safe to run again).
+7. If you change `contracts.py`'s generate(), change `src/lib/contracts.ts` the same way: the same contract code must give
    the same contract on both. The build checks 4,000 draws per region fit their budget.
 
 ## Pacing

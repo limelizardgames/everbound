@@ -636,6 +636,7 @@
     "Mountain and Hill dwarves",
     "Cavefoot halflings",
     "Mountain orcs",
+    "Highlander humans in the high villages",
     "Stoneforged, Ironforged and Bronzeforged forgeborn",
     "Crystal dwarves"
    ],
@@ -766,8 +767,7 @@
     "Wood elves",
     "Woodfoot halflings",
     "Wolfkin, Foxkin, Catkin and Bearkin beastkin",
-    "Butterfly, Lacewing and Cicada sylphs",
-    "Moon elves"
+    "Butterfly, Lacewing and Cicada sylphs"
    ],
    "summary": "A great forest north-west of the Heartlands. Its court once kept the Thorn Sigil and lost it.",
    "tension": "The Thornwood court is split over the theft. Brambles are closing the old roads, and something rules the barrow under the Hollow Oak.",
@@ -890,8 +890,8 @@
    "peoples": [
     "Frostlander humans",
     "Frost elves",
-    "Frost orcs",
-    "Highlander humans"
+    "Frost orcs (clans from the frozen lands farther north)",
+    "Highlander humans in the hill country"
    ],
    "summary": "The cold north along the Old King's Road, once held by the Northern Watch.",
    "tension": "The Watchtower has fallen and its garrison went through the gate. The dead walk the road at night.",
@@ -1019,7 +1019,9 @@
     "Coastlander humans",
     "Reefkin, Sharkkin and Raykin tidekin",
     "Hawkin, Eaglekin and Falconkin skyborn",
-    "Serpentkin drakari"
+    "Serpentkin drakari",
+    "Moon elves, keepers of the tidal crossings",
+    "Deepkin tidekin off the dark shelves"
    ],
    "summary": "Caldreth's southern coast. Port Saltmere ships Heartlands grain, and the Reefward trades pearls and storm-glass.",
    "tension": "Wreckers lure ships onto the rocks, and the Hand pays them in red gold. Something huge feeds off the Reefward.",

@@ -64,7 +64,7 @@ REGIONS = [
     {
         "id": "greyridge", "name": "The Greyridge", "act": 1, "levels": "2-5", "ranks": "E-C",
         "color": "#9AA3B5", "climate": "Grey granite ridges, spoil heaps, mine heads and foundry smoke",
-        "peoples": ["Mountain and Hill dwarves", "Cavefoot halflings", "Mountain orcs", "Stoneforged, Ironforged and Bronzeforged forgeborn", "Crystal dwarves"],
+        "peoples": ["Mountain and Hill dwarves", "Cavefoot halflings", "Mountain orcs", "Highlander humans in the high villages", "Stoneforged, Ironforged and Bronzeforged forgeborn", "Crystal dwarves"],
         "summary": "The iron spine of the east. Dwarven holds and Forgeborn foundries, and the abandoned Whisperstone Mines.",
         "tension": "Voices in the deep galleries. The dwarves sealed a door at the bottom of Whisperstone and won't say why.",
         "landmarks": "Hammerdeep Hold, the Forgeworks, the Whisperstone Mines, the Deepgate",
@@ -73,7 +73,7 @@ REGIONS = [
     {
         "id": "thornwood", "name": "The Thornwood", "act": 2, "levels": "2-5", "ranks": "E-C",
         "color": "#4ADE80", "climate": "Old-growth forest, bramble walls and glades lit by moths",
-        "peoples": ["Wood elves", "Woodfoot halflings", "Wolfkin, Foxkin, Catkin and Bearkin beastkin", "Butterfly, Lacewing and Cicada sylphs", "Moon elves"],
+        "peoples": ["Wood elves", "Woodfoot halflings", "Wolfkin, Foxkin, Catkin and Bearkin beastkin", "Butterfly, Lacewing and Cicada sylphs"],
         "summary": "A great forest north-west of the Heartlands. Its court once kept the Thorn Sigil and lost it.",
         "tension": "The Thornwood court is split over the theft. Brambles are closing the old roads, and something rules the barrow under the Hollow Oak.",
         "landmarks": "Briarwatch, the Mothlight Glades, Packstone Moot",
@@ -82,7 +82,7 @@ REGIONS = [
     {
         "id": "frostmarch", "name": "The Frostmarch", "act": 2, "levels": "3-6", "ranks": "E-B",
         "color": "#BFE3F2", "climate": "Pine stands, snowfields, frozen fords and roadside cairns",
-        "peoples": ["Frostlander humans", "Frost elves", "Frost orcs", "Highlander humans"],
+        "peoples": ["Frostlander humans", "Frost elves", "Frost orcs (clans from the frozen lands farther north)", "Highlander humans in the hill country"],
         "summary": "The cold north along the Old King's Road, once held by the Northern Watch.",
         "tension": "The Watchtower has fallen and its garrison went through the gate. The dead walk the road at night.",
         "landmarks": "The Old King's Road, the Northern Watchtower, Rimeford, the Cairnfields",
@@ -91,7 +91,7 @@ REGIONS = [
     {
         "id": "brinecoast", "name": "The Brinecoast", "act": 2, "levels": "3-6", "ranks": "D-B",
         "color": "#6FA8DC", "climate": "Salt cliffs, coves, reefs and the warm Saltreach sea",
-        "peoples": ["Coastlander humans", "Reefkin, Sharkkin and Raykin tidekin", "Hawkin, Eaglekin and Falconkin skyborn", "Serpentkin drakari"],
+        "peoples": ["Coastlander humans", "Reefkin, Sharkkin and Raykin tidekin", "Hawkin, Eaglekin and Falconkin skyborn", "Serpentkin drakari", "Moon elves, keepers of the tidal crossings", "Deepkin tidekin off the dark shelves"],
         "summary": "Caldreth's southern coast. Port Saltmere ships Heartlands grain, and the Reefward trades pearls and storm-glass.",
         "tension": "Wreckers lure ships onto the rocks, and the Hand pays them in red gold. Something huge feeds off the Reefward.",
         "landmarks": "Port Saltmere, the Reefward, Gullcry Aerie",

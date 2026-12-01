@@ -1836,3 +1836,39 @@ The Recipe Workshop and the GM Gather & Craft panel come next.
   6. Ask the owner before making icons for rules and conditions.
 - **After new art arrives:** run `build_ref_art.py`, then `build_gm_reference.py`, then `build_ref_art.py --report`.
 - **Later:** quests, scenes and events could borrow their place's picture once places have art.
+
+### 2026-11-30 18:30 CT — Claude (cloud session, via desktop app)
+**Task:** Owner: "I don't want the following pictures right now: Quests, class abilities (use emblems for now), rules, events. Work with ChatGPT to help build the actual world map so it can work on generating places and it be connected and cohesive." Then: "Make sure your map lines up with where the lineages are supposedly from. Just check that too".
+**Done:**
+- **Pictures:**
+  - Quests, rules, events and quest scenes are left out of `docs/ART_NEEDED.md` for now. Still needed: 132 people, 106 items, 45 places, 10 templates, 9 shops, 9 conditions.
+  - Six class emblems (`presentation/tools/gm/class_emblems.py`): gold seals for Vanguard (shield), Wildstrider (leaf and arrow), Shadowblade (moon and dagger), Luminary (bell in a sunburst), Arcanist (star in a rune ring) and Resonant (tuning fork). All 480 abilities now have a picture in the GM search.
+- **World map groundwork** (`presentation/world/geography.py`): one geography source built from the same data as the atlas. It writes:
+  - `geography.json`: scale, coast, regions, named rivers, roads, terrain, places and a travel network of 59 routes. Roads are 20 leagues a day, open ground 12, rough 8, sail 25.
+  - `place_briefs.md`: a brief for each of the 45 places, with ground, water, roads, horizon, neighbours by direction and travel days, creatures and people. It also has a table of where each lineage lives.
+  - The painting plate (`map/caldreth_plate.png`, 3200 × 1800, plus a 3:2 version) and a guide with names and a 5% grid (`map/caldreth_guide.jpg`).
+  - `locate X Y`, which describes any map point for choosing a new place's spot.
+  - The build stops if a place can't be reached from Highmere or a lineage has no home region.
+- **Painting checker** (`presentation/world/check_painting.py`): overlays the true coast, rivers, roads and places on a painting. `--install` puts an approved painting on the site as `public/world/map-terrain.webp`.
+- **ChatGPT brief:** `docs/CHATGPT_WORLD_MAP_BRIEF.md`:
+  1. Paint the master map over the plate: no text, no place icons, no buildings at places. Check it with the overlay.
+  2. Paint the 45 places from their briefs, consistent with their neighbours.
+  3. Add new places only through `locate`, `places.py` and a rebuild.
+- **Draft river names:** the Rimewater, the Silverrun, the Ironwater and the Hollowbrook. Only the River Aldwen was canon.
+- **Lineage check:** compared all 60 lineages' bios, histories and race intros with the regions' peoples and the map. Fixed in `data/realm.py` and `draw_map.py`:
+  - **Moon Elves:** moved from the Thornwood to the Brinecoast. Their history makes them tide-crossing keepers on the shore.
+  - **Deepkin:** added to the Brinecoast, as well as the Underdeep. Their history has them on deep-sea shelves, coming ashore at ports.
+  - **Highlanders:** added to the Greyridge (mountain villages). The Frostmarch only has hills.
+  - **Frost Orcs:** noted as coming from beyond the Frostmarch.
+  - **Hillfoots:** hills added around Tumblehill. Their bio says hillside villages, and the Heartlands had none.
+  - Every other homeland already matched: Frostlanders in the Frostmarch, Mountain Dwarves in the Greyridge, Marshfoots and Riverkin in the Glimmering Marsh, Plainsfolk in the Heartlands, the Whisperstone Mines in the Greyridge.
+  - Three lineages live only in frontier regions this season: High Elves (Galeward), and Dune Dwellers and Thornscales (Sunscour). Steppe Orcs are there too ("steppe beyond the Glass Flats"). Players of these lineages are travellers.
+- **Rebuilt:** world data, atlas, site terrain (the new hills), geography outputs, GM reference and the art report. The build passes.
+**Changed:**
+- Added: `presentation/world/geography.py`, `presentation/world/geography.json`, `presentation/world/place_briefs.md`, `presentation/world/check_painting.py`, `presentation/world/map/caldreth_plate.png`, `presentation/world/map/caldreth_plate_3x2.png`, `presentation/world/map/caldreth_guide.jpg`, `presentation/tools/gm/class_emblems.py`, `presentation/cards/art/emblems/class-*.svg` (6), `public/ref-art/class-*.webp` (6), `docs/CHATGPT_WORLD_MAP_BRIEF.md`.
+- Changed: `presentation/world/data/realm.py`, `presentation/world/draw_map.py`, `presentation/world/map/caldreth_atlas.svg`, `presentation/world/map/caldreth_atlas_parchment.svg`, `presentation/world/world.json`, `presentation/world/README.md`, `public/world/map-terrain.webp`, `presentation/tools/gm/build_ref_art.py`, `docs/ART_NEEDED.md`, `supabase/functions/gm-reference/reference.json`, `LOG.md`.
+**Next / open:**
+- **Owner:** say "push". ChatGPT can only use the plate, briefs and tools once they're on `main`. This push also carries the GM search change from 18:11.
+- **Owner:** approve the draft river names, or give others.
+- **ChatGPT:** follow `docs/CHATGPT_WORLD_MAP_BRIEF.md`, starting from `main` after the push: the master map first, then places.
+- **Claude, after the painting arrives:** review it with `check_painting.py`, then install it on the owner's approval.

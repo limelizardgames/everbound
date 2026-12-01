@@ -58,10 +58,16 @@ ADVICE = {
 }
 
 
+SKIP = {'quest': 'no pictures for now (owner, 2026-11-30)', 'rule': 'no pictures for now (owner, 2026-11-30)',
+        'event': 'no pictures for now (owner, 2026-11-30)', 'scene': 'part of quests, so none for now'}
+
+
 def report():
     ref = json.load(open(REF, encoding='utf-8'))
     missing, have = defaultdict(list), defaultdict(int)
     for e in ref['entries']:
+        if e['kind'] in SKIP:
+            continue
         (have.__setitem__(e['kind'], have[e['kind']] + 1) if e.get('img') else missing[e['kind']].append(e))
     kinds = sorted(set(have) | set(missing), key=lambda k: list(LABEL).index(k) if k in LABEL else 99)
     lines = ['# Pictures still needed for the GM search', '',
@@ -70,6 +76,10 @@ def report():
     for k in kinds:
         lines.append(f'| {LABEL.get(k, k)} | {have[k]} | {len(missing[k])} |')
     lines.append(f"| **All** | **{sum(have.values())}** | **{sum(len(v) for v in missing.values())}** |")
+    lines += ['', 'Not wanted for now: ' + '; '.join(f'{LABEL[k]} ({why})' for k, why in SKIP.items()) + '.',
+              'Class abilities use the six class emblems from `presentation/tools/gm/class_emblems.py` for now.',
+              'Places: paint from `presentation/world/place_briefs.md` so each picture agrees with the world map '
+              '(see `docs/CHATGPT_WORLD_MAP_BRIEF.md`).']
     for k in kinds:
         if not missing[k]:
             continue
