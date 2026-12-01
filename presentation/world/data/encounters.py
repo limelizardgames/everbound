@@ -82,6 +82,22 @@ SIGHTS = {
         "A wall of pale crystal humming the Wyrm's heartbeat.",
         "A cavefoot forager stuck up a stalagmite, waving frantically.",
     ],
+    "sunscour": [
+        "A caravan's bones half-buried in a dune, every waterskin slit open.",
+        "A mirage of Highmere's bell tower, so clear you can hear the bell.",
+        "A ring of steppe orc runners racing at dawn; they invite the fastest of the party.",
+        "Glass sand fused into a perfect bowl, still warm.",
+        "A thornscale child guarding a single goat with enormous seriousness.",
+        "A brass bell ringing somewhere on the steppe, then stopping.",
+    ],
+    "galeward": [
+        "A sea stack carved into the shape of a giant falcon, its eyes two caves.",
+        "A ravenkin courier landing beside you, checking your face against a sketch, and flying off.",
+        "Rain that falls upwards in the wind off a spire.",
+        "A roc's moulted feather as long as a rowing boat, drifting on the swell.",
+        "A High Elf in a coracle, rowing calmly through the surf, reading a book.",
+        "Kelp on the rocks arranged into letters that spell nothing, or a name.",
+    ],
     "crimson-peaks": [
         "Red snow that tastes of iron.",
         "A Hand war banner planted on a ridge, unguarded.",

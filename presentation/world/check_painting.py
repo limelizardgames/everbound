@@ -53,7 +53,7 @@ def overlay(im):
         d.line(pts([dm.P(*p) for p in line]), fill=(255, 200, 0), width=max(1, W // 1600))
     r = max(5, W // 300)
     for p in dm.PLACES:
-        if p["region"] in ("underdeep", "galeward", "sunscour"):
+        if p["region"] == "underdeep":
             continue
         X, Y = dm.P(p["x"], p["y"]); X *= s; Y *= s
         d.ellipse([X - r, Y - r, X + r, Y + r], outline=(255, 60, 60), width=max(2, r // 3))

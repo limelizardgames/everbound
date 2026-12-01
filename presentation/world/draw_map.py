@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Draw the Season 1 world map (Caldreth) from world.json.
 
-Outputs (1600 x 900, the same 16:9 percent space as the site's locations.map_x / map_y):
+Coordinates are map units (see data/frame.py): the chart shows -12 to 112 on both axes, so the Sunscour Expanse
+and the Galeward Spires are on it. Outputs (1600 x 900; the site's locations.map_x / map_y are percent of this chart):
   presentation/world/map/caldreth_atlas.svg      GM atlas: every place, region and label (dark, site style)
   presentation/world/map/caldreth_atlas_parchment.svg   the same on parchment, for print
   public/world/map-terrain.svg                   terrain only (no labels, no places, no hidden regions) for the site
@@ -15,13 +16,17 @@ from shapely.geometry import Polygon, MultiPolygon, Point, LineString, box
 from shapely.ops import unary_union
 
 HERE = Path(__file__).resolve().parent
+import sys
+sys.path.insert(0, str(HERE / "data"))
+from frame import X0, Y0, SPAN, LEAGUES_PER_UNIT  # noqa: E402
 ROOT = HERE.parents[1]
 W, H = 1600, 900
 WORLD = json.loads((HERE / "world.json").read_text())
 PLACES = WORLD["places"]
 REGIONS = {r["id"]: r for r in WORLD["regions"]}
 
-def P(x, y): return (x * W / 100, y * H / 100)
+def P(x, y): return ((x - X0) * W / SPAN, (y - Y0) * H / SPAN)   # map units -> drawing units
+def PS(px, py): return (px * W / 100, py * H / 100)                 # percent of the chart -> drawing units
 
 # ------------------------------------------------------------------ noise helpers (deterministic)
 rng = random.Random(7)
@@ -99,7 +104,11 @@ MAINLAND = [(11, 13), (14, 9.5), (19, 8), (24, 9), (29, 8.5), (33, 6), (38, 4.5)
             (21, 90), (16, 89.5), (12, 88), (8.5, 86), (6, 81), (6.5, 74), (8.5, 67), (7, 60), (8.5, 52), (7, 45), (8, 38), (6.5, 31),
             (7.5, 24), (9, 17)]
 ISLANDS = {
-    "galeward": [[(2, 3), (5, 2), (6.5, 5), (4, 8), (2, 6)], [(7, 6.5), (9.5, 6), (10, 9), (8, 10.5)], [(3, 10), (5.5, 10.5), (5, 13), (2.5, 12.5)]],
+    "galeward": [[(2, 3), (5, 2), (6.5, 5), (4, 8), (2, 6)], [(7, 6.5), (9.5, 6), (10, 9), (8, 10.5)], [(3, 10), (5.5, 10.5), (5, 13), (2.5, 12.5)],
+                 [(-8.5, -6), (-5, -9.5), (0, -10), (5, -8), (6.5, -4), (4, 0.5), (-1, 2), (-6.5, 0.5)],   # the Hundred Winds
+                 [(8.5, -9), (13, -10.5), (18.5, -8), (17.5, -3.5), (12, -2.5), (9, -5)],                   # Gullstair
+                 [(-10.5, 5.5), (-6.5, 4), (-4, 7.5), (-5.5, 11.5), (-9.5, 12)],                            # Lanthorn
+                 [(-3, 14), (0, 13.5), (0.5, 16.5), (-2.5, 17)]],
     "saltreach": [[(1, 89), (4, 88), (5.5, 91.5), (3, 94), (0.5, 92)], [(5.5, 95), (9, 94.5), (10, 98), (6.5, 99)], [(11.5, 95.5), (13.5, 95), (14, 97.5), (12, 98)]],
     "reefward": [[(19, 92.5), (22.5, 92), (23.5, 94), (20, 95)]],
 }
@@ -133,19 +142,29 @@ ROADS = {
     "Thornwood track": [(41, 46), (36, 43), (31, 39), (26, 35), (22, 32)],
     "Coast road": [(33, 90), (40, 93), (46, 95)],
     "Cinder trail": [(72, 71), (77, 78), (79, 84), (88, 80)],
+    "The caravan way": [(79, 84), (75, 91), (70, 98), (64, 104)],
+    "Khezra road": [(70, 98), (78, 103), (84, 106.5), (92, 105)],
+    "Thornwall steps": [(78, 103), (77, 110)],
 }
 MOUNTAINS = [  # (center x, y, spread x, spread y, count, size, kind)
     (82, 52, 6, 7, 46, 1.0, "grey"), (78, 64, 4, 3, 14, 0.85, "grey"), (88, 44, 4, 3, 10, 0.95, "grey"),
     (82, 8, 15, 5, 58, 1.15, "red"), (95, 20, 4, 5, 12, 1.05, "red"),
     (40, 17, 9, 4, 16, 0.6, "hill"), (58, 22, 6, 4, 12, 0.6, "hill"), (68, 28, 5, 4, 8, 0.55, "hill"), (41, 44, 3.5, 2.5, 9, 0.5, "hill"),  # Tumblehill: Hillfoot country
     (95, 76, 3, 5, 9, 0.8, "ash"), (84, 72, 3, 3, 6, 0.65, "ash"),
+    (76, -6, 16, 4, 46, 1.1, "red"), (100, 4, 3, 6, 10, 1.0, "red"),          # the Peaks run on north, off the chart
+    (-2, -4, 4, 2.5, 9, 0.7, "grey"), (13, -6.5, 2.5, 1.5, 4, 0.6, "grey"),   # Galeward sea stacks
+    (-7.5, 8, 1.5, 2, 3, 0.55, "grey"),
+    (76, 109, 4, 1.5, 7, 0.7, "ash"),                                         # Thornwall Ravine's red rock
 ]
 FOREST_AREAS = [(20, 30, 11, 12, 520), (30, 46, 3, 3, 30), (58, 60, 3, 2.5, 26), (38, 70, 2.5, 2.5, 18), (66, 34, 3, 2.5, 24), (13, 46, 3, 3, 26), (62, 25, 3, 2.5, 18)]
 MARSH_AREAS = [(22, 64, 10, 12, 120), (14, 58, 4, 5, 22)]
 FIELDS = [(46, 60, 5, 4, 18), (41, 74, 4, 4, 14), (55, 56, 4, 3, 10), (43, 52, 3, 3, 8), (36, 84, 3, 3, 7)]
 PINES = [(46, 27, 4, 3, 40), (36, 15, 6, 3, 34), (54, 12, 4, 2.5, 22), (30, 21, 3, 2, 16)]
-SNOW_AREAS = [(42, 20, 14, 8, 160)]
-DUNE_AREA = (89, 98.6, 9, 1.2, 34)
+SNOW_AREAS = [(42, 20, 14, 8, 160), (56, -6, 9, 4, 110)]               # the Frostmarch, and the frozen lands beyond it
+DUNE_AREAS = [(89, 98.6, 9, 1.2, 34), (88, 107, 13, 3.5, 150), (102, 108, 5, 3, 40)]
+STEPPE_AREAS = [(64, 104, 7, 3.5, 70), (70, 99, 5, 2, 30)]              # the steppe orcs' grass
+SALT_PANS = [(100, 101.5, 34, 12), (82, 111, 26, 9)]                    # (x, y, rx, ry in drawing units)
+OASIS = (92, 105)
 
 # region anchors: places plus a few extra points so borders follow the land
 EXTRA = {
@@ -158,7 +177,8 @@ EXTRA = {
     "cinderlands": [(90, 85), (97, 80), (92, 72), (80, 79), (75, 86), (95, 90), (86, 76)],
     "northern-ruins": [(60, 22), (73, 16), (62, 28), (76, 30), (82, 26), (58, 34), (70, 36)],
     "crimson-peaks": [(70, 4), (82, 12), (90, 6), (96, 10), (94, 18), (97, 30), (88, 24)],
-    "sunscour": [(80, 99.6), (89, 99.6), (98, 98.5)],
+    "sunscour": [(80, 99.6), (89, 99.6), (98, 98.5), (58, 108), (62, 103), (70, 106), (78, 101), (86, 103), (96, 104),
+                 (104, 106), (90, 110), (70, 111), (98, 99), (60, 111), (104, 98)],
 }
 HIDDEN_SURFACE = {"underdeep", "galeward"}   # not on the surface map / islands only
 
@@ -283,9 +303,9 @@ REGION_LABEL = {  # where each region's name sits (percent), letter spacing, anc
     "heartlands": (51, 74, 6, "middle"), "glimmering-marsh": (17, 69.5, 3, "middle"), "greyridge": (76.5, 44.8, 4, "middle"),
     "thornwood": (19.5, 27.5, 6, "middle"), "frostmarch": (47, 7.8, 7, "middle"), "brinecoast": (27, 82.5, 5, "middle"),
     "cinderlands": (87, 87, 5, "middle"), "northern-ruins": (75, 28.6, 3, "middle"), "crimson-peaks": (86, 3.5, 5, "middle"),
-    "sunscour": (88, 98.6, 4, "middle"), "galeward": (1.3, 15.8, 2, "start"),
+    "sunscour": (99, 111.2, 4, "middle"), "galeward": (1.5, 20.5, 3, "middle"),
 }
-FRONTIER_SLUGS = {"sunscour-expanse", "galeward-spires"}   # shown by their region label instead of a pin
+FRONTIER_SLUGS = set()   # (the frontier regions are on the chart from 2026-11-30)
 
 def label_positions(places, size=13):
     """Greedy label placement: right, left, below, above. Returns {slug: (x, y, anchor)} in pixels."""
@@ -331,7 +351,6 @@ def draw(mode="atlas", palname="dark"):
     # region tints
     for rid, g in regions.items():
         if g.is_empty: continue
-        if mode == "terrain" and rid in ("sunscour",): continue
         o.append(f'<path d="{path_of(g)}" fill="{REGIONS[rid]["color"]}" fill-opacity="{0.07 if palname == "dark" else 0.12}" stroke="none"/>')
     # terrain glyphs
     r = random.Random(21)
@@ -341,9 +360,16 @@ def draw(mode="atlas", palname="dark"):
     for (cx, cy, sx, sy, n) in MARSH_AREAS:
         for x, y in scatter(cx, cy, sx, sy, n, 41 + int(cx), avoid, 1.5, within=land):
             o.append(reed(x, y, pal))
-    cx, cy, sx, sy, n = DUNE_AREA
-    for x, y in scatter(cx, cy, sx, sy, n, 51, [], 1.4, within=land):
-        X, Y = P(x, y); o.append(f'<path d="M{X - 7:.1f} {Y:.1f} q7 -5 14 0" fill="none" stroke="{pal["dune"]}" stroke-opacity=".55" stroke-width="1.1"/>')
+    for i, (cx, cy, sx, sy, n) in enumerate(DUNE_AREAS):
+        for x, y in scatter(cx, cy, sx, sy, n, 51 + i, avoid, 1.4, within=land):
+            X, Y = P(x, y); o.append(f'<path d="M{X - 7:.1f} {Y:.1f} q7 -5 14 0" fill="none" stroke="{pal["dune"]}" stroke-opacity=".55" stroke-width="1.1"/>')
+    for i, (cx, cy, sx, sy, n) in enumerate(STEPPE_AREAS):
+        for x, y in scatter(cx, cy, sx, sy, n, 57 + i, avoid, 1.1, within=land):
+            X, Y = P(x, y); o.append(f'<path d="M{X - 3:.1f} {Y:.1f} l1.5 -5 M{X:.1f} {Y:.1f} l0 -6 M{X + 3:.1f} {Y:.1f} l-1.5 -5" stroke="{pal["ink"]}" stroke-opacity=".3" stroke-width=".8"/>')
+    for (x, y, rx, ry) in SALT_PANS:
+        X, Y = P(x, y); o.append(f'<ellipse cx="{X:.1f}" cy="{Y:.1f}" rx="{rx}" ry="{ry}" fill="{pal["snowdot"]}" fill-opacity=".22" stroke="{pal["ink"]}" stroke-opacity=".25" stroke-dasharray="1 3"/>')
+    X, Y = P(*OASIS)
+    o.append(f'<ellipse cx="{X + 9:.1f}" cy="{Y + 6:.1f}" rx="7" ry="3.5" fill="{pal["sea"]}" stroke="{pal["river"]}" stroke-opacity=".8"/>')
     gx, gy = P(86, 90.5)
     o.append(f'<ellipse cx="{gx}" cy="{gy}" rx="70" ry="26" fill="#0a0a10" fill-opacity="{0.35 if palname == "dark" else 0.18}" stroke="{pal["ink"]}" stroke-opacity=".35" stroke-dasharray="2 4"/>')
     # farm fields around the Heartlands towns
@@ -381,28 +407,25 @@ def draw(mode="atlas", palname="dark"):
     # region borders
     for rid, g in regions.items():
         if g.is_empty or rid in ("galeward",): continue
-        if mode == "terrain" and rid == "sunscour": continue
         o.append(f'<path d="{path_of(g)}" fill="none" stroke="{pal["ink"]}" stroke-opacity=".35" stroke-width="1.2" stroke-dasharray="1 5" stroke-linecap="round"/>')
     o.append(f'<path d="{path_of(land)}" fill="none" stroke="{pal["land_edge"]}" stroke-opacity=".85" stroke-width="1.8"/>')
-    # frontier fog (Sunscour) on every map
-    sun = regions.get("sunscour")
-    if sun is not None and not sun.is_empty:
-        o.append(f'<path d="{path_of(sun)}" fill="url(#foghatch)"/><path d="{path_of(sun)}" fill="{pal["fog"]}" fill-opacity=".35"/>')
     o.append(f'<rect width="{W}" height="{H}" filter="url(#grain)"/>')
     if palname == "dark": o.append(f'<rect width="{W}" height="{H}" fill="url(#vign)"/>')
 
     if mode == "atlas":
         # region names
         for rid, (x, y, sp, an) in REGION_LABEL.items():
-            X, Y = P(x, y); size = 20 if rid not in ("galeward", "sunscour", "crimson-peaks") else 14
+            X, Y = P(x, y); size = 20 if rid not in ("galeward", "sunscour", "crimson-peaks") else 16
             o.append(text(X, Y, REGIONS[rid]["name"].upper(), size, pal, an, 600, sp, pal["region_text"], opacity=0.85))
         # sea names
-        for (x, y, s, sp) in [(30, 3.4, "THE HOARWATER", 8), (26, 97.9, "THE SALTREACH", 7)]:
+        for (x, y, s, sp) in [(26, 2.2, "THE HOARWATER", 8), (30, 104, "THE SALTREACH", 7)]:
             X, Y = P(x, y); o.append(text(X, Y, s, 15, pal, "middle", 500, sp, pal["sea_line"], italic=True, opacity=0.55, halo=False))
-        X, Y = P(2.4, 56)
+        X, Y = P(109.5, 78)
+        o.append(f'<g transform="rotate(90 {X:.0f} {Y:.0f})">' + text(X, Y, "THE DAWNWARD SEA", 15, pal, "middle", 500, 6, pal["sea_line"], italic=True, opacity=0.55, halo=False) + "</g>")
+        X, Y = P(-8.5, 56)
         o.append(f'<g transform="rotate(-90 {X:.0f} {Y:.0f})">' + text(X, Y, "THE WESTERN DEEP", 15, pal, "middle", 500, 6, pal["sea_line"], italic=True, opacity=0.55, halo=False) + "</g>")
         # Underdeep inset
-        ix, iy, iw, ih = P(86.6, 25.2) + (P(99.4, 46.8)[0] - P(86.6, 25.2)[0], P(99.4, 46.8)[1] - P(86.6, 25.2)[1])
+        ix, iy, iw, ih = PS(86.6, 25.2) + (PS(99.4, 46.8)[0] - PS(86.6, 25.2)[0], PS(99.4, 46.8)[1] - PS(86.6, 25.2)[1])   # fixed spot on the chart
         o.append(f'<rect x="{ix}" y="{iy}" width="{iw}" height="{ih}" rx="6" fill="{pal["bg"]}" fill-opacity=".92" stroke="{pal["frame"]}" stroke-opacity=".7" stroke-width="1.4"/>')
         o.append(text(ix + iw / 2, iy + 18, "BENEATH THE GREYRIDGE", 10.5, pal, "middle", 700, 1.5, pal["region_text"], halo=False))
         o.append(text(ix + iw / 2, iy + 33, "The Underdeep", 13, pal, "middle", 600, 1, pal["text_soft"], italic=True, halo=False))
@@ -446,10 +469,10 @@ def draw(mode="atlas", palname="dark"):
                  f'<path d="M{cx_} {cy_ - 46} L{cx_ + 6} {cy_ - 6} L{cx_} {cy_} L{cx_ - 6} {cy_ - 6} Z" fill="{pal["frame"]}"/><path d="M{cx_} {cy_ + 46} L{cx_ + 6} {cy_ + 6} L{cx_} {cy_} L{cx_ - 6} {cy_ + 6} Z"/>'
                  f'<path d="M{cx_ - 46} {cy_} L{cx_ - 6} {cy_ - 6} L{cx_} {cy_} L{cx_ - 6} {cy_ + 6} Z"/><path d="M{cx_ + 46} {cy_} L{cx_ + 6} {cy_ - 6} L{cx_} {cy_} L{cx_ + 6} {cy_ + 6} Z"/></g>'
                  + text(cx_, cy_ - 52, "N", 14, pal, "middle", 700, 0, pal["region_text"], halo=False))
-        # scale bar: the chart is about 400 leagues across (a week's ride Highmere to Rimeford)
+        # scale bar: the chart is about 496 leagues across (124 map units of 4 leagues)
         sx0, sy0 = 360, H + 62
         o.append(f'<g stroke="{pal["frame"]}" opacity=".8"><path d="M{sx0} {sy0} h160 M{sx0} {sy0 - 5} v10 M{sx0 + 80} {sy0 - 4} v8 M{sx0 + 160} {sy0 - 5} v10"/></g>'
-                 + text(sx0 + 80, sy0 - 10, "about 40 leagues · 2 days' ride", 11, pal, "middle", 600, 0.5, pal["text_soft"], font=UI, halo=False))
+                 + text(sx0 + 80, sy0 - 10, "about 50 leagues · 2½ days' ride", 11, pal, "middle", 600, 0.5, pal["text_soft"], font=UI, halo=False))
     # frame
     o.append(f'<rect x="5" y="5" width="{W - 10}" height="{H - 10}" fill="none" stroke="{pal["frame"]}" stroke-opacity=".55" stroke-width="2"/>'
              f'<rect x="11" y="11" width="{W - 22}" height="{H - 22}" fill="none" stroke="{pal["frame"]}" stroke-opacity=".25" stroke-width="1"/>')
@@ -468,7 +491,8 @@ def geo_ts(regions):
         if g.is_empty or rid not in REGION_LABEL: continue
         x, y, sp, _an = REGION_LABEL[rid]
         simp = g.simplify(3)
-        lines.append(f'  {{ id: "{rid}", name: {json.dumps(REGIONS[rid]["name"])}, path: "{path_of(simp)}", label: [{x}, {y}], spacing: {sp} }},')
+        lx, ly = (x - X0) * 100 / SPAN, (y - Y0) * 100 / SPAN
+        lines.append(f'  {{ id: "{rid}", name: {json.dumps(REGIONS[rid]["name"])}, path: "{path_of(simp)}", label: [{lx:.1f}, {ly:.1f}], spacing: {sp} }},')
     lines.append("];")
     lines.append("")
     return "\n".join(lines)

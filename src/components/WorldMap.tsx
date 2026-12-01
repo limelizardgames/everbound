@@ -6,7 +6,7 @@ import { WORLD_REGIONS, WORLD_VIEWBOX } from "@/lib/worldGeo";
 const DOT: Record<string, string> = {
   peaceful: "#4ADE80", threatened: "#F0D79A", besieged: "#FF7A5C", destroyed: "#E0533D", rebuilding: "#46BDD6", unknown: "#9aa3b5",
 };
-const FRONTIER = new Set(["sunscour", "galeward"]);
+const SMALL_LABEL = new Set(["sunscour", "galeward", "crimson-peaks"]);
 const UNDERDEEP = "The Underdeep";
 
 /**
@@ -29,7 +29,7 @@ export function WorldMap({ locations }: { locations: Location[] }) {
           </pattern>
         </defs>
         {WORLD_REGIONS.map((r) => {
-          const fogged = FRONTIER.has(r.id) || !known.has(r.name);
+          const fogged = !known.has(r.name);
           const [lx, ly] = [(r.label[0] / 100) * w, (r.label[1] / 100) * h];
           return (
             <g key={r.id}>
@@ -39,8 +39,8 @@ export function WorldMap({ locations }: { locations: Location[] }) {
                   <path d={r.path} fill="url(#wm-fog)" />
                 </>
               )}
-              <text x={lx} y={ly} textAnchor={r.id === "galeward" ? "start" : "middle"} fontFamily="Cinzel, Georgia, serif" fontWeight={600}
-                fontSize={FRONTIER.has(r.id) || r.id === "crimson-peaks" ? 14 : 20} letterSpacing={fogged ? 3 : r.spacing}
+              <text x={lx} y={ly} textAnchor="middle" fontFamily="Cinzel, Georgia, serif" fontWeight={600}
+                fontSize={SMALL_LABEL.has(r.id) ? 16 : 20} letterSpacing={fogged ? 3 : r.spacing}
                 fill={fogged ? "#9aa3b5" : "#EBD39A"} fillOpacity={fogged ? 0.55 : 0.85} style={{ paintOrder: "stroke" }} stroke="#070b14" strokeWidth={5} strokeOpacity={0.8}>
                 {fogged ? (r.id === "crimson-peaks" ? "HERE BE WYRMS" : "UNCHARTED") : r.name.toUpperCase()}
               </text>

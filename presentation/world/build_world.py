@@ -21,6 +21,7 @@ from creatures_more import MORE_CREATURES, TEMPLATES  # noqa: E402
 from npcs import NPCS                                # noqa: E402
 from npcs_towns import TOWNSFOLK                     # noqa: E402
 from settlements import SETTLEMENTS                  # noqa: E402
+from frame import on_chart, to_chart                 # noqa: E402
 
 NPCS = NPCS + TOWNSFOLK
 from encounters import SIGHTS                        # noqa: E402
@@ -58,7 +59,7 @@ def main():
 
     for p in PLACES:
         if p["region"] not in region_ids: errors.append(f"{p['slug']}: unknown region {p['region']}")
-        if not (0 <= p["x"] <= 100 and 0 <= p["y"] <= 100): errors.append(f"{p['slug']}: off the chart")
+        if not on_chart(p["x"], p["y"]): errors.append(f"{p['slug']}: off the chart")
         for h in p["hooks"]:
             if h not in quest_ids: errors.append(f"{p['slug']}: hook {h} has no quest")
         for c in p["creatures"]:
@@ -210,7 +211,8 @@ def sql(world):
     out.append("-- 1. Existing places: move onto the new map (text and status untouched).")
     for p in world["places"]:
         if p["existing"]:
-            out.append(f"update public.locations set map_x = {p['x']}, map_y = {p['y']}, region = {q(region_name[p['region']])} where slug = {q(p['slug'])};")
+            cx, cy = to_chart(p["x"], p["y"])
+            out.append(f"update public.locations set map_x = {cx}, map_y = {cy}, region = {q(region_name[p['region']])} where slug = {q(p['slug'])};")
     out.append("")
     out.append("-- 2. New places.")
     out.append("insert into public.locations (slug, name, region, status, summary, lore, threat, is_discovered, discovered_by, map_x, map_y) values")
@@ -218,7 +220,7 @@ def sql(world):
     for p in world["places"]:
         if p["existing"]: continue
         rows.append(f"  ({q(p['slug'])}, {q(p['name'])}, {q(region_name[p['region']])}, '{p['status']}', {q(p['summary'])}, {q(p['lore'])}, "
-                    f"{q(p['threat'])}, {'true' if p['discovered'] else 'false'}, {q('The Founding Guild' if p['discovered'] else None)}, {p['x']}, {p['y']})")
+                    f"{q(p['threat'])}, {'true' if p['discovered'] else 'false'}, {q('The Founding Guild' if p['discovered'] else None)}, {', '.join(map(str, to_chart(p['x'], p['y'])))})")
     out.append(",\n".join(rows))
     out.append("on conflict (slug) do update set name = excluded.name, region = excluded.region, summary = excluded.summary,")
     out.append("  lore = excluded.lore, threat = excluded.threat, map_x = excluded.map_x, map_y = excluded.map_y;")

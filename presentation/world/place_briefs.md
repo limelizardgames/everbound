@@ -72,9 +72,8 @@ should show these peoples living there; others are travellers.
 | Woodforged | Forgeborn | The Heartlands |
 | Crystalforged | Forgeborn | The Underdeep |
 
-**Frontier homelands.** Dune Dweller, High Elf, Steppe Orc, Thornscale come from the Sunscour Expanse or the Galeward Spires: real parts
-of Caldreth at the far edges of the chart, fogged and out of reach this season and opened in a later one.
-Characters of these lineages are travellers far from home; their homelands stay as written in their bios.
+The Sunscour Expanse and the Galeward Spires are on the chart and reachable this season (by the caravan way
+from Smokeveil, and by ship from Whitethorn Hall or Port Saltmere), with contracts and travel but no story quests.
 
 ## The Heartlands
 
@@ -84,9 +83,9 @@ Characters of these lineages are travellers far from home; their homelands stay 
 
 - **What:** city. Walled city and home of the Adventurers Guild Hall.
 - **Lore:** Highmere grew around the Guild Hall, a tower of pale stone whose great bell rings whenever a contract is fulfilled.
-- **Ground:** open country; on the River Aldwen; on Fen causeway, Forge road, Old King's Road, Southern way, The Ashen Road. Map point 50%, 55%.
+- **Ground:** open country; on the River Aldwen; on Fen causeway, Forge road, Old King's Road, Southern way, The Ashen Road. Map point 50, 55 (map units).
 - **On the horizon:** the High Mere to the north-east (14 leagues).
-- **Neighbours:** Bellwater Ford south-west, 29 leagues, 1.5 days (Southern way); The Ashen Road east, 51 leagues, 2.5 days (The Ashen Road); Old King's Road north-west, 59 leagues, 3.0 days (Old King's Road); Emberfall Village south-west, 66 leagues, 3.4 days (Southern way).
+- **Neighbours:** Bellwater Ford south-west, 30 leagues, 1.5 days (Southern way); Tumblehill north-west, 46 leagues, 2.3 days (Old King's Road then Tumblehill lane); The Ashen Road east, 51 leagues, 2.5 days (The Ashen Road); Old King's Road north-west, 60 leagues, 3.0 days (Old King's Road).
 - **Creatures here:** bell-swift, thimble-fox.
 - **People:** Quartermaster Bram, Bryn Tallow, High Warden Aldric Venn, Brother Calloway (secretly the Hand), Archivist Edda Morrow, Torvald Ashgrin, Ivetta Brask, Master Corvin Ashbury, Pell and Posy Underbough, Hetta Brune, Sabine Fenlow, Sister Odile, Tamsin Quickfingers, Maren Silverstitch, Captain Marek Dunholt, Councillor Ambrose Dellacourt, Registrar Mott Fairweather, Lark Amberly, Nib, Old Josiah Tillet, Widow Hespera Vane.
 
@@ -94,9 +93,9 @@ Characters of these lineages are travellers far from home; their homelands stay 
 
 - **What:** road. Trade road scarred by an old wildfire. Caravans have been vanishing.
 - **Lore:** Charred oaks line the road for twenty miles. Merchants say the smoke never fully cleared.
-- **Ground:** open country; on The Ashen Road. Map point 62%, 48%.
+- **Ground:** open country; on The Ashen Road. Map point 62, 48 (map units).
 - **On the horizon:** the Greyridge to the east (81 leagues).
-- **Neighbours:** The Ashen Crossroads north-east, 27 leagues, 1.3 days (The Ashen Road); The Thornbriar Courts north-east, 45 leagues, 2.2 days (The Ashen Road then Crossroads north); Highmere west, 51 leagues, 2.5 days (The Ashen Road); The Black Hollow north-east, 71 leagues, 3.5 days (The Ashen Road then Crossroads north).
+- **Neighbours:** The Ashen Crossroads north-east, 27 leagues, 1.4 days (The Ashen Road); The Thornbriar Courts north-east, 45 leagues, 2.3 days (The Ashen Road then Crossroads north); Highmere west, 51 leagues, 2.5 days (The Ashen Road); The Black Hollow north-east, 71 leagues, 3.6 days (The Ashen Road then Crossroads north).
 - **Creatures here:** bandit, bandit-archer, rusk, soot-jackal, cinder-snout, ash-moth, charcoal-prowler, sleeper-s-hand-cultist.
 - **People:** Rusk, Oswin, Ozzie Pennywhistle.
 
@@ -104,9 +103,9 @@ Characters of these lineages are travellers far from home; their homelands stay 
 
 - **What:** landmark. Where the Ashen Road forks: east to the Greyridge, north to the ruins. A coaching inn, a gallows and the Lantern Company's camp.
 - **Lore:** Every road in Caldreth was once measured from the crossroads milestone. The Free Companies hire here.
-- **Ground:** open country; on Crossroads east, Crossroads north, The Ashen Road. Map point 67%, 39%.
+- **Ground:** open country; on Crossroads east, Crossroads north, The Ashen Road. Map point 67, 39 (map units).
 - **On the horizon:** the Crimson Peaks to the north-east (92 leagues); the Greyridge to the south-east (67 leagues).
-- **Neighbours:** The Thornbriar Courts north, 18 leagues, 0.9 days (Crossroads north); The Ashen Road south-west, 27 leagues, 1.3 days (The Ashen Road); The Black Hollow north, 44 leagues, 2.2 days (Crossroads north); Hammerdeep Hold east, 75 leagues, 3.8 days (Crossroads east).
+- **Neighbours:** The Thornbriar Courts north, 18 leagues, 0.9 days (Crossroads north); The Ashen Road south-west, 27 leagues, 1.4 days (The Ashen Road); The Black Hollow north, 44 leagues, 2.2 days (Crossroads north); Hammerdeep Hold east, 75 leagues, 3.8 days (Crossroads east).
 - **Creatures here:** bandit, soot-jackal, wolf.
 - **People:** Old Teodric of the Lantern Company, The wounded courier, Dana Thorne, Marta Greaves, Reeve Absalom Stroud, Tobin.
 
@@ -114,8 +113,8 @@ Characters of these lineages are travellers far from home; their homelands stay 
 
 - **What:** village. Farming village famous for its harvest festival and its terrible ale.
 - **Lore:** Emberfall's orchards were planted on old battle ash and grow the sweetest apples in Caldreth.
-- **Ground:** farmland; on the River Aldwen; on Southern way. Map point 40%, 78%.
-- **Neighbours:** Bellwater Ford north-east, 37 leagues, 1.9 days (Southern way); Port Saltmere south-west, 39 leagues, 1.9 days (Southern way); Highmere north-east, 66 leagues, 3.4 days (Southern way); The Reefward south-west, 87 leagues, 3.8 days (Southern way then by boat).
+- **Ground:** farmland; on the River Aldwen; on Southern way. Map point 40, 78 (map units).
+- **Neighbours:** Bellwater Ford north-east, 38 leagues, 1.9 days (Southern way); Port Saltmere south-west, 38 leagues, 1.9 days (Southern way); Highmere north-east, 68 leagues, 3.3 days (Southern way); The Reefward south-west, 86 leagues, 3.9 days (Southern way then by boat).
 - **Creatures here:** orchard-sprig, briarback-badger, giant-rabbit, bristleback-boar, harvest-scarecrow.
 - **People:** Alewife Gerta Hobb, Reeve Corrin Tull, Mad Margery Hobb, Wil the carter.
 
@@ -123,8 +122,8 @@ Characters of these lineages are travellers far from home; their homelands stay 
 
 - **What:** village. Riverfoot halfling ferry village where the Aldwen runs wide and shallow.
 - **Lore:** A bell on a post rings when the river rises. Lately it rings at night with no flood.
-- **Ground:** farmland; on the River Aldwen; on Southern way. Map point 45%, 64%.
-- **Neighbours:** Highmere north-east, 29 leagues, 1.5 days (Southern way); Emberfall Village south-west, 37 leagues, 1.9 days (Southern way); Port Saltmere south-west, 76 leagues, 3.8 days (Southern way); The Ashen Road north-east, 80 leagues, 4.0 days (Southern way then The Ashen Road).
+- **Ground:** farmland; on the River Aldwen; on Southern way. Map point 45, 64 (map units).
+- **Neighbours:** Highmere north-east, 30 leagues, 1.5 days (Southern way); Emberfall Village south-west, 38 leagues, 1.9 days (Southern way); Tumblehill north, 76 leagues, 3.8 days (Southern way then Old King's Road then Tumblehill lane); Port Saltmere south-west, 76 leagues, 3.8 days (Southern way).
 - **Creatures here:** thimble-fox, reed-crab, briarback-badger, ford-snapper.
 - **People:** Ferrywarden Pipkin Rush, Granny Rosehip Rush, Tilly Burrows.
 
@@ -132,8 +131,8 @@ Characters of these lineages are travellers far from home; their homelands stay 
 
 - **What:** village. Hillfoot halfling burrows and Rabbitkin warrens under green downs north-west of Highmere.
 - **Lore:** Tumblehill keeps the best maps in the Heartlands, drawn by halflings who never go anywhere.
-- **Ground:** hills; 12 leagues from the River Aldwen; on Thornwood track, Tumblehill lane. Map point 41%, 46%.
-- **Neighbours:** Packstone Moot west, 43 leagues, 2.2 days (Thornwood track); Old King's Road north, 39 leagues, 3.2 days (cross-country); Highmere south-east, 48 leagues, 4.0 days (cross-country); Briarwatch north-west, 82 leagues, 4.2 days (Thornwood track).
+- **Ground:** hills; 12 leagues from the River Aldwen; on Thornwood track, Tumblehill lane. Map point 41, 46 (map units).
+- **Neighbours:** Packstone Moot west, 43 leagues, 2.2 days (Thornwood track); Highmere south-east, 46 leagues, 2.3 days (Tumblehill lane then Old King's Road); Old King's Road north, 62 leagues, 3.1 days (Tumblehill lane then Old King's Road); Bellwater Ford south, 76 leagues, 3.8 days (Tumblehill lane then Old King's Road then Southern way).
 - **Creatures here:** giant-rabbit, thimble-fox, wolf, bristleback-boar, harvest-scarecrow.
 - **People:** Map-keeper Doss Underbank, Warren-mother Clover, Barnabus Goodbarrel.
 
@@ -141,8 +140,8 @@ Characters of these lineages are travellers far from home; their homelands stay 
 
 - **What:** dungeon, hidden from players until discovered. Grass mounds where the old kings' road-wardens were buried, one barrow for every mile to Kingsfall.
 - **Lore:** Someone has been opening the barrows from the inside.
-- **Ground:** open country. Map point 57%, 67%.
-- **Neighbours:** Highmere north-west, 45 leagues, 3.7 days (cross-country); Bellwater Ford west, 74 leagues, 5.2 days (cross-country then Southern way); The Ashen Road north-east, 96 leagues, 6.2 days (cross-country then The Ashen Road); Old King's Road north-west, 104 leagues, 6.7 days (cross-country then Old King's Road).
+- **Ground:** open country. Map point 57, 67 (map units).
+- **Neighbours:** Highmere north-west, 45 leagues, 3.7 days (cross-country); Bellwater Ford west, 75 leagues, 5.2 days (cross-country then Southern way); Tumblehill north-west, 91 leagues, 6.0 days (cross-country then Old King's Road then Tumblehill lane); The Ashen Road north-east, 96 leagues, 6.3 days (cross-country then The Ashen Road).
 - **Creatures here:** roadside-skeleton, barrow-warden, cave-beetle.
 
 ## The Glimmering Marsh
@@ -153,8 +152,8 @@ Characters of these lineages are travellers far from home; their homelands stay 
 
 - **What:** village. A marsh village where strange crystals were recently unearthed.
 - **Lore:** Fisherfolk of Silverfen speak of lights beneath the water on moonless nights.
-- **Ground:** marsh; on the Silverrun; on Fen causeway. Map point 30%, 66%.
-- **Neighbours:** Reedholm south-west, 40 leagues, 2.0 days (Fen causeway); The Glasswater Pools north-west, 29 leagues, 3.7 days (cross-country); Highmere east, 85 leagues, 4.2 days (Fen causeway); Bellwater Ford east, 114 leagues, 5.7 days (Fen causeway then Southern way).
+- **Ground:** marsh; on the Silverrun; on Fen causeway. Map point 30, 66 (map units).
+- **Neighbours:** Reedholm south-west, 40 leagues, 2.0 days (Fen causeway); The Glasswater Pools north-west, 29 leagues, 3.7 days (cross-country); Highmere east, 84 leagues, 4.2 days (Fen causeway); Bellwater Ford east, 114 leagues, 5.7 days (Fen causeway then Southern way).
 - **Creatures here:** silverfen-slime, reed-crab, lantern-newt, giant-rabbit.
 - **People:** Mother Wren, Mags the eel-wife, Thessaly Moorcroft, Dunstan Reed.
 
@@ -162,7 +161,7 @@ Characters of these lineages are travellers far from home; their homelands stay 
 
 - **What:** wild. Clear crystal pools north of Silverfen where reflections move a heartbeat late.
 - **Lore:** Scholars from Highmere have pitched tents here. Two have walked into the water at night.
-- **Ground:** marsh; 12 leagues from the Silverrun. Map point 25%, 59%.
+- **Ground:** marsh; 12 leagues from the Silverrun. Map point 25, 59 (map units).
 - **Neighbours:** Silverfen south-east, 29 leagues, 3.7 days (cross-country); The Sunken Abbey north-west, 40 leagues, 5.0 days (cross-country); Reedholm south-west, 43 leagues, 5.4 days (cross-country); The Hollow Oak north-west, 74 leagues, 7.8 days (cross-country).
 - **Creatures here:** mirrorfin-eel, lantern-newt, fenwisp, bog-leech, spearbill-heron, grandmother-gulp.
 - **People:** Scholar Ines Varo.
@@ -171,7 +170,7 @@ Characters of these lineages are travellers far from home; their homelands stay 
 
 - **What:** town, hidden from players until discovered. A stilt town of Marshfoot halflings and Marsh orcs, built over the widest channel.
 - **Lore:** Reedholm settles every quarrel with a punting race. The town hasn't lost a race to outsiders in forty years.
-- **Ground:** marsh; on the Silverrun; on Fen causeway. Map point 21%, 74%.
+- **Ground:** marsh; on the Silverrun; on Fen causeway. Map point 21, 74 (map units).
 - **Neighbours:** Silverfen north-east, 40 leagues, 2.0 days (Fen causeway); The Reefward south, 49 leagues, 4.1 days (cross-country); The Glasswater Pools north-east, 43 leagues, 5.4 days (cross-country); Port Saltmere south-east, 97 leagues, 6.0 days (cross-country then by boat).
 - **Creatures here:** reed-crab, mossback-ferry-beast, lantern-newt, bog-leech, spearbill-heron, peat-golem, grandmother-gulp.
 - **People:** Reeve Grusha Mudfoot (marsh orc), Old Fennick Weedwhistle (marshfoot), Ollo Fenbuck, Urza Bogtooth, Tipple.
@@ -180,7 +179,7 @@ Characters of these lineages are travellers far from home; their homelands stay 
 
 - **What:** wild, hidden from players until discovered. Wide channels west of Silverfen where moss islands turn out to be alive.
 - **Lore:** The ferry beasts here are older than Reedholm. One is older than the Abbey.
-- **Ground:** marsh. Map point 12%, 64%.
+- **Ground:** marsh. Map point 12, 64 (map units).
 - **Neighbours:** Wreckers' Cove south, 53 leagues, 4.4 days (cross-country); The Sunken Abbey north-east, 46 leagues, 5.7 days (cross-country); The Saltreach Isles south-west, 87 leagues, 5.8 days (cross-country then by boat); Reedholm south-east, 49 leagues, 6.1 days (cross-country).
 - **Creatures here:** mossback-ferry-beast, mirrorfin-eel, fenwisp, bog-leech, drowned-pilgrim, peat-golem.
 
@@ -188,7 +187,7 @@ Characters of these lineages are travellers far from home; their homelands stay 
 
 - **What:** dungeon, hidden from players until discovered. A drowned monastery whose bells still ring at low tide.
 - **Lore:** The Abbey of the Tide kept the Tide Sigil. Its last abbot gave the sigil away and then refused to leave as the water rose.
-- **Ground:** open country. Map point 18%, 50%.
+- **Ground:** open country. Map point 18, 50 (map units).
 - **Neighbours:** The Hollow Oak north-west, 34 leagues, 2.8 days (cross-country); The Glasswater Pools south-east, 40 leagues, 5.0 days (cross-country); The Mossback Channels south-west, 46 leagues, 5.7 days (cross-country); Briarwatch north, 70 leagues, 7.3 days (cross-country).
 - **Creatures here:** abbey-bellshade, fenwisp, drowned-abbot, drowned-pilgrim.
 - **People:** Brother Abel.
@@ -201,9 +200,9 @@ Characters of these lineages are travellers far from home; their homelands stay 
 
 - **What:** dungeon. Abandoned dwarven mines. Miners report voices in the deep tunnels.
 - **Lore:** Whisperstone kept the Deep Sigil in a hall at its lowest level. The dwarves gave the sigil away and sealed the hall.
-- **Ground:** open country; 7 leagues from the Ironwater. Map point 78%, 60%.
+- **Ground:** open country; 7 leagues from the Ironwater. Map point 78, 60 (map units).
 - **On the horizon:** the Greyridge to the north-east (24 leagues); Mount Kharrow's smoking cone to the south-east (77 leagues).
-- **Neighbours:** The Spoil Heaps south-east, 23 leagues, 2.8 days (cross-country); The Forgeworks south-west, 40 leagues, 5.0 days (cross-country); Hammerdeep Hold north-east, 43 leagues, 5.4 days (cross-country); The Deepgate east, 64 leagues, 6.2 days (cross-country).
+- **Neighbours:** The Spoil Heaps south-east, 23 leagues, 2.9 days (cross-country); The Forgeworks south-west, 40 leagues, 5.0 days (cross-country); Hammerdeep Hold north-east, 43 leagues, 5.4 days (cross-country); The Deepgate east, 64 leagues, 6.3 days (cross-country).
 - **Creatures here:** orelick-gecko, cave-beetle, bellwing-bat, threadglass-spider, whisperstone-echo-wraith, gallery-gatekeeper-construct, knocker, ridge-goat, old-clank.
 - **People:** Foreman Dagna, Pike Coppercup.
 
@@ -211,7 +210,7 @@ Characters of these lineages are travellers far from home; their homelands stay 
 
 - **What:** city. The great dwarven hold of the Greyridge, cut into a mountain's face behind nine gates.
 - **Lore:** Hammerdeep traded the Deep Sigil to the Guild for an oath of aid. The Thane means to collect.
-- **Ground:** mountains; 14 leagues from the Ironwater; on Crossroads east. Map point 85%, 49%.
+- **Ground:** mountains; 14 leagues from the Ironwater; on Crossroads east. Map point 85, 49 (map units).
 - **On the horizon:** the Crimson Peaks to the north (93 leagues); the Greyridge to the south-west (14 leagues); Mount Kharrow's smoking cone to the south-east (73 leagues).
 - **Neighbours:** The Ashen Crossroads west, 75 leagues, 3.8 days (Crossroads east); The Deepgate south-east, 34 leagues, 4.2 days (cross-country); The Thornbriar Courts north-west, 93 leagues, 4.7 days (Crossroads east then Crossroads north); The Ashen Road west, 102 leagues, 5.1 days (Crossroads east then The Ashen Road).
 - **Creatures here:** rubblemaw-mole, orelick-gecko, slag-imp.
@@ -221,9 +220,9 @@ Characters of these lineages are travellers far from home; their homelands stay 
 
 - **What:** town. A Forgeborn foundry town of chimneys and slag rivers on the Greyridge's southern slope.
 - **Lore:** The Forgeborn here were made, or woke, in these furnaces. They keep the oldest working forge in Caldreth.
-- **Ground:** open country; on the Ironwater; on Cinder trail, Forge road. Map point 72%, 71%.
+- **Ground:** open country; on the Ironwater; on Cinder trail, Forge road. Map point 72, 71 (map units).
 - **On the horizon:** the Greyridge to the north-east (59 leagues); Mount Kharrow's smoking cone to the east (93 leagues).
-- **Neighbours:** Smokeveil south-east, 41 leagues, 2.1 days (Cinder trail); The Spoil Heaps east, 43 leagues, 3.6 days (cross-country); Cinderhold east, 78 leagues, 4.0 days (Cinder trail); Highmere west, 95 leagues, 4.8 days (Forge road).
+- **Neighbours:** Smokeveil south-east, 41 leagues, 2.0 days (Cinder trail); The Spoil Heaps east, 43 leagues, 3.6 days (cross-country); Cinderhold east, 78 leagues, 3.9 days (Cinder trail); Highmere west, 95 leagues, 4.8 days (Forge road).
 - **Creatures here:** rustbound-sentry, rubblemaw-mole, knocker, slag-imp, bronze-hound.
 - **People:** Mother-Forge Unit Seven (ironforged), Tinker Brassjaw (bronzeforged), Foundry-boss Gauge, Ladle, Hekla Cinderbraid.
 
@@ -231,18 +230,18 @@ Characters of these lineages are travellers far from home; their homelands stay 
 
 - **What:** wild. Hills of mine waste below Whisperstone where giant moles nest.
 - **Lore:** Children from the Forgeworks dare each other to climb the heaps at night.
-- **Ground:** open country; 13 leagues from the Ironwater. Map point 81%, 67%.
+- **Ground:** open country; 13 leagues from the Ironwater. Map point 81, 67 (map units).
 - **On the horizon:** the Greyridge to the north (34 leagues); Mount Kharrow's smoking cone to the east (60 leagues).
-- **Neighbours:** Whisperstone Mines north-west, 23 leagues, 2.8 days (cross-country); The Deepgate north-east, 41 leagues, 3.4 days (cross-country); The Forgeworks west, 43 leagues, 3.6 days (cross-country); Smokeveil south, 84 leagues, 5.7 days (cross-country then Cinder trail).
+- **Neighbours:** Whisperstone Mines north-west, 23 leagues, 2.9 days (cross-country); The Deepgate north-east, 41 leagues, 3.4 days (cross-country); The Forgeworks west, 43 leagues, 3.6 days (cross-country); Smokeveil south, 84 leagues, 5.6 days (cross-country then Cinder trail).
 - **Creatures here:** rubblemaw-mole, orelick-gecko, cave-beetle, ridge-goat, spoil-troll, old-clank.
 
 ### The Deepgate (`deepgate`)
 
 - **What:** landmark, hidden from players until discovered. A dwarf-cut door at the bottom of the Greyridge that leads down into the Underdeep.
 - **Lore:** The Compact keeps the Deepgate shut and guarded. Lately, someone has been knocking from below.
-- **Ground:** open country. Map point 89%, 60%.
+- **Ground:** open country. Map point 89, 60 (map units).
 - **On the horizon:** the Greyridge to the north-west (33 leagues); Mount Kharrow's smoking cone to the south-east (43 leagues).
-- **Neighbours:** Mount Kharrow south-east, 40 leagues, 3.3 days (cross-country); The Spoil Heaps south-west, 41 leagues, 3.4 days (cross-country); Hammerdeep Hold north-west, 34 leagues, 4.2 days (cross-country); Whisperstone Mines west, 64 leagues, 6.2 days (cross-country).
+- **Neighbours:** Mount Kharrow south-east, 40 leagues, 3.3 days (cross-country); The Spoil Heaps south-west, 41 leagues, 3.4 days (cross-country); Hammerdeep Hold north-west, 34 leagues, 4.2 days (cross-country); Whisperstone Mines west, 64 leagues, 6.3 days (cross-country).
 - **Creatures here:** knocker, gloomcap-sporeling, bronze-hound.
 - **People:** Gate-sergeant Hulda Brake, Corporal Pim Ashlock.
 
@@ -254,9 +253,9 @@ Characters of these lineages are travellers far from home; their homelands stay 
 
 - **What:** town, hidden from players until discovered. A town in the canopy of the Thornwood, seat of the Thornwood Court.
 - **Lore:** The court kept the Thorn Sigil in a living reliquary of thorns. The thorns were cut from the inside.
-- **Ground:** forest; 15 leagues from the Silverrun; on Thornwood track. Map point 22%, 32%.
+- **Ground:** forest; 15 leagues from the Silverrun; on Thornwood track. Map point 22, 32 (map units).
 - **On the horizon:** the Thornwood's dark canopy to the north-west (9 leagues).
-- **Neighbours:** Packstone Moot south-east, 39 leagues, 2.0 days (Thornwood track); Tumblehill south-east, 82 leagues, 4.2 days (Thornwood track); The Hollow Oak south-west, 36 leagues, 4.5 days (cross-country); The Mothlight Glades north-west, 52 leagues, 6.4 days (cross-country).
+- **Neighbours:** Packstone Moot south-east, 39 leagues, 2.0 days (Thornwood track); Tumblehill south-east, 82 leagues, 4.1 days (Thornwood track); The Hollow Oak south-west, 36 leagues, 4.5 days (cross-country); Highmere south-east, 128 leagues, 6.4 days (Thornwood track then Tumblehill lane then Old King's Road).
 - **Creatures here:** thornling, wolf, thimble-fox, pixie-pranksters, bramble-hound, barkskin-bear, antlered-huntsman.
 - **People:** Warden Ilsevel (wood elf), Packmother Hrenna (wolfkin), Moss, Oren Vale, The Thorn Regent, Aubrel, Bramblewick, Sorrel Quickpaw.
 
@@ -264,9 +263,9 @@ Characters of these lineages are travellers far from home; their homelands stay 
 
 - **What:** wild, hidden from players until discovered. Clearings lit by moths the size of hands, where the Sylphs hold their seasonal moots.
 - **Lore:** Sylphs say the moths carry dreams. Lately they carry nightmares of fire.
-- **Ground:** forest. Map point 12%, 23%.
+- **Ground:** forest. Map point 12, 23 (map units).
 - **On the horizon:** the Thornwood's dark canopy to the south-east (36 leagues).
-- **Neighbours:** The Hollow Oak south, 41 leagues, 5.1 days (cross-country); Briarwatch south-east, 52 leagues, 6.4 days (cross-country); The Sunken Abbey south, 75 leagues, 7.9 days (cross-country); Packstone Moot south-east, 91 leagues, 8.4 days (cross-country then Thornwood track).
+- **Neighbours:** Gullstair Landing north, 60 leagues, 2.4 days (by boat); The Galeward Spires north-west, 101 leagues, 4.0 days (by boat); The Hollow Oak south, 41 leagues, 5.2 days (cross-country); Whitethorn Hall north-east, 144 leagues, 5.7 days (by boat then the Hoarwater crossing).
 - **Creatures here:** mothlight-swarm, orchard-sprig, thornling, pixie-pranksters, grove-spider, antlered-huntsman.
 - **People:** Moot-caller Fenn Lacewing (sylph).
 
@@ -274,8 +273,8 @@ Characters of these lineages are travellers far from home; their homelands stay 
 
 - **What:** village, hidden from players until discovered. A ring of standing stones where the beastkin clans meet on the Thornwood's southern edge.
 - **Lore:** Any quarrel brought to Packstone must be settled before the moon sets.
-- **Ground:** open country; on Thornwood track. Map point 31%, 39%.
-- **Neighbours:** Briarwatch north-west, 39 leagues, 2.0 days (Thornwood track); Tumblehill east, 43 leagues, 2.2 days (Thornwood track); Old King's Road east, 82 leagues, 5.4 days (Thornwood track then cross-country); Highmere south-east, 91 leagues, 6.2 days (Thornwood track then cross-country).
+- **Ground:** open country; on Thornwood track. Map point 31, 39 (map units).
+- **Neighbours:** Briarwatch north-west, 39 leagues, 2.0 days (Thornwood track); Tumblehill east, 43 leagues, 2.2 days (Thornwood track); Highmere south-east, 89 leagues, 4.5 days (Thornwood track then Tumblehill lane then Old King's Road); Old King's Road east, 105 leagues, 5.3 days (Thornwood track then Tumblehill lane then Old King's Road).
 - **Creatures here:** wolf, briarback-badger, old-mossjaw, rootling-sentinel, barkskin-bear.
 - **People:** Packmother Hrenna (wolfkin), Elder Thistledown (rabbitkin), Clan-chief Grath Ironhide, Whisper.
 
@@ -283,9 +282,9 @@ Characters of these lineages are travellers far from home; their homelands stay 
 
 - **What:** dungeon, hidden from players until discovered. A dead oak wide as a house, with a barrow beneath its roots.
 - **Lore:** The Briar Queen was a Thornwood warden who took the forest's side against everyone. She was buried alive, and she still rules down there.
-- **Ground:** forest. Map point 15%, 38%.
+- **Ground:** forest. Map point 15, 38 (map units).
 - **On the horizon:** the Thornwood's dark canopy to the north-east (27 leagues).
-- **Neighbours:** The Sunken Abbey south-east, 34 leagues, 2.8 days (cross-country); Briarwatch north-east, 36 leagues, 4.5 days (cross-country); The Mothlight Glades north, 41 leagues, 5.1 days (cross-country); Packstone Moot east, 75 leagues, 6.5 days (cross-country then Thornwood track).
+- **Neighbours:** The Sunken Abbey south-east, 34 leagues, 2.8 days (cross-country); Briarwatch north-east, 36 leagues, 4.5 days (cross-country); The Mothlight Glades north, 41 leagues, 5.2 days (cross-country); Packstone Moot east, 75 leagues, 6.4 days (cross-country then Thornwood track).
 - **Creatures here:** thornling, mothlight-swarm, briar-queen, bramble-hound, grove-spider, rootling-sentinel, antlered-huntsman.
 
 ## The Frostmarch
@@ -296,9 +295,9 @@ Characters of these lineages are travellers far from home; their homelands stay 
 
 - **What:** road. The northern highway. Merchants refuse to travel it since the Watchtower fell.
 - **Lore:** Milestones along the road still count the miles to Kingsfall, a city nobody has seen in two hundred years.
-- **Ground:** open country; 13 leagues from the River Aldwen; on Old King's Road, Rimeford spur. Map point 44%, 32%.
+- **Ground:** open country; 13 leagues from the River Aldwen; on Old King's Road, Rimeford spur. Map point 44, 32 (map units).
 - **On the horizon:** the Frostmarch snowfields to the north (28 leagues).
-- **Neighbours:** Rimeford north-west, 40 leagues, 2.0 days (Rimeford spur); Northern Watchtower north-east, 45 leagues, 2.3 days (Old King's Road); Highmere south-east, 59 leagues, 3.0 days (Old King's Road); Tumblehill south, 39 leagues, 3.2 days (cross-country).
+- **Neighbours:** Rimeford north-west, 41 leagues, 2.0 days (Rimeford spur); Northern Watchtower north-east, 45 leagues, 2.3 days (Old King's Road); Highmere south-east, 60 leagues, 3.0 days (Old King's Road); Tumblehill south, 62 leagues, 3.1 days (Old King's Road then Tumblehill lane).
 - **Creatures here:** roadside-skeleton, hoarfrost-owl, rimeback-elk, wolf, rime-wolf, frostlander-raider, whitepelt-bear.
 - **People:** Yrsa One-Mitt.
 
@@ -306,9 +305,9 @@ Characters of these lineages are travellers far from home; their homelands stay 
 
 - **What:** ruin. Guild outpost that stopped responding three weeks ago.
 - **Lore:** The last message from the Watchtower was a single word: "Gate".
-- **Ground:** snowfields; on Old King's Road. Map point 52%, 18%.
+- **Ground:** snowfields; on Old King's Road. Map point 52, 18 (map units).
 - **On the horizon:** the Frostmarch snowfields to the west (40 leagues).
-- **Neighbours:** Old King's Road south-west, 45 leagues, 2.3 days (Old King's Road); Kingsfall east, 46 leagues, 2.3 days (Old King's Road); The Cairnfields south-east, 29 leagues, 3.7 days (cross-country); Rimeford west, 85 leagues, 4.3 days (Old King's Road then Rimeford spur).
+- **Neighbours:** Old King's Road south-west, 45 leagues, 2.3 days (Old King's Road); Kingsfall east, 46 leagues, 2.3 days (Old King's Road); The Cairnfields south-east, 29 leagues, 3.7 days (cross-country); Rimeford west, 86 leagues, 4.3 days (Old King's Road then Rimeford spur).
 - **Creatures here:** frost-touched-ghoul, frostbound-captain, roadside-skeleton.
 - **People:** Sergeant Hale.
 
@@ -316,9 +315,9 @@ Characters of these lineages are travellers far from home; their homelands stay 
 
 - **What:** town, hidden from players until discovered. A log-walled town of Frostlanders and Frost orcs at the last ford before the Old King's Road climbs north.
 - **Lore:** Rimeford pays no taxes to anyone and has never needed to. Since the Watchtower fell, it has needed help.
-- **Ground:** snowfields, hills; on the Rimewater; on Rimeford spur. Map point 36%, 21%.
+- **Ground:** snowfields, hills; on the Rimewater; on Rimeford spur. Map point 36, 21 (map units).
 - **On the horizon:** the Frostmarch snowfields to the east (24 leagues).
-- **Neighbours:** Old King's Road south-east, 40 leagues, 2.0 days (Rimeford spur); Northern Watchtower east, 85 leagues, 4.3 days (Rimeford spur then Old King's Road); Highmere south-east, 99 leagues, 5.0 days (Rimeford spur then Old King's Road); Tumblehill south, 79 leagues, 5.2 days (Rimeford spur then cross-country).
+- **Neighbours:** Old King's Road south-east, 41 leagues, 2.0 days (Rimeford spur); Northern Watchtower east, 86 leagues, 4.3 days (Rimeford spur then Old King's Road); Highmere south-east, 101 leagues, 5.0 days (Rimeford spur then Old King's Road); Tumblehill south, 103 leagues, 5.1 days (Rimeford spur then Old King's Road then Tumblehill lane).
 - **Creatures here:** rime-wolf, rimeback-elk, snowveil-hare, frostlander-raider, ice-crawler.
 - **People:** Jarl Sigrun Halde (frostlander), Ice-speaker Gorrak (frost orc), Ragna Steelbreath, Old Torfi, Eira Halde, Skald Hallvard.
 
@@ -326,17 +325,17 @@ Characters of these lineages are travellers far from home; their homelands stay 
 
 - **What:** wild, hidden from players until discovered. A snowfield of roadside cairns, each marking a soldier of the old Northern Watch.
 - **Lore:** The cairns walk when someone takes a stone. The Watch's dead keep their own count.
-- **Ground:** hills. Map point 57%, 25%.
+- **Ground:** hills. Map point 57, 25 (map units).
 - **On the horizon:** the Crimson Peaks to the east (107 leagues).
-- **Neighbours:** Kingsfall north-east, 44 leagues, 3.6 days (cross-country); Northern Watchtower north-west, 29 leagues, 3.7 days (cross-country); Old King's Road west, 74 leagues, 6.0 days (cross-country then Old King's Road); The Black Hollow east, 85 leagues, 7.0 days (cross-country).
+- **Neighbours:** Kingsfall north-east, 44 leagues, 3.6 days (cross-country); Northern Watchtower north-west, 29 leagues, 3.7 days (cross-country); Old King's Road west, 74 leagues, 5.9 days (cross-country then Old King's Road); The Black Hollow east, 85 leagues, 7.1 days (cross-country).
 - **Creatures here:** cairn-guardian, snowveil-hare, hoarfrost-owl, rime-sprite, ice-crawler, whitepelt-bear, grimhild-cairn-queen.
 
 ### Whitethorn Hall (`whitethorn-hall`)
 
 - **What:** town, hidden from players until discovered. A Frost elf hall of ice and white thornwood on the northern sea cliffs.
 - **Lore:** The Frost elves kept the Northern Watch's records. They remember who the Watch's last captain was, and what she swore.
-- **Ground:** open country; on the coast (5 leagues from open sea); 6 leagues from the Rimewater. Map point 27%, 11%.
-- **Neighbours:** Rimeford south-east, 49 leagues, 6.1 days (cross-country); Briarwatch south-west, 59 leagues, 7.4 days (cross-country); Old King's Road south-east, 89 leagues, 8.1 days (cross-country then Rimeford spur); Packstone Moot south, 98 leagues, 9.4 days (cross-country then Thornwood track).
+- **Ground:** open country; on the coast (5 leagues from open sea); 6 leagues from the Rimewater. Map point 27, 11 (map units).
+- **Neighbours:** Gullstair Landing north-west, 84 leagues, 3.4 days (the Hoarwater crossing); The Galeward Spires west, 125 leagues, 5.0 days (the Hoarwater crossing then by boat); The Mothlight Glades south-west, 144 leagues, 5.7 days (the Hoarwater crossing then by boat); Rimeford south-east, 49 leagues, 6.1 days (cross-country).
 - **Creatures here:** hoarfrost-owl, snowveil-hare, rime-sprite.
 - **People:** Lorekeeper Aelith Snowmere (frost elf), Steward Odric Pale, Lady Ysmeine Whitethorn, Frostwarden Kael.
 
@@ -348,8 +347,8 @@ Characters of these lineages are travellers far from home; their homelands stay 
 
 - **What:** city. Caldreth's busiest port, where Heartlands grain goes out and Saltreach silk comes in.
 - **Lore:** Saltmere's harbor chain was forged in the Greyridge. When it rises at dusk, the city is shut.
-- **Ground:** open country; on the coast (7 leagues from open sea); 8 leagues from the River Aldwen; on Coast road, Southern way. Map point 33%, 90%.
-- **Neighbours:** Emberfall Village north-east, 39 leagues, 1.9 days (Southern way); The Reefward west, 48 leagues, 1.9 days (by boat); Gullcry Aerie east, 53 leagues, 2.7 days (Coast road); Bellwater Ford north-east, 76 leagues, 3.8 days (Southern way).
+- **Ground:** open country; on the coast (7 leagues from open sea); 8 leagues from the River Aldwen; on Coast road, Southern way. Map point 33, 90 (map units).
+- **Neighbours:** Emberfall Village north-east, 38 leagues, 1.9 days (Southern way); The Reefward west, 48 leagues, 1.9 days (by boat); Gullcry Aerie east, 53 leagues, 2.7 days (Coast road); Bellwater Ford north-east, 76 leagues, 3.8 days (Southern way).
 - **Creatures here:** reed-crab, gullwing-raider, saltmere-smuggler.
 - **People:** Harbormistress Ysolde Brine, Captain Mara Quell (Gull Company), Barnaby Gills, Customs-master Fennimore Slate, Madam Coralie, Bastian Oakes, Old Salt Mungo, Mother Pelagia, Siva Danesh.
 
@@ -357,8 +356,8 @@ Characters of these lineages are travellers far from home; their homelands stay 
 
 - **What:** town, hidden from players until discovered. A Tidekin town built into a living reef, half above the water and half below.
 - **Lore:** The reef sings at the turn of the tide. This season, something sang back.
-- **Ground:** open country; on the coast (2 leagues from open sea). Map point 21%, 93%.
-- **Neighbours:** Port Saltmere east, 48 leagues, 1.9 days (by boat); The Saltreach Isles west, 68 leagues, 2.7 days (by boat); Emberfall Village north-east, 87 leagues, 3.8 days (by boat then Southern way); Reedholm north, 49 leagues, 4.1 days (cross-country).
+- **Ground:** open country; on the coast (3 leagues from open sea). Map point 21, 93 (map units).
+- **Neighbours:** Port Saltmere east, 48 leagues, 1.9 days (by boat); Wreckers' Cove north-west, 48 leagues, 1.9 days (by boat); The Saltreach Isles west, 68 leagues, 2.7 days (by boat); Emberfall Village north-east, 86 leagues, 3.9 days (by boat then Southern way).
 - **Creatures here:** reefstalker, reed-crab, brinemaw, drowned-sailor, kelp-horror, reef-grappler, captain-blackwake.
 - **People:** Pearl-speaker Ommu (reefkin), Shark-captain Thresh, Coral-singer Lumi, Barnacle Bess.
 
@@ -366,8 +365,8 @@ Characters of these lineages are travellers far from home; their homelands stay 
 
 - **What:** village, hidden from players until discovered. A Skyborn aerie in the sea cliffs, reached by rope ladders or wings.
 - **Lore:** The Skyborn of Gullcry watch the whole coast. They saw the wreckers' false lights and told no one. They were paid.
-- **Ground:** open country; on the coast (6 leagues from open sea); on Coast road. Map point 46%, 95%.
-- **Neighbours:** Port Saltmere west, 53 leagues, 2.7 days (Coast road); Emberfall Village north-west, 52 leagues, 4.3 days (cross-country); The Reefward west, 101 leagues, 4.6 days (Coast road then by boat); Bellwater Ford north, 89 leagues, 6.2 days (cross-country then Southern way).
+- **Ground:** open country; on the coast (6 leagues from open sea); on Coast road. Map point 46, 95 (map units).
+- **Neighbours:** Port Saltmere west, 53 leagues, 2.7 days (Coast road); Emberfall Village north-west, 52 leagues, 4.3 days (cross-country); The Reefward west, 101 leagues, 4.6 days (Coast road then by boat); Bellwater Ford north, 90 leagues, 6.2 days (cross-country then Southern way).
 - **Creatures here:** gullwing-raider, hoarfrost-owl.
 - **People:** Eyrie-mother Kesska (eaglekin), Skywatch Kett, Old Feathers.
 
@@ -375,8 +374,8 @@ Characters of these lineages are travellers far from home; their homelands stay 
 
 - **What:** dungeon, hidden from players until discovered. A smugglers' cove under the western cliffs, full of salvaged hulls.
 - **Lore:** The wreckers' captain pays in red gold, and red gold comes from the Sleeper's Hand.
-- **Ground:** open country; on the coast (5 leagues from open sea). Map point 10%, 84%.
-- **Neighbours:** The Saltreach Isles south-west, 34 leagues, 1.4 days (by boat); The Reefward south-east, 102 leagues, 4.1 days (by boat); The Mossback Channels north, 53 leagues, 4.4 days (cross-country); Port Saltmere east, 150 leagues, 6.0 days (by boat).
+- **Ground:** open country; on the coast (5 leagues from open sea). Map point 10, 84 (map units).
+- **Neighbours:** The Saltreach Isles south-west, 34 leagues, 1.4 days (by boat); The Reefward south-east, 48 leagues, 1.9 days (by boat); Port Saltmere east, 96 leagues, 3.9 days (by boat); The Mossback Channels north, 53 leagues, 4.4 days (cross-country).
 - **Creatures here:** gullwing-raider, sleeper-s-hand-cultist, tide-witch, saltmere-smuggler, drowned-sailor, wrecker-bruiser, captain-blackwake.
 - **People:** Captain Sallow Jack (wrecker), Gilly Nine-Fingers, Pip, 'Mr. Red'.
 
@@ -384,8 +383,8 @@ Characters of these lineages are travellers far from home; their homelands stay 
 
 - **What:** wild, hidden from players until discovered. Islands at the edge of the charts.
 - **Lore:** Reserved for a later season.
-- **Ground:** open country; on the coast (4 leagues from open sea). Map point 4%, 95%.
-- **Neighbours:** Wreckers' Cove north-east, 34 leagues, 1.4 days (by boat); The Reefward east, 68 leagues, 2.7 days (by boat); Port Saltmere east, 116 leagues, 4.6 days (by boat); The Mossback Channels north-east, 87 leagues, 5.8 days (by boat then cross-country).
+- **Ground:** open country; on the coast (4 leagues from open sea). Map point 4, 95 (map units).
+- **Neighbours:** Wreckers' Cove north-east, 34 leagues, 1.4 days (by boat); The Reefward east, 68 leagues, 2.7 days (by boat); Port Saltmere east, 116 leagues, 4.7 days (by boat); The Mossback Channels north-east, 87 leagues, 5.8 days (by boat then cross-country).
 - **Creatures here:** drowned-sailor, kelp-horror, reef-grappler, captain-blackwake.
 - **People:** Factor Imra Dass.
 
@@ -397,9 +396,9 @@ Characters of these lineages are travellers far from home; their homelands stay 
 
 - **What:** city, hidden from players until discovered. An Ember dwarf and Ash orc citadel built into a cooled lava flow.
 - **Lore:** Cinderhold's forges run on volcanic heat. When Kharrow rumbles, the forges burn hotter, and the smiths are frightened of what they make.
-- **Ground:** open country; on Cinder trail. Map point 88%, 80%.
+- **Ground:** open country; on Cinder trail. Map point 88, 80 (map units).
 - **On the horizon:** the Greyridge to the north (67 leagues); Mount Kharrow's smoking cone to the east (29 leagues).
-- **Neighbours:** Smokeveil west, 37 leagues, 1.9 days (Cinder trail); The Glass Flats south, 30 leagues, 2.5 days (cross-country); The Forgeworks west, 78 leagues, 4.0 days (Cinder trail); Mount Kharrow north-east, 40 leagues, 5.0 days (cross-country).
+- **Neighbours:** Smokeveil west, 37 leagues, 1.9 days (Cinder trail); The Glass Flats south, 30 leagues, 2.5 days (cross-country); The Forgeworks west, 78 leagues, 3.9 days (Cinder trail); Mount Kharrow north-east, 40 leagues, 5.0 days (cross-country).
 - **Creatures here:** emberling, ashfang-drake, cinder-snout, salamander, obsidian-golem.
 - **People:** Forge-thane Ruuk Embermantle (ember dwarf), War-chief Askra (ash orc), Ilka Glassbright, Ash-shaman Ghora, Forge-captain Durra Embermantle, Drake-wrangler Skarn, Water-warden Ibbet, 'Slag' Tobbs.
 
@@ -407,9 +406,9 @@ Characters of these lineages are travellers far from home; their homelands stay 
 
 - **What:** town, hidden from players until discovered. An Ashborn town hidden in a valley of steam vents.
 - **Lore:** The Ashborn of Smokeveil read the smoke for omens. Every reading this year says the same thing: he is dreaming of us.
-- **Ground:** open country; on Cinder trail. Map point 79%, 84%.
+- **Ground:** open country; on Cinder trail, The caravan way. Map point 79, 84 (map units).
 - **On the horizon:** the Greyridge to the north (73 leagues); Mount Kharrow's smoking cone to the east (66 leagues).
-- **Neighbours:** Cinderhold east, 37 leagues, 1.9 days (Cinder trail); The Forgeworks north-west, 41 leagues, 2.1 days (Cinder trail); The Glass Flats south-east, 37 leagues, 3.1 days (cross-country); The Spoil Heaps north, 84 leagues, 5.7 days (Cinder trail then cross-country).
+- **Neighbours:** Cinderhold east, 37 leagues, 1.9 days (Cinder trail); The Forgeworks north-west, 41 leagues, 2.0 days (Cinder trail); The Glass Flats south-east, 37 leagues, 3.1 days (cross-country); The Running Grounds south-west, 75 leagues, 3.8 days (The caravan way).
 - **Creatures here:** ash-moth, emberling, glassback-lizard, ash-vulture, smokeborn-outcast.
 - **People:** Smoke-reader Vesh (smokeborn), Korr, Herd-mother Ashra, Whist.
 
@@ -417,18 +416,18 @@ Characters of these lineages are travellers far from home; their homelands stay 
 
 - **What:** wild, hidden from players until discovered. A plain of black volcanic glass that reflects the sky like a mirror.
 - **Lore:** Travelers cross the Flats at night. By day the glass is hot enough to cook on.
-- **Ground:** open country. Map point 86%, 91%.
-- **On the horizon:** the Greyridge to the north (89 leagues); Mount Kharrow's smoking cone to the north-east (49 leagues).
-- **Neighbours:** Cinderhold north, 30 leagues, 2.5 days (cross-country); Smokeveil north-west, 37 leagues, 3.1 days (cross-country); The Forgeworks north-west, 78 leagues, 5.2 days (cross-country then Cinder trail); Mount Kharrow north-east, 70 leagues, 7.5 days (cross-country).
+- **Ground:** open country. Map point 86, 91 (map units).
+- **On the horizon:** the Greyridge to the north (89 leagues); Mount Kharrow's smoking cone to the north-east (49 leagues); the red dunes of the deep Sunscour to the south (37 leagues).
+- **Neighbours:** Cinderhold north, 30 leagues, 2.5 days (cross-country); Smokeveil north-west, 37 leagues, 3.1 days (cross-country); The Forgeworks north-west, 78 leagues, 5.1 days (cross-country then Cinder trail); Khezra Oasis south-east, 46 leagues, 5.7 days (cross-country).
 - **Creatures here:** glassback-lizard, emberling, charcoal-prowler, ash-vulture, cinder-beetle, smokeborn-outcast, obsidian-golem, old-smolder.
 
 ### Mount Kharrow (`mount-kharrow`)
 
 - **What:** dungeon, hidden from players until discovered. A smoking volcano where drakes nest in the old lava tubes.
 - **Lore:** The drakes are the Wyrm's distant children. Their brood-mother is the closest thing to the Wyrm that walks free.
-- **Ground:** ash peaks. Map point 95%, 71%.
+- **Ground:** ash peaks. Map point 95, 71 (map units).
 - **On the horizon:** the Greyridge to the north-west (67 leagues); Mount Kharrow's smoking cone to the south (11 leagues).
-- **Neighbours:** The Deepgate north-west, 40 leagues, 3.3 days (cross-country); Cinderhold south-west, 40 leagues, 5.0 days (cross-country); The Spoil Heaps west, 81 leagues, 6.7 days (cross-country); Smokeveil south-west, 77 leagues, 6.9 days (cross-country then Cinder trail).
+- **Neighbours:** The Deepgate north-west, 40 leagues, 3.3 days (cross-country); Cinderhold south-west, 40 leagues, 5.0 days (cross-country); The Spoil Heaps west, 81 leagues, 6.7 days (cross-country); Smokeveil south-west, 77 leagues, 6.8 days (cross-country then Cinder trail).
 - **Creatures here:** ashfang-drake, emberling, brood-mother, cinder-beetle, salamander, old-smolder.
 
 ## The Northern Ruins
@@ -439,9 +438,9 @@ Characters of these lineages are travellers far from home; their homelands stay 
 
 - **What:** dungeon. A ravine beyond the northern ruins where strange lights have appeared.
 - **Lore:** Guild scouts sent to the Hollow have not returned.
-- **Ground:** open country; on the Hollowbrook; on Crossroads north. Map point 70%, 22%.
+- **Ground:** open country; on the Hollowbrook; on Crossroads north. Map point 70, 22 (map units).
 - **On the horizon:** the Crimson Peaks to the north-east (57 leagues); the Greyridge to the south-east (83 leagues).
-- **Neighbours:** The Thornbriar Courts south-west, 26 leagues, 1.3 days (Crossroads north); The Ashen Crossroads south, 44 leagues, 2.2 days (Crossroads north); Kingsfall north-west, 41 leagues, 3.4 days (cross-country); The Ashen Road south-west, 71 leagues, 3.5 days (Crossroads north then The Ashen Road).
+- **Neighbours:** The Thornbriar Courts south-west, 26 leagues, 1.3 days (Crossroads north); The Ashen Crossroads south, 44 leagues, 2.2 days (Crossroads north); Kingsfall north-west, 41 leagues, 3.4 days (cross-country); The Ashen Road south-west, 71 leagues, 3.6 days (Crossroads north then The Ashen Road).
 - **Creatures here:** hollow-lantern, sleeper-s-hand-cultist, hand-ashpriest, hollow-prophet, grave-rats, ruin-ghoul, carrion-knight, bone-wyrmling.
 - **People:** The Hollow Prophet, Brother Nail.
 
@@ -449,7 +448,7 @@ Characters of these lineages are travellers far from home; their homelands stay 
 
 - **What:** ruin, hidden from players until discovered. The burned capital of the old kingdom, empty for two hundred years.
 - **Lore:** The throne room is still standing. Something sits on the throne at night.
-- **Ground:** open country; on Old King's Road. Map point 63%, 12%.
+- **Ground:** open country; on Old King's Road. Map point 63, 12 (map units).
 - **On the horizon:** the Crimson Peaks to the east (77 leagues).
 - **Neighbours:** Northern Watchtower west, 46 leagues, 2.3 days (Old King's Road); The Black Hollow south-east, 41 leagues, 3.4 days (cross-country); The Cairnfields south-west, 44 leagues, 3.6 days (cross-country); Old King's Road south-west, 91 leagues, 4.6 days (Old King's Road).
 - **Creatures here:** kingsfall-shade, roadside-skeleton, thorncrown-stag, grave-rats, ruin-ghoul, fallen-guardsman, carrion-knight, sir-aldous.
@@ -459,9 +458,9 @@ Characters of these lineages are travellers far from home; their homelands stay 
 
 - **What:** ruin. Overgrown courtyards of a royal hunting lodge, south of the Black Hollow.
 - **Lore:** The last Guild scouts camped here. Their bedrolls are still laid out.
-- **Ground:** hills, forest; 6 leagues from the Hollowbrook; on Crossroads north. Map point 66%, 31%.
+- **Ground:** hills, forest; 6 leagues from the Hollowbrook; on Crossroads north. Map point 66, 31 (map units).
 - **On the horizon:** the Crimson Peaks to the north-east (82 leagues); the Greyridge to the south-east (80 leagues).
-- **Neighbours:** The Ashen Crossroads south, 18 leagues, 0.9 days (Crossroads north); The Black Hollow north-east, 26 leagues, 1.3 days (Crossroads north); The Ashen Road south-west, 45 leagues, 2.2 days (Crossroads north then The Ashen Road); Hammerdeep Hold south-east, 93 leagues, 4.7 days (Crossroads north then Crossroads east).
+- **Neighbours:** The Ashen Crossroads south, 18 leagues, 0.9 days (Crossroads north); The Black Hollow north-east, 26 leagues, 1.3 days (Crossroads north); The Ashen Road south-west, 45 leagues, 2.3 days (Crossroads north then The Ashen Road); Hammerdeep Hold south-east, 93 leagues, 4.7 days (Crossroads north then Crossroads east).
 - **Creatures here:** thorncrown-stag, hollow-lantern, kingsfall-shade, ruin-ghoul, fallen-guardsman, sir-aldous.
 
 ## The Underdeep
@@ -499,16 +498,16 @@ Characters of these lineages are travellers far from home; their homelands stay 
 
 - **What:** landmark, hidden from players until discovered. A gate of red stone carved with five empty sockets.
 - **Lore:** The last king of Caldreth died here. The Watch's garrison walked through it three weeks ago.
-- **Ground:** mountains. Map point 76%, 6%.
+- **Ground:** mountains. Map point 76, 6 (map units).
 - **On the horizon:** the Crimson Peaks to the east (24 leagues).
-- **Neighbours:** The Crimson Peaks south-east, 32 leagues, 4.0 days (cross-country); The Black Hollow south-west, 50 leagues, 4.1 days (cross-country); The Thornbriar Courts south-west, 76 leagues, 5.4 days (cross-country then Crossroads north); The Ashen Crossroads south-west, 94 leagues, 6.3 days (cross-country then Crossroads north).
+- **Neighbours:** The Crimson Peaks south-east, 32 leagues, 4.0 days (cross-country); The Black Hollow south-west, 50 leagues, 4.2 days (cross-country); The Thornbriar Courts south-west, 76 leagues, 5.4 days (cross-country then Crossroads north); The Ashen Crossroads south-west, 94 leagues, 6.4 days (cross-country then Crossroads north).
 - **Creatures here:** wyrmspawn, cinder-drakeling, vhar-ashen-champion.
 
 ### The Crimson Peaks (`crimson-peaks`)
 
 - **What:** dungeon, hidden from players until discovered. Red-stoned mountains at the edge of the known world.
 - **Lore:** Old songs say a wyrm sleeps beneath the peaks, sealed by five sigils.
-- **Ground:** mountains. Map point 82%, 12%.
+- **Ground:** mountains. Map point 82, 12 (map units).
 - **On the horizon:** the Crimson Peaks to the north (9 leagues); the Greyridge to the south (90 leagues).
 - **Neighbours:** The Sealgate north-west, 32 leagues, 4.0 days (cross-country); The Black Hollow south-west, 61 leagues, 5.1 days (cross-country); The Thornbriar Courts south-west, 87 leagues, 6.4 days (cross-country then Crossroads north); The Ashen Crossroads south-west, 105 leagues, 7.3 days (cross-country then Crossroads north).
 - **Creatures here:** crimson-wyrm, wyrmspawn, sleeper-s-hand-cultist, scree-goats, cinder-drakeling, red-harpy, vhar-ashen-champion.
@@ -516,20 +515,83 @@ Characters of these lineages are travellers far from home; their homelands stay 
 
 ## The Sunscour Expanse
 
-*Dunes, salt pans and steppe beyond the Glass Flats.* Peoples: Dune Dweller humans, Steppe orcs, Thornscale and Serpentkin drakari.
+*Red dunes, salt pans and a grass steppe beyond the Glass Flats.* Peoples: Dune Dweller humans, Steppe orcs, Thornscale and Serpentkin drakari.
+
+### Khezra Oasis (`khezra-oasis`)
+
+- **What:** town. A walled spring-town of the Dune Dwellers, where every caravan route in the Sunscour meets.
+- **Lore:** The Well-mothers keep a ledger of every drop drawn from the spring for three hundred years. This year the water has dropped a hand's width, and the caravans north have stopped.
+- **Ground:** dunes; on Khezra road. Map point 92, 105 (map units).
+- **On the horizon:** Mount Kharrow's smoking cone to the north (66 leagues); the red dunes of the deep Sunscour to the west (17 leagues).
+- **Neighbours:** The Sunscour Expanse west, 32 leagues, 1.6 days (Khezra road); Thornwall Ravine west, 73 leagues, 3.7 days (Khezra road then Thornwall steps); The Glass Flats north-west, 46 leagues, 5.7 days (cross-country); The Running Grounds west, 119 leagues, 6.0 days (Khezra road then The caravan way).
+- **Creatures here:** dune-skink, salt-wraith.
+- **People:** Well-mother Saffa Idrene, Rahim Tal.
+
+### The Running Grounds (`running-grounds`)
+
+- **What:** village, hidden from players until discovered. The steppe orcs' gathering plain: a ring of standing stones where the clans meet, race and settle feuds.
+- **Lore:** A message carried across the Running Grounds is only delivered when the runner can name everyone waiting at the far end.
+- **Ground:** steppe grass; on The caravan way. Map point 64, 104 (map units).
+- **Neighbours:** Smokeveil north-east, 75 leagues, 3.8 days (The caravan way); Thornwall Ravine east, 78 leagues, 3.9 days (The caravan way then Khezra road then Thornwall steps); The Sunscour Expanse east, 87 leagues, 4.3 days (The caravan way then Khezra road); Cinderhold north-east, 112 leagues, 5.6 days (The caravan way then Cinder trail).
+- **Creatures here:** sunscour-raider, grass-lion, ashwhisker.
+- **People:** Runner-chief Ozka Longstride.
+
+### Thornwall Ravine (`thornwall-ravine`)
+
+- **What:** town, hidden from players until discovered. A red-rock ravine of carved courtyards and rope bridges, held by Thornscale wardens and Serpentkin households.
+- **Lore:** Two neighbouring courtyards may open onto different roads; feuding families settle things with a winding dance procession through the lanes.
+- **Ground:** ash peaks; on Thornwall steps. Map point 77, 110 (map units).
+- **On the horizon:** Mount Kharrow's smoking cone to the north-east (105 leagues); the red dunes of the deep Sunscour to the east (45 leagues).
+- **Neighbours:** The Sunscour Expanse east, 41 leagues, 2.1 days (Thornwall steps then Khezra road); Khezra Oasis east, 73 leagues, 3.7 days (Thornwall steps then Khezra road); The Running Grounds west, 78 leagues, 3.9 days (Thornwall steps then Khezra road then The caravan way); Smokeveil north, 97 leagues, 4.9 days (Thornwall steps then Khezra road then The caravan way).
+- **Creatures here:** glass-scorpion.
+- **People:** Warden Kesh of Thornwall, Sinuet.
 
 ### The Sunscour Expanse (`sunscour-expanse`)
 
-- **What:** wild, hidden from players until discovered. Uncharted desert beyond the Glass Flats.
-- **Lore:** Reserved for a later season.
-- **Where:** frontier, past the edge of the chart (far south-east, beyond the Cinderlands). Players can't reach it this season.
+- **What:** wild, hidden from players until discovered. The deep dunes: a sea of red sand, salt pans and glass storms south of the caravan roads.
+- **Lore:** Dune Dwellers say the dunes walk a league a year, and that whole towns lie under them, still lit inside.
+- **Ground:** dunes; on Khezra road. Map point 84, 107 (map units).
+- **On the horizon:** Mount Kharrow's smoking cone to the north-east (82 leagues); the red dunes of the deep Sunscour to the east (16 leagues).
+- **Neighbours:** Khezra Oasis east, 32 leagues, 1.6 days (Khezra road); Thornwall Ravine west, 41 leagues, 2.1 days (Khezra road then Thornwall steps); The Running Grounds west, 87 leagues, 4.3 days (Khezra road then The caravan way); Smokeveil north, 106 leagues, 5.4 days (Khezra road then The caravan way).
+- **Creatures here:** dune-skink, sunscour-raider, glass-scorpion, salt-wraith, dune-ray, ashwhisker.
 
 ## The Galeward Spires
 
-*Sea stacks and wind-carved spires off the far north-west.* Peoples: Hawkin, Eaglekin, Falconkin, Owlkin and Ravenkin skyborn, High elves.
+*Sea stacks, storm reefs and wind-carved spires off the far north-west.* Peoples: Hawkin, Eaglekin, Falconkin, Owlkin and Ravenkin skyborn, High elves.
+
+### The Aerie of the Hundred Winds (`hundred-winds`)
+
+- **What:** town. The skyborn capital: nests, halls and wind-bridges carved into the tallest sea stacks of the Galeward.
+- **Lore:** Every skyborn family keeps a perch here, even those who have never flown home. The Speakers' letters to Highmere began this year.
+- **Ground:** mountains. Map point -2, -4 (map units).
+- **Neighbours:** Lanthorn Springs south-west, 36 leagues, 1.4 days (by boat); The Galeward Spires south-east, 36 leagues, 3.0 days (cross-country); Gullstair Landing east, 77 leagues, 4.6 days (cross-country then by boat); The Mothlight Glades south-east, 137 leagues, 7.0 days (cross-country then by boat).
+- **Creatures here:** wind-wisp, spire-roc.
+- **People:** Speaker Kestrel Vane, Old Grimmeld.
+
+### Gullstair Landing (`gullstair-landing`)
+
+- **What:** village, hidden from players until discovered. The only harbour in the Galeward where wingless folk can land: a stair of a thousand steps up from the quay.
+- **Lore:** Ships from Port Saltmere and Whitethorn Hall tie up here; everything else is carried up the Gullstair on someone's back or wings.
+- **Ground:** open country; on the coast (2 leagues from open sea). Map point 13, -3.4 (map units).
+- **Neighbours:** The Galeward Spires south-west, 41 leagues, 1.6 days (by boat); The Mothlight Glades south, 60 leagues, 2.4 days (by boat); Whitethorn Hall south-east, 84 leagues, 3.4 days (the Hoarwater crossing); Lanthorn Springs west, 88 leagues, 3.5 days (by boat).
+- **Creatures here:** stormgulls, spirecrab, grey-thunder.
+- **People:** Harbourmistress Tova, Pip Swiftfeather.
+
+### Lanthorn Springs (`lanthorn-springs`)
+
+- **What:** landmark, hidden from players until discovered. A High Elf house built around springs where magic can be felt in the water, with a library cut into the cliff.
+- **Lore:** When the springs fell quiet one by one, High Elf scholars rode between them with oilskin books. Lanthorn is the last that still sings.
+- **Ground:** mountains; on the coast (8 leagues from open sea). Map point -7.5, 8.5 (map units).
+- **On the horizon:** the sea stacks of the Hundred Winds to the north-east (36 leagues).
+- **Neighbours:** The Aerie of the Hundred Winds north-east, 36 leagues, 1.4 days (by boat); The Galeward Spires east, 47 leagues, 1.9 days (by boat); Gullstair Landing east, 88 leagues, 3.5 days (by boat); The Mothlight Glades south-east, 148 leagues, 5.9 days (by boat).
+- **Creatures here:** kelp-wife.
+- **People:** Lorewarden Isarael Lanthorn.
 
 ### The Galeward Spires (`galeward-spires`)
 
-- **What:** wild, hidden from players until discovered. Wind-carved spires beyond the northern sea.
-- **Lore:** Reserved for a later season.
-- **Where:** frontier, past the edge of the chart (the storm-wrapped islands off the north-west coast). Players can't reach it this season.
+- **What:** wild, hidden from players until discovered. Wind-carved sea stacks and storm reefs around the inner islands, home to rocs and serpents.
+- **Lore:** Skyborn fledglings make their first flight from the lowest spire. The old ones say the stacks hum in a storm.
+- **Ground:** open country; on the coast (4 leagues from open sea). Map point 4, 5 (map units).
+- **On the horizon:** the sea stacks of the Hundred Winds to the north-west (31 leagues).
+- **Neighbours:** Gullstair Landing north-east, 41 leagues, 1.6 days (by boat); Lanthorn Springs west, 47 leagues, 1.9 days (by boat); The Aerie of the Hundred Winds north-west, 36 leagues, 3.0 days (cross-country); The Mothlight Glades south-east, 101 leagues, 4.0 days (by boat).
+- **Creatures here:** stormgulls, wind-wisp, spirecrab, kelp-wife, gale-serpent, spire-roc, grey-thunder.

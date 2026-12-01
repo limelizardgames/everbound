@@ -1514,6 +1514,266 @@
       }
     },
     {
+      "id": "saffa-idrene",
+      "kind": "npc",
+      "name": "Well-mother Saffa Idrene",
+      "region": "sunscour",
+      "draft": true,
+      "player": {
+        "subtitle": "Keeper of Khezra's spring and its water ledger",
+        "description": "Seventy, small and straight-backed, eyes lined with kohl, a brass ledger-key on a cord at her throat.",
+        "tell": "Measures every word like water. Offers guests a cup before any question, and watches how they drink it.",
+        "where": "Khezra Oasis",
+        "art": ""
+      },
+      "gm": {
+        "role": "Keeper of Khezra's spring and its water ledger (dune dweller)",
+        "wants": "To learn why the spring is failing before the town starts fighting over the last of it.",
+        "knows": [
+          "The spring dropped a hand's width in a month, and the Well-mothers are hiding something in the old ledgers.",
+          "A brass bell has been heard ringing out on the steppe at night."
+        ],
+        "quests": [],
+        "attitude": "",
+        "stats": "Fights as Temple priest (template)",
+        "notes": "Secret: She has found old ledger pages showing the spring failed once before, the year the Wyrm was sealed."
+      }
+    },
+    {
+      "id": "rahim-tal",
+      "kind": "npc",
+      "name": "Rahim Tal",
+      "region": "sunscour",
+      "draft": true,
+      "player": {
+        "subtitle": "Caravan master on the Sunscour way",
+        "description": "Forties, sun-black, a scarf of a dozen faded colours, one from each route he has run.",
+        "tell": "Loud, generous, and a terrible liar who thinks he is a good one.",
+        "where": "Khezra Oasis",
+        "art": ""
+      },
+      "gm": {
+        "role": "Caravan master on the Sunscour way",
+        "wants": "A guard for one more run north to Smokeveil, because no caravan has come back this season.",
+        "knows": [
+          "Thornwall has more water than it admits.",
+          "A glass storm uncovered the top of a buried tower in the deep dunes."
+        ],
+        "quests": [],
+        "attitude": "",
+        "stats": "Fights as Veteran (template)",
+        "notes": "Secret: His last caravan didn't vanish: he sold its water to the raiders to save his own life, and can't tell anyone."
+      }
+    },
+    {
+      "id": "ozka-longstride",
+      "kind": "npc",
+      "name": "Runner-chief Ozka Longstride",
+      "region": "sunscour",
+      "draft": true,
+      "player": {
+        "subtitle": "Chief runner of the steppe orc clans",
+        "description": "Tall even for a steppe orc, lean as a whip, tusks capped with copper, feet bare and hard as horn.",
+        "tell": "Can't sit still. Speaks in short bursts between pacing, and challenges strangers to a race before a talk.",
+        "where": "The Running Grounds",
+        "art": ""
+      },
+      "gm": {
+        "role": "Chief runner of the steppe orc clans",
+        "wants": "Someone to bring back Ashwhisker's bell, so the clans will let her runners carry messages past the Glass Flats again.",
+        "knows": [
+          "Skyborn letters have been coming south through Khezra, sealed with the Speakers' mark.",
+          "No caravan has come back from the north this season."
+        ],
+        "quests": [],
+        "attitude": "",
+        "stats": "Fights as Scout (template)",
+        "notes": "Secret: Two of her runners went north with sealed letters for Highmere and never came back; she suspects the raiders were paid to stop them."
+      }
+    },
+    {
+      "id": "warden-kesh",
+      "kind": "npc",
+      "name": "Warden Kesh of Thornwall",
+      "region": "sunscour",
+      "draft": true,
+      "player": {
+        "subtitle": "Thornscale warden of the ravine gates",
+        "description": "Huge, red-ridged scales, horns like a thorn hedge, a shield older than the warden carrying it.",
+        "tell": "Slow to trust and says so. Blunt, fair, and protective of anyone inside the gate.",
+        "where": "Thornwall Ravine",
+        "art": ""
+      },
+      "gm": {
+        "role": "Thornscale warden of the ravine gates",
+        "wants": "To keep the ravine's feuding households from drawing blood while the water is short.",
+        "knows": [
+          "A glass storm uncovered the top of a buried tower in the deep dunes.",
+          "Skyborn letters have been coming south through Khezra, sealed with the Speakers' mark."
+        ],
+        "quests": [],
+        "attitude": "",
+        "stats": "Fights as Captain (template)",
+        "notes": "Secret: Kesh has quietly been rationing Thornwall's well to send water to Khezra, and the households would riot if they knew."
+      }
+    },
+    {
+      "id": "sinuet",
+      "kind": "npc",
+      "name": "Sinuet",
+      "region": "sunscour",
+      "draft": true,
+      "player": {
+        "subtitle": "Serpentkin dance-leader and go-between",
+        "description": "Slender, fine copper scales, swept-back horns hung with tiny bells.",
+        "tell": "Graceful, teasing, never in a hurry; settles arguments by making both sides dance first.",
+        "where": "Thornwall Ravine",
+        "art": ""
+      },
+      "gm": {
+        "role": "Serpentkin dance-leader and go-between",
+        "wants": "A partner for the procession that will reopen talks between Thornwall and Khezra.",
+        "knows": [
+          "No caravan has come back from the north this season.",
+          "The spring dropped a hand's width in a month, and the Well-mothers are hiding something in the old ledgers."
+        ],
+        "quests": [],
+        "attitude": "",
+        "stats": "Fights as Duelist (template)",
+        "notes": "Secret: Sinuet carries letters for Saffa Idrene hidden in the bells, and has read every one."
+      }
+    },
+    {
+      "id": "kestrel-vane",
+      "kind": "npc",
+      "name": "Speaker Kestrel Vane",
+      "region": "galeward",
+      "draft": true,
+      "player": {
+        "subtitle": "Falconkin Speaker of the Hundred Winds",
+        "description": "Lean, sharp-faced, grey-barred wings folded like a cloak, a speaker's chain of storm-glass beads.",
+        "tell": "Fast, precise, impatient with ceremony; asks the real question first.",
+        "where": "The Aerie of the Hundred Winds",
+        "art": ""
+      },
+      "gm": {
+        "role": "Falconkin Speaker of the Hundred Winds",
+        "wants": "An answer from Highmere to the letters the Speakers have been sending all season.",
+        "knows": [
+          "Lanthorn's spring is singing a different note.",
+          "Someone on the Gullstair is selling roc eggs."
+        ],
+        "quests": [],
+        "attitude": "",
+        "stats": "Fights as Captain (template)",
+        "notes": "Secret: The letters warn that the storms coming from the east are the Wyrm's breath, and the Speakers want an alliance before the Guild learns the skyborn can't hold the islands alone."
+      }
+    },
+    {
+      "id": "old-grimmeld",
+      "kind": "npc",
+      "name": "Old Grimmeld",
+      "region": "galeward",
+      "draft": true,
+      "player": {
+        "subtitle": "Ravenkin keeper of the message perches",
+        "description": "Ancient, glossy black plumage gone grey at the crest, spectacles on a chain.",
+        "tell": "Remembers every letter that ever passed through his perches, and will trade any of them for a good story.",
+        "where": "The Aerie of the Hundred Winds",
+        "art": ""
+      },
+      "gm": {
+        "role": "Ravenkin keeper of the message perches",
+        "wants": "To learn what became of a messenger he sent to Highmere three months ago.",
+        "knows": [
+          "Grey Thunder flew through the city at night and took nothing.",
+          "The Speakers have sent letters to Highmere every month, and none have been answered."
+        ],
+        "quests": [],
+        "attitude": "",
+        "stats": "Fights as Townsfolk (template)",
+        "notes": "Secret: He keeps copies of every sealed letter. He has read the Speakers' letters to the High Warden, and one to Brother Calloway."
+      }
+    },
+    {
+      "id": "tova-gullstair",
+      "kind": "npc",
+      "name": "Harbourmistress Tova",
+      "region": "galeward",
+      "draft": true,
+      "player": {
+        "subtitle": "Keeper of Gullstair Landing and its thousand steps",
+        "description": "Big, weathered eaglekin, one wing scarred and stiff, a harbour whistle she never takes off.",
+        "tell": "Booming and cheerful; charges every ship the landing fee, and every passenger a song on the way up.",
+        "where": "Gullstair Landing",
+        "art": ""
+      },
+      "gm": {
+        "role": "Keeper of Gullstair Landing and its thousand steps",
+        "wants": "Fair weather for the supply ships, and a way to fly again.",
+        "knows": [
+          "The storms come from the east this year, against the wind.",
+          "An owlkin courier has been seen flying towards the Thornwood coast with packages that smell of smoke."
+        ],
+        "quests": [],
+        "attitude": "",
+        "stats": "Fights as Veteran (template)",
+        "notes": "Secret: She lost the wing to a spire roc while poaching eggs, and the Speakers never found out."
+      }
+    },
+    {
+      "id": "isarael-lanthorn",
+      "kind": "npc",
+      "name": "Lorewarden Isarael Lanthorn",
+      "region": "galeward",
+      "draft": true,
+      "player": {
+        "subtitle": "High Elf keeper of the last singing spring",
+        "description": "Tall, silver-eyed, ink on every finger, robes of sea-blue edged in old gold.",
+        "tell": "Courteous and absent-minded; answers a question with three books and a cup of spring water.",
+        "where": "Lanthorn Springs",
+        "art": ""
+      },
+      "gm": {
+        "role": "High Elf keeper of the last singing spring",
+        "wants": "To learn why the other springs fell quiet, before Lanthorn does too.",
+        "knows": [
+          "The Speakers have sent letters to Highmere every month, and none have been answered.",
+          "Someone on the Gullstair is selling roc eggs."
+        ],
+        "quests": [],
+        "attitude": "",
+        "stats": "Fights as Master mage (template)",
+        "notes": "Secret: The spring's song changed pitch this year. Isarael matched it in the oilskin books: it is the same note as the Silverfen crystals."
+      }
+    },
+    {
+      "id": "pip-swiftfeather",
+      "kind": "npc",
+      "name": "Pip Swiftfeather",
+      "region": "galeward",
+      "draft": true,
+      "player": {
+        "subtitle": "Owlkin ferry-flyer and night courier",
+        "description": "Small, round-eyed, mottled brown feathers, a satchel bigger than he is.",
+        "tell": "Nervous by day, fearless by night; talks too fast and apologises for it.",
+        "where": "Gullstair Landing",
+        "art": ""
+      },
+      "gm": {
+        "role": "Owlkin ferry-flyer and night courier",
+        "wants": "Paying passengers for night crossings to the mainland, no questions asked.",
+        "knows": [
+          "An owlkin courier has been seen flying towards the Thornwood coast with packages that smell of smoke.",
+          "The storms come from the east this year, against the wind."
+        ],
+        "quests": [],
+        "attitude": "",
+        "stats": "Fights as Scout (template)",
+        "notes": "Secret: He has been flying sealed packages to the Thornwood coast for someone who pays in red gold."
+      }
+    },
+    {
       "id": "torvald-ashgrin",
       "kind": "npc",
       "name": "Torvald Ashgrin",

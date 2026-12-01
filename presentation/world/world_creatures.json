@@ -4290,6 +4290,721 @@
    "rare": true
   },
   {
+   "id": "dune-skink",
+   "kind": "creature",
+   "name": "Dune skinks",
+   "region": "sunscour",
+   "draft": true,
+   "player": {
+    "art": "art/dune-skink.jpg",
+    "subtitle": "",
+    "description": "A knot of sand-coloured lizards as long as a man's arm, that swim under the sand like fish under water.",
+    "danger": 2,
+    "where": "Warm sand on the dune faces",
+    "tell": "Ripples crossing the dune towards you, against the wind."
+   },
+   "gm": {
+    "tier": "Minion",
+    "level": 1,
+    "hp": "10",
+    "guard": 13,
+    "move": "6, burrow 6",
+    "init": "+3",
+    "resists": [
+     "0",
+     "+3",
+     "+1",
+     "-3",
+     "+1",
+     "-3"
+    ],
+    "actions": [
+     "Bite +4, 1d6+3."
+    ],
+    "traits": [
+     "Sand-swimmer: while burrowed it can't be targeted, and it surfaces next to a target as part of its move.",
+     "Water poured on the sand drives them up into the open."
+    ],
+    "morale": "Skittish",
+    "weak": "",
+    "resistant": "",
+    "loot": [
+     "Wild Game",
+     "Rough Hide"
+    ],
+    "notes": ""
+   },
+   "habitat": [
+    "sunscour-expanse",
+    "khezra-oasis"
+   ],
+   "rare": false
+  },
+  {
+   "id": "sunscour-raider",
+   "kind": "creature",
+   "name": "Sunscour raider",
+   "region": "sunscour",
+   "draft": true,
+   "player": {
+    "art": "art/sunscour-raider.jpg",
+    "subtitle": "",
+    "description": "A rider wrapped in dust-coloured cloth, face hidden behind a glass-bead veil, with a curved blade and a sling.",
+    "danger": 2,
+    "where": "The caravan way's emptier stretches",
+    "tell": "A single rider on a dune crest, watching, who doesn't wave back."
+   },
+   "gm": {
+    "tier": "Minion",
+    "level": 1,
+    "hp": "11",
+    "guard": 13,
+    "move": "6",
+    "init": "+2",
+    "resists": [
+     "+1",
+     "+2",
+     "+1",
+     "0",
+     "+1",
+     "0"
+    ],
+    "actions": [
+     "Curved blade +4, 1d6+3, or sling +4, range 10, 1d4+3."
+    ],
+    "traits": [
+     "Hit and run: after attacking, a raider can move 2 squares without provoking.",
+     "Most raiders are clanless steppe orcs or broke caravan guards; offered water, half of them will talk."
+    ],
+    "morale": "Checks",
+    "weak": "",
+    "resistant": "",
+    "loot": [
+     "Fire Salts",
+     "Glass-bead veil (story item)"
+    ],
+    "notes": "Loot detail: a few silver and a glass-bead veil."
+   },
+   "habitat": [
+    "running-grounds",
+    "sunscour-expanse"
+   ],
+   "rare": false
+  },
+  {
+   "id": "glass-scorpion",
+   "kind": "creature",
+   "name": "Glass scorpion",
+   "region": "sunscour",
+   "draft": true,
+   "player": {
+    "art": "art/glass-scorpion.jpg",
+    "subtitle": "",
+    "description": "A scorpion the size of a hound with a shell clear as window glass, so you can see its dinner inside.",
+    "danger": 3,
+    "where": "Salt pans and the ravine floors",
+    "tell": "A glint on the salt pan that moves when the sun doesn't."
+   },
+   "gm": {
+    "tier": "Standard",
+    "level": 1,
+    "hp": "25",
+    "guard": 16,
+    "move": "5",
+    "init": "+1",
+    "resists": [
+     "+2",
+     "+1",
+     "+3",
+     "-3",
+     "+1",
+     "-2"
+    ],
+    "actions": [
+     "Pincers +5, 1d8+3.",
+     "Sting +5, 1d6+2, and the target Resists Vigor vs 13 or is Staggered until the end of its next turn."
+    ],
+    "traits": [
+     "Clear shell: in bright sun it is hard to see; the first attack against it each fight has Strain.",
+     "Thornwall wardens grind the shells into lenses and pay for whole ones."
+    ],
+    "morale": "Fearless (mindless)",
+    "weak": "",
+    "resistant": "Fire",
+    "loot": [
+     "Beetle Shell",
+     "Glass scorpion lens (story item)"
+    ],
+    "notes": "Loot detail: a glass-clear shell plate."
+   },
+   "habitat": [
+    "sunscour-expanse",
+    "thornwall-ravine"
+   ],
+   "rare": false
+  },
+  {
+   "id": "grass-lion",
+   "kind": "creature",
+   "name": "Steppe lion",
+   "region": "sunscour",
+   "draft": true,
+   "player": {
+    "art": "art/grass-lion.jpg",
+    "subtitle": "",
+    "description": "A tawny lion with a short dark mane, lean as a greyhound, that hunts the steppe in pairs.",
+    "danger": 3,
+    "where": "The long grass of the steppe",
+    "tell": "The grass goes quiet in a wide ring around you."
+   },
+   "gm": {
+    "tier": "Standard",
+    "level": 1,
+    "hp": "26",
+    "guard": 14,
+    "move": "8",
+    "init": "+3",
+    "resists": [
+     "+3",
+     "+3",
+     "+2",
+     "-2",
+     "+2",
+     "-1"
+    ],
+    "actions": [
+     "Pounce +5, 1d8+4. If it moved 4 or more squares first, the target Resists Might vs 13 or falls Prone."
+    ],
+    "traits": [
+     "Pair hunters: when two lions attack the same target, each has Edge.",
+     "Steppe orc runners leave a strip of red cloth on a kill; lions don't touch a carcass marked that way."
+    ],
+    "morale": "Checks",
+    "weak": "",
+    "resistant": "",
+    "loot": [
+     "Rough Hide",
+     "Wild Game"
+    ],
+    "notes": "Loot detail: a lion pelt (Uncommon trophy)."
+   },
+   "habitat": [
+    "running-grounds"
+   ],
+   "rare": false
+  },
+  {
+   "id": "salt-wraith",
+   "kind": "creature",
+   "name": "Salt wraith",
+   "region": "sunscour",
+   "draft": true,
+   "player": {
+    "art": "art/salt-wraith.jpg",
+    "subtitle": "",
+    "description": "A figure of crusted white salt in the shape of a caravan driver, still holding the reins of nothing.",
+    "danger": 3,
+    "where": "The salt pans where caravans died",
+    "tell": "Your mouth goes dry all at once, and your waterskin feels lighter."
+   },
+   "gm": {
+    "tier": "Standard",
+    "level": 1,
+    "hp": "24",
+    "guard": 15,
+    "move": "5",
+    "init": "+1",
+    "resists": [
+     "+1",
+     "+1",
+     "+2",
+     "0",
+     "+2",
+     "+1"
+    ],
+    "actions": [
+     "Parching touch +5, 1d8+3, and the target can't drink a potion until the end of its next turn."
+    ],
+    "traits": [
+     "Thirst: it ignores anyone who pours out a full waterskin for it, for the rest of the fight.",
+     "It falls apart if it loses sight of the caravan road it died on."
+    ],
+    "morale": "Fearless (undead)",
+    "weak": "Frost",
+    "resistant": "",
+    "loot": [
+     "Fire Salts",
+     "Caravan token (story item)"
+    ],
+    "notes": "Loot detail: a caravan token with a family's mark; Khezra's Well-mothers will know the name."
+   },
+   "habitat": [
+    "sunscour-expanse",
+    "khezra-oasis"
+   ],
+   "rare": false
+  },
+  {
+   "id": "dune-ray",
+   "kind": "creature",
+   "name": "Dune ray",
+   "region": "sunscour",
+   "draft": true,
+   "player": {
+    "art": "art/dune-ray.jpg",
+    "subtitle": "",
+    "description": "A ray as wide as a wagon that glides beneath the sand, rising to swallow whatever stands on it.",
+    "danger": 4,
+    "where": "Under the deep dunes",
+    "tell": "The dune you're standing on sighs and sinks a foot."
+   },
+   "gm": {
+    "tier": "Elite",
+    "level": 1,
+    "hp": "48",
+    "guard": 16,
+    "move": "3, burrow 8",
+    "init": "+1",
+    "resists": [
+     "+4",
+     "+1",
+     "+4",
+     "-3",
+     "+1",
+     "-2"
+    ],
+    "actions": [
+     "Engulf +6, 1d10+6, and the target is Pinned beneath it (escape vs 15) and takes 1d6 at the start of each of its turns.",
+     "Tail barb +6, 1d8+5."
+    ],
+    "traits": [
+     "Sand cloak: while burrowed it can't be targeted; it surfaces only to attack.",
+     "Drums: it rises to the beat of a drum struck on the sand; a clever party can choose where."
+    ],
+    "morale": "Checks",
+    "weak": "",
+    "resistant": "",
+    "loot": [
+     "Rough Hide",
+     "Ray barb (story item)"
+    ],
+    "notes": "Loot detail: a tail barb that Thornwall smiths make into blades."
+   },
+   "habitat": [
+    "sunscour-expanse"
+   ],
+   "rare": false
+  },
+  {
+   "id": "ashwhisker",
+   "kind": "creature",
+   "name": "Ashwhisker, the Brass Lion",
+   "region": "sunscour",
+   "draft": true,
+   "player": {
+    "art": "art/ashwhisker.jpg",
+    "subtitle": "",
+    "description": "An old steppe lion grown huge, his mane gone grey as ash, a brass caravan bell still tangled in it.",
+    "danger": 4,
+    "where": "The steppe's edge, never in the same place twice",
+    "tell": "A bell ringing out on the empty steppe."
+   },
+   "gm": {
+    "tier": "Elite",
+    "level": 1,
+    "hp": "56",
+    "guard": 17,
+    "move": "8",
+    "init": "+3",
+    "resists": [
+     "+4",
+     "+3",
+     "+3",
+     "-1",
+     "+3",
+     "0"
+    ],
+    "actions": [
+     "Maul +7, 1d10+6.",
+     "Roar (recharge 5-6): everyone within 6 squares Resists Presence vs 15 or is Frightened until the end of their next turn."
+    ],
+    "traits": [
+     "Cunning: he never fights where he was last seen; tracking him takes a Survival check vs 16 each day.",
+     "The steppe orcs say whoever brings back his bell may run with any clan."
+    ],
+    "morale": "Checks",
+    "weak": "",
+    "resistant": "",
+    "loot": [
+     "Caravan bell (story item)",
+     "Rough Hide"
+    ],
+    "notes": "Rare. Runner-chief Ozka Longstride will honour the bell-bringer. Loot detail: the brass bell (Rare trophy)."
+   },
+   "habitat": [
+    "running-grounds",
+    "sunscour-expanse"
+   ],
+   "rare": true
+  },
+  {
+   "id": "stormgulls",
+   "kind": "creature",
+   "name": "Stormgulls",
+   "region": "galeward",
+   "draft": true,
+   "player": {
+    "art": "art/stormgulls.jpg",
+    "subtitle": "",
+    "description": "A screaming flock of grey gulls with storm-blue wingtips, bold as thieves.",
+    "danger": 1,
+    "where": "Every ledge and quay in the Galeward",
+    "tell": "Every gull on the quay turns to look at your lunch."
+   },
+   "gm": {
+    "tier": "Critter",
+    "level": 1,
+    "hp": "3",
+    "guard": 11,
+    "move": "2, fly 8",
+    "init": "+3",
+    "resists": [
+     "-2",
+     "+3",
+     "0",
+     "-2",
+     "+1",
+     "-2"
+    ],
+    "actions": [
+     "Mob +3, 1d4, and they snatch one small unheld item."
+    ],
+    "traits": [
+     "Critter pack: they scatter after a round.",
+     "A thrown fish buys a round of peace."
+    ],
+    "morale": "Skittish",
+    "weak": "",
+    "resistant": "",
+    "loot": [
+     "Fresh Fish"
+    ],
+    "notes": ""
+   },
+   "habitat": [
+    "gullstair-landing",
+    "galeward-spires"
+   ],
+   "rare": false
+  },
+  {
+   "id": "wind-wisp",
+   "kind": "creature",
+   "name": "Wind wisp",
+   "region": "galeward",
+   "draft": true,
+   "player": {
+    "art": "art/wind-wisp.jpg",
+    "subtitle": "",
+    "description": "A knot of whirling air the size of a barrel, with a hollow whistle where a voice should be.",
+    "danger": 2,
+    "where": "The gusts between the spires",
+    "tell": "Your cloak blows the wrong way."
+   },
+   "gm": {
+    "tier": "Minion",
+    "level": 1,
+    "hp": "10",
+    "guard": 14,
+    "move": "fly 8",
+    "init": "+4",
+    "resists": [
+     "-2",
+     "+4",
+     "0",
+     "-1",
+     "+1",
+     "0"
+    ],
+    "actions": [
+     "Gust +4, 1d6+3, and the target slides 2 squares."
+    ],
+    "traits": [
+     "Airy: it ignores difficult terrain and can pass through a creature's space.",
+     "A wisp trapped in a sealed jar becomes a sailor's fair wind for one day."
+    ],
+    "morale": "Skittish",
+    "weak": "Frost",
+    "resistant": "",
+    "loot": [
+     "Sea-glass"
+    ],
+    "notes": ""
+   },
+   "habitat": [
+    "galeward-spires",
+    "hundred-winds"
+   ],
+   "rare": false
+  },
+  {
+   "id": "spirecrab",
+   "kind": "creature",
+   "name": "Spirecrab",
+   "region": "galeward",
+   "draft": true,
+   "player": {
+    "art": "art/spirecrab.jpg",
+    "subtitle": "",
+    "description": "A crab with a shell like a barnacled boulder and one claw the size of a cart door.",
+    "danger": 3,
+    "where": "The storm reefs at the foot of the stacks",
+    "tell": "A rock on the reef with a claw folded under it."
+   },
+   "gm": {
+    "tier": "Standard",
+    "level": 1,
+    "hp": "28",
+    "guard": 17,
+    "move": "4, swim 4, climb 4",
+    "init": "-1",
+    "resists": [
+     "+3",
+     "-1",
+     "+3",
+     "-3",
+     "+1",
+     "-2"
+    ],
+    "actions": [
+     "Great claw +5, 1d10+3, and the target is Pinned (escape vs 13)."
+    ],
+    "traits": [
+     "Shell: it takes half damage from attacks from behind it.",
+     "Gullstair cooks will trade a night's board for a whole claw."
+    ],
+    "morale": "Checks",
+    "weak": "",
+    "resistant": "",
+    "loot": [
+     "Coral",
+     "Kelp"
+    ],
+    "notes": "Loot detail: a claw (good eating)."
+   },
+   "habitat": [
+    "gullstair-landing",
+    "galeward-spires"
+   ],
+   "rare": false
+  },
+  {
+   "id": "kelp-wife",
+   "kind": "creature",
+   "name": "Kelp-wife",
+   "region": "galeward",
+   "draft": true,
+   "player": {
+    "art": "art/kelp-wife.jpg",
+    "subtitle": "",
+    "description": "A tangle of kelp and driftwood shaped like a drowned woman, singing in a voice like a slow tide.",
+    "danger": 3,
+    "where": "Kelp beds in the sheltered coves",
+    "tell": "A woman's song from the water where no one is swimming."
+   },
+   "gm": {
+    "tier": "Standard",
+    "level": 1,
+    "hp": "24",
+    "guard": 14,
+    "move": "3, swim 8",
+    "init": "+1",
+    "resists": [
+     "+1",
+     "+1",
+     "+2",
+     "0",
+     "+2",
+     "+2"
+    ],
+    "actions": [
+     "Strangling fronds +5, reach 3, 1d6+3, and the target Resists Might vs 13 or is pulled 3 squares towards her.",
+     "Lull (recharge 6): one creature that can hear her Resists Insight vs 14 or is Staggered and walks 2 squares towards her."
+    ],
+    "traits": [
+     "Waterbound: on land her move is 1 and she has Strain.",
+     "High Elves at Lanthorn say she was a spring once, and answers to her old name."
+    ],
+    "morale": "Checks",
+    "weak": "Fire",
+    "resistant": "",
+    "loot": [
+     "Kelp",
+     "Saltreach Pearl"
+    ],
+    "notes": "Loot detail: a pearl caught in her fronds."
+   },
+   "habitat": [
+    "galeward-spires",
+    "lanthorn-springs"
+   ],
+   "rare": false
+  },
+  {
+   "id": "gale-serpent",
+   "kind": "creature",
+   "name": "Gale serpent",
+   "region": "galeward",
+   "draft": true,
+   "player": {
+    "art": "art/gale-serpent.jpg",
+    "subtitle": "",
+    "description": "A sea serpent the colour of storm clouds, coiled around a sea stack with its head in the spray.",
+    "danger": 4,
+    "where": "The channels between the spires",
+    "tell": "Waves breaking on a stack where there is no wind."
+   },
+   "gm": {
+    "tier": "Elite",
+    "level": 1,
+    "hp": "50",
+    "guard": 16,
+    "move": "3, swim 10",
+    "init": "+2",
+    "resists": [
+     "+4",
+     "+2",
+     "+3",
+     "-2",
+     "+2",
+     "-1"
+    ],
+    "actions": [
+     "Bite +6, 1d10+6.",
+     "Crushing coil +6, 1d8+5, and the target is Pinned (escape vs 15)."
+    ],
+    "traits": [
+     "Squall (recharge 5-6): a wave hits a 4-square line; each creature in it Resists Might vs 14 or is knocked Prone and slides 3 squares.",
+     "It never leaves deep water: a party on a stack is safe from everything but the squall."
+    ],
+    "morale": "Checks",
+    "weak": "Lightning",
+    "resistant": "",
+    "loot": [
+     "Coral",
+     "Serpent scale (story item)"
+    ],
+    "notes": "Loot detail: a storm-grey scale big enough for a shield face."
+   },
+   "habitat": [
+    "galeward-spires"
+   ],
+   "rare": false
+  },
+  {
+   "id": "spire-roc",
+   "kind": "creature",
+   "name": "Spire roc",
+   "region": "galeward",
+   "draft": true,
+   "player": {
+    "art": "art/spire-roc.jpg",
+    "subtitle": "",
+    "description": "A bird of prey with a wingspan wider than a ship, grey and white, with talons like grappling hooks.",
+    "danger": 4,
+    "where": "Nests on the highest stacks",
+    "tell": "A shadow crosses you, then another, then the same one again."
+   },
+   "gm": {
+    "tier": "Elite",
+    "level": 1,
+    "hp": "46",
+    "guard": 16,
+    "move": "2, fly 12",
+    "init": "+3",
+    "resists": [
+     "+4",
+     "+3",
+     "+3",
+     "-2",
+     "+2",
+     "-1"
+    ],
+    "actions": [
+     "Talons +6, 1d10+5, and a Medium or smaller target is grabbed and carried (escape vs 15).",
+     "Beak +6, 1d8+5."
+    ],
+    "traits": [
+     "Drop: a carried creature dropped from high up takes 2d6 and lands Prone.",
+     "The skyborn hold rocs sacred; killing one in the Galeward turns every Speaker against the party."
+    ],
+    "morale": "Checks",
+    "weak": "",
+    "resistant": "",
+    "loot": [
+     "Red Feathers"
+    ],
+    "notes": "Loot detail: a moulted pinion feather (Uncommon). Driving one off is the skyborn way."
+   },
+   "habitat": [
+    "galeward-spires",
+    "hundred-winds"
+   ],
+   "rare": false
+  },
+  {
+   "id": "grey-thunder",
+   "kind": "creature",
+   "name": "Grey Thunder",
+   "region": "galeward",
+   "draft": true,
+   "player": {
+    "art": "art/grey-thunder.jpg",
+    "subtitle": "",
+    "description": "The oldest roc in the Galeward, white with age, who flies inside thunderstorms and comes out of them.",
+    "danger": 4,
+    "where": "The storm front itself",
+    "tell": "A storm that moves against the wind, with something huge in it."
+   },
+   "gm": {
+    "tier": "Elite",
+    "level": 1,
+    "hp": "58",
+    "guard": 17,
+    "move": "2, fly 14",
+    "init": "+3",
+    "resists": [
+     "+4",
+     "+3",
+     "+4",
+     "0",
+     "+3",
+     "+1"
+    ],
+    "actions": [
+     "Talons +7, 1d12+6, and the target is grabbed and carried (escape vs 16).",
+     "Thunderclap (recharge 5-6): everyone within 3 squares Resists Vigor vs 15 or takes 2d8 lightning and is Staggered (half and not Staggered on a success)."
+    ],
+    "traits": [
+     "Storm-born: while it is raining it has +2 Guard.",
+     "It can be spoken to by anyone who speaks Skyborn and has no weapon drawn."
+    ],
+    "morale": "Checks",
+    "weak": "",
+    "resistant": "Lightning",
+    "loot": [
+     "Red Feathers",
+     "Storm-glass eye (story item)"
+    ],
+    "notes": "Rare. The Speakers want to know why it flies against the wind this year. Loot detail: a thundercloud feather (Rare)."
+   },
+   "habitat": [
+    "galeward-spires",
+    "gullstair-landing"
+   ],
+   "rare": true
+  },
+  {
    "id": "tpl-townsfolk",
    "kind": "creature",
    "name": "Townsfolk (template)",

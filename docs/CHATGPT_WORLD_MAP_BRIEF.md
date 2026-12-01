@@ -21,20 +21,20 @@ neighbours. Don't invent geography; if the map needs to change, change the data 
 |---|---|
 | `presentation/world/map/caldreth_plate.png` | **The painting plate**, 3200 × 1800 (16:9), with land, sea, regions, terrain, rivers and roads. No text, no places. Paint over this. |
 | `presentation/world/map/caldreth_plate_3x2.png` | The same plate centred in a 3:2 frame, for image tools that only make 3:2. Keep the map inside the plate's band. |
-| `presentation/world/map/caldreth_guide.jpg` | The plate with every place named and a 5% grid. For reference and checking only. Never paint from it. |
+| `presentation/world/map/caldreth_guide.jpg` | The plate with every place named and a grid in map units. For reference and checking only. Never paint from it. |
 | `presentation/world/place_briefs.md` | **One brief per place**: ground, water, roads, what's on the horizon, its neighbours with direction and travel days, its creatures and people. It also has the table of **where each lineage lives**. |
 | `presentation/world/geography.json` | All of it as data: scale, coast, regions, rivers, roads, terrain areas, places and the travel network. |
-| `presentation/world/geography.py` | Rebuilds all of the above. `python3 presentation/world/geography.py locate X Y` describes any map point. |
+| `presentation/world/geography.py` | Rebuilds all of the above. `python3 presentation/world/geography.py locate X Y` describes any map point (in map units). |
 | `presentation/world/check_painting.py` | Checks a painted map: draws the true coast, rivers, roads and places over it. |
 
 **Fixed facts:**
 - **Orientation:** north is up.
-- **Scale:** the chart is 400 leagues across. A road day is 20 leagues; open country, 12; marsh, forest, snow or mountains, 8; under sail, 25.
-- **Seas:** the Hoarwater (north), the Western Deep (west) and the Saltreach (south).
+- **Coordinates and scale:** all world data uses **map units** of 4 leagues (`presentation/world/data/frame.py`). The chart shows map units -12 to 112 on both axes, about 500 leagues across. A road day is 20 leagues; open country, 12; marsh, forest, snow or mountains, 8; under sail, 25.
+- **Seas:** the Hoarwater (north), the Western Deep (west), the Saltreach (south) and the Dawnward Sea (east, a draft name).
 - **The High Mere** is the lake just north-east of Highmere.
 - **Rivers:** the River Aldwen, the Rimewater, the Silverrun, the Ironwater and the Hollowbrook (all approved 2026-11-30).
 - **The Underdeep** has no surface position: it lies beneath the Greyridge, reached through the Deepgate and the Whisperstone Mines.
-- **The Sunscour Expanse and the Galeward Spires** are frontier, fogged all season.
+- **The Sunscour Expanse and the Galeward Spires** are on the chart and reachable this season, with contracts and travel but no story quests. The Sunscour is reached by the caravan way from Smokeveil, and the Galeward by ship from Whitethorn Hall or Port Saltmere.
 
 ## Step 1 · The master world map
 1. **Paint over `caldreth_plate.png`** (or the 3:2 plate) in the painted style of the creature cards: an aged
@@ -57,7 +57,8 @@ neighbours. Don't invent geography; if the map needs to change, change the data 
    - **Crimson Peaks:** red, jagged mountains.
    - **Cinderlands:** ash plains, Mount Kharrow smoking, the Glass Flats shining.
    - **Brinecoast:** salt cliffs and reefs.
-   - **Sunscour Expanse:** dunes at the far south-east edge, half lost in haze.
+   - **Sunscour Expanse:** a grass steppe in the west (the Running Grounds), then red dunes, salt pans, Khezra's palm oasis and the red-rock cuts of Thornwall Ravine.
+   - **Galeward Spires:** sea stacks and storm reefs in the Hoarwater, with rope bridges between the stacks of the Hundred Winds.
 3. **No text, no place icons, no buildings at places.** The site draws its own pins, names and fog on top, and a
    painted town would give away a hidden place. Roads may stay as faint tracks. A few distant farms or hamlets are
    fine anywhere along the Aldwen.
@@ -69,7 +70,7 @@ neighbours. Don't invent geography; if the map needs to change, change the data 
 5. **Hand it in:** save it as `presentation/world/map/caldreth_painted.png` (full size), with its overlay next to it.
    Don't run `--install`. Claude installs it after the owner approves.
 
-## Step 2 · The 45 places
+## Step 2 · The 51 places
 - **Size and name:** one painting per place, 718 × 537 JPG like the card art, saved as `presentation/cards/art/place-<slug>.jpg`.
 - **Order:** start with the discovered places, then the hidden ones.
 - **For each place:**
@@ -81,7 +82,6 @@ neighbours. Don't invent geography; if the map needs to change, change the data 
   within a region. If one picture shows the Aldwen wide and slow at Highmere, it is wide and slow at Bellwater
   Ford too.
 - **Underdeep places:** caverns, fungus light and black water, with no sky.
-- **The two frontier places:** seen from far off.
 - No text in the pictures, no known characters, nothing copied from a film, game or book.
 - **After you add pictures:** run `python3 presentation/tools/gm/build_ref_art.py`, then
   `python3 presentation/tools/gm/build_gm_reference.py`, then `python3 presentation/tools/gm/build_ref_art.py --report`.
@@ -114,13 +114,10 @@ Every lineage's homeland in the bios and histories now matches the map and the r
 - **Frost Orcs:** noted as clans from the frozen lands farther north (their bio says "beyond the Frostmarch").
 - **Hillfoots:** hills added around **Tumblehill** in the Heartlands. Their bio says hillside villages, and the Heartlands had none.
 
-**Frontier homelands.**
-- High Elves come from the Galeward Spires.
-- Dune Dwellers, Thornscales and Steppe Orcs come from the Sunscour Expanse.
-
-Both regions are part of Caldreth, at the far edges of the chart, not another continent. They stay fogged and out
-of reach this season and open in a later one. Their bios keep these homelands. Characters of these lineages are
-travellers far from home, so paint them as visitors in other regions.
+**Frontier homelands are on the map now** (owner, 2026-11-30). The chart was widened so the Galeward Spires (High
+Elves and the skyborn) and the Sunscour Expanse (Dune Dwellers, Steppe Orcs, Thornscales and Serpentkin) are part
+of this season. Each has four places, seven creatures (one a named rare), five people and a town guide, but no story
+quests. Paint these peoples at home there, and as travellers anywhere else.
 
 If a painting or a new place puts a people somewhere else, update `realm.py` first, so the table stays true.
 

@@ -6,6 +6,7 @@ Missing Caravan script are untouched; the 28 new creatures use the v0.3 balance 
 
 | File | What it holds |
 |---|---|
+| `data/frame.py` | The chart frame: world data is in map units (4 leagues each); the chart shows -12 to 112; `to_chart` gives the site's map_x / map_y |
 | `data/realm.py` | The realm, its history, the five sigils, the 12 regions and the factions |
 | `data/places.py` | 45 places (10 existing, 35 new) with map coordinates, creatures, people and quest hooks |
 | `data/creatures.py` | 34 new creature cards (the first batch), in the same format as `presentation/cards/cards.json` |
@@ -46,5 +47,5 @@ Contracts and monthly events fill the time between story beats.
 
 - New places load **hidden** (`is_discovered = false`). Players see them only after a Senior GM approves a session
   result that discovers them. Staff see them faded and dashed on the map.
-- A region stays under fog until a place in it is discovered. The two frontier regions (Sunscour, Galeward) stay
-  fogged all season.
+- A region stays under fog until a place in it is discovered. The Sunscour and the Galeward each start with one
+  discovered town (Khezra Oasis, the Hundred Winds), so they show from the start.

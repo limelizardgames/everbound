@@ -1883,3 +1883,48 @@ The Recipe Workshop and the GM Gather & Craft panel come next.
 **Changed:** `presentation/world/geography.py`, `presentation/world/place_briefs.md`, `docs/CHATGPT_WORLD_MAP_BRIEF.md`, `presentation/pdf_src/EB-12_Decisions_Log.md`, `LOG.md`.
 **Next / open:**
 - **Owner:** say "push". ChatGPT starts the world map from `main` afterwards; nothing it needs to do comes before the push.
+
+### 2026-11-30 18:49 CT — Claude (cloud session, via desktop app)
+**Task:** Owner: "Maybe expand the map to keep them incorporated this season even if nothing happens story-wise there. If we need to add some creatures and NPCs for those areas add that to the list of items also needed art for once you create briefs for them."
+**Done:**
+- **Wider chart.** New `presentation/world/data/frame.py`.
+  - World data stays in map units (the old percent grid, 4 leagues each), so no existing place moved in the world. The chart now shows -12 to 112 on both axes (about 500 leagues across).
+  - `to_chart` gives the site's map_x / map_y. Highmere goes from 50, 55 to 50, 54.03 on the site.
+  - The Underdeep inset stays in the same spot on the chart: its three places are now stored at the matching map-unit positions.
+  - The new edges of the chart: the Crimson Peaks and the frozen lands run north off it, and the east coast with the Dawnward Sea (draft name) shows.
+- **The Sunscour Expanse:** steppe grass, red dunes, salt pans, an oasis and the red-rock ravine.
+  - Places: Khezra Oasis (town, discovered), the Running Grounds, Thornwall Ravine, and the Sunscour Expanse (moved into the deep dunes).
+  - Roads: the caravan way from Smokeveil, Khezra road and Thornwall steps.
+  - Region: act 3, levels 4-7.
+- **The Galeward Spires:** four island groups with sea stacks.
+  - Places: the Aerie of the Hundred Winds (town, discovered), Gullstair Landing (harbour), Lanthorn Springs (High Elf spring-house), and the Galeward Spires.
+  - Sailings: the Hoarwater crossing from Whitethorn Hall and the Western Deep passage from Port Saltmere.
+  - Region: act 2, levels 3-6.
+- **Population, no story quests.** Creatures use v0.3 numbers, only core conditions, and loot that passes `check_loot.py`.
+  - Sunscour creatures (7): dune skinks, Sunscour raider, glass scorpion, steppe lion, salt wraith, dune ray, and the rare Ashwhisker, the Brass Lion.
+  - Galeward creatures (7): stormgulls, wind wisp, spirecrab, kelp-wife, gale serpent, spire roc, and the rare Grey Thunder.
+  - People (10): Saffa Idrene, Rahim Tal, Ozka Longstride, Warden Kesh and Sinuet in the Sunscour; Kestrel Vane, Old Grimmeld, Harbourmistress Tova, Isarael Lanthorn and Pip Swiftfeather in the Galeward.
+  - Also: town guides for Khezra Oasis and the Hundred Winds, six encounter sights each, and contract boards SS (from act 3) and GW (from act 2).
+  - The new rumours and secrets tie lightly to the season (failing springs, storms from the east, unanswered letters, red gold) without new quests.
+- **Site:** the frontier fog is removed in `WorldMap.tsx`, so these regions fog and clear like any other. Khezra and the Hundred Winds start discovered.
+- **Travel network:** routes now pass through road junctions; open water over 8 leagues is a sailing. Hundred Winds is the farthest from Highmere, at 19.1 days.
+- **Coast distance** now ignores the chart's edge.
+- **Rebuilt:** world data, `supabase/world_season1.sql`, atlas, site terrain, `worldGeo.ts`, geography outputs, people cards (142), all decks, Creature Guide, GM reference and the art list.
+  - The art list now also needs 14 creatures, 10 people and 6 places; the cards and place briefs are their briefs.
+- **Checks:**
+  - `world_season1.sql` ran on a simulated live database on top of the old version, twice. The pins come out right (the Underdeep stays in the inset).
+  - tsc, lint and the build pass.
+- **Owner's file:** `Everbound_World_Map_Update.txt` (the world SQL with comments removed).
+- **EB-12:** new row, "Frontier regions on the map".
+**Changed:**
+- Added: `presentation/world/data/frame.py`.
+- Changed:
+  - World data: `presentation/world/data/places.py`, `realm.py`, `creatures_more.py`, `npcs.py`, `settlements.py`, `encounters.py`, `contracts.py`.
+  - World tools and outputs: `presentation/world/build_world.py`, `draw_map.py`, `geography.py`, `check_painting.py`, `README.md`, `world.json`, `world_creatures.json`, `geography.json`, `place_briefs.md`, and `map/*` (atlas SVGs, plate, guide).
+  - Database and site: `supabase/world_season1.sql`, `public/world/map-terrain.webp`, `src/lib/worldGeo.ts`, `src/components/WorldMap.tsx`.
+  - Cards and reference: `presentation/cards/people_cards.json`, the deck HTML in `presentation/cards/`, `presentation/creature-guide/index.html`, `supabase/functions/gm-reference/reference.json`.
+  - Docs: `docs/ART_NEEDED.md`, `docs/CHATGPT_WORLD_MAP_BRIEF.md`, `presentation/pdf_src/EB-12_Decisions_Log.md`, `LOG.md`.
+**Next / open:**
+- **Owner:** say "push", then run `Everbound_World_Map_Update.txt` without RLS straight after, so the pins match the new terrain.
+- **Owner:** approve or rename the Dawnward Sea.
+- **ChatGPT:** world map brief and art list, from `main` after the push.
