@@ -12,7 +12,7 @@ export type CreatureStats = {
   tier?: string; level?: number; hp?: string; guard?: number; move?: string; init?: string; resists?: string[];
   actions?: string[]; traits?: string[]; morale?: string; weak?: string; resistant?: string; loot?: string[]; notes?: string; where?: string; subtitle?: string;
 };
-export type RefEntry = { id: string; kind: RefKind; title: string; sub: string; tags: string[]; body: string; data: CreatureStats & Record<string, unknown> };
+export type RefEntry = { id: string; kind: RefKind; title: string; sub: string; tags: string[]; body: string; img?: string; data: CreatureStats & Record<string, unknown> };
 export type ScriptScene = { key: string; title: string; minutes: string; body: string; foes: { ref: string; count: number }[] };
 export type QuestScript = { slug: string; title: string; source: string; scenes: ScriptScene[] };
 export type Reference = { version: number; generated: string; entries: RefEntry[]; scripts: QuestScript[]; board?: BoardData | null; encounters?: Encounters | null };
@@ -26,7 +26,7 @@ export function loadReference(): Promise<Reference> {
   if (cache) return cache;
   cache = (async () => {
     try {
-      const saved = sessionStorage.getItem("eb-gm-reference-3");
+      const saved = sessionStorage.getItem("eb-gm-reference-4");
       if (saved) return JSON.parse(saved) as Reference;
     } catch { /* storage unavailable */ }
     const { data, error } = await sb().functions.invoke("gm-reference", { body: {} });
@@ -34,7 +34,7 @@ export function loadReference(): Promise<Reference> {
       cache = null;
       throw new Error("Couldn't load the GM reference. Check you're signed in as staff, then reload.");
     }
-    try { sessionStorage.setItem("eb-gm-reference-3", JSON.stringify(data)); } catch { /* too big or unavailable: fine */ }
+    try { sessionStorage.setItem("eb-gm-reference-4", JSON.stringify(data)); } catch { /* too big or unavailable: fine */ }
     return data as Reference;
   })();
   return cache;
@@ -43,16 +43,25 @@ export function loadReference(): Promise<Reference> {
 const norm = (s: string) => s.toLowerCase().normalize("NFKD").replace(/[̀-ͯ]/g, "");
 
 /** Simple ranked search: every word must appear; title hits rank above tag hits above body hits. */
-export function searchReference(ref: Reference, q: string, kind: RefKind | "all" = "all", limit = 40): RefEntry[] {
-  const words = norm(q).split(/\s+/).filter((w) => w.length > 1);
-  if (!words.length) return [];
+/**
+ * With no search words, every entry of the chosen kind, A to Z. Each word typed narrows it: all words must appear,
+ * and title hits rank above tag hits above body hits.
+ */
+export function searchReference(ref: Reference, q: string, kind: RefKind | "all" = "all", limit = Infinity): RefEntry[] {
+  const words = norm(q).split(/\s+/).filter(Boolean);
+  if (!words.length) {
+    return ref.entries.filter((e) => kind === "all" || e.kind === kind).sort((a, b) => a.title.localeCompare(b.title)).slice(0, limit);
+  }
   const scored: [number, RefEntry][] = [];
   for (const e of ref.entries) {
     if (kind !== "all" && e.kind !== kind) continue;
     const title = norm(e.title), tags = norm(e.tags.join(" ") + " " + e.sub), body = norm(e.body);
     let score = 0, ok = true;
     for (const w of words) {
-      if (title.includes(w)) score += title.startsWith(w) || title.includes(" " + w) ? 12 : 8;
+      if (w.length === 1) { // one letter: only names that have a word starting with it
+        if (title.startsWith(w) || title.includes(" " + w)) score += title.startsWith(w) ? 12 : 8;
+        else { ok = false; break; }
+      } else if (title.includes(w)) score += title.startsWith(w) || title.includes(" " + w) ? 12 : 8;
       else if (tags.includes(w)) score += 4;
       else if (body.includes(w)) score += 1;
       else { ok = false; break; }

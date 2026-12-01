@@ -1787,3 +1787,52 @@ The Recipe Workshop and the GM Gather & Craft panel come next.
 - **Owner:** if the GM Table shows a database error, one of the four SQL files didn't run. Tell Claude which tab.
 - **ChatGPT:** start any new card work from `main`.
 - **Later:** printable rule books for the beta demo; physical two-sided card print test.
+
+### 2026-11-30 18:17 CT — Claude (cloud session, via desktop app)
+**Task:** Owner: "Where are the finalized cards? Also I would like the site to show all items when searching and then narrow down once you start typing in on the GM screen. Also I want pictures added to all of the items in the search. If not everything has a picture let me know so I can let chatgpt know to continue working on those."
+**Done:**
+- **Card PDFs:** printed every deck to Letter PDFs: the approved 43-card deck plus 12 region decks. They're copied to the owner's `Everbound/Cards` folder. The source HTML is in `presentation/cards/` and `presentation/cards/decks/`.
+- **GM Table, Search tab:**
+  - With nothing typed, it lists every entry of the chosen kind, A to Z, 60 at a time with **Show more**.
+  - Each letter typed narrows the list. A single letter matches names with a word starting with it.
+  - The tab has its own search box, a match count and **Clear**. Typing one letter in the quick search box at the top now opens the tab.
+  - Results are shown in two columns with a picture. The entry drawer shows the picture large.
+  - Fixed the "Abilitys" label.
+- **Pictures:**
+  - New `presentation/tools/gm/build_ref_art.py` makes 480 × 359 WebP copies of all 130 card paintings into `public/ref-art/` (5.4 MB).
+  - `build_gm_reference.py` now gives each entry an `img`: card art for creatures and people, and the builder's lineage portraits for lineage abilities.
+  - Class abilities, items, shops and places will pick up art saved under the names in `docs/ART_NEEDED.md`.
+  - Entries without a picture show the Everbound sigil.
+  - The browser's cache key for the reference went from 3 to 4, so GMs get the new version.
+- **Picture coverage:** 550 of 1,114 entries have a picture. `docs/ART_NEEDED.md` (made with `build_ref_art.py --report`) lists what's missing and where to save each picture:
+
+  | Kind | Missing |
+  |---|---|
+  | Creatures (the 10 fight templates) | 10 |
+  | People | 132 |
+  | Class abilities (6 class emblems) | 60 |
+  | Shop items | 106 |
+  | Shops | 9 |
+  | Places | 45 |
+  | Quests | 101 |
+  | Quest scenes | 25 |
+  | Events | 12 |
+  | Rules | 55 |
+  | Conditions | 9 |
+- **Checks:**
+  - tsc, lint and the build pass.
+  - A mocked browser check at 1280 and 390 px, using the real reference: "All 1114, A to Z"; "b" gives 173 matches, "bog" gives 19. Pictures load, and there are no errors or overflow.
+**Changed:**
+- Added: `presentation/tools/gm/build_ref_art.py`, `public/ref-art/*.webp` (130), `docs/ART_NEEDED.md`.
+- Changed: `presentation/tools/gm/build_gm_reference.py`, `supabase/functions/gm-reference/reference.json`, `src/lib/gmReference.ts`, `src/app/(site)/gm/table/page.tsx`, `LOG.md`.
+**Next / open:**
+- **Owner:** say "push" to put the search and pictures live. The `gm-reference` function redeploys with the push. No SQL is needed.
+- **ChatGPT:** paint from `docs/ART_NEEDED.md` in this order:
+  1. The 6 class emblems: one each covers 60 abilities.
+  2. The 132 people, crafting masters and quest-givers first.
+  3. The 45 places.
+  4. The 9 shops and 106 shop items.
+  5. The 10 template figures.
+  6. Ask the owner before making icons for rules and conditions.
+- **After new art arrives:** run `build_ref_art.py`, then `build_gm_reference.py`, then `build_ref_art.py --report`.
+- **Later:** quests, scenes and events could borrow their place's picture once places have art.

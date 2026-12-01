@@ -307,6 +307,27 @@ for e in entries:
 
 data = {'version': 1, 'generated': datetime.datetime.now().strftime('%Y-%m-%d %H:%M'), 'entries': entries, 'scripts': scripts,
         'board': BOARD if os.path.exists(WORLD) else None, 'encounters': ENC if os.path.exists(WORLD) else None}
+# ---------------------------------------------------------------- pictures (public/ref-art from build_ref_art.py)
+ART = os.path.join(ROOT, 'public', 'ref-art')
+CROPS = os.path.join(ROOT, 'public', 'builder', 'app', 'refs', 'crops')
+LINEAGE_KEYS = {l['key'] for l in rd['lineages']}
+for e in entries:
+    key = e['id'].split(':', 1)[1]
+    if e['kind'] in ('creature', 'npc') and os.path.exists(os.path.join(ART, key + '.webp')):
+        e['img'] = f'/ref-art/{key}.webp'
+    elif e['kind'] == 'ability':
+        lin = next((t for t in e['tags'] if t in LINEAGE_KEYS), None)
+        cls = e['tags'][0] if e['tags'] else ''
+        if lin:
+            # The lineage's builder portrait; alternate the two so a list of skills isn't one face over and over.
+            name = lin.replace(' ', '') + ('-Female' if sum(map(ord, e['id'])) % 2 else '-Male') + '.webp'
+            if os.path.exists(os.path.join(CROPS, name)):
+                e['img'] = f'/builder/app/refs/crops/{name}'
+        elif os.path.exists(os.path.join(ART, f'class-{slug(cls)}.webp')):
+            e['img'] = f'/ref-art/class-{slug(cls)}.webp'
+    elif os.path.exists(os.path.join(ART, f"{e['kind']}-{key.split(':')[-1]}.webp")):
+        e['img'] = f"/ref-art/{e['kind']}-{key.split(':')[-1]}.webp"
+
 os.makedirs(os.path.dirname(OUT), exist_ok=True)
 json.dump(data, open(OUT, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 from collections import Counter

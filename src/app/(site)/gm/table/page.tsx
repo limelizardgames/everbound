@@ -8,6 +8,7 @@ import Link from "next/link";
 import { Suspense, useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { useSearchParams } from "next/navigation";
 import { sb, must } from "@/lib/supabase";
+import { BASE_PATH } from "@/lib/env";
 import { useViewer } from "@/lib/viewer";
 import { useData } from "@/lib/useData";
 import { useToast } from "@/lib/toast";
@@ -141,7 +142,7 @@ function TableContent({ id }: { id: string }) {
   const scriptSlug = session.script_slug ?? (scripts.some((s) => s.slug === session.template.slug) ? session.template.slug : "");
   const script = scripts.find((s) => s.slug === scriptSlug) ?? null;
 
-  const onSearch = (v: string) => { setQ(v); if (v.trim().length > 1 && tab !== "search") setTab("search"); };
+  const onSearch = (v: string) => { setQ(v); if (v.trim() && tab !== "search") setTab("search"); };
 
   return (
     <div className="pb-20">
@@ -682,43 +683,74 @@ function BoardTab({ session, roster, canRun, run, ref_, openEntry, onAdded }: {
 // ------------------------------------------------------------------ Search
 const KINDS: (RefKind | "all")[] = ["all", "creature", "npc", "place", "quest", "event", "rule", "condition", "item", "ability", "scene", "shop"];
 
+const PAGE = 60;
+const plural = (k: RefKind) => (k === "ability" ? "Abilities" : `${KIND_LABEL[k]}s`);
+
 function SearchTab({ q, setQ, ref_, openEntry }: { q: string; setQ: (v: string) => void; ref_: Reference | null; openEntry: (e: RefEntry) => void }) {
   const [kind, setKind] = useState<RefKind | "all">("all");
+  const [shown, setShown] = useState(PAGE);
   const hits = useMemo(() => (ref_ ? searchReference(ref_, q, kind) : []), [ref_, q, kind]);
+  useEffect(() => setShown(PAGE), [q, kind]);
   if (!ref_) return <Loading label="Opening the GM reference…" />;
   const counts = ref_.entries.reduce<Record<string, number>>((m, e) => ((m[e.kind] = (m[e.kind] ?? 0) + 1), m), {});
+  const typed = q.trim().length > 0;
   return (
     <section className="grid gap-4">
       <div className="flex flex-wrap gap-1">
         {KINDS.map((k) => (
           <button key={k} type="button" onClick={() => setKind(k)} className={`btn-sm ${kind === k ? "btn-gold" : "btn-ghost"}`}>
-            {k === "all" ? "Everything" : `${KIND_LABEL[k]}s`} <span className="muted ml-1 text-[11px]">{k === "all" ? ref_.entries.length : counts[k] ?? 0}</span>
+            {k === "all" ? "Everything" : plural(k)} <span className="muted ml-1 text-[11px]">{k === "all" ? ref_.entries.length : counts[k] ?? 0}</span>
           </button>
         ))}
       </div>
-      {q.trim().length < 2 ? (
-        <div className="panel">
-          <p className="text-sm">Type in the quick search box above. Try <button type="button" className="link" onClick={() => setQ("staggered")}>staggered</button>, <button type="button" className="link" onClick={() => setQ("bandit")}>bandit</button>, <button type="button" className="link" onClick={() => setQ("healing")}>healing</button>, <button type="button" className="link" onClick={() => setQ("last breath")}>last breath</button> or <button type="button" className="link" onClick={() => setQ("bryn")}>Bryn</button>.</p>
-          <p className="muted mt-2 text-xs">Searches the core rules, the GM screen, the bestiary, NPCs, the shop, every class and lineage ability, and the quest scripts. Built {new Date(ref_.generated).toLocaleDateString()}.</p>
-        </div>
-      ) : hits.length === 0 ? <p className="panel muted text-sm">Nothing matches &ldquo;{q}&rdquo;{kind !== "all" ? ` in ${KIND_LABEL[kind]}s` : ""}.</p> : (
-        <ul className="grid gap-2">
-          {hits.map((e) => (
-            <li key={e.id}>
-              <button type="button" onClick={() => openEntry(e)} className="panel block w-full text-left hover:border-gold/60">
-                <span className="flex flex-wrap items-baseline justify-between gap-2">
-                  <span className="heading text-lg">{e.title}</span>
-                  <span className="font-ui text-[11px] font-bold uppercase tracking-widest text-arcane-light">{KIND_LABEL[e.kind]}</span>
-                </span>
-                {e.sub && <span className="muted block text-xs">{e.sub}</span>}
-                <span className="mt-1 block text-sm text-parchment/80">{snippet(e.body, q)}</span>
-              </button>
-            </li>
-          ))}
-        </ul>
+      <div className="flex flex-wrap items-center gap-2">
+        <label className="sr-only" htmlFor="gm-search-tab">Search</label>
+        <input id="gm-search-tab" className="input min-h-[40px] max-w-md flex-1 py-1.5" placeholder={`Type to narrow ${kind === "all" ? "everything" : plural(kind).toLowerCase()}…`} value={q} onChange={(e) => setQ(e.target.value)} />
+        {typed && <button type="button" className="btn-ghost btn-sm" onClick={() => setQ("")}>Clear</button>}
+        <span className="muted text-xs">{typed ? `${hits.length} match${hits.length === 1 ? "" : "es"}` : `All ${hits.length}, A to Z`}</span>
+      </div>
+      {hits.length === 0 ? <p className="panel muted text-sm">Nothing matches &ldquo;{q}&rdquo;{kind !== "all" ? ` in ${plural(kind)}` : ""}.</p> : (
+        <>
+          <ul className="grid gap-2 sm:grid-cols-2">
+            {hits.slice(0, shown).map((e) => (
+              <li key={e.id} className="min-w-0">
+                <button type="button" onClick={() => openEntry(e)} className="panel flex h-full w-full gap-3 text-left hover:border-gold/60">
+                  <RefThumb entry={e} />
+                  <span className="min-w-0 flex-1">
+                    <span className="flex flex-wrap items-baseline justify-between gap-x-2">
+                      <span className="heading text-lg">{e.title}</span>
+                      <span className="font-ui text-[11px] font-bold uppercase tracking-widest text-arcane-light">{KIND_LABEL[e.kind]}</span>
+                    </span>
+                    {e.sub && <span className="muted block text-xs">{e.sub}</span>}
+                    <span className="mt-1 line-clamp-3 block text-sm text-parchment/80">{snippet(e.body, q)}</span>
+                  </span>
+                </button>
+              </li>
+            ))}
+          </ul>
+          {hits.length > shown && (
+            <button type="button" className="btn-ghost justify-self-center" onClick={() => setShown(shown + PAGE * 2)}>
+              Show more ({hits.length - shown} left)
+            </button>
+          )}
+        </>
       )}
+      <p className="muted text-xs">Searches the core rules, the GM screen, the bestiary, NPCs, the shop, every class and lineage ability, and the quest scripts. Built {new Date(ref_.generated).toLocaleDateString()}.</p>
     </section>
   );
+}
+
+/** The entry's picture, or a plain mark for its kind while it has none yet (see docs/ART_NEEDED.md). */
+function RefThumb({ entry, large = false }: { entry: RefEntry; large?: boolean }) {
+  const [broken, setBroken] = useState(false);
+  const box = large ? "w-full aspect-[4/3] rounded-sm" : "h-16 w-20 shrink-0 rounded-sm sm:h-20 sm:w-24";
+  if (entry.img && !broken) {
+    // eslint-disable-next-line @next/next/no-img-element
+    return <img src={`${BASE_PATH}${entry.img}`} alt="" loading="lazy" onError={() => setBroken(true)} className={`${box} border border-gold/30 object-cover ${entry.kind === "ability" ? "object-top" : ""}`} />;
+  }
+  if (large) return null;
+  // eslint-disable-next-line @next/next/no-img-element
+  return <span aria-hidden="true" className={`${box} flex items-center justify-center border border-gold/20 bg-midnight-900`}><img src={`${BASE_PATH}/brand/everbound-sigil.svg`} alt="" className="h-8 w-8 opacity-30" /></span>;
 }
 
 function snippet(body: string, q: string): string {
@@ -751,6 +783,7 @@ function EntryDrawer({ entry, onClose, canAdd, onAddFoe }: { entry: RefEntry; on
           </div>
           <button type="button" className="btn-ghost btn-sm" onClick={onClose} autoFocus>Close</button>
         </div>
+        {entry.img && <div className="mt-4"><RefThumb entry={entry} large /></div>}
         {isCreature && (
           <>
             <div className="mt-4 grid grid-cols-4 gap-1 text-center">
