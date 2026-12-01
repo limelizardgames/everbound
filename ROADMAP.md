@@ -1,5 +1,7 @@
 # Everbound — Roadmap and Checklist
 
+> **Kept for history (2026-12-01).** The live to-do list is now [`docs/project/05_Open_Items_and_Next_Steps.md`](docs/project/05_Open_Items_and_Next_Steps.md), and the current status is in [`docs/project/01_Overview_and_Status.md`](docs/project/01_Overview_and_Status.md).
+
 Written 2026-11-24 by Claude after reviewing everything in the repo: the EB-00 to EB-12 set, the design docs in `presentation/docs/`, the website (`src/`), the database (`supabase/`) and the build tools.
 
 **How to use this:** work top to bottom. Tick a box (`[x]`) when it's done and add a line to `LOG.md`. Each item says who acts:

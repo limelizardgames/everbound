@@ -1991,3 +1991,43 @@ The Recipe Workshop and the GM Gather & Craft panel come next.
 **Next / open:**
 - **Owner:** decide on the painted map later.
 - **ChatGPT:** repaint `dune-ray` and `dune-skink` so the creature is visible.
+
+### 2026-12-01 02:06 CT - ChatGPT (Codex desktop)
+**Task:** Complete Claude's art notes from 2026-11-30 20:17 CT.
+**Changed files:** presentation/cards/art/dune-ray.jpg, presentation/cards/art/dune-skink.jpg, public/ref-art/dune-ray.webp, public/ref-art/dune-skink.webp, LOG.md.
+**Branch / commit:** Local codex/dune-art worktree based on Claude's integration commit 8b9f177. Fetched main, which does not yet contain that integration. No push.
+**Validation:** Repainted both with clear silhouettes above the sand. Verified 718 x 537 JPEGs, 480 x 359 WebP thumbnails, and stable GM Search links.
+**Next / open:** Claude can bring the four replacement images into the integration branch. The later detailed map revision is in everbound-world-art and still awaits owner approval before installation.
+
+### 2026-12-01 14:05 CT — Claude (cloud session, via desktop app)
+**Task:** Owner: "Start going through everything and compiling documents that way we can start cleaning up chats and organizing things better. If anything is outright done with and isn't needed then let's start clearing unnecessary things. If there are questions ask before."
+**Owner's answers:**
+- Compiled docs go in both the claude.ai project and the repo.
+- Old lineage PDFs move to the owner's computer.
+- Clear all four groups of computer leftovers. The painted map isn't needed: it will be reworked by hand.
+- Bring in the new dune art and push.
+**Done:**
+- **Compiled project documents** in `docs/project/`, also saved in the claude.ai project "Everbound":
+  - `01_Overview_and_Status`
+  - `02_Where_Everything_Lives`
+  - `03_How_We_Work`
+  - `04_Rules_and_Content_Canon` (which document is current for each topic)
+  - `05_Open_Items_and_Next_Steps` (the live to-do list, gathered from every Next / open in this log, EB-12's open table and the roadmap)
+- **Pointers:** `HANDOFF.md` is now a short entry point to them. `AGENTS.md` step 3 points to `05`. `ROADMAP.md` is marked as kept for history.
+- **Dune art:** ChatGPT's repainted `dune-ray` and `dune-skink` are checked (both creatures clearly visible) and brought in, with thumbnails rebuilt. ChatGPT's 02:06 log entry is copied above.
+- **Archived lineage drafts:** ten superseded files (about 300 MB) were copied to the owner's `Everbound\Archive\Lineage book drafts`, checksums verified, then removed from the repo:
+  - Lineages Player Edition v1, v2 and v3, the Character Edition, Illustrated Lineages and the Lineage Review;
+  - the Plates and Pages zips;
+  - the Marshfoot and Moon Elf samples.
+
+  The finished Races & Lineages Player Edition, the cover and Histories stay. `tools/lineages/build_player_edition.py` notes where its archived input now lives.
+- **Cleared on the owner's computer** (delete permission granted for the Everbound folder): `_claude_tmp`, `world-art-stage`, `beta-loot-review.tmp`, `.lineage-revision`, `beta-atlases`, and the merged ChatGPT work copies `everbound-beta-cards`, `everbound-world-art` (with the painted map) and `everbound-dune-art`. Pruned their git worktrees and deleted the merged local branches `codex/beta-cards`, `codex/world-map` and `codex/dune-art`. The folder is about 1.2 GB now, down from about 4.6 GB.
+- The build passes.
+**Changed:**
+- Added: `docs/project/01_Overview_and_Status.md`, `02_Where_Everything_Lives.md`, `03_How_We_Work.md`, `04_Rules_and_Content_Canon.md`, `05_Open_Items_and_Next_Steps.md`.
+- Changed: `HANDOFF.md`, `AGENTS.md`, `ROADMAP.md`, `presentation/tools/lineages/build_player_edition.py`, `presentation/cards/art/dune-ray.jpg`, `presentation/cards/art/dune-skink.jpg`, `public/ref-art/dune-ray.webp`, `public/ref-art/dune-skink.webp`, `LOG.md`.
+- Removed: the ten archived files in `presentation/docs/` listed above.
+**Next / open:**
+- **Owner:** decide whether to reset ChatGPT's `everbound-repo` folder to `main`. It sits on the 24 Nov branch; its 130 local changes are all older than `main`.
+- **Owner:** decide what to do with the loose PDFs in the Everbound folder (older exports).
+- See `docs/project/05_Open_Items_and_Next_Steps.md` for everything else.

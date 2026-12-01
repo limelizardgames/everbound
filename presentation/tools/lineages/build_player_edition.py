@@ -1,4 +1,7 @@
-"""Build the 72-page player edition using Claude's checked v2 lineage pages."""
+"""Archived 2026-12-01: its input (Player Edition v2) and output (v3) were moved out of the repo to the owner's
+'Everbound/Archive/Lineage book drafts' folder. The finished book is presentation/docs/Everbound_Races_and_Lineages_Player_Edition.pdf.
+
+Build the 72-page player edition using Claude's checked v2 lineage pages."""
 import io
 import re
 import zipfile

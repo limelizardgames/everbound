@@ -5,7 +5,8 @@ Before doing anything in this repo:
 1. Read `HANDOFF.md` (what's where, rules, open decisions).
 2. Read `LOG.md`: find your own last entry and read everything after it. If you
    have no entry yet, read the entire log. Codex logs under `ChatGPT`.
-3. Check `ROADMAP.md` for what to work on next, in order.
+3. Check `docs/project/05_Open_Items_and_Next_Steps.md` for what to work on next (the compiled project
+   documents in `docs/project/` give the full picture).
 4. Pull or check `git status` so you don't overwrite the other agent's work.
 
 When you finish a task, add an entry to the bottom of `LOG.md` using the template there,
