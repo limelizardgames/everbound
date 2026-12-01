@@ -72,6 +72,10 @@ should show these peoples living there; others are travellers.
 | Woodforged | Forgeborn | The Heartlands |
 | Crystalforged | Forgeborn | The Underdeep |
 
+**Frontier homelands.** Dune Dweller, High Elf, Steppe Orc, Thornscale come from the Sunscour Expanse or the Galeward Spires: real parts
+of Caldreth at the far edges of the chart, fogged and out of reach this season and opened in a later one.
+Characters of these lineages are travellers far from home; their homelands stay as written in their bios.
+
 ## The Heartlands
 
 *Rolling farmland, hedgerows and river meadows.* Peoples: Plainsfolk humans, Hillfoot and Riverfoot halflings, Rabbitkin and Foxkin beastkin, Woodforged forgeborn.

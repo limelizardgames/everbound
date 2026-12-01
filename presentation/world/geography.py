@@ -29,7 +29,7 @@ LEAGUES_ACROSS = 400
 LPU = LEAGUES_ACROSS / W           # leagues per drawing unit (4 leagues per 16 units = 1 % of width)
 DAY = {"road": 20, "open": 12, "rough": 8, "sail": 25}
 
-RIVER_NAMES = {  # Aldwen is canon; the others are draft names until the owner approves them
+RIVER_NAMES = {  # all five approved by the owner, 2026-11-30 (EB-12)
     "aldwen": "the River Aldwen", "rime": "the Rimewater", "silverrun": "the Silverrun",
     "ironwater": "the Ironwater", "hollow": "the Hollowbrook",
 }
@@ -211,6 +211,11 @@ def place_briefs(nodes, edges):
     for k, (race, rs) in homes.items():
         out.append(f"| {k} | {race} | {', '.join(REG[r]['name'] for r in rs) or '**none: fix realm.py**'} |")
     out.append("")
+    frontier = [k for k, (_, rs) in homes.items() if rs and all(r in ("sunscour", "galeward") for r in rs)]
+    if frontier:
+        out += [f"**Frontier homelands.** {', '.join(frontier)} come from the Sunscour Expanse or the Galeward Spires: real parts",
+                "of Caldreth at the far edges of the chart, fogged and out of reach this season and opened in a later one.",
+                "Characters of these lineages are travellers far from home; their homelands stay as written in their bios.", ""]
     for rid in REG:
         ps = [p for p in PLACES if p["region"] == rid]
         if not ps: continue

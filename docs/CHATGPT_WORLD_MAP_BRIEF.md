@@ -32,7 +32,7 @@ neighbours. Don't invent geography; if the map needs to change, change the data 
 - **Scale:** the chart is 400 leagues across. A road day is 20 leagues; open country, 12; marsh, forest, snow or mountains, 8; under sail, 25.
 - **Seas:** the Hoarwater (north), the Western Deep (west) and the Saltreach (south).
 - **The High Mere** is the lake just north-east of Highmere.
-- **Rivers:** the River Aldwen is canon. The Rimewater, Silverrun, Ironwater and Hollowbrook are draft names.
+- **Rivers:** the River Aldwen, the Rimewater, the Silverrun, the Ironwater and the Hollowbrook (all approved 2026-11-30).
 - **The Underdeep** has no surface position: it lies beneath the Greyridge, reached through the Deepgate and the Whisperstone Mines.
 - **The Sunscour Expanse and the Galeward Spires** are frontier, fogged all season.
 
@@ -113,6 +113,14 @@ Every lineage's homeland in the bios and histories now matches the map and the r
 - **Highlanders:** added to the **Greyridge** (mountain villages), as well as the Frostmarch hill country. The Frostmarch has hills, not mountains.
 - **Frost Orcs:** noted as clans from the frozen lands farther north (their bio says "beyond the Frostmarch").
 - **Hillfoots:** hills added around **Tumblehill** in the Heartlands. Their bio says hillside villages, and the Heartlands had none.
+
+**Frontier homelands.**
+- High Elves come from the Galeward Spires.
+- Dune Dwellers, Thornscales and Steppe Orcs come from the Sunscour Expanse.
+
+Both regions are part of Caldreth, at the far edges of the chart, not another continent. They stay fogged and out
+of reach this season and open in a later one. Their bios keep these homelands. Characters of these lineages are
+travellers far from home, so paint them as visitors in other regions.
 
 If a painting or a new place puts a people somewhere else, update `realm.py` first, so the table stays true.
 
