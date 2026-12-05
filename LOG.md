@@ -2077,3 +2077,9 @@ The Recipe Workshop and the GM Gather & Craft panel come next.
 - Changed: `src/lib/gmTable.ts`, `src/lib/actions.ts`, `src/app/(site)/gm/table/page.tsx`, `src/app/(site)/gm/session/page.tsx`, `src/app/(site)/portal/bookings/page.tsx`, `src/app/(site)/portal/character/page.tsx`, `supabase/tests/run.sh`, `supabase/setup.sql`, `docs/OPERATIONS.md`, `docs/project/01_Overview_and_Status.md`, `LOG.md`.
 **Next / open:**
 - **Owner:** run `Everbound_Session_Ledger_Database.txt` (Run without RLS), then say "push".
+
+### 2026-12-05 16:47 CT — Claude (cloud session, via desktop app)
+**Task:** Owner: "push"
+**Done:** Pushed `claude/character-builder` to `main`: the GM Table Loot & notes tab and the player session notes (entry above). The owner's `Everbound_Session_Ledger_Database.txt` is needed for them to work; it wasn't confirmed as run.
+**Changed:** `LOG.md`.
+**Next / open:** **Owner:** if adding loot shows a "function does not exist" error, run `Everbound_Session_Ledger_Database.txt` (Run without RLS).
