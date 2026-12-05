@@ -23,7 +23,7 @@ A persistent, in-person fantasy tabletop game run by Lime Lizard Games, with a c
 |---|---|
 | **Website** | **Live** at https://everbound.limelizardgames.com. Booking, guild cards, portal, Tavern, auction, errands, world map, Chronicle and raids, plus the GM Command Center. |
 | **Character builder** | **Live.** Online sheets with GM approval, live play sheets, and AI portraits with a monthly budget. |
-| **GM Table** | **Live.** Check-in and walk-ins, party cards, quest scripts, foe and initiative tracker, **Loot & notes** (gold, items and journal notes per adventurer, paid on approval), Gather & craft, the Co-GM, a picture search across every rule, creature, person and item, and session reopen. Players keep their own notes on each session they booked. |
+| **GM Table** | **Live.** Check-in and walk-ins, party cards, quest scripts, foe and initiative tracker, **Loot & notes** (gold, items and journal notes per adventurer, paid at once), Gather & craft, the Co-GM, a picture search across every rule, creature, person and item, and session reopen. Players keep their own notes on each session they booked. |
 | **Co-GM** | **Live** (OpenAI, about $25 a month cap). Quick rules calls, off-script story help, and NPC memories the GM saves. The three test quests in `docs/TEST_QUESTS_COGM.md` haven't been reported back yet. |
 | **Crafting** | **Live.** Professions (dabble cap 3, two specializations), masters, gathering and harvest, gear rarity, recipe book, the Recipe Workshop for inventions and licences, and quick crafts. |
 | **Core Rules** (EB-01 v0.2) | **Framework approved**; numbers are playtest values. |

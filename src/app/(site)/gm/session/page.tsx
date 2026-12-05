@@ -212,7 +212,7 @@ function SessionContent({ id }: { id: string }) {
             <input type="hidden" name="session_id" value={id} />
             <div className="panel overflow-x-auto">
               <h3 className="font-display text-lg text-gold-light">Proposed rewards</h3>
-              <p className="muted text-xs">Session hint: {session.template.reward_preview ?? "—"}. Untick “attended” for no-shows. Gold, loot and notes added from the GM Table&apos;s Loot &amp; notes tab are already filled in. You cannot approve rewards to your own character.</p>
+              <p className="muted text-xs">Session hint: {session.template.reward_preview ?? "—"}. Untick “attended” for no-shows. Gold, loot and notes given on the GM Table&apos;s Loot &amp; notes tab were paid at the table; anything you add here is extra, paid on approval. You cannot approve rewards to your own character.</p>
               <table className="table-eb mt-3">
                 <thead><tr><th>Adventurer</th><th>Attended</th><th>XP</th><th>Gold</th><th>Renown</th><th>Loot</th><th>Achievement</th><th>Journal note</th></tr></thead>
                 <tbody>

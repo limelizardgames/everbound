@@ -67,20 +67,20 @@ export async function gmMark(characterId: string, masterId: string): Promise<voi
 }
 
 // ------------------------------------------------------------------ Session ledger: gold, items and notes per adventurer
-export type LedgerItem = { item_id: string; quantity: number; name: string; rarity: string };
-export type LedgerEntry = { character_id: string; attended: boolean; xp: number; gold: number; renown: number; items: LedgerItem[]; note: string };
-export type Ledger = { status: "none" | "draft" | "submitted" | "approved" | "rejected"; rewards: LedgerEntry[] };
+export type Award = { id: string; character_id: string; gold: number; item_id: string | null; item: string | null; quantity: number; note: string | null; undone: boolean; created_at: string };
+export type Ledger = { status: "none" | "draft" | "submitted" | "approved" | "rejected"; awards: Award[]; purses: Record<string, number> };
 
 export function sessionLedger(sessionId: string): Promise<Ledger> {
   return rpc<Ledger>("gm_session_ledger", { p_session: sessionId });
 }
+/** Gold, an item and/or a journal note, paid to the adventurer at once. */
 export async function sessionAward(sessionId: string, characterId: string, gold: number, itemId: string | null, quantity: number, note: string): Promise<ActionResult> {
   await rpc("gm_session_award", { p_session: sessionId, p_character: characterId, p_gold: gold, p_item: itemId, p_quantity: quantity, p_note: note || null });
-  return "Added to this session's rewards.";
+  return "Given.";
 }
-export async function sessionAwardRemoveItem(sessionId: string, characterId: string, itemId: string): Promise<ActionResult> {
-  await rpc("gm_session_award_remove_item", { p_session: sessionId, p_character: characterId, p_item: itemId });
-  return "Item taken off.";
+export async function sessionAwardUndo(awardId: string): Promise<ActionResult> {
+  await rpc("gm_session_award_undo", { p_award: awardId });
+  return "Taken back.";
 }
 
 // ------------------------------------------------------------------ Player notes on a session

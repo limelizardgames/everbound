@@ -26,23 +26,29 @@ select t_expect_error($$select gm_session_award((select v from sl where k='ses')
 select t_expect_error($$select gm_session_ledger((select v from sl where k='ses'))$$, 'Game Master');
 reset role;
 
--- The GM adds gold, items (merging quantities) and notes as the session goes.
+-- The GM's gold, items and notes reach the adventurer at once (20261205000002_session_award_instant.sql).
 select set_config('request.jwt.claim.sub', '00000000-0000-0000-0000-0000000000a1', false);
 set role authenticated;
 select gm_session_award((select v from sl where k='ses'), (select v from sl where k='sam'), 40);
-select gm_session_award((select v from sl where k='ses'), (select v from sl where k='sam'), 10, (select v from sl where k='dagger'), 1, 'Found in the toll house.');
-select gm_session_award((select v from sl where k='ses'), (select v from sl where k='sam'), 0, (select v from sl where k='dagger'), 2);
+insert into sl select 'aw', (gm_session_award((select v from sl where k='ses'), (select v from sl where k='sam'), 10, (select v from sl where k='dagger'), 2, 'Found in the toll house.') ->> 'id')::uuid;
 select gm_session_award((select v from sl where k='ses'), (select v from sl where k='sam'), 0, (select v from sl where k='potion'), 1, 'Bram owes him a favour.');
-select t_assert((select (e ->> 'gold')::int from jsonb_array_elements(gm_session_ledger((select v from sl where k='ses')) -> 'rewards') e) = 50, 'gold adds up');
-select t_assert((select (i ->> 'quantity')::int from jsonb_array_elements(gm_session_ledger((select v from sl where k='ses')) -> 'rewards') e, jsonb_array_elements(e -> 'items') i where i ->> 'item_id' = (select v from sl where k='dagger')::text) = 3, 'the same item merges into one line');
-select t_assert((select e ->> 'note' from jsonb_array_elements(gm_session_ledger((select v from sl where k='ses')) -> 'rewards') e) = E'Found in the toll house.\nBram owes him a favour.', 'notes append');
-select t_assert((select (e ->> 'attended')::boolean from jsonb_array_elements(gm_session_ledger((select v from sl where k='ses')) -> 'rewards') e), 'marked attended');
+reset role;
+select t_assert((select coalesce(sum(amount), 0) from ledger_entries where character_id = (select v from sl where k='sam') and resource = 'gold') = (select g from gold0) + 50, 'gold is paid at once');
+select t_assert((select coalesce(sum(quantity), 0) from inventory_transactions where character_id = (select v from sl where k='sam') and item_id = (select v from sl where k='dagger') and source_id = (select v from sl where k='ses')::text) = 2, 'items are paid at once');
+select t_assert((select count(*) from character_history where character_id = (select v from sl where k='sam') and session_id = (select v from sl where k='ses') and entry_type = 'note') = 2, 'notes go straight into the journal');
+select set_config('request.jwt.claim.sub', '00000000-0000-0000-0000-0000000000a1', false);
+set role authenticated;
+select t_assert(jsonb_array_length(gm_session_ledger((select v from sl where k='ses')) -> 'awards') = 3, 'the ledger lists every award');
+select t_assert((gm_session_ledger((select v from sl where k='ses')) -> 'purses' ->> (select v from sl where k='sam')::text)::int = (select g from gold0) + 50, 'the ledger shows their purse');
 select t_expect_error($$select gm_session_award((select v from sl where k='ses'), (select v from sl where k='bea'), 10)$$, 'not on this session');
 select t_expect_error($$select gm_session_award((select v from sl where k='ses'), (select v from sl where k='sam'), 0)$$, 'Add some gold');
-select t_expect_error($$select gm_session_award((select v from sl where k='ses'), (select v from sl where k='sam'), 6000)$$, 'between -1000 and 5000');
-select gm_session_award_remove_item((select v from sl where k='ses'), (select v from sl where k='sam'), (select v from sl where k='potion'));
-select t_assert((select jsonb_array_length(e -> 'items') from jsonb_array_elements(gm_session_ledger((select v from sl where k='ses')) -> 'rewards') e) = 1, 'an item comes back off');
+select t_expect_error($$select gm_session_award((select v from sl where k='ses'), (select v from sl where k='sam'), 2000)$$, '1,000 gold');
+select t_expect_error($$select gm_session_award((select v from sl where k='ses'), (select v from sl where k='sam'), -999999 + 999000)$$, 'only have');
+select gm_session_award_undo((select v from sl where k='aw'));
+select t_expect_error($$select gm_session_award_undo((select v from sl where k='aw'))$$, 'Already undone');
 reset role;
+select t_assert((select coalesce(sum(amount), 0) from ledger_entries where character_id = (select v from sl where k='sam') and resource = 'gold') = (select g from gold0) + 40, 'undo takes the gold back');
+select t_assert((select coalesce(sum(quantity), 0) from inventory_transactions where character_id = (select v from sl where k='sam') and item_id = (select v from sl where k='dagger')) = (select coalesce(sum(quantity), 0) from inventory_transactions where character_id = (select v from sl where k='sam') and item_id = (select v from sl where k='dagger') and source_id <> (select v from sl where k='ses')::text), 'undo takes the items back');
 
 -- Player notes: only on sessions you booked; you see your own, the session's GM sees them all.
 select set_config('request.jwt.claim.sub', '00000000-0000-0000-0000-0000000000b7', false);
@@ -62,20 +68,14 @@ select set_config('request.jwt.claim.sub', '00000000-0000-0000-0000-0000000000a1
 set role authenticated;
 select t_assert((select count(*) from session_player_notes where session_id = (select v from sl where k='ses')) = 1, 'the session GM reads it');
 
--- Submit, approve: gold and items are paid; the ledger then refuses changes.
-select gm_save_results((select v from sl where k='ses'), 'Done', null, (select rewards from session_results where session_id = (select v from sl where k='ses')), '{}', true);
-select t_expect_error($$select gm_session_award((select v from sl where k='ses'), (select v from sl where k='sam'), 5)$$, 'waiting for approval');
+-- Session-end approval still pays its own rewards, and awards at the table don't need it.
+select gm_save_results((select v from sl where k='ses'), 'Done', null, jsonb_build_array(jsonb_build_object('character_id', (select v from sl where k='sam'), 'attended', true, 'xp', 100, 'gold', 5)), '{}', true);
 reset role;
 select set_config('request.jwt.claim.sub', '00000000-0000-0000-0000-0000000000f2', false);
 set role authenticated;
 select approve_session_results((select v from sl where k='ses'));
 reset role;
-select t_assert((select coalesce(sum(amount), 0) from ledger_entries where character_id = (select v from sl where k='sam') and resource = 'gold') = (select g from gold0) + 50, 'approval pays the gold');
-select t_assert((select count(*) from inventory_transactions where character_id = (select v from sl where k='sam') and source_id = (select v from sl where k='ses')::text and item_id = (select v from sl where k='dagger') and quantity = 3) = 1, 'approval pays the items with quantity');
-select set_config('request.jwt.claim.sub', '00000000-0000-0000-0000-0000000000a1', false);
-set role authenticated;
-select t_expect_error($$select gm_session_award((select v from sl where k='ses'), (select v from sl where k='sam'), 5)$$, 'already approved');
-reset role;
+select t_assert((select coalesce(sum(amount), 0) from ledger_entries where character_id = (select v from sl where k='sam') and resource = 'gold') = (select g from gold0) + 45, 'approval adds its gold on top, with no double payment');
 select set_config('request.jwt.claim.sub', '00000000-0000-0000-0000-0000000000b7', false);
 set role authenticated;
 select player_session_note_delete((select v from sl where k='note'));

@@ -2083,3 +2083,24 @@ The Recipe Workshop and the GM Gather & Craft panel come next.
 **Done:** Pushed `claude/character-builder` to `main`: the GM Table Loot & notes tab and the player session notes (entry above). The owner's `Everbound_Session_Ledger_Database.txt` is needed for them to work; it wasn't confirmed as run.
 **Changed:** `LOG.md`.
 **Next / open:** **Owner:** if adding loot shows a "function does not exist" error, run `Everbound_Session_Ledger_Database.txt` (Run without RLS).
+
+### 2026-12-05 16:56 CT — Claude (cloud session, via desktop app)
+**Task:** Owner: "the gold isn't updating". Then: "I need to be able to add items to their sheets automatically instead of needing approval. If this becomes an issue then we will come back and change permissions."
+**Done:**
+- **Cause:** Loot & notes held gold and items as pending rewards until a Senior GM approved the results, so the character's purse didn't change.
+- **Instant awards** (`20261205000002_session_award_instant.sql`): `gm_session_award` now pays at once.
+  - Gold goes to the ledger, items to the Pack, and a note to the character's journal (`character_history`, private to the player).
+  - Each award is logged in the new `session_awards` table (RLS: the session GM, or the character's owner).
+  - Limits: ±1,000 gold at a time; gold can't go below zero; 1–99 of an item; the adventurer must be on the roster; no loot to the GM's own character; not on canceled or archived sessions.
+- **Undo:** new `gm_session_award_undo` takes back gold or an item with correction entries, if they still have it. Notes stay in the journal. `gm_session_award_remove_item` is dropped.
+- `gm_session_ledger` now returns every award with item names, plus each adventurer's current purse.
+- **The tab** shows **Purse now**, **Given this session** (with Undo) and a **Give** button. The session page's results text explains that table awards were already paid and results-form gold or loot is extra.
+- **Approval:** session-end XP, renown and achievements (and any extra gold or loot in the results form) still need a Senior GM's approval. Recorded in EB-12 ("Loot at the table").
+- **Docs:** `docs/OPERATIONS.md` and `docs/project/01` updated.
+- **Owner's file:** `Everbound_Session_Loot_Database.txt` holds both new migrations, so it works whether or not the earlier ledger file was run. Tested twice each way on a simulated live database.
+- **Checks:** the suite passes (session ledger tests rewritten: instant pay, journal notes, purse, limits, undo, approval adds on top without double pay). tsc, lint, the build, and a mocked browser check at 1280 and 390 px pass.
+**Changed:**
+- Added: `supabase/migrations/20261205000002_session_award_instant.sql`.
+- Changed: `supabase/undo/20261205000001_session_ledger_undo.sql`, `supabase/tests/session_ledger_test.sql`, `supabase/setup.sql`, `src/lib/gmTable.ts`, `src/components/SessionLedgerTab.tsx`, `src/app/(site)/gm/session/page.tsx`, `docs/OPERATIONS.md`, `docs/project/01_Overview_and_Status.md`, `presentation/pdf_src/EB-12_Decisions_Log.md`, `LOG.md`.
+**Next / open:**
+- **Owner:** run `Everbound_Session_Loot_Database.txt` (Run without RLS), then say "push".
