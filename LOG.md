@@ -2104,3 +2104,9 @@ The Recipe Workshop and the GM Gather & Craft panel come next.
 - Changed: `supabase/undo/20261205000001_session_ledger_undo.sql`, `supabase/tests/session_ledger_test.sql`, `supabase/setup.sql`, `src/lib/gmTable.ts`, `src/components/SessionLedgerTab.tsx`, `src/app/(site)/gm/session/page.tsx`, `docs/OPERATIONS.md`, `docs/project/01_Overview_and_Status.md`, `presentation/pdf_src/EB-12_Decisions_Log.md`, `LOG.md`.
 **Next / open:**
 - **Owner:** run `Everbound_Session_Loot_Database.txt` (Run without RLS), then say "push".
+
+### 2026-12-05 16:57 CT — Claude (cloud session, via desktop app)
+**Task:** Owner: "push"
+**Done:** Pushed `claude/character-builder` to `main`: Loot & notes now pays at once, with undo and the award log (entry above).
+**Changed:** `LOG.md`.
+**Next / open:** **Owner:** if Give shows a "function" or "column" error, run `Everbound_Session_Loot_Database.txt` (Run without RLS).
