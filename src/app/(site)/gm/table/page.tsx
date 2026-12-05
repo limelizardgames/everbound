@@ -18,6 +18,7 @@ import { ATTRS, FIGHT_CONDITIONS, type Sheet } from "@/lib/characterTypes";
 import { Empty, PageHeader, SessionPill, StatusPill } from "@/components/ui";
 import { Loading, useTitle } from "@/components/Guard";
 import { LiveCharacterPanel } from "@/components/LiveCharacterPanel";
+import { SessionLedgerTab } from "@/components/SessionLedgerTab";
 import { GatherCraftTab } from "@/components/GatherCraftTab";
 import { CoGmTab } from "@/components/CoGmTab";
 import {
@@ -48,7 +49,7 @@ function partyFor(roster: Seat[]) {
   const anyIn = roster.some((r) => r.checked_in_at && r.status !== "canceled");
   return roster.filter((r) => SEATED.includes(r.status) && (anyIn ? r.checked_in_at : ["confirmed", "attended"].includes(r.status)));
 }
-const TABS = [["party", "Party"], ["story", "Story"], ["foes", "Foes"], ["board", "Contracts"], ["craft", "Gather & craft"], ["cogm", "Co-GM"], ["search", "Search"]] as const;
+const TABS = [["party", "Party"], ["story", "Story"], ["foes", "Foes"], ["board", "Contracts"], ["loot", "Loot & notes"], ["craft", "Gather & craft"], ["cogm", "Co-GM"], ["search", "Search"]] as const;
 type Tab = (typeof TABS)[number][0];
 
 export default function Page() {
@@ -172,6 +173,7 @@ function TableContent({ id }: { id: string }) {
       {tab === "story" && <StoryTab session={session} secrets={secrets} scripts={scripts} script={script} canRun={canRun} reload={reload} run={run} ref_={ref} openEntry={setOpen} foesReload={foes.reload} />}
       {tab === "foes" && <FoesTab session={session} roster={roster} foes={foes.data ?? []} reload={foes.reload} canRun={canRun} run={run} ref_={ref} openEntry={setOpen} />}
       {tab === "board" && <BoardTab session={session} roster={roster} canRun={canRun} run={run} ref_={ref} openEntry={setOpen} onAdded={async () => { await foes.reload(); setTab("foes"); }} />}
+      {tab === "loot" && <SessionLedgerTab sessionId={session.id} party={partyFor(roster)} canRun={canRun} run={run} />}
       {tab === "craft" && <GatherCraftTab party={partyFor(roster)} canRun={canRun} run={run} />}
       {tab === "cogm" && (canRun ? <CoGmTab sessionId={session.id} party={partyFor(roster)} ref_={ref} openEntry={setOpen} run={run} />
         : <p className="panel muted text-sm">The Co-GM is for the GM running this session (or a Senior GM).</p>)}

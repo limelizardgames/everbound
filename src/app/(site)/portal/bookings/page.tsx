@@ -8,6 +8,7 @@ import { cancelReservation, payReservation } from "@/lib/actions";
 import { Empty, PageHeader, StatusPill } from "@/components/ui";
 import { SubmitButton } from "@/components/SubmitButton";
 import { Loading, useTitle } from "@/components/Guard";
+import { MySessionNotes } from "@/components/MySessionNotes";
 import { dateTime, money } from "@/lib/format";
 
 type R = { id: string; status: string; payment_status: string; amount_cents: number; session: { id: string; starts_at: string; venue: string; table_label: string | null; template: { title: string; slug: string } } };
@@ -29,7 +30,8 @@ export default function Bookings() {
       {upcoming.length === 0 ? <Empty title="No upcoming sessions" action={<Link className="btn-gold" href="/quests/">Visit the Quest Board</Link>} /> : (
         <ul className="grid gap-3">
           {upcoming.map((r) => (
-            <li key={r.id} className="panel flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+            <li key={r.id} className="panel grid gap-3">
+              <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
               <div>
                 <Link href={`/quest/?s=${r.session.template.slug}`} className="font-display text-lg text-gold-light">{r.session.template.title}</Link>
                 <p className="text-sm">{dateTime(r.session.starts_at)} · {r.session.venue}{r.session.table_label ? ` · ${r.session.table_label}` : ""}</p>
@@ -42,6 +44,11 @@ export default function Bookings() {
                   <SubmitButton className="btn-danger btn-sm" confirm="Cancel this reservation? Your seat goes to the waitlist.">Cancel</SubmitButton>
                 </form>
               </div>
+              </div>
+              <details>
+                <summary className="cursor-pointer font-ui text-[12px] font-bold uppercase tracking-wider text-arcane-light">My notes</summary>
+                <div className="mt-2"><MySessionNotes sessionId={r.session.id} /></div>
+              </details>
             </li>
           ))}
         </ul>
@@ -51,9 +58,17 @@ export default function Bookings() {
           <h2 className="heading mt-10 text-xl">History</h2>
           <ul className="mt-3 grid gap-2">
             {past.map((r) => (
-              <li key={r.id} className="flex items-center justify-between rounded-lg border border-midnight-600 p-3 text-sm">
-                <span>{r.session.template.title} · <span className="muted">{dateTime(r.session.starts_at)}</span></span>
-                <StatusPill status={r.status} />
+              <li key={r.id} className="rounded-lg border border-midnight-600 p-3 text-sm">
+                <div className="flex items-center justify-between gap-2">
+                  <span>{r.session.template.title} · <span className="muted">{dateTime(r.session.starts_at)}</span></span>
+                  <StatusPill status={r.status} />
+                </div>
+                {r.status !== "canceled" && (
+                  <details className="mt-2">
+                    <summary className="cursor-pointer font-ui text-[12px] font-bold uppercase tracking-wider text-arcane-light">My notes</summary>
+                    <div className="mt-2"><MySessionNotes sessionId={r.session.id} /></div>
+                  </details>
+                )}
               </li>
             ))}
           </ul>

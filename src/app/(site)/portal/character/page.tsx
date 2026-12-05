@@ -6,6 +6,7 @@ import { Loading, useTitle } from "@/components/Guard";
 import { GuildRecord } from "@/components/GuildRecord";
 import { SubmitButton } from "@/components/SubmitButton";
 import { PageHeader, Portrait, RankBadge, Stat, StatusPill } from "@/components/ui";
+import { MySessionNotes } from "@/components/MySessionNotes";
 import { liveMark, myRequests, setCharacterNotes, withdrawRequest } from "@/lib/characterActions";
 import { REQUEST_KIND_LABELS } from "@/lib/characterRequestLabels";
 import { playFromLive, type Build, type CharacterRequest, type LivePatch, type LiveSheet, type Play, type Sheet } from "@/lib/characterTypes";
@@ -195,6 +196,10 @@ function PlayerLiveRecord({ character, sheet, viewer, refreshCharacter }: {
       <p className="muted mb-4 mt-2 text-sm">{data.canMark ? "You can mark your sheet during this session." : "Your GM is tracking this sheet for the table."}</p>
       <GuildRecord sheet={sheet} play={{ ...officialPlay(viewer, character), ...playFromLive(data.row) }} portrait={character.portrait_url}
         onMark={data.canMark ? mark : undefined} busy={busy} characterId={character.id} />
+      <div className="mt-4 grid gap-2">
+        <h3 className="heading text-lg">My notes for this session</h3>
+        <MySessionNotes sessionId={data.row.session_id} />
+      </div>
     </details>
   );
 }

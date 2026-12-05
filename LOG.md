@@ -2052,3 +2052,28 @@ The Recipe Workshop and the GM Gather & Craft panel come next.
 **Done:** Pushed `claude/character-builder` to `main`. This brings the housekeeping doc updates from the entry above to `main`. No site code changed.
 **Changed:** `LOG.md`.
 **Next / open:** none.
+
+### 2026-12-05 16:34 CT — Claude (cloud session, via desktop app)
+**Task:** Owner: "Fix the GM control panel to be able to add gold, inventory, and other notes to player sessions. The player also needs to be able to add notes as well."
+**Done:**
+- **What was wrong:** the GM could only set rewards in the end-of-session form, with one loot item per adventurer and no quantity. Saving that form would also have dropped any extra items. Players had no way to keep notes on a session.
+- **Database** (`20261205000001_session_ledger.sql`):
+  - `gm_session_award` (session GM or Senior GM) adds gold (±), an item with a quantity (repeats merge) and/or a journal note line to an adventurer's draft rewards. The adventurer must be on the roster. It is refused once results are submitted or approved.
+  - `gm_session_award_remove_item` and `gm_session_ledger` (the pending rewards with item names).
+  - New table `session_player_notes` with RLS: the author, and that session's GM or a Senior GM, can read. Players add, edit and delete their own notes through `player_session_note_add`, `_update` and `_delete`, only on sessions they booked.
+  - Nothing is paid until a Senior GM approves, exactly as before. Approval already paid items with quantities.
+- **GM Table:** new **Loot & notes** tab (`SessionLedgerTab`). Each adventurer has gold so far, items (with ✕ to remove), the journal note, an add form (gold ±, searchable item list, quantity, note) and the player's own notes.
+- **Session page:**
+  - The results form now takes several items with quantities per adventurer (repeats merge; blank rows are dropped). Its journal note is a text box.
+  - New **Players' notes** panel.
+- **Players** (`MySessionNotes`): **My notes** on each booking (upcoming and past) in My Bookings, and **My notes for this session** under Live session on the character page.
+- **Docs:** `docs/OPERATIONS.md` (the tab list, Loot & notes, player notes) and `docs/project/01`.
+- **Checks:**
+  - New `supabase/tests/session_ledger_test.sql`. The full suite passes (ALL / BUILDER / GM TABLE / CRAFTING / CRAFTING V2 / CO-GM / SESSION LEDGER).
+  - The owner's file `Everbound_Session_Ledger_Database.txt` ran twice on a simulated live database.
+  - tsc, lint and the build pass. A mocked browser check of the new tab at 1280 and 390 px: no overflow, no errors.
+**Changed:**
+- Added: `supabase/migrations/20261205000001_session_ledger.sql`, `supabase/undo/20261205000001_session_ledger_undo.sql`, `supabase/tests/session_ledger_test.sql`, `src/components/SessionLedgerTab.tsx`, `src/components/MySessionNotes.tsx`.
+- Changed: `src/lib/gmTable.ts`, `src/lib/actions.ts`, `src/app/(site)/gm/table/page.tsx`, `src/app/(site)/gm/session/page.tsx`, `src/app/(site)/portal/bookings/page.tsx`, `src/app/(site)/portal/character/page.tsx`, `supabase/tests/run.sh`, `supabase/setup.sql`, `docs/OPERATIONS.md`, `docs/project/01_Overview_and_Status.md`, `LOG.md`.
+**Next / open:**
+- **Owner:** run `Everbound_Session_Ledger_Database.txt` (Run without RLS), then say "push".

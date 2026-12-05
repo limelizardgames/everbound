@@ -12,12 +12,13 @@ import {
 import { Empty, PageHeader, SessionPill, StatusPill } from "@/components/ui";
 import { LiveCharacterPanel } from "@/components/LiveCharacterPanel";
 import type { Sheet } from "@/lib/characterTypes";
+import { playerNotes } from "@/lib/gmTable";
 import { SubmitButton } from "@/components/SubmitButton";
 import { Loading, useTitle } from "@/components/Guard";
 import { CHRONICLE_LABEL, LOCATION_STATUSES, dateTime, money } from "@/lib/format";
 import { roleAtLeast } from "@/lib/types";
 
-type Reward = { character_id: string; attended?: boolean; xp?: number; gold?: number; renown?: number; items?: { item_id: string }[]; achievements?: string[]; note?: string };
+type Reward = { character_id: string; attended?: boolean; xp?: number; gold?: number; renown?: number; items?: { item_id: string; quantity?: number }[]; achievements?: string[]; note?: string };
 type Opt = { id: string; name: string };
 type R = { id: string; status: string; payment_status: string; amount_cents: number; suspension_deadline: string | null; live_hp: number | null; live_conditions: string | null; profile_id: string; character: { id: string; name: string; species: string; class: string; hp_current: number; hp_max: number; conditions: string | null; profile_id: string; sheet?: Sheet | null; portrait_url: string | null } };
 
@@ -168,6 +169,7 @@ function SessionContent({ id }: { id: string }) {
             <textarea id="notes" name="notes" className="input min-h-[140px]" defaultValue={notes?.notes ?? ""} placeholder="NPCs met, loot found, things to remember…" />
             <SubmitButton className="btn-ghost">Save notes</SubmitButton>
           </form>
+          <PlayerNotesPanel sessionId={id} names={new Map(all.map((r) => [r.character.id, r.character.name]))} />
           {secrets && (
             <details className="panel">
               <summary className="cursor-pointer font-display text-lg text-gold-light">GM secrets for this quest</summary>
@@ -210,7 +212,7 @@ function SessionContent({ id }: { id: string }) {
             <input type="hidden" name="session_id" value={id} />
             <div className="panel overflow-x-auto">
               <h3 className="font-display text-lg text-gold-light">Proposed rewards</h3>
-              <p className="muted text-xs">Session hint: {session.template.reward_preview ?? "—"}. Untick “attended” for no-shows. You cannot approve rewards to your own character.</p>
+              <p className="muted text-xs">Session hint: {session.template.reward_preview ?? "—"}. Untick “attended” for no-shows. Gold, loot and notes added from the GM Table&apos;s Loot &amp; notes tab are already filled in. You cannot approve rewards to your own character.</p>
               <table className="table-eb mt-3">
                 <thead><tr><th>Adventurer</th><th>Attended</th><th>XP</th><th>Gold</th><th>Renown</th><th>Loot</th><th>Achievement</th><th>Journal note</th></tr></thead>
                 <tbody>
@@ -225,12 +227,21 @@ function SessionContent({ id }: { id: string }) {
                         <td><input className="input min-h-[36px] w-20 py-1" type="number" name={`gold_${cid}`} defaultValue={p?.gold ?? 0} aria-label="Gold" /></td>
                         <td><input className="input min-h-[36px] w-20 py-1" type="number" name={`renown_${cid}`} defaultValue={p?.renown ?? 0} aria-label="Renown" /></td>
                         <td>
-                          <select className="input min-h-[36px] w-36 py-1 text-xs" name={`item_${cid}`} defaultValue={p?.items?.[0]?.item_id ?? ""} aria-label="Loot"><option value="">—</option>{(items ?? []).map((i) => <option key={i.id} value={i.id}>{i.name}</option>)}</select>
+                          <div className="grid gap-1">
+                            {[...(p?.items ?? []), { item_id: "", quantity: 1 }].map((it, n) => (
+                              <div key={`${it.item_id}-${n}`} className="flex items-center gap-1">
+                                <select className="input min-h-[36px] w-36 py-1 text-xs" name={`item_${cid}`} defaultValue={it.item_id} aria-label={n < (p?.items?.length ?? 0) ? "Loot" : "Add loot"}>
+                                  <option value="">{n < (p?.items?.length ?? 0) ? "(remove)" : "Add…"}</option>{(items ?? []).map((i) => <option key={i.id} value={i.id}>{i.name}</option>)}
+                                </select>
+                                <input className="input min-h-[36px] w-14 py-1 text-xs" type="number" min={1} max={99} name={`qty_${cid}`} defaultValue={it.quantity ?? 1} aria-label="Quantity" />
+                              </div>
+                            ))}
+                          </div>
                         </td>
                         <td>
                           <select className="input min-h-[36px] w-36 py-1 text-xs" name={`ach_${cid}`} defaultValue={p?.achievements?.[0] ?? ""} aria-label="Achievement"><option value="">—</option>{(achievements ?? []).map((a) => <option key={a.id} value={a.id}>{a.name}</option>)}</select>
                         </td>
-                        <td><input className="input min-h-[36px] w-48 py-1 text-xs" name={`note_${cid}`} defaultValue={p?.note ?? ""} aria-label="Journal note" /></td>
+                        <td><textarea className="input min-h-[60px] w-48 py-1 text-xs" maxLength={1000} name={`note_${cid}`} defaultValue={p?.note ?? ""} aria-label="Journal note" /></td>
                       </tr>
                     );
                   })}
@@ -300,5 +311,25 @@ function SessionContent({ id }: { id: string }) {
         )}
       </section>
     </div>
+  );
+}
+
+/** The players' own notes on this session (they write them from My Bookings or their live sheet). */
+function PlayerNotesPanel({ sessionId, names }: { sessionId: string; names: Map<string, string> }) {
+  const { data } = useData(() => playerNotes(sessionId), [sessionId]);
+  return (
+    <section className="panel grid gap-2">
+      <h2 className="heading text-lg">Players&apos; notes</h2>
+      {!data ? <p className="muted text-sm">Loading…</p> : data.length === 0 ? <p className="muted text-sm">No player has written a note on this session yet.</p> : (
+        <ul className="grid gap-2">
+          {data.map((n) => (
+            <li key={n.id} className="rounded border border-midnight-600 p-2 text-sm">
+              <span className="font-ui text-[11px] font-bold uppercase tracking-wider text-arcane-light">{names.get(n.character_id) ?? "Adventurer"}</span>
+              <p className="whitespace-pre-line">{n.body}</p>
+            </li>
+          ))}
+        </ul>
+      )}
+    </section>
   );
 }

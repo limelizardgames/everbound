@@ -320,6 +320,13 @@ export async function setPaymentStatus(reservationId: string, status: string): P
   return "Payment status recorded.";
 }
 
+/** Item rows from the results form: drop blanks, and merge repeats of the same item into one line. */
+function mergeItems(ids: string[], qtys: number[]): { item_id: string; quantity: number }[] {
+  const out = new Map<string, number>();
+  ids.forEach((id, i) => { if (id) out.set(id, (out.get(id) ?? 0) + Math.min(99, Math.max(1, Math.floor(qtys[i] || 1)))); });
+  return [...out].map(([item_id, quantity]) => ({ item_id, quantity }));
+}
+
 export async function saveResults(fd: FormData, intent: "draft" | "submit"): Promise<ActionResult> {
   const id = str(fd, "session_id");
   const rewards = fd.getAll("character_id").map(String).map((cid) => ({
@@ -328,7 +335,7 @@ export async function saveResults(fd: FormData, intent: "draft" | "submit"): Pro
     xp: num(fd, `xp_${cid}`),
     gold: num(fd, `gold_${cid}`),
     renown: num(fd, `renown_${cid}`),
-    items: fd.getAll(`item_${cid}`).map(String).filter(Boolean).map((item_id) => ({ item_id, quantity: 1 })),
+    items: mergeItems(fd.getAll(`item_${cid}`).map(String), fd.getAll(`qty_${cid}`).map(Number)),
     achievements: fd.getAll(`ach_${cid}`).map(String).filter(Boolean),
     note: str(fd, `note_${cid}`),
   }));

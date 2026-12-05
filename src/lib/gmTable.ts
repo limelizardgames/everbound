@@ -65,3 +65,39 @@ export async function gmWearItem(instanceId: string): Promise<number> {
 export async function gmMark(characterId: string, masterId: string): Promise<void> {
   await rpc("gm_record_mark", { p_character: characterId, p_master: masterId });
 }
+
+// ------------------------------------------------------------------ Session ledger: gold, items and notes per adventurer
+export type LedgerItem = { item_id: string; quantity: number; name: string; rarity: string };
+export type LedgerEntry = { character_id: string; attended: boolean; xp: number; gold: number; renown: number; items: LedgerItem[]; note: string };
+export type Ledger = { status: "none" | "draft" | "submitted" | "approved" | "rejected"; rewards: LedgerEntry[] };
+
+export function sessionLedger(sessionId: string): Promise<Ledger> {
+  return rpc<Ledger>("gm_session_ledger", { p_session: sessionId });
+}
+export async function sessionAward(sessionId: string, characterId: string, gold: number, itemId: string | null, quantity: number, note: string): Promise<ActionResult> {
+  await rpc("gm_session_award", { p_session: sessionId, p_character: characterId, p_gold: gold, p_item: itemId, p_quantity: quantity, p_note: note || null });
+  return "Added to this session's rewards.";
+}
+export async function sessionAwardRemoveItem(sessionId: string, characterId: string, itemId: string): Promise<ActionResult> {
+  await rpc("gm_session_award_remove_item", { p_session: sessionId, p_character: characterId, p_item: itemId });
+  return "Item taken off.";
+}
+
+// ------------------------------------------------------------------ Player notes on a session
+export type PlayerNote = { id: string; session_id: string; character_id: string; author_id: string; body: string; created_at: string; updated_at: string };
+
+export async function playerNotes(sessionId: string): Promise<PlayerNote[]> {
+  return (await must(sb().from("session_player_notes").select("*").eq("session_id", sessionId).order("created_at"))) as PlayerNote[];
+}
+export async function addPlayerNote(sessionId: string, body: string): Promise<ActionResult> {
+  await rpc("player_session_note_add", { p_session: sessionId, p_body: body });
+  return "Note saved.";
+}
+export async function updatePlayerNote(noteId: string, body: string): Promise<ActionResult> {
+  await rpc("player_session_note_update", { p_note: noteId, p_body: body });
+  return "Note updated.";
+}
+export async function deletePlayerNote(noteId: string): Promise<ActionResult> {
+  await rpc("player_session_note_delete", { p_note: noteId });
+  return "Note deleted.";
+}
